@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `f716edd` | history workflow: no Google voice key on this page (the page speaks with the free Valluvar voice only - the existing voice rule test) |
+| 2026-11-29 | `6bc0cb4` | stories shared / Instagram pause |
 | 2026-11-29 | `f5b190c` | history reel on this page (owner 29 Nov: "history reels as all pages") - one sourced story a day at 07:15 IST, made here because this repository holds the page's Instagram and Facebook access; the same job as on the Namakkal page (history/, lanes/), the news voice, no approval hold; the watchdog starts it when GitHub skips the schedule |
 | 2026-11-29 | `07fa744` | stories shared / Instagram pause |
 | 2026-11-29 | `ac33e70` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `fae2c52` | pick: written and posted |
 | 2026-11-29 | `e111b95` | stories shared / Instagram pause |
 | 2026-11-29 | `bf7b448` | facebook RN-272 |
-| 2026-11-29 | `d2d8273` | posted RN-272 |
-| 2026-11-29 | `5ab69be` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
