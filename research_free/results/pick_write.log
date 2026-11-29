@@ -1,0 +1,256 @@
+writing [N]: கொலை மிரட்டல் 2 பேர் மீது வழக்கு
+writing [N]: மயங்கி விழுந்த வக்கீல் உயிரிழப்பு
+writing [N]: திடீர் சாரல் மழை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (4s)
+attempt 1 groq/qwen/qwen3.8-27b: 3 problems
+  hl1 is 58 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('கொலை மிரட்டல் 2 பேர் மீது வழக்கு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  known issue repeated_words: word said twice in a row ('விட்டு') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  Draft says the dispute arose over the grandson's behaviour and that Suresh 'saw' it; article says Suresh asked about the child relieving himself by the roadside, which is roughly consistent, but the headline/reel framing 'பேரனின் செயலால் தகராறு' and 'பேரனை கழிப்பிடம் கேட்டதில்' misstate who started the dispute.
+  Reel script says 'பெரியசாமி என்பவரும் குச்சியால் தாக்கியதாகப் புகார் கூறப்படுகிறது' – article states the attack as fact, while the draft adds an unsupported 'புகார் கூறப்படுகிறது' hedge; minor, but it changes the claim.
+  Reel script adds that the case is 'கொலை மிரட்டல் தொடர்பான' and that 'இதுவரை இருவர் மீதும் வழக்கு மட்டுமே பதிவாகியுள்ளது' (only a case has been registered so far), an inference not stated in the article.
+  Slide 3 says 'கொலை மிரட்டல் தொடர்பாக வழக்கு பதிவாகியுள்ளது' – the article's case heading is 'கொலை மிரட்டல்', but the body describes assault; the link between the case and threat is not established in the text.
+  Caption states the incident is about 'குழந்தைகளின் கழிப்பிடப் பிரச்சனை' and adds a public advisory ('அமைதி காக்க வேண்டும்') not present in the article.
+  Caption says 'Kulithalai dispute, case filed against two' is fine, but the caption's 'Suresh கேட்டதில்' attributes the dispute to Suresh asking, while the reel's headline attributes it to the grandson's act – the two statements are inconsistent.
+  Date in caption (24 நவம்பர் 2026) is inserted; the article gives only '24' with no month or year, so the month and year are invented.
+claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: Draft says the dispute arose over the grandson's behaviour and that Suresh 'saw' it; article says Suresh asked about the child relieving himself by the roadside, which is roughly consistent, but the headline/reel framing 'பேரனின் செயலால் தகராறு' and 'பேரனை கழிப்பிடம் கேட்டதில்' misstate who started the dispute.
+  fact-check: Reel script says 'பெரியசாமி என்பவரும் குச்சியால் தாக்கியதாகப் புகார் கூறப்படுகிறது' – article states the attack as fact, while the draft adds an unsupported 'புகார் கூறப்படுகிறது' hedge; minor, but it changes the claim.
+  fact-check: Reel script adds that the case is 'கொலை மிரட்டல் தொடர்பான' and that 'இதுவரை இருவர் மீதும் வழக்கு மட்டுமே பதிவாகியுள்ளது' (only a case has been registered so far), an inference not stated in the article.
+  fact-check: Slide 3 says 'கொலை மிரட்டல் தொடர்பாக வழக்கு பதிவாகியுள்ளது' – the article's case heading is 'கொலை மிரட்டல்', but the body describes assault; the link between the case and threat is not established in the text.
+  fact-check: Caption states the incident is about 'குழந்தைகளின் கழிப்பிடப் பிரச்சனை' and adds a public advisory ('அமைதி காக்க வேண்டும்') not present in the article.
+  fact-check: Caption says 'Kulithalai dispute, case filed against two' is fine, but the caption's 'Suresh கேட்டதில்' attributes the dispute to Suresh asking, while the reel's headline attributes it to the grandson's act – the two statements are inconsistent.
+  fact-check: Date in caption (24 நவம்பர் 2026) is inserted; the article gives only '24' with no month or year, so the month and year are invented.
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  The draft explicitly states the date as 'November 27' (in reel_script and caption), but the article only mentions 'the day before yesterday' (நேற்று முன்தினம்) without specifying the month or day.
+  The slides_spec categorizes the event as 'சாலை விபத்து' (Road Accident), which is factually incorrect as the article describes a medical collapse (மயங்கி விழுந்தார்) rather than a traffic accident.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The draft explicitly states the date as 'November 27' (in reel_script and caption), but the article only mentions 'the day before yesterday' (நேற்று முன்தினம்) without specifying the month or day.
+  fact-check: The slides_spec categorizes the event as 'சாலை விபத்து' (Road Accident), which is factually incorrect as the article describes a medical collapse (மயங்கி விழுந்தார்) rather than a traffic accident.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நொய்யல் ('இந்நிலையில், நேற்று மதியம், 1:00 மணி முதல், 2:00 மணி வரை புக')
+  known issue repeated_words: word said twice in a row ('விட்டு') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says Suresh attacked Sampoornam, but the article does not say who struck her; it only says she was struck during the dispute and that Periyasamy also hit her with a stick (the attacker is not named)
+  slides_spec 'தகராறு' slide says Suresh attacked Sampoornam, which is not stated in the article
+  slides_spec 'வழக்கு' slide says Sampoornam was injured (காயம் அடைந்தார்), which the article does not state; the article only says she was attacked
+  reel_script says Sampoornam was 'தாக்கப்பட்டதில்' and the headline/hl1 says 'பெண் தாக்கப்பட்டார' (woman attacked) and the article's 'விவசாய கூலி தொழிலாளி' is accurate, but the caption says the dispute 'சம்பூர்ணம் தாக்கப்பட்டார' without stating by whom, leaving the attribution inconsistent across outputs
+  reel_script states the grandson's age as 4 and the article gives 4 for Nithardhan, which is fine, but the reel_script omits that the article attributes the stone of the dispute to Suresh's question; the core event (Suresh questioning the child, then the dispute) is present, so no omission problem here
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says Suresh attacked Sampoornam, but the article does not say who struck her; it only says she was struck during the dispute and that Periyasamy also hit her with a stick (the attacker is not named)
+  fact-check: slides_spec 'தகராறு' slide says Suresh attacked Sampoornam, which is not stated in the article
+  fact-check: slides_spec 'வழக்கு' slide says Sampoornam was injured (காயம் அடைந்தார்), which the article does not state; the article only says she was attacked
+  fact-check: reel_script says Sampoornam was 'தாக்கப்பட்டதில்' and the headline/hl1 says 'பெண் தாக்கப்பட்டார' (woman attacked) and the article's 'விவசாய கூலி தொழிலாளி' is accurate, but the caption says the dispute 'சம்பூர்ணம் தாக்கப்பட்டார' without stating by whom, leaving the attribution inconsistent across outputs
+  fact-check: reel_script states the grandson's age as 4 and the article gives 4 for Nithardhan, which is fine, but the reel_script omits that the article attributes the stone of the dispute to Suresh's question; the core event (Suresh questioning the child, then the dispute) is present, so no omission problem here
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the event happened 'நேற்று முன்தினம்' (the day before yesterday), and the draft also says this, so no date error; however, the reel_script and caption describe the lawyer as having fallen from the two-wheeler 'திடீரென' (suddenly) — the article does not say 'suddenly', which is a minor embellishment
+  The slides_spec line 'குடும்பத்தினருக்கு ஆறுதல் கூறுவோம்' (we will console the family) is an invented statement not present in the article
+  The caption adds 'Kulithalai lawyer collapses on two-wheeler and dies' English line, which is not a Tamil claim but restates the article; no issue
+  The caption states 'அருகில் இருந்தவர்கள்' rescued him, consistent with the article; no issue
+  The reel_script and caption omit the fact that the death was pronounced by doctors only after being taken to hospital for treatment in a way that changes meaning — the article says he was already dead ('ஏற்கனவே இறந்துவிட்டதாக'), while the draft says 'ஏற்கனவே உயிரிழந்துவிட்டதாக', which is equivalent; no issue
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the event happened 'நேற்று முன்தினம்' (the day before yesterday), and the draft also says this, so no date error; however, the reel_script and caption describe the lawyer as having fallen from the two-wheeler 'திடீரென' (suddenly) — the article does not say 'suddenly', which is a minor embellishment
+  fact-check: The slides_spec line 'குடும்பத்தினருக்கு ஆறுதல் கூறுவோம்' (we will console the family) is an invented statement not present in the article
+  fact-check: The caption adds 'Kulithalai lawyer collapses on two-wheeler and dies' English line, which is not a Tamil claim but restates the article; no issue
+  fact-check: The caption states 'அருகில் இருந்தவர்கள்' rescued him, consistent with the article; no issue
+  fact-check: The reel_script and caption omit the fact that the death was pronounced by doctors only after being taken to hospital for treatment in a way that changes meaning — the article says he was already dead ('ஏற்கனவே இறந்துவிட்டதாக'), while the draft says 'ஏற்கனவே உயிரிழந்துவிட்டதாக', which is equivalent; no issue
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the drizzle fell 'நேற்று மதியம்' (yesterday afternoon) and the first sentence adds 'பகுதியில்' context; this is consistent, but the reel_script omits the article's fact that drizzle fell 'விட்டு விட்டு' (intermittently) in the 1-2 pm window, and the reel_script's 'தென்மேற்கு வங்கக் கடல் பகுதியில்' mixes the cause sentence with a weather-department forecast so it reads as the weather center confirming rain rather than predicting it.
+  The reel_script omits the article's detail that the rain was accompanied by cold wind ('குளிர்ந்த காற்றுடன்') in the same sentence where it is described, and the 'இந்த குளிரால்' sentence attributes distress to the cold without the article's wording that residents suffered from the cold ('ஏற்பட்ட குளிரால்'), which is acceptable but the reel_script places the forecast sentence after the affected-areas sentence, mixing the cause with the effect.
+  The slides_spec 'ஏன் மழை?' slide lists 'தஞ்சாவூர் உள்ளிட்ட டெல்டா மாவட்டங்களில் மழை என வானிலை மையம்' which is ungrammatical and does not clearly state that the weather centre only forecast rain there, unlike the article.
+  The slides_spec 'loc' field and caption describe the place as 'புகழூர், கரூர் மாவட்டம்' and the headline names only Pugalur, while the article covers Pugalur and surrounding areas including Noyyal and others; the headline's single-place framing is a minor mismatch with the article's regional scope.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the drizzle fell 'நேற்று மதியம்' (yesterday afternoon) and the first sentence adds 'பகுதியில்' context; this is consistent, but the reel_script omits the article's fact that drizzle fell 'விட்டு விட்டு' (intermittently) in the 1-2 pm window, and the reel_script's 'தென்மேற்கு வங்கக் கடல் பகுதியில்' mixes the cause sentence with a weather-department forecast so it reads as the weather center confirming rain rather than predicting it.
+  fact-check: The reel_script omits the article's detail that the rain was accompanied by cold wind ('குளிர்ந்த காற்றுடன்') in the same sentence where it is described, and the 'இந்த குளிரால்' sentence attributes distress to the cold without the article's wording that residents suffered from the cold ('ஏற்பட்ட குளிரால்'), which is acceptable but the reel_script places the forecast sentence after the affected-areas sentence, mixing the cause with the effect.
+  fact-check: The slides_spec 'ஏன் மழை?' slide lists 'தஞ்சாவூர் உள்ளிட்ட டெல்டா மாவட்டங்களில் மழை என வானிலை மையம்' which is ungrammatical and does not clearly state that the weather centre only forecast rain there, unlike the article.
+  fact-check: The slides_spec 'loc' field and caption describe the place as 'புகழூர், கரூர் மாவட்டம்' and the headline names only Pugalur, while the article covers Pugalur and surrounding areas including Noyyal and others; the headline's single-place framing is a minor mismatch with the article's regional scope.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Reel script says the dispute arose over the grandson's act of asking about it, but the article says Suresh asked about the boy's act; the 'pair' wording is fine, but the phrase 'பேரனின் செயலைக் கேட்ட' is a mild misstatement of who was questioned and is not clearly supported.
+  Reel script and caption say Sampurnam was attacked 'by the dispute' with Suresh and Periyasamy both attacking, but the article states Suresh attacked her and Periyasamy also attacked with a stick; the draft's 'பெரியசாமி என்பவரும் குச்சியால் தாக்கியதாகக் கூறப்படுகிறது' adds a hedged claim not in the article.
+  Reel script says the incident happened in Muniyanur Samathuvapuram area; the article says it was in Muniyanur, Samathuvapuram area, which is consistent, but the slide says 'குளித்தலை அருகே' which is fine.
+  Slide 3 states 'விவசாய கூலித் தொழிலாளி சம்பூர்ணம்' under the case section, which is a misplaced fact that does not describe the case, and the slide text is cut off/ungrammatical in places ('தாக்கப்பட்டார', 'தாக்கினார' missing final letters), making the slide lines not clearly readable Tamil.
+  Slide headline 'குளித்தலை அருகே பாட்டி தாக்கப்பட்டார' and 'பெரியசாமி என்பவரும் குச்சியால் தாக்கினார' are missing the proper Tamil ending letters, so the text is ungrammatical.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Reel script says the dispute arose over the grandson's act of asking about it, but the article says Suresh asked about the boy's act; the 'pair' wording is fine, but the phrase 'பேரனின் செயலைக் கேட்ட' is a mild misstatement of who was questioned and is not clearly supported.
+  fact-check: Reel script and caption say Sampurnam was attacked 'by the dispute' with Suresh and Periyasamy both attacking, but the article states Suresh attacked her and Periyasamy also attacked with a stick; the draft's 'பெரியசாமி என்பவரும் குச்சியால் தாக்கியதாகக் கூறப்படுகிறது' adds a hedged claim not in the article.
+  fact-check: Reel script says the incident happened in Muniyanur Samathuvapuram area; the article says it was in Muniyanur, Samathuvapuram area, which is consistent, but the slide says 'குளித்தலை அருகே' which is fine.
+  fact-check: Slide 3 states 'விவசாய கூலித் தொழிலாளி சம்பூர்ணம்' under the case section, which is a misplaced fact that does not describe the case, and the slide text is cut off/ungrammatical in places ('தாக்கப்பட்டார', 'தாக்கினார' missing final letters), making the slide lines not clearly readable Tamil.
+  fact-check: Slide headline 'குளித்தலை அருகே பாட்டி தாக்கப்பட்டார' and 'பெரியசாமி என்பவரும் குச்சியால் தாக்கினார' are missing the proper Tamil ending letters, so the text is ungrammatical.
+hl1 shortened at a natural break: 'குளித்தலை அருகே 4 வயது சிறுவனை மிரட்டிய 2 பேர் மீது வழக்கு' -> 'குளித்தலை அருகே 4 வயது சிறுவனை மிரட்டிய'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides_spec say the lawyer collapsed while riding the two-wheeler (டூவீலரில் சென்றபோது மயங்கி / டூவீலரில் சென்ற வக்கீல் மயங்கி விழுந்து) — the article says he was a passenger on a two-wheeler driven by friend Sekar; the draft's 'ரியில்' wording is ambiguous, but the reel_script first sentence states 'டூவீலரில் சென்ற வக்கீல்' which is acceptable; however slides_spec hl2 'டூவீலரில் சென்றபோது மயங்கி' is fine. (Main issue is only the mixed meaning below.)
+  The reel_script says the lawyer 'collapsed and died' in its opening sentence while the article only states he was declared dead at the hospital; this is consistent, so no issue here.
+  The reel_script's opening line 'குளித்தலை அருகே டூவீலரில் சென்ற வக்கீல் மயங்கி விழுந்து உயிரிழந்தார்' merges the fall and death into one claim, which is acceptable as summary, so no separate problem is raised.
+  The slides_spec sentence 'நேரம்: நேற்று முன்தினம் மதியம் 12:30 மணி' is fine; the article gives the time as 12:30 pm only for the court work finishing, not for the hospital; the time is attached to the hospital slide, which mixes two facts (time of collapse and hospital) into one slide heading.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and slides_spec say the lawyer collapsed while riding the two-wheeler (டூவீலரில் சென்றபோது மயங்கி / டூவீலரில் சென்ற வக்கீல் மயங்கி விழுந்து) — the article says he was a passenger on a two-wheeler driven by friend Sekar; the draft's 'ரியில்' wording is ambiguous, but the reel_script first sentence states 'டூவீலரில் சென்ற வக்கீல்' which is acceptable; however slides_spec hl2 'டூவீலரில் சென்றபோது மயங்கி' is fine. (Main issue is only the mixed meaning below.)
+  fact-check: The reel_script says the lawyer 'collapsed and died' in its opening sentence while the article only states he was declared dead at the hospital; this is consistent, so no issue here.
+  fact-check: The reel_script's opening line 'குளித்தலை அருகே டூவீலரில் சென்ற வக்கீல் மயங்கி விழுந்து உயிரிழந்தார்' merges the fall and death into one claim, which is acceptable as summary, so no separate problem is raised.
+  fact-check: The slides_spec sentence 'நேரம்: நேற்று முன்தினம் மதியம் 12:30 மணி' is fine; the article gives the time as 12:30 pm only for the court work finishing, not for the hospital; the time is attached to the hospital slide, which mixes two facts (time of collapse and hospital) into one slide heading.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Sudden drizzle in Pugalur area yesterday'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0832","first":"RN-270"}
+posting job started at once
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Kulithalai lawyer dies after fainting on'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0832","first":"RN-271"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Case registered against 2 men for threat'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0832","first":"RN-272"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/2-booked-for-murder/4389163
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lawyer-falls-to-death/4389153
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sudden-showers/4389146
+candidate filter: collected=3
+to write: 3 Karur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Karur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Karur district stories (target 3), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3

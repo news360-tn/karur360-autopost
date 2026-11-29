@@ -3,39 +3,58 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/demonstrations-by-all-trade-unions/4388315",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-advice-to-youth-team-managers/4388319",
-  "candidate filter: collected=2",
-  "to write: 2 Karur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Karur; time left 79 min",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/2-booked-for-murder/4389163",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lawyer-falls-to-death/4389153",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sudden-showers/4389146",
+  "candidate filter: collected=3",
+  "to write: 3 Karur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
-  "filed: 2 Karur district stories (target 2), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (4s)",
+  "ok gemini/gemini-3-flash-preview (11s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
@@ -43,143 +62,224 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "ok groq/qwen/qwen3.8-27b (0s)",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூரில் அதிமுக இளைஞர் அணி ஆலோசனை கூட்டம்",
-   "english_headline": "Karur AIADMK youth wing holds consultation meeting ahead of EPS's visit to Karur",
-   "category": "Government & Services",
-   "location": "Karur city, Karur district",
-   "importance": "Medium",
+   "tamil_headline": "புகழூர் பகுதியில் நேற்று மதியம் திடீர் சாரல் மழை",
+   "english_headline": "Sudden drizzle in Pugalur area yesterday afternoon, cold wind and people affected",
+   "category": "Weather & Agriculture",
+   "location": "Pugalur and surrounding areas, Karur district",
+   "importance": "Low",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசியல்",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் அதிமுக இளைஞர் அணி ஆலோசனை",
-    "hl2": "நாளை இ.பி.எஸ். வருகை",
+    "cat": "வானிலை",
+    "loc": "புகழூர், கரூர்",
+    "hl1": "புகழூரில் திடீர் சாரல் மழை",
+    "hl2": "குளிர்ந்த காற்றுடன் மழை",
     "slides": [
      {
-      "title": "கூட்டம் எங்கே?",
+      "title": "எப்போது?",
       "lines": [
-       "கரூர் மாவட்ட அதிமுக கட்சி அலுவலகத்தில் கூட்டம்",
-       "இளைஞர் அணி செயலாளர் கரிகாலன் தலைமையில் நடந்தது",
-       "எம்.ஜி.ஆர். இளைஞர் அணி நிர்வாகிகள் பங்கேற்பு"
+       "நேற்று மதியம் <b>1 மணி</b> முதல் <b>2 மணி</b> வரை",
+       "புகழூர் மற்றும் சுற்று வட்டார பகுதிகளில் சாரல் மழை",
+       "திடீரென குளிர்ந்த காற்றுடன் மழை பெய்தது"
       ]
      },
      {
-      "title": "என்ன முடிவு?",
+      "title": "எந்தப் பகுதிகள்?",
       "lines": [
-       "நாளை கரூரில் நடைபெறும் ஆலோசனை கூட்டம்",
-       "பொதுச்செயலாளர் இ.பி.எஸ். வருகைக்கு சிறப்பான வரவேற்பு",
-       "பல்வேறு முடிவுகள் குறித்து செயலாளர் கமலகண்ணன் விளக்கம்"
+       "புகழூர், நொய்யல், உப்புபாளையம்",
+       "குந்தாணிபாளையம், வேட்டமங்கலம், ஓலப்பாளையம்",
+       "புன்னம் சத்திரம், தளவாப்பாளையம், தோட்டக்குறிச்சி"
       ]
      },
      {
-      "title": "யார் பங்கேற்றனர்?",
+      "title": "பொதுமக்கள் நிலை",
       "lines": [
-       "மாநில எம்.ஜி.ஆர். மன்ற துணை செயலாளர் சிவசாமி",
-       "மாவட்ட அவைத் தலைவர் திருவிகா, துணை செயலாளர் மல்லிகா",
-       "மகளிர் அணி செயலாளர் செல்வி, ஒன்றிய செயலாளர் கிருஷ்ணன்"
+       "ஏற்பட்ட குளிரால் பொதுமக்கள் அவதிக்குள்ளாகினர்",
+       "வானிலை மையம் டெல்டா மாவட்டங்களில் மழை அறிவிப்பு",
+       "குறைந்த காற்றழுத்த தாழ்வு நிலை காரணம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூரில் அ தி மு க இளைஞர் அணி நிர்வாகிகள் ஆலோசனை நடத்தினர். கட்சி அலுவலகத்தில் நடந்த இந்தக் கூட்டத்துக்கு இளைஞர் அணி செயலாளர் கரிகாலன் தலைமை வகித்தார். நாளை கரூரில் நடைபெற உள்ள நிர்வாகிகள் ஆலோசனை கூட்டத்துக்கு வரும் அ தி மு க பொதுச்செயலாளர் இ பி எஸ்-க்கு சிறப்பான வரவேற்பு அளிப்பது குறித்து முடிவு செய்யப்பட்டது. பல்வேறு முடிவுகள் குறித்து மாவட்ட அ தி மு க செயலாளர் கமலகண்ணன் விளக்கம் அளித்துப் பேசினார். மாநில எம் ஜி ஆர் மன்ற துணை செயலாளர் சிவசாமி, மாவட்ட அவைத் தலைவர் திருவிகா, துணை செயலாளர் மல்லிகா, மகளிர் அணி செயலாளர் செல்வி, ஒன்றிய செயலாளர் கிருஷ்ணன் உள்ளிட்ட நிர்வாகிகள் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🗳️ கரூரில் அதிமுக இளைஞர் அணி ஆலோசனை: நாளை இ.பி.எஸ். வருகைக்கு வரவேற்பு\n\n📰 முழு விவரம்:\nகரூர் மாவட்ட அதிமுக எம்.ஜி.ஆர். இளைஞர் அணி நிர்வாகிகள் ஆலோசனைக் கூட்டம் கட்சி அலுவலகத்தில் இளைஞர் அணி செயலாளர் கரிகாலன் தலைமையில் நடைபெற்றது.\nநாளை கரூரில் நடைபெற உள்ள நிர்வாகிகள் ஆலோசனைக் கூட்டத்துக்கு வரும் அதிமுக பொதுச்செயலாளர் இ.பி.எஸ்.-க்கு சிறப்பான வரவேற்பு அளிப்பது உள்ளிட்ட பல்வேறு முடிவுகள் குறித்து மாவட்ட அதிமுக செயலாளர் கமலகண்ணன் விளக்கம் அளித்துப் பேசினார்.\nமாநில எம்.ஜி.ஆர். மன்ற துணை செயலாளர் சிவசாமி, மாவட்ட அவைத் தலைவர் திருவிகா, துணை செயலாளர் மல்லிகா, மகளிர் அணி செயலாளர் செல்வி, ஒன்றிய செயலாளர் கிருஷ்ணன் உள்ளிட்ட நிர்வாகிகள் பங்கேற்றனர்.\n\nAIADMK youth wing meeting in Karur ahead of EPS visit | Karur news\n📍 கரூர் நகரம், கரூர் மாவட்டம் | 28 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Karur",
-   "prompts": "A group of AIADMK youth wing office-bearers sits in a row of plastic chairs inside a party office hall in Karur city, listening to their district secretary speak at the front. About eight to ten men and women in shirts, veshti and sarees are gathered around a long table, some taking notes on paper. The room has plain cream walls with a red and black party flag hanging behind the speaker's table, and a few folded chairs stacked along the side. Seen from the back of the hall at eye level in soft daylight from a window, with the group wide enough to show the whole room; faces turned away or blurred, no readable text or banners. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden table in a Karur party office with a stack of paper notes, a pen and a set of plastic water bottles, with the edge of a folded red and black party flag beside them. A few hands rest on the papers, and the blurred shoulders of seated office-bearers are visible at the edge of the frame. Soft daylight from a window falls across the table, shot at 35 mm from slightly above, showing the planning papers that relate to the welcome arrangements for the upcoming visit. No readable text, no faces, no logos. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-advice-to-youth-team-managers/4388319",
-   "published": "2026-11-28T08:07:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "reel_script": "புகழூர் பகுதியில் நேற்று மதியம் திடீர் சாரல் மழை பெய்தது. நேற்று மதியம் <b>1 மணி</b> முதல் <b>2 மணி</b> வரை புகழூர் மற்றும் சுற்று வட்டாரப் பகுதிகளில் சாரல் மழை பெய்தது. புகழூர், நொய்யல், உப்புபாளையம், குந்தாணிபாளையம், வேட்டமங்கலம், ஓலப்பாளையம், ஓரம்புபாளையம், நல்லிகோவில், புன்னம் சத்திரம், தவிட்டுபாளையம், பாலதுறை, காகிதபுரம், தளவாப்பாளையம், தோட்டக்குறிச்சி ஆகிய பகுதிகளில் மழை பெய்தது. திடீரென குளிர்ந்த காற்றுடன் சாரல் மழை பெய்ததால் பொதுமக்கள் குளிரால் அவதிக்குள்ளாகினர். தென்மேற்கு வங்கக் கடல் பகுதியில் உருவான குறைந்த காற்றழுத்த தாழ்வு நிலை காரணமாக தஞ்சாவூர் உள்ளிட்ட டெல்டா மாவட்டங்களில் மழை பெய்யும் என சென்னை வானிலை மையம் அறிவித்திருந்தது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌦️ புகழூர் பகுதியில் நேற்று திடீர் சாரல் மழை\n\n📰 முழு விவரம்:\nநேற்று மதியம் 1 மணி முதல் 2 மணி வரை புகழூர் மற்றும் சுற்று வட்டாரப் பகுதிகளில் திடீரென குளிர்ந்த காற்றுடன் சாரல் மழை பெய்தது.\nஇதனால் ஏற்பட்ட குளிரால் பொதுமக்கள் அவதிக்குள்ளாகினர்.\nதென்மேற்கு வங்கக் கடல் பகுதியில் உருவான குறைந்த காற்றழுத்த தாழ்வு நிலை காரணமாக தஞ்சாவூர் உள்ளிட்ட டெல்டா மாவட்டங்களில் மழை பெய்யும் என சென்னை வானிலை மையம் அறிவித்திருந்தது.\n🕘 நேரம்: நேற்று மதியம் 1 மணி முதல் 2 மணி வரை\n📍 பகுதிகள்: புகழூர், நொய்யல், உப்புபாளையம், குந்தாணிபாளையம், வேட்டமங்கலம், ஓலப்பாளையம், ஓரம்புபாளையம், நல்லிகோவில், புன்னம் சத்திரம், தவிட்டுபாளையம், பாலதுறை, காகிதபுரம், தளவாப்பாளையம், தோட்டக்குறிச்சி\n\nPugalur sudden drizzle yesterday, cold wind | Karur news\n📍 புகழூர், கரூர் மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Pugalur #KarurNews #கரூர்",
+   "prompts": "Fine drizzle falls from a heavy grey overcast sky over a quiet village road in Pugalur, Karur district, as a cold wind sways the tops of tall coconut palms and banana leaves. Villagers in shirts, veshti and sarees, some holding their shawls tight or covering their heads with a towel, walk along the road or stand under a tin-roofed bus shelter. Small rain drops speckle the wet tar road, which shows shallow puddles, and a few two-wheelers are parked at the roadside. Paddy and banana fields stretch behind the houses in the distance. Early afternoon, diffused grey light, no sun. Camera at eye level, 35 mm, wide enough to show the road, fields and sky, people seen from behind or far away. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of rain drops falling on the wet, shiny surface of a village road and the bare shoulder of a water-soaked concrete drain beside it, with a few shallow puddles reflecting the grey sky. In the background, slightly out of focus, a banana leaf shivers in the cold wind and the edge of a woman's cotton shawl is pulled tight around her shoulders. Grey, overcast early afternoon light, soft and cold. Camera slightly low, 50 mm, shallow depth of field so the detail stands out, no readable signs or text in frame. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sudden-showers/4389146",
+   "published": "2026-11-29T07:18:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script must have no English letters (write English words and abbreviations in Tamil script)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261128/838081057e6b8069.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261128/42a7c5b5b7abfd3e.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261129/37134b33b9915ccd.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261129/f90e4181f926112d.jpg"
    ]
   },
   {
-   "tamil_headline": "குளித்தலை அருகே கணவர் மாயம்; மனைவி புகார், போலீசார் தேடுதல்",
-   "english_headline": "Husband missing near Kulithalai; wife files complaint, police search begins",
+   "tamil_headline": "குளித்தலை அருகே வக்கீல் மயங்கி விழுந்து உயிரிழப்பு",
+   "english_headline": "Kulithalai lawyer dies after fainting on bike near Sungate",
    "category": "Crime & Safety",
-   "location": "Vadasery panchayat, Kulithalai taluk, Karur district",
+   "location": "Sungate, Kulithalai, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மாயம் புகார்",
+    "cat": "சாலை விபத்து",
     "loc": "குளித்தலை",
-    "hl1": "குளித்தலை அருகே கணவர் மாயம்",
-    "hl2": "மனைவி புகார், போலீசார் தேடல்",
+    "hl1": "குளித்தலை அருகே வக்கீல் உயிரிழப்பு",
+    "hl2": "டூவீலரில் சென்றபோது மயக்கம்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "குளித்தலை அடுத்த வடசேரி பஞ்சாயத்தில் <b>ரமேஷ், 43</b> மாயம்",
-       "கடந்த <b>23ம் தேதி</b> மாலை வீட்டுக்கு வந்த பின் காணவில்லை",
-       "விவசாய கூலி தொழிலாளி ரமேஷ்"
+       "குளித்தலை அடுத்த ராஜேந்திரம் பஞ்சாயத்தைச் சேர்ந்த வக்கீல்",
+       "நீதிமன்றப் பணியை முடித்து டூவீலரில் சென்றபோது மயங்கி",
+       "சம்பவம் <b>நேற்று முன்தினம்</b> மதியம் <b>12:30 மணி</b>க்கு நடந்தது"
       ]
      },
      {
-      "title": "பின்னணி",
+      "title": "எங்கே?",
       "lines": [
-       "நிலம் சம்பந்தமாக உறவினர்களுடன் பிரச்னை இருந்தது",
-       "ரமேஷ் மன உளைச்சலில் இருந்ததாகத் தகவல்",
-       "சமாதானம் செய்து வைத்த பின் திருச்சி வேலைக்குச் சென்றார்"
+       "சுங்கேட் அருகே நடந்தது",
+       "நண்பர் சேகருடன் டூவீலரில் சென்றுகொண்டிருந்தார்",
+       "அருகில் இருந்தவர்கள் அவரை மீட்டனர்"
       ]
      },
      {
-      "title": "புகார், தேடுதல்",
+      "title": "மருத்துவமனையில்",
       "lines": [
-       "மனைவி ஜோதி, 40 தோகைமலை போலீசில் புகார்",
-       "போலீசார் வழக்கு பதிவு செய்து தேடி வருகின்றனர்"
+       "குளித்தலை அரசு மருத்துவமனையில் சிகிச்சைக்கு சேர்க்கப்பட்டார்",
+       "பரிசோதித்த டாக்டர்கள் ஏற்கனவே இறந்துவிட்டதாக தெரிவித்தனர்",
+       "உறவினர் சரவணன் அளித்த புகார்படி போலீசார் விசாரித்து"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை அருகே விவசாயக் கூலித் தொழிலாளி ஒருவர் மாயமானதாக அவரது மனைவி புகார் அளித்துள்ளார். வடசேரி பஞ்சாயத்து, காவல்காரன்பட்டியைச் சேர்ந்த ரமேஷ், 43 வயது. கடந்த 23ஆம் தேதி மாலை வீட்டுக்கு வந்த அவர் அதன் பின் காணாமல் போயுள்ளார். அவரது மனைவி ஜோதி, 40 வயது, தோகைமலை போலீசில் புகார் அளித்தார். ரமேஷுக்கும் அவரது தாய் மாமன் கண்ணன், மூர்த்தி, பால்ராஜ் ஆகியோருக்கும் இடையே நிலம் தொடர்பாகப் பிரச்னை இருந்து வந்தது. இதனால் ரமேஷ் மன உளைச்சலில் இருந்ததாகக் கூறப்படுகிறது. சமாதானம் செய்து வைத்த பின்னர் ரமேஷ் திருச்சிக்கு வேலைக்குச் சென்று, அன்று மாலை வீடு திரும்பினார். பல இடங்களில் தேடியும் அவரைப் பற்றி எந்தத் தகவலும் கிடைக்கவில்லை. புகாரின்படி வழக்கு பதிவு செய்த போலீசார் ரமேஷைத் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 குளித்தலை அருகே கணவர் மாயம்; மனைவி புகார், போலீசார் தேடல்\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த வடசேரி பஞ்சாயத்து, காவல்காரன்பட்டியைச் சேர்ந்த ரமேஷ் (43 வயது), விவசாயக் கூலித் தொழிலாளி. கடந்த 23ஆம் தேதி வேலைக்காக திருச்சிக்குச் சென்று, அன்று மாலை வீட்டுக்கு வந்த பின் காணாமல் போனார். நிலம் தொடர்பாக அவரது தாய் மாமன் கண்ணன், மூர்த்தி, பால்ராஜ் ஆகியோருடன் பிரச்னை இருந்ததால் ரமேஷ் மன உளைச்சலில் இருந்ததாகக் கூறப்படுகிறது. சமாதானம் செய்து வைக்கப்பட்ட பின்னரே அவர் வேலைக்குச் சென்றார். மனைவி ஜோதி (40 வயது), அளித்த புகாரின்படி தோகைமலை போலீசார் வழக்கு பதிவு செய்து ரமேஷைத் தேடி வருகின்றனர். பல இடங்களில் தேடியும் அவரைப் பற்றி எந்தத் தகவலும் கிடைக்கவில்லை.\n\nKulithalai husband missing, wife files complaint | Karur news\n📍 வடசேரி பஞ்சாயத்து, குளித்தலை, கரூர் மாவட்டம் | 28 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A woman in a cotton saree stands at the doorway of a modest tiled-roof house in Kavalkaranpatti village, Vadasery panchayat near Kulithalai, looking out toward the road as a few villagers gather nearby. Seen from behind at a distance, she holds the edge of her saree with one hand while a khaki-uniformed Tamil Nadu police constable stands on the dirt lane beside a parked two-wheeler, taking down details in a small notebook. The village lane is narrow and unpaved, lined with low brick houses, a concrete water tank and banana plants, with paddy fields visible beyond. It is daylight with soft overcast light. Camera at eye level, 35 mm, wide enough to show the house, the lane and the open fields behind. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a folded complaint sheet and a ballpoint pen resting on a wooden table in a rural police station room in Thogaimalai, with the edge of a khaki police cap and a sleeve visible at the frame border. Beside the paper lies a plain cotton towel and a small steel tumbler of water, suggesting a long wait. Behind the table a bare whitewashed wall and a ceiling fan sit out of focus. Natural daylight from a barred window falls across the paper. No readable text on the paper is shown, only blurred lines of handwriting. Camera slightly high, 50 mm macro, shallow depth of field. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/demonstrations-by-all-trade-unions/4388315",
-   "published": "2026-11-28T08:05:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "குளித்தலை அருகே வக்கீல் சிவக்குமார் (56 வயது), டூவீலரில் சென்றபோது மயங்கி விழுந்து உயிரிழந்தார். சம்பவம் நேற்று முன்தினம் நவம்பர் 27ஆம் தேதி மதியம் 12 மணி 30 நிமிடத்துக்கு நடந்தது. ராஜேந்திரம் பஞ்சாயத்து, வாலாந்தூர் தேவேந்திர தெருவைச் சேர்ந்த சிவக்குமார், நீதிமன்றப் பணியை முடித்துவிட்டு, நண்பர் சேகருடன் டூவீலரில் சென்றுகொண்டிருந்தார். சுங்கேட் அருகே சென்றபோது அவர் மயங்கி கீழே விழுந்தார். அருகில் இருந்தவர்கள் அவரை மீட்டு குளித்தலை அரசு மருத்துவமனையில் சிகிச்சைக்கு சேர்த்தனர். அங்கு பரிசோதித்த டாக்டர்கள் அவர் ஏற்கனவே இறந்துவிட்டதாகத் தெரிவித்தனர். இதுகுறித்து உறவினர் சரவணன் அளித்த புகாரின்படி குளித்தலை போலீசார் விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "குளித்தலை அருகே வக்கீல் மயங்கி விழுந்து உயிரிழப்பு\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த ராஜேந்திரம் பஞ்சாயத்து, வாலாந்தூர் தேவேந்திர தெருவைச் சேர்ந்த வக்கீல் சிவக்குமார் (56 வயது), நேற்று முன்தினம் மதியம் 12:30 மணிக்கு நீதிமன்றப் பணியை முடித்துவிட்டு, நண்பர் சேகருடன் டூவீலரில் சென்றுகொண்டிருந்தார்.\nசுங்கேட் அருகே சென்றபோது அவர் மயங்கி டூவீலரில் இருந்து கீழே விழுந்தார். அருகில் இருந்தவர்கள் அவரை மீட்டு குளித்தலை அரசு மருத்துவமனையில் சேர்த்தனர். அங்கு பரிசோதித்த டாக்டர்கள் அவர் ஏற்கனவே இறந்துவிட்டதாகத் தெரிவித்தனர்.\nஉறவினர் சரவணன் அளித்த புகார்படி குளித்தலை போலீசார் விசாரித்து வருகின்றனர்.\n\n📍 இடம்: சுங்கேட் அருகே, குளித்தலை\n🗓️ நாள்: நேற்று முன்தினம் (நவம்பர் 27)\n🕘 நேரம்: மதியம் 12:30 மணி\n👮 நடவடிக்கை: குளித்தலை போலீசார் விசாரணை\n\nKulithalai lawyer collapses on bike, dies | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A two-wheeler rides slowly along a busy road near Sungate in Kulithalai, Karur district, carrying a middle-aged man in a white shirt and dark trousers on the pillion seat and a second rider in a plain shirt at the handlebars. Around them the road is lined with shops, tea stalls and a few parked two-wheelers, and a local town bus passes in the opposite lane. It is around midday in bright daylight, with the sun high above the tiled and concrete roofs. Taken from the roadside at eye level with a 35 mm lens, wide enough to show the junction, the shops and the moving traffic, the men seen from behind and at a distance. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on the roadside at the spot where the two-wheeler stopped near Sungate, Kulithalai, showing the tarmac edge with a parked motorcycle's kickstand and a few scattered bystanders' sandals in the foreground, while a Tamil Nadu police constable in khaki stands far back near a low roadside wall. Behind them a row of small shops and a wooden bench with a folded cloth bag, all in bright midday light. Camera at low eye level with a 35 mm lens, the people seen from behind or far away and slightly blurred, the scene quiet with no injuries, no blood and no visible crowd. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lawyer-falls-to-death/4389153",
+   "published": "2026-11-29T07:22:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The draft explicitly states the date as 'November 27' (in reel_script and caption), but the article only mentions 'the day before yesterday' (நேற்று முன்தினம்) without specifying the month or day.; fact-check: The slides_spec categorizes the event as 'சாலை விபத்து' (Road Accident), which is factually incorrect as the article describes a medical collapse (மயங்கி விழுந்தார்) rather than a traffic accident.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261128/501a3a9ce1d478d0.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261128/a46246eabe5a2224.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261129/80b37e33096be2a8.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261129/74827dc60450b008.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "குளித்தலை அருகே 4 வயது சிறுவனை மிரட்டிய 2 பேர் மீது வழக்கு",
+   "english_headline": "Case registered against 2 men for threatening a 4-year-old child near Kulithalai",
+   "category": "Crime & Safety",
+   "location": "Munayanur, Kulithalai, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வழக்கு பதிவு",
+    "loc": "முனையனூர், குளித்தலை",
+    "hl1": "குளித்தலை அருகே 4 வயது சிறுவனை மிரட்டிய",
+    "hl2": "மாயனூர் போலீசார் வழக்கு",
+    "slides": [
+     {
+      "title": "சம்பவம்",
+      "lines": [
+       "முனையனூரில் 4 வயது சிறுவன் சாலையோரம் உபாதை கழித்தான்",
+       "கடந்த 24ஆம் தேதி மாலை 6 மணிக்கு இந்த சம்பவம் நடந்தது"
+      ]
+     },
+     {
+      "title": "தகராறு",
+      "lines": [
+       "கட்டட தொழிலாளி சுரேஷ் சிறுவனை கேட்டார்",
+       "பாட்டி சம்பூர்ணத்தை தாக்கினார், பெரியசாமி குச்சியால்"
+      ]
+     },
+     {
+      "title": "நடவடிக்கை",
+      "lines": [
+       "மாயனூர் போலீசார் வழக்கு பதிவு செய்தனர்",
+       "சுரேஷ், பெரியசாமி ஆகிய 2 பேர் மீது வழக்கு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குளித்தலை அருகே 4 வயது சிறுவனை மிரட்டிய 2 பேர் மீது வழக்கு பதிவு செய்துள்ளனர். முனையனூர், சமத்துவபுரம் பகுதியை சேர்ந்த 55 வயது சம்பூர்ணம் விவசாய கூலி தொழிலாளி. கடந்த 24ஆம் தேதி மாலை 6 மணிக்கு, சம்பூர்ணத்தின் பேரன் நிதர்சன் சாலையோரம் இயற்கை உபாதை கழித்தார். அதே பகுதியை சேர்ந்த கட்டட தொழிலாளி சுரேஷ் இதுகுறித்து கேட்டார். அப்போது ஏற்பட்ட தகராறில், சிறுவனின் பாட்டி சம்பூர்ணத்தை தாக்கினார். மேலும் பெரியசாமி என்பவரும் குச்சியால் தாக்கினார். மாயனூர் போலீசார் சுரேஷ், பெரியசாமி ஆகிய இருவரும் மீது வழக்கு பதிவு செய்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 குளித்தலை அருகே 4 வயது சிறுவனை மிரட்டிய 2 பேர் மீது வழக்கு\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த முனையனூர், சமத்துவபுரம் பகுதியை சேர்ந்தவர் சம்பூர்ணம், 55; விவசாய கூலி தொழிலாளி. கடந்த 24ஆம் தேதி மாலை 6 மணிக்கு, சம்பூர்ணத்தின் பேரன் நிதர்சன் (4 வயது) சாலையோரம் இயற்கை உபாதை கழித்தார். அதே பகுதியை சேர்ந்த கட்டட தொழிலாளி சுரேஷ் இதுகுறித்து கேட்டார். அப்போது ஏற்பட்ட தகராறில், சிறுவனின் பாட்டி சம்பூர்ணத்தை தாக்கினார். மேலும் பெரியசாமி என்பவரும் குச்சியால் தாக்கினார். மாயனூர் போலீசார் சுரேஷ், பெரியசாமி ஆகிய இருவரும் மீது வழக்கு பதிவு செய்தனர்.\n\n📍 இடம்: முனையனூர், குளித்தலை\n🗓️ நாள்: 24ஆம் தேதி\n🕘 நேரம்: மாலை 6 மணி\n👮 நடவடிக்கை: மாயனூர் போலீசார் வழக்கு பதிவு செய்தனர்\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nKulithalai child threat case | Karur news\n📍 Munayanur, Kulithalai, Karur | 29 Nov 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu police sub-inspector in khaki uniform stands beside a parked police jeep on a dusty village lane in Munayanur, near Kulithalai, Karur district, as a case is registered against two men after a child was threatened. The lane is a plain roadside stretch lined with single-storey brick houses with tiled roofs, a few concrete electric poles, and a small roadside drain. An elderly woman in a cotton saree and a small boy in a shirt stand far off near a doorway, seen from behind, while two men in shirts and veshti stand at a distance with their backs turned, one holding a thin wooden stick loosely at his side. Early evening, the sky a soft orange as the sun sets, warm low light falling across the dusty road. Shot at eye level on a 35 mm lens, wide enough to show the whole village lane and the police jeep, people small in the frame. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a thin wooden stick (kuchi) lying on the dusty earth at the edge of a roadside drain in a village lane near Kulithalai, Karur district, placed beside a worn concrete step of a brick house. Next to it, a pair of small children's rubber sandals lies on the ground, and a few scattered dry leaves and a plastic cup mark the spot. Background blurred: a tiled-roof house wall and the feet of a police officer in khaki trousers and black boots standing at a distance. Early evening light, sun low and orange, casting long soft shadows across the dust. Shot at close range on a 35 mm lens, shallow depth of field, eye-level perspective, no faces visible, no readable text anywhere in the frame. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/2-booked-for-murder/4389163",
+   "published": "2026-11-29T07:35:00+05:30",
+   "verification": "DRAFT (groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('கொலை மிரட்டல் 2 பேர் மீது வழக்கு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown; sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft groq/qwen/qwen3.8-27b, 1 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261129/72def0bd2a32d86d.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261129/5c223e601541980b.jpg"
    ]
   }
  ]
