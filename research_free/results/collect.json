@@ -3,125 +3,108 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://pukaarpetti.dailythanthi.com/road/news-68971",
+  "manual link added: https://pukaarpetti.dailythanthi.com/road/news-68973",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-68971",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-68973",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (11s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (20s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (4s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (4s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (7s)",
+  "ok groq/openai/gpt-oss-120b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/openai/gpt-oss-120b (6s)",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "அரவக்குறிச்சி அருகே சேதமடைந்த சாலையால் மாணவர்கள் அவதி",
-   "english_headline": "Damaged road near Aravakurichi leaves students and riders struggling",
+   "tamil_headline": "கரூர் காதப்பாறையில் சாலைப் பள்ளத்தால் விபத்து அபாயம்",
+   "english_headline": "Large road pothole near Pillaiyar temple in Kadhapparai, Karur district, causing accidents for two-wheelers",
    "category": "Roads & Transport",
-   "location": "Karadipatti to Chinnakkaundanur road near Aravakurichi, Karur district",
+   "location": "Kadhapparai panchayat, Ababa Bank Colony, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை சேதம்",
-    "loc": "அரவக்குறிச்சி",
-    "hl1": "அரவக்குறிச்சி அருகே சேதமடைந்த சாலை",
-    "hl2": "மாணவர்கள் அவதி",
+    "cat": "சாலை பிரச்சனை",
+    "loc": "காதப்பாறை, கரூர்",
+    "hl1": "காதப்பாறையில் சாலையில் பெரிய பள்ளம்",
+    "hl2": "விபத்து அபாயம்",
     "slides": [
      {
-      "title": "எங்கே?",
+      "title": "எங்கே பள்ளம்?",
       "lines": [
-       "கரடிப்பட்டியில் இருந்து சின்னாக்கவுண்டனூர் செல்லும் தார்சாலை",
-       "ஆங்காங்கே ஜல்லி கற்கள் பெயர்ந்து காணப்படுகின்றன",
-       "அரவக்குறிச்சி அருகே உள்ள சாலை"
+       "கரூர் மாவட்டம் காதப்பாறை ஊராட்சி, ஏபியா பேங்க் காலனி",
+       "பிள்ளையார் கோவில் அருகே சாலையில் <b>பெரிய பள்ளம்</b>",
+       "மேடான பகுதியில் உள்ள பள்ளம்"
       ]
      },
      {
-      "title": "என்ன பிரச்சினை?",
+      "title": "என்ன பிரச்சனை?",
       "lines": [
-       "சாலையில் உள்ள குழிகளில் மழைநீர் தேங்குகிறது",
-       "குழிகள் தெரியாததால் இருசக்கர வாகனங்கள் கீழே விழுகின்றன",
-       "வாகன ஓட்டிகள் மிகவும் அவதிப்படுகின்றனர்"
+       "கனரக வாகனங்கள் இறங்கி ஏறும்போது சிரமம்",
+       "இருசக்கர வாகனங்கள் பள்ளத்தில் சிக்குகின்றன",
+       "நிலைதடுமாறி கீழே விழுந்து பலர் காயம்"
       ]
      },
      {
-      "title": "யாருக்கு பாதிப்பு?",
+      "title": "என்ன கோரிக்கை?",
       "lines": [
-       "பள்ளி மாணவ-மாணவிகள் சைக்கிளில் செல்ல சிரமப்படுகின்றனர்",
-       "இருசக்கர வாகன ஓட்டிகளும் பாதிக்கப்படுகின்றனர்"
-      ]
-     },
-     {
-      "title": "கோரிக்கை",
-      "lines": [
-       "சேதமடைந்த சாலையை சீரமைக்க வேண்டும்",
+       "விபத்துகளைத் தடுக்க பள்ளத்தை மூட வேண்டும்",
        "சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அரவக்குறிச்சி அருகே கரடிப்பட்டியில் இருந்து சின்னாக்கவுண்டனூர் செல்லும் தார்சாலை சேதமடைந்து கிடக்கிறது. சாலையில் ஆங்காங்கே ஜல்லி கற்கள் பெயர்ந்து காணப்படுகின்றன. மழைக்காலங்களில் சாலையின் குழிகளில் தண்ணீர் தேங்குவதால் அவை தெரிவதில்லை. இதனால் இருசக்கர வாகன ஓட்டிகள் நிலைதடுமாறி கீழே விழுகின்றனர். பள்ளி மாணவ-மாணவிகளும் சைக்கிளில் செல்ல சிரமப்படுகின்றனர். வாகன ஓட்டிகள் மிகவும் அவதிப்படுகின்றனர். எனவே சேதமடைந்த சாலையை சீரமைக்க சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுக்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛣️ அரவக்குறிச்சி அருகே சேதமடைந்த சாலையால் மாணவர்கள், வாகன ஓட்டிகள் அவதி\n\n📰 முழு விவரம்:\nஅரவக்குறிச்சி அருகே கரடிப்பட்டியில் இருந்து சின்னாக்கவுண்டனூர் செல்லும் தார்சாலை ஆங்காங்கே சேதமடைந்து, ஜல்லி கற்கள் பெயர்ந்து காணப்படுகிறது.\nமழைக்காலங்களில் சாலையின் குழிகளில் தண்ணீர் தேங்குவதால், அவை தெரியாமல் இருசக்கர வாகன ஓட்டிகள் நிலைதடுமாறி கீழே விழுகின்றனர்.\nபள்ளி மாணவ-மாணவிகளும் சைக்கிளில் செல்ல சிரமப்படுகின்றனர்.\nஎனவே சேதமடைந்த சாலையை சீரமைக்க சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுக்கின்றனர்.\n\n📍 இடம்: கரடிப்பட்டி - சின்னாக்கவுண்டனூர் தார்சாலை, அரவக்குறிச்சி அருகே, கரூர் மாவட்டம்\n🚲 பாதிப்பு: மாணவ-மாணவிகள், இருசக்கர வாகன ஓட்டிகள்\n\nAravakurichi damaged road students struggle | Karur news\n📍 அரவக்குறிச்சி, கரூர் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
-   "prompts": "Two‑wheelers riders and school children on bicycles struggle to navigate a damaged stretch of the Karadipatti‑to‑Chinnakkaundanur road near Aravakurichi. The scene is a typical Karur district rural road flanked by low scrub and distant paddy fields, the asphalt cracked and uneven. From behind, a line of riders on motorbikes and a few children on bicycles pedal slowly, their heads lowered, hands gripping handlebars for balance. The road surface shows deep potholes filled with rainwater and scattered broken stones, making the path treacherous. Overcast monsoon daylight casts a soft, diffused light, with a light drizzle visible. Shot at eye level with a 35 mm lens, the frame is wide enough to capture the road’s condition and the struggling commuters. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view focuses on a single pothole on the same Karadipatti‑to‑Chinnakkaundanur road. The hole is rimmed with jagged broken stones and holds a shallow pool of rainwater that reflects the grey sky. A bicycle wheel, seen from behind, is partially sunk into the water‑filled pit, the tread disappearing into the depth, indicating the difficulty for cyclists. The surrounding asphalt is cracked and uneven, emphasizing the road’s poor state. The lighting is the same diffused monsoon daylight, highlighting the wet surface. The camera is positioned slightly above eye level with a 35 mm lens, framing the pothole and wheel tightly to convey the hazard. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://pukaarpetti.dailythanthi.com/road/news-68971",
-   "published": "2026-11-29T20:52:55+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "reel_script": "கரூர் மாவட்டம் காதப்பாறை ஊராட்சி ஏபியா பேங்க் காலனியில் சாலையில் பெரிய பள்ளம் உள்ளது. பிள்ளையார் கோவில் அருகே மேடான பகுதியில் உள்ள இந்த பள்ளத்தால் வாகன ஓட்டிகள் அவதிப்படுகின்றனர். கனரக வாகனங்கள் இறங்கி ஏறும்போது மிகுந்த சிரமப்படுகின்றன. இருசக்கர வாகனங்களில் செல்வோர் பள்ளத்தில் சிக்கி நிலைதடுமாறி கீழே விழுந்து காயமடைகின்றனர். விபத்துகளைத் தடுக்க சாலையில் உள்ள பள்ளத்தை மூட சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🕳️ காதப்பாறையில் சாலையில் பெரிய பள்ளம்: விபத்து அபாயம்\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் காதப்பாறை ஊராட்சி ஏபியா பேங்க் காலனியில் பிள்ளையார் கோவில் அருகே சாலையில் பெரிய பள்ளம் உள்ளது. மேடான பகுதியில் உள்ள இந்தப் பள்ளத்தில் கனரக வாகனங்கள் இறங்கி ஏறும்போது மிகவும் சிரமப்படுகின்றன.\nஇருசக்கர வாகனங்களில் செல்வோர் பள்ளத்தில் சிக்கி நிலைதடுமாறி கீழே விழுந்து காயமடைகின்றனர்.\n📍 இடம்: ஏபியா பேங்க் காலனி, பிள்ளையார் கோவில் அருகே, காதப்பாறை ஊராட்சி\n👷 கோரிக்கை: விபத்துகளைத் தடுக்க சாலைப் பள்ளத்தை மூட சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்.\nℹ️ மக்கள் கவனத்திற்கு: பள்ளப் பகுதியில் வாகனங்களை மெதுவாக ஓட்டுங்கள்.\n\nKadhapparai road pothole accident risk | Karur news\n📍 காதப்பாறை, கரூர் மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A large, deep pothole sits in the middle of a raised village road beside a small Pillaiyar temple in Kadhapparai panchayat, Karur district, Tamil Nadu. A lorry is slowing down to climb out of the pit while a two-wheeler rider in a shirt and trousers steers carefully around its edge, seen from behind. The place is a narrow rural-fringe road in Karur district with a small roadside Pillaiyar shrine, a simple concrete wall, a few palm and neem trees and low houses in the background. The pothole is wide and dark, its broken tarmac edges crumbling, with loose gravel and muddy rain water pooled at the bottom. The scene is in full daylight with a clear sky and dusty air. Shot at eye level, 35 mm, wide enough to show the road, the temple shrine and the pothole together. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://pukaarpetti.dailythanthi.com/road/news-68973",
+   "published": "2026-11-29T20:55:14+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795979081/karur360/rlzy43nrcz4ttywihd46.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795979084/karur360/blsyusn0fzqmutxl6hbl.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795985391/karur360/sapp7sjelea6bse4uvyr.jpg"
    ]
   }
  ]
