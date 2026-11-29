@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `22b0d1b` | POCSO news names nobody and tells only the town (owner 29 Nov) - the writer rule (research_free/rules.md), a check that sends a story with a name, an age in brackets or a village / street / school back to be rewritten and holds it if it stays (research_free/pocso.py, validate.py); the news reader is never on news about a sexual offence |
+| 2026-11-29 | `996b9e8` | stories shared / Instagram pause |
+| 2026-11-29 | `5e6be6d` | stories shared / Instagram pause |
+| 2026-11-29 | `17f6b61` | stories shared / Instagram pause |
+| 2026-11-29 | `8636b12` | stories shared / Instagram pause |
+| 2026-11-29 | `ef40c57` | stories shared / Instagram pause |
 | 2026-11-29 | `bdfbc43` | Backend Add news: a news the owner typed in the backend needs no source link (owner 29 Nov - Coimbatore RN-806, typed without a link, was held by the 21 Nov source-link rule) |
 | 2026-11-29 | `574fc7b` | stories shared / Instagram pause |
 | 2026-11-29 | `d77f4d4` | goldrate posted |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `c723c2e` | stories shared / Instagram pause |
 | 2026-11-29 | `8758dd1` | stories shared / Instagram pause |
 | 2026-11-29 | `d222575` | stories shared / Instagram pause |
-| 2026-11-29 | `652a39c` | facebook RN-270 |
-| 2026-11-29 | `e0c2dab` | posted RN-270 |
-| 2026-11-29 | `50fb3ee` | stories shared / Instagram pause |
-| 2026-11-29 | `da9051c` | pick: picked news saved |
-| 2026-11-29 | `c8e845c` | stories shared / Instagram pause |
-| 2026-11-29 | `481afd9` | pick: picked news saved |
 <!-- recent-changes:end -->
