@@ -1,92 +1,90 @@
-writing [N]: விளைபொருள் வீணாவதை தடுக்க தார்ப்பாய் திட்டம்
-writing [N]: தான்தோன்றிமலையில் பிளஸ் 2 தேர்வு மையம் அமைக்கப்படுமா?writing [N]: அ.தி.மு.க., பொதுச்செயலாளர் இ.பி.எஸ்., இன்று கரூர் வருகை
-
+writing [N]: தொழிலாளியை தாக்கிய 2 வாலிபர்களுக்கு காப்பு
+writing [N]: வி.சி.க., ஆர்ப்பாட்டம்
+writing [N]: கம்யூ., கண்டன ஆர்ப்பாட்டம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (18s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (3s)
-factcheck by gemini/gemini-3.6-flash: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (40s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (49s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  numbers not found in the article: 12
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (43s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (54s)
-attempt 2 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (13s)
-factcheck by gemini/gemini-3.5-flash: 0 problems
-proofread by gemini/gemini-3.6-flash: 0 problems
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (9s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (48s)
-attempt 2 gemini/gemini-3.6-flash: 1 problems
+ok gemini/gemini-3-flash-preview (22s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
+factcheck by gemini/gemini-3-flash-preview: 3 problems
+  Slide 1 states the incident happened at midnight (நள்ளிரவில்), while the article says 7:30 PM
+  The date '27ஆம் தேதி' and the year '2026' are not mentioned in the article
+  The reel_script fails to mention the names of the victim (Vadivelu) and the accused (Rajeswaran and Prabhu)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: Slide 1 states the incident happened at midnight (நள்ளிரவில்), while the article says 7:30 PM
+  fact-check: The date '27ஆம் தேதி' and the year '2026' are not mentioned in the article
+  fact-check: The reel_script fails to mention the names of the victim (Vadivelu) and the accused (Rajeswaran and Prabhu)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (17s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The date 'November 28' is not mentioned in the article.
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The date 'November 28' is not mentioned in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (59s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.5-flash (28s)
-factcheck by gemini/gemini-3.5-flash: 1 problems
-  slides_spec hl2 'டிச. 4-ல் ஆசிரியர்' is incomplete and lacks a clear meaning in Tamil
-attempt 3 gemini/gemini-3.6-flash: 1 problems
-  fact-check: slides_spec hl2 'டிச. 4-ல் ஆசிரியர்' is incomplete and lacks a clear meaning in Tamil
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (7s)
-real photo: no picture on the source page -> AI pictures
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: True The photo shows farmers setting up a large blue tarpaulin sheet outdoors in an agricultural setting, matching the news s
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-images made: 2 for 'Aravakurichi Agri Dept announces tarpaul'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1441","first":"RN-279"}
-posting job started at once
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
 ok gemini/gemini-3-flash-preview (10s)
-attempt 4 gemini/gemini-3-flash-preview: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (11s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Reel script incorrectly names the organizing party as "விடுதலைச் சிறுத்தைகள் கட்சி" (Liberation Tigers Party) instead of the VCK mentioned in the article
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: Reel script incorrectly names the organizing party as "விடுதலைச் சிறுத்தைகள் கட்சி" (Liberation Tigers Party) instead of the VCK mentioned in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok groq/openai/gpt-oss-120b (7s)
 attempt 3 groq/openai/gpt-oss-120b: 3 problems
   missing key: reel_script
@@ -95,89 +93,185 @@ attempt 3 groq/openai/gpt-oss-120b: 3 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok gemini/gemini-3-flash-preview (26s)
-factcheck by gemini/gemini-3-flash-preview: 1 problems
-  The year 2026 in the caption's date line is an invented detail not found in the article.
-attempt 5 gemini/gemini-3-flash-preview: 1 problems
-  fact-check: The year 2026 in the caption's date line is an invented detail not found in the article.
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (4s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption needs 5 hashtags (Instagram max), has 9
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the exam centre demand is a 'போராட்டம்' (protest/agitation) already taking place, while the article only mentions a planned demonstration on Dec 4; the protest is not yet held.
-  The reel_script states the school's headmaster is accused of refusing to send the letter, and that other schools' students 'தொலைதூரப் பள்ளிகளுக்குச் சென்று' — this is supported, but the reel_script omits the article's key point that the Dec 4 demonstration is at the Karur chief educational officer's office, mixing it with 'கண்டனம்' sentence structure so the headmaster's condemnation is presented as an official action, which is not stated in the article.
-  The slides_spec 'அதிகாரிகள் நிலை' slide says the headmaster's letter was refused and 'கடிதம் கொடுத்த பிற பள்ளிகளுக்கு மையம்' — the article says the other schools were allotted centres per information from officials, not that it is a fact directly confirmed; the slide presents it as a settled fact.
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the exam centre demand is a 'போராட்டம்' (protest/agitation) already taking place, while the article only mentions a planned demonstration on Dec 4; the protest is not yet held.
-  fact-check: The reel_script states the school's headmaster is accused of refusing to send the letter, and that other schools' students 'தொலைதூரப் பள்ளிகளுக்குச் சென்று' — this is supported, but the reel_script omits the article's key point that the Dec 4 demonstration is at the Karur chief educational officer's office, mixing it with 'கண்டனம்' sentence structure so the headmaster's condemnation is presented as an official action, which is not stated in the article.
-  fact-check: The slides_spec 'அதிகாரிகள் நிலை' slide says the headmaster's letter was refused and 'கடிதம் கொடுத்த பிற பள்ளிகளுக்கு மையம்' — the article says the other schools were allotted centres per information from officials, not that it is a fact directly confirmed; the slide presents it as a settled fact.
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok groq/qwen/qwen3.8-27b (0s)
 factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the protest was held 'under the leadership' of district secretary Ilangovan, but the article only says it was held under the leadership of Ilangovan; this is consistent, so no issue there — however, slides_spec line 'மாவட்ட செயலாளர் இளங்கோவன் தலைமை வகித்தார்' and reel_script 'இளங்கோவன் தலைமையில் இது நடைபெற்றது' are fine; the actual problem is the reel_script says 'கரூர் சட்டசபை தொகுதி, வி சி க மாவட்ட செயலாளர் இளங்கோவன் தலைமையில் இது நடைபெற்றது' which mixes the constituency and the district secretary into one ungrammatical clause implying the constituency is a party unit
+  reel_script states 'தலைமை தபால் நிலையம் முன் இந்த ஆர்ப்பாட்டம் அமைந்தது' — the phrase 'அமைந்தது' (was formed/located) is not a clear meaning for a protest held in front of a post office; the article says 'நடந்தது' (took place)
+  reel_script omits the article's key detail that the protest was against the move to increase Lok Sabha seats in a clear way is present, but it omits that the caption's first claim 'லோக்சபா தொகுதி எண்ணிக்கை கண்டனம்' is fine; however the caption lists 'மண்டல செயலாளர் வேலுசாமி, மாவட்ட துணை செயலாளர்கள் ... பொருளாளர் சக்திவேல்' as participants, while the article says 'பங்கேற்றனர்' for all named people, which is consistent
+  slides_spec 'hl2' and 'slides' line 'லோக்சபா தொகுதிகளின் எண்ணிக்கையை அதிகரிக்கும் முயற்சியை' is an incomplete sentence fragment with no clear meaning on its own, since the verb 'கண்டித்தனர்' is on a separate line and the line splits one fact across two slide lines
+attempt 4 groq/qwen/qwen3.8-27b: 4 problems
+  fact-check: reel_script says the protest was held 'under the leadership' of district secretary Ilangovan, but the article only says it was held under the leadership of Ilangovan; this is consistent, so no issue there — however, slides_spec line 'மாவட்ட செயலாளர் இளங்கோவன் தலைமை வகித்தார்' and reel_script 'இளங்கோவன் தலைமையில் இது நடைபெற்றது' are fine; the actual problem is the reel_script says 'கரூர் சட்டசபை தொகுதி, வி சி க மாவட்ட செயலாளர் இளங்கோவன் தலைமையில் இது நடைபெற்றது' which mixes the constituency and the district secretary into one ungrammatical clause implying the constituency is a party unit
+  fact-check: reel_script states 'தலைமை தபால் நிலையம் முன் இந்த ஆர்ப்பாட்டம் அமைந்தது' — the phrase 'அமைந்தது' (was formed/located) is not a clear meaning for a protest held in front of a post office; the article says 'நடந்தது' (took place)
+  fact-check: reel_script omits the article's key detail that the protest was against the move to increase Lok Sabha seats in a clear way is present, but it omits that the caption's first claim 'லோக்சபா தொகுதி எண்ணிக்கை கண்டனம்' is fine; however the caption lists 'மண்டல செயலாளர் வேலுசாமி, மாவட்ட துணை செயலாளர்கள் ... பொருளாளர் சக்திவேல்' as participants, while the article says 'பங்கேற்றனர்' for all named people, which is consistent
+  fact-check: slides_spec 'hl2' and 'slides' line 'லோக்சபா தொகுதிகளின் எண்ணிக்கையை அதிகரிக்கும் முயற்சியை' is an incomplete sentence fragment with no clear meaning on its own, since the verb 'கண்டித்தனர்' is on a separate line and the line splits one fact across two slide lines
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The tamil_headline says the protest was against the 'விளக்கு சம்பவம்' at Thiruparankundram, which is a slightly different framing than the article, which says the protest condemned the lighting of the lamp at the deepathoon (a reasonable reading, but the headline adds the word 'சம்பவம்' and generalizes the cause)
+  The caption describes the lighting as 'விளக்கேற்றியதை' and the article says 'விளக்கேற்றியதை கண்டித்தும்' - this matches, but the caption's 'Communist parties protest in Karur, rally stopped by police' English line is an addition not from the article's Tamil text (only a translation summary)
+  The reel_script and slides_spec say 'கட்சியினர் முயன்றனர்' and the article says the party members tried to march, which matches, but reel_script omits the fact that the protest also raised slogans about communal harmony being maintained in Tamil Nadu as a demand; this is included in the script, so no omission there
+  The caption's 'வடிவேலன்' and other names are present, but the reel_script names 'மா கம்யூ. மாவட்டச் செயலாளர்' as the cadre title for Jothibasu; the article says 'மாவட்ட மா.கம்யூ., கட்சி செயலாளர', which matches
+  The reel_script says 'நேற்று மாலை கரூர் மாவட்ட கம்யூனிஸ்ட் கட்சிகள் சார்பில்' which is accurate; no invented facts found in reel_script beyond the described events
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The tamil_headline says the protest was against the 'விளக்கு சம்பவம்' at Thiruparankundram, which is a slightly different framing than the article, which says the protest condemned the lighting of the lamp at the deepathoon (a reasonable reading, but the headline adds the word 'சம்பவம்' and generalizes the cause)
+  fact-check: The caption describes the lighting as 'விளக்கேற்றியதை' and the article says 'விளக்கேற்றியதை கண்டித்தும்' - this matches, but the caption's 'Communist parties protest in Karur, rally stopped by police' English line is an addition not from the article's Tamil text (only a translation summary)
+  fact-check: The reel_script and slides_spec say 'கட்சியினர் முயன்றனர்' and the article says the party members tried to march, which matches, but reel_script omits the fact that the protest also raised slogans about communal harmony being maintained in Tamil Nadu as a demand; this is included in the script, so no omission there
+  fact-check: The caption's 'வடிவேலன்' and other names are present, but the reel_script names 'மா கம்யூ. மாவட்டச் செயலாளர்' as the cadre title for Jothibasu; the article says 'மாவட்ட மா.கம்யூ., கட்சி செயலாளர', which matches
+  fact-check: The reel_script says 'நேற்று மாலை கரூர் மாவட்ட கம்யூனிஸ்ட் கட்சிகள் சார்பில்' which is accurate; no invented facts found in reel_script beyond the described events
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the protest 'நடைபெற்றது' at the post office and that it was held under the Karur Assembly constituency VCK, while the article only says the Karur Assembly constituency VCK held it at the head post office; this matches, so no issue there, but the reel_script's second sentence is redundant and the headline/caption describe the protest as opposing the increase in Lok Sabha seats while the article says it condemned the attempt to increase the number of Lok Sabha seats, which matches.
+  The reel_script states the district deputy secretaries are 'முரளி, தமிழ்மணி, ஜவஹர்' and omits the source's grouping; the caption says 'முரளி, தமிழ்மணி, ஜவஹர், பொருளாளர் சக்திவேல்' which keeps the list grammatically merged, making the sentence in reel_script 'மண்டல செயலாளர் வேலுசாமி, மாவட்ட துணை செயலாளர்கள் முரளி, தமிழ்மணி, ஜவஹர் உள்ளிட்டோர் பங்கேற்றனர்' - this is consistent with the article.
+  The reel_script's sentence 'மகளிருக்கான இடஒதுக்கீட்டை நடைமுறைப்படுத்த வேண்டும் என்றும் வலியுறுத்தப்பட்டது' is a separate demand from the Lok Sabha opposition, which is fine, but the slide 'எதற்காக?' merges the opposition to seat increase and the women's reservation demand under one 'எதற்காக' heading, mixing two facts in one slide sentence structure.
+  The slides_spec line 'கரூர் சட்டசபை தொகுதி வி.சி.க. சார்பில் ஆர்ப்பாட்டம்' and the slide 'இடம்: கரூர் தலைமை தபால் நிலையம் முன்' are accurate, but the headline 'தபால் நிலையம் முன் நடந்தது' omits that it was the head (தலைமை) post office; this is a minor omission rather than a factual error.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the protest 'நடைபெற்றது' at the post office and that it was held under the Karur Assembly constituency VCK, while the article only says the Karur Assembly constituency VCK held it at the head post office; this matches, so no issue there, but the reel_script's second sentence is redundant and the headline/caption describe the protest as opposing the increase in Lok Sabha seats while the article says it condemned the attempt to increase the number of Lok Sabha seats, which matches.
+  fact-check: The reel_script states the district deputy secretaries are 'முரளி, தமிழ்மணி, ஜவஹர்' and omits the source's grouping; the caption says 'முரளி, தமிழ்மணி, ஜவஹர், பொருளாளர் சக்திவேல்' which keeps the list grammatically merged, making the sentence in reel_script 'மண்டல செயலாளர் வேலுசாமி, மாவட்ட துணை செயலாளர்கள் முரளி, தமிழ்மணி, ஜவஹர் உள்ளிட்டோர் பங்கேற்றனர்' - this is consistent with the article.
+  fact-check: The reel_script's sentence 'மகளிருக்கான இடஒதுக்கீட்டை நடைமுறைப்படுத்த வேண்டும் என்றும் வலியுறுத்தப்பட்டது' is a separate demand from the Lok Sabha opposition, which is fine, but the slide 'எதற்காக?' merges the opposition to seat increase and the women's reservation demand under one 'எதற்காக' heading, mixing two facts in one slide sentence structure.
+  fact-check: The slides_spec line 'கரூர் சட்டசபை தொகுதி வி.சி.க. சார்பில் ஆர்ப்பாட்டம்' and the slide 'இடம்: கரூர் தலைமை தபால் நிலையம் முன்' are accurate, but the headline 'தபால் நிலையம் முன் நடந்தது' omits that it was the head (தலைமை) post office; this is a minor omission rather than a factual error.
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the incident happened at 7:30 PM the night before ('நேற்று முன்தினம் இரவு, 7:30 மணிக்கு'), so the draft's 'நேற்று முன்தினம் இரவு 7:30' is consistent, but the caption and reel_script place it in 'முதலிக்கவுண்டனூர் கிராமத்தில' and the slides_spec 'loc' field uses 'திம்மம்பட்டி' only, which is a different place label than the article's village-level detail; no factual mismatch in the text itself.
+  The caption says the arrested men were 'இருவரையும் கைது செய்தனர்' and the caption and reel_script say the suspects were taken to 'குளித்தலை கிளை சிறையில்' — this matches the article, so no problem here.
+  The reel_script states the incident happened 'இரவு 7:30 மணிக்கு' and the caption says 'நேற்று முன்தினம் இரவு 7:30 மணி', both matching the article.
+  The reel_script's sentence 'இச்சம்பவம் நடந்தது' and 'பாதிக்கப்பட்ட வடிவேலுவின் புகாரின்படி, குளித்தலை போலீசார் வழக்குப்பதிவு செய்தனர். இதையடுத்து...' are consistent with the article.
+  The slides_spec 'hl2' says 'கூலி தொழிலாளி தாக்கப்பட்டார்' which is consistent with the article.
+proofread rejected (5 problems)
+  fact-check: The article says the incident happened at 7:30 PM the night before ('நேற்று முன்தினம் இரவு, 7:30 மணிக்கு'), so the draft's 'நேற்று முன்தினம் இரவு 7:30' is consistent, but the caption and reel_script place it in 'முதலிக்கவுண்டனூர் கிராமத்தில' and the slides_spec 'loc' field uses 'திம்மம்பட்டி' only, which is a different place label than the article's village-level detail; no factual mismatch in the text itself.
+  fact-check: The caption says the arrested men were 'இருவரையும் கைது செய்தனர்' and the caption and reel_script say the suspects were taken to 'குளித்தலை கிளை சிறையில்' — this matches the article, so no problem here.
+  fact-check: The reel_script states the incident happened 'இரவு 7:30 மணிக்கு' and the caption says 'நேற்று முன்தினம் இரவு 7:30 மணி', both matching the article.
+  fact-check: The reel_script's sentence 'இச்சம்பவம் நடந்தது' and 'பாதிக்கப்பட்ட வடிவேலுவின் புகாரின்படி, குளித்தலை போலீசார் வழக்குப்பதிவு செய்தனர். இதையடுத்து...' are consistent with the article.
+  fact-check: The slides_spec 'hl2' says 'கூலி தொழிலாளி தாக்கப்பட்டார்' which is consistent with the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The headline and slides say the protest was 'against lamp lighting' at the Thiruparankundram hill deepathoon, but the article only says it condemned the lighting of the lamp there; the headline wording 'திருப்பரங்குன்றம் தீபத்தூண் விளக்கை கண்டித்து' is acceptable, but the slide 'பேரணி தடை' and caption say the rally was 'stopped' while the article says police stopped the rally from proceeding, which matches — no issue there.
+  The reel_script calls the organisers 'கம்யூனிஸ்ட் கட்சியினர்' and the caption says 'பேரணிக்கு போலீஸ் அனுமதி மறுப்பு' — consistent with the article, so no problem here.
+  The reel_script and slides say 'இ கம்யூ. செயலாளர் கலாராணி' and 'மாவட்டச் செயலாளர் ஜோதிபாசு' — the article says மாவட்ட மா.கம்யூ. செயலாளர் (CPI(M) district secretary); the draft drops the party identity for Jothibasu, a minor but real mismatch.
+  The reel_script omits the councillor's and union leaders' names only partially (it names them, so acceptable) but omits that the rally was a joint protest by 'கரூர் மாவட்ட கம்யூ., கட்சிகள்' — reel says 'கம்யூனிஸ்ட் கட்சிகள் சார்பில', which is fine.
+  The caption English line says 'rally stopped by police' and 'lamp lighting', which are extra English content not in the article but are a translation summary, not a new fact.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The headline and slides say the protest was 'against lamp lighting' at the Thiruparankundram hill deepathoon, but the article only says it condemned the lighting of the lamp there; the headline wording 'திருப்பரங்குன்றம் தீபத்தூண் விளக்கை கண்டித்து' is acceptable, but the slide 'பேரணி தடை' and caption say the rally was 'stopped' while the article says police stopped the rally from proceeding, which matches — no issue there.
+  fact-check: The reel_script calls the organisers 'கம்யூனிஸ்ட் கட்சியினர்' and the caption says 'பேரணிக்கு போலீஸ் அனுமதி மறுப்பு' — consistent with the article, so no problem here.
+  fact-check: The reel_script and slides say 'இ கம்யூ. செயலாளர் கலாராணி' and 'மாவட்டச் செயலாளர் ஜோதிபாசு' — the article says மாவட்ட மா.கம்யூ. செயலாளர் (CPI(M) district secretary); the draft drops the party identity for Jothibasu, a minor but real mismatch.
+  fact-check: The reel_script omits the councillor's and union leaders' names only partially (it names them, so acceptable) but omits that the rally was a joint protest by 'கரூர் மாவட்ட கம்யூ., கட்சிகள்' — reel says 'கம்யூனிஸ்ட் கட்சிகள் சார்பில', which is fine.
+  fact-check: The caption English line says 'rally stopped by police' and 'lamp lighting', which are extra English content not in the article but are a translation summary, not a new fact.
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The headline and slide title say the protest was against an increase in Lok Sabha constituency numbers ('லோக்சபா தொகுதி உயர்வுக்கு'), but the article says the protest opposed an attempt to increase the number of Lok Sabha seats; the wording in the headline ('உயர்வுக்கு எதிர்ப்பு' in caption) is a shift from the article's meaning, which is only partly accurate. The article does not name the protest as being against an 'increase' in a constituency's rank or status.
+  The reel_script states the Karur Assembly constituency VCK protest was held 'under the leadership of district secretary Elangovan' (மாவட்டச் செயலாளர் இளங்கோவன்), which matches the article, but the slide and reel say participants 'Velusamy' is 'மண்டலச் செயலாளர்' while the reel says 'பங்கேற்றனர்' twice for the same group, a repetition that mixes the list of participants into two separate sentences without clear meaning.
+  The reel_script says 'பொருளாளர் சக்திவேல், செய்தித் தொடர்பாளர் தீபக்குமார், நிர்வாகிகள் வீரமணி, மாணிக்கம் உள்ளிட்ட பலரும் பங்கேற்றனர்' which is a second, redundant participation sentence not clearly grounded in a single sentence of the article, mixing two groupings into one flow.
+  The caption's English line 'VCK protest Karur head post office, Lok Sabha seats' and the phrase 'Karur Assembly' context are fine, but the caption text 'இது நடந்தது' and the slide 'லோக்சபா தொகுதி உயர்வுக்கு' introduce the word 'உயர்வு' (rise/upgrade) that is not present in the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The headline and slide title say the protest was against an increase in Lok Sabha constituency numbers ('லோக்சபா தொகுதி உயர்வுக்கு'), but the article says the protest opposed an attempt to increase the number of Lok Sabha seats; the wording in the headline ('உயர்வுக்கு எதிர்ப்பு' in caption) is a shift from the article's meaning, which is only partly accurate. The article does not name the protest as being against an 'increase' in a constituency's rank or status.
+  fact-check: The reel_script states the Karur Assembly constituency VCK protest was held 'under the leadership of district secretary Elangovan' (மாவட்டச் செயலாளர் இளங்கோவன்), which matches the article, but the slide and reel say participants 'Velusamy' is 'மண்டலச் செயலாளர்' while the reel says 'பங்கேற்றனர்' twice for the same group, a repetition that mixes the list of participants into two separate sentences without clear meaning.
+  fact-check: The reel_script says 'பொருளாளர் சக்திவேல், செய்தித் தொடர்பாளர் தீபக்குமார், நிர்வாகிகள் வீரமணி, மாணிக்கம் உள்ளிட்ட பலரும் பங்கேற்றனர்' which is a second, redundant participation sentence not clearly grounded in a single sentence of the article, mixing two groupings into one flow.
+  fact-check: The caption's English line 'VCK protest Karur head post office, Lok Sabha seats' and the phrase 'Karur Assembly' context are fine, but the caption text 'இது நடந்தது' and the slide 'லோக்சபா தொகுதி உயர்வுக்கு' introduce the word 'உயர்வு' (rise/upgrade) that is not present in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'கரூரில் கம்யூ. கட்சிகள் கண்டன ஆர்ப்பாட்டம்' -> 'கரூரில் கம்யூ. கண்டன ஆர்ப்பாட்டம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the protest was held at 'கரூர் தலைமை தபால் நிலையம்' which matches the article, but the reel_script sentence 'லோக்சபா தொகுதிகளின் எண்ணிக்கையை அதிகரிக்கும் முயற்சியைக் கண்டித்து கோஷமிடப்பட்டது' adds 'கோஷமிடப்பட்டது' (slogans were shouted), which is an invented detail not in the article
+  reel_script says the protest was 'வி சி க' by 'கரூர் சட்டசபை தொகுதி' — this is accurate, but the sentence 'கரூர் தலைமை தபால் நிலையம் முன் வி சி க ஆர்ப்பாட்டம் நடைபெற்றது' merges place and organiser facts; not an error by itself
+  reel_script states 'பொருளாளர் சக்திவேல், செய்தித் தொடர்பாளர் தீபக்குமார், நிர்வாகிகள் வீரமணி, மாணிக்கம் உள்ளிட்ட பலரும் பங்கேற்றனர்' — the article says 'பங்கேற்றனர்' only once for the whole list, so the repeated verb is acceptable, but 'பலரும்' is a slight restatement of 'உள்பட பலர்', not an error
+  slides_spec 'hl2' and slide 2 lines describe the demands as a single 'முயற்சிக்கு' item followed by 'வலியுறுத்தப்பட்டன' without the 'எண்ணிக்கையை அதிகரிக்கும் முயற்சியை கண்டித்து' wording being grammatically complete in the caption, which reads 'கண்டித்தும்' changed to 'கண்டனம்' in the headline — the headline says 'எண்ணிக்கை உயர்வுக்கு எதிர்ப்பு' while the article says protest 'கண்டித்தும்', which is a paraphrase rather than a fact error
+  The reel_script omits the 'மாவட்ட துணை செயலாளர்கள்' role context consistently, but more importantly the sentence 'மகளிருக்கான இடஒதுக்கீட்டை நடைமுறைப்படுத்த வேண்டும் என்பன உள்ளிட்ட பல்வேறு கோரிக்கைகள் வலியுறுத்தப்பட்டன' is ungrammatical Tamil (the 'என்பன' clause is left dangling after 'வேண்டும்'), so it has no clear meaning as written
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the protest was held at 'கரூர் தலைமை தபால் நிலையம்' which matches the article, but the reel_script sentence 'லோக்சபா தொகுதிகளின் எண்ணிக்கையை அதிகரிக்கும் முயற்சியைக் கண்டித்து கோஷமிடப்பட்டது' adds 'கோஷமிடப்பட்டது' (slogans were shouted), which is an invented detail not in the article
+  fact-check: reel_script says the protest was 'வி சி க' by 'கரூர் சட்டசபை தொகுதி' — this is accurate, but the sentence 'கரூர் தலைமை தபால் நிலையம் முன் வி சி க ஆர்ப்பாட்டம் நடைபெற்றது' merges place and organiser facts; not an error by itself
+  fact-check: reel_script states 'பொருளாளர் சக்திவேல், செய்தித் தொடர்பாளர் தீபக்குமார், நிர்வாகிகள் வீரமணி, மாணிக்கம் உள்ளிட்ட பலரும் பங்கேற்றனர்' — the article says 'பங்கேற்றனர்' only once for the whole list, so the repeated verb is acceptable, but 'பலரும்' is a slight restatement of 'உள்பட பலர்', not an error
+  fact-check: slides_spec 'hl2' and slide 2 lines describe the demands as a single 'முயற்சிக்கு' item followed by 'வலியுறுத்தப்பட்டன' without the 'எண்ணிக்கையை அதிகரிக்கும் முயற்சியை கண்டித்து' wording being grammatically complete in the caption, which reads 'கண்டித்தும்' changed to 'கண்டனம்' in the headline — the headline says 'எண்ணிக்கை உயர்வுக்கு எதிர்ப்பு' while the article says protest 'கண்டித்தும்', which is a paraphrase rather than a fact error
+  fact-check: The reel_script omits the 'மாவட்ட துணை செயலாளர்கள்' role context consistently, but more importantly the sentence 'மகளிருக்கான இடஒதுக்கீட்டை நடைமுறைப்படுத்த வேண்டும் என்பன உள்ளிட்ட பல்வேறு கோரிக்கைகள் வலியுறுத்தப்பட்டன' is ungrammatical Tamil (the 'என்பன' clause is left dangling after 'வேண்டும்'), so it has no clear meaning as written
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two youths arrested for assaulting labou'
 ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1624","first":"RN-282"}
+posting job started at once
 real photo: no picture on the source page -> AI pictures
-image match: False The image shows a protest with placards referencing 'NPA Cutoff' and 'Time Services' (related to doctor/medical staff de
-image match: False The photo shows a protest with a vehicle bearing a Karnataka (KA) license plate, which does not match the specified loca
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Demand for a Plus 2 exam centre at Thant'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1444","first":"RN-280"}
-real photo: no picture on the source page -> AI pictures
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match: False The image is AI-generated with gibberish text, a fake laptop brand ('ALDVIK'), and flags that do not represent the AIADM
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'EPS to visit Karur today for AIADMK meet'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1444","first":"RN-281"}
+images made: 2 for 'VCK protest in Karur against Lok Sabha s'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1624","first":"RN-283"}
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Karur communist parties protest against '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-1626","first":"RN-284"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/tarpai-scheme-to-prevent-wastage-of-produce/4389152
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/will-a-plus-2-examination-centre-be-set-up-in-thanthonrimalai/4389148
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/aiadmk-general-secretary-eps-to-visit-karur-today/4389145
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/commune-protest/4389149
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/2-youths-held-for-assaulting-labourer/4389151
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/vck-demonstration/4389154
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -187,9 +281,9 @@ try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-kar
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 72 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min
 filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
