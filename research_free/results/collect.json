@@ -3,104 +3,188 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.hindutamil.in/news/tamilnadu/accepting-the-current-delimitation-of-constituencies-is-the-right-thing-to-do-palaniswami",
-  "candidate filter: collected=1",
-  "to write: 1 Karur district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/accepting-the-curre",
+  "manual link added: https://pukaarpetti.dailythanthi.com/transportation/news-68975",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/palaniswami-on-senthil-balaji-s-exit-from-aiadmk/4389516",
+  "candidate filter: collected=2",
+  "to write: 2 Karur district candidates (max 2 stories)",
+  "round: top 2 of 2 candidates",
+  "candidates waiting: 2 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/palaniswami-o",
+  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/transportation/news-689",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
-  "filed: 1 Karur district stories (target 1), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
+  "filed: 2 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok groq/openai/gpt-oss-120b (2s)",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (2s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "தொகுதி மறுவரையறையை ஏற்பதே சரி: பழனிசாமி கருத்து",
-   "english_headline": "Palaniswami says accepting the current delimitation is right; court asks for election case probe against CM",
-   "category": "Government & Services",
-   "location": "Karur city, Karur district",
+   "tamil_headline": "சேலம்-கரூர் நெடுஞ்சாலை ஓரத்தில் டாஸ்மாக் கடை அபாயம்",
+   "english_headline": "Dangerous liquor shop on Salem-Karur highway",
+   "category": "Roads & Transport",
+   "location": "Mulimangalam, Karur district",
    "importance": "High",
    "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசியல்",
-    "loc": "கரூர்",
-    "hl1": "கரூர்: தொகுதி மறுவரையறையை ஏற்பதே சரி",
-    "hl2": "டிசம்பர் வரை மட்டுமே அவகாசம்",
+    "cat": "சாலை அபாயம்",
+    "loc": "மூலிமங்கலம், கரூர்",
+    "hl1": "மூலிமங்கலம் டாஸ்மாக் கடை அபாயம்",
+    "hl2": "விபத்து தடுக்க மாற்ற",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "இடம்",
       "lines": [
-       "கரூரில் அதிமுக ஆலோசனைக் கூட்டம் இன்று நடைபெற்றது",
-       "பழனிசாமி பேசியதில் தேர்தல் வழக்கு விசாரணை குறித்து கருத்து",
-       "முதல்வருக்கு எதிரான வழக்கு தொடர்பாக நீதிமன்ற உத்தரவு"
+       "சேலம்-கரூர் தேசிய நெடுஞ்சாலை",
+       "மூலிமங்கலம் பிரிவு சாலை எதிரே",
+       "டாஸ்மாக் கடை செயல்படுகிறது"
       ]
      },
      {
-      "title": "தொகுதி மறுவரையறை",
+      "title": "அபாயம்",
       "lines": [
-       "தொகுதி வரையறை குறித்து முடிவு செய்ய <b>டிசம்பர் வரை</b> அவகாசம்",
-       "தமிழகத்தில் தொகுதிகளின் எண்ணிக்கை குறைக்கப்படாது",
-       "தற்போதைய தொகுதி மறுவரையறையை ஏற்பதே சரி என்றார்"
+       "மதுப்பிரியர்கள் சாலையோரம் வாகனம் நிறுத்துகின்றனர்",
+       "போதையில் சாலையை கடக்கின்றனர்",
+       "பின்னால் வரும் வாகனங்கள் மோதுகின்றன"
       ]
      },
      {
-      "title": "பழனிசாமியின்",
+      "title": "கோரிக்கை",
       "lines": [
-       "சட்டம், ஒழுங்கு மோசமாக உள்ளது என்று குற்றச்சாட்டு",
-       "விலைவாசி உயர்ந்துள்ளது என்று குற்றச்சாட்டு",
-       "ஆட்சிக்கு வந்து 6 மாதங்களில் திட்டங்கள் நிறைவேறவில்லை"
+       "அடிக்கடி விபத்துகள், உயிரிழப்புகள்",
+       "கடையை வேறு இடத்திற்கு மாற்ற வேண்டும்",
+       "அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "தொகுதி மறுவரையறையை ஏற்பதே சரி என்று அ தி மு க பொதுச்செயலாளர் பழனிசாமி கரூரில் கூறினார். கரூரில் அ தி மு க மாவட்ட செயல்வீரர்கள் ஆலோசனைக் கூட்டம் இன்று நவம்பர் 29ஆம் தேதி நடைபெற்றது. இதில் பேசிய பழனிசாமி, தேர்தல் வழக்கை விசாரிக்க நீதிமன்றம் உத்தரவிட்டிருப்பது முதல்வருக்கு ஒரு நெருக்கடி என்றார். தொகுதி மறுவரையறை குறித்து முடிவு செய்ய டிசம்பர் வரை மட்டுமே அவகாசம் உள்ளது என்று அவர் தெரிவித்தார். தமிழகத்தில் தொகுதிகளின் எண்ணிக்கை குறைக்கப்படாது என்றும் அவர் கூறினார். 2026ஆம் ஆண்டு மக்கள் கணக்கெடுப்பின்படி தொகுதி வரையறை செய்தால் தமிழகத்துக்கு பாதிப்பு ஏற்படும் என்று அவர் எச்சரித்தார். சட்டம், ஒழுங்கு மோசமாக உள்ளது என்றும் விலைவாசி உயர்ந்துள்ளது என்றும் அவர் குற்றம் சாட்டினார். ஆட்சிக்கு வந்து 6 மாதங்களில் அறிவித்த திட்டங்கள் நிறைவேறவில்லை என்றும் அவர் விமர்சித்தார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏛️ தொகுதி மறுவரையறையை ஏற்பதே சரி: கரூரில் பழனிசாமி பேட்டி\n\n📰 முழு விவரம்:\nகரூரில் அதிமுக மாவட்ட செயல்வீரர்கள், வீராங்கனைகள் ஆலோசனைக் கூட்டம் இன்று (நவ. 29) நடைபெற்றது.\nதேர்தல் வழக்கை விசாரிக்க நீதிமன்றம் உத்தரவிட்டிருப்பது முதல்வருக்கு ஒரு கத்தியாக மாறியுள்ளது என்று பழனிசாமி கூறினார்.\nதொகுதி மறுவரையறை குறித்து முடிவு செய்ய டிசம்பர் வரை மட்டுமே அவகாசம் உள்ளது.\nதமிழகத்தில் தொகுதிகளின் எண்ணிக்கை குறைக்கப்படாது; தற்போதைய தொகுதி மறுவரையறையை ஏற்பதே சரியாகும் என்றார்.\nகொலை, கொள்ளை, பாலியல் குற்றங்கள் அதிகரித்துள்ளதாகவும், விலைவாசி உயர்ந்துள்ளதாகவும் குற்றம் சாட்டினார்.\n📌 மகளிருக்கு மாதம் ரூ.2,500 வழங்குவதாகக் கூறியதும், ஆட்சிக்கு வந்து 6 மாதங்களில் பேருந்துகள் டயர் இல்லாமல் நிற்பதாகவும் விமர்சித்தார்.\n\nPalaniswami says accept current delimitation | Karur news\n📍 கரூர் நகரம், கரூர் மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #அதிமுக #கரூர்",
-   "prompts": "A DMK party general secretary, Palaniswami, stands at a modest podium delivering a speech about accepting the current delimitation, while party workers and women volunteers listen attentively. The setting is a private hall (mandapam) in Karur city, with plain walls, rows of folding chairs, and a simple carpeted floor typical of community meeting spaces. In the foreground, Palaniswami is seen from behind, hands on the podium, while in the mid‑distance former minister M. Chinnasamy and district secretary Kamalakkan sit among the attendees, all dressed in formal shirts and trousers. No vehicles are visible; the interior is lit by ceiling lights, suggesting daylight or artificial lighting. The camera is positioned at eye level, using a 35 mm lens to capture the speaker and the audience within the hall’s width. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up captures the handshake between former minister M. Chinnasamy and Palaniswami as the latter finishes his address, symbolising the party’s internal solidarity. The shot focuses on their clasped hands, the texture of the men’s shirts, and a glimpse of the wooden podium edge behind them. The background shows blurred rows of chairs and a faint outline of the hall’s plastered wall, confirming the private mandapam setting in Karur. The lighting is soft, highlighting the hands without revealing faces. The camera is slightly elevated, using a 35 mm lens to frame the handshake as the key detail that conveys the political gathering’s purpose. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.hindutamil.in/news/tamilnadu/accepting-the-current-delimitation-of-constituencies-is-the-right-thing-to-do-palaniswami",
-   "published": "2026-11-29T13:15:10Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption misses facts of the article (put every one in 📰 முழு விவரம்): 400 ('ஆனால் அவர் சென்ற கட்சிக்கு விசுவாசமாக 400 நாட்கள் சிறையில் இ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "reel_script": "மூலிமங்கலம் சாலை எதிரே டாஸ்மாக் கடை அபாயம். சேலம்-கரூர் தேசிய நெடுஞ்சாலை மூலிமங்கலம் பிரிவில் இந்த கடை செயல்படுகிறது. மது அருந்த வரும் மக்கள் சாலையோரத்தில் வாகனங்களை நிறுத்துகின்றனர். மது அருந்திவிட்டு போதையில் சாலையை கடக்கின்றனர். இதனால் அடிக்கடி விபத்துகள் மற்றும் உயிரிழப்புகள் ஏற்படுகின்றன. சாலையோரத்தில் நிறுத்தப்பட்ட வாகனங்களை பின்னால் வரும் வாகனங்கள் மோதுகின்றன. இதனால் பெரும் அபாயம் நிலவுகிறது. தேசிய நெடுஞ்சாலை ஓரத்தில் உள்ள இந்த மதுக்கடையை வேறு இடத்திற்கு மாற்ற வேண்டும். விபத்துகளை தடுக்க சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 மூலிமங்கலம் சாலை எதிரே டாஸ்மாக் கடை - விபத்து அபாயம்\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் சேலம்-கரூர் தேசிய நெடுஞ்சாலை மூலிமங்கலம் பிரிவு சாலை எதிரே டாஸ்மாக் கடை செயல்பட்டு வருகிறது. இந்த கடைக்கு வரும் மதுப்பிரியர்கள் சாலையோரத்தில் வாகனங்களை நிறுத்துகின்றனர். மது அருந்திவிட்டு போதையில் சாலையை கடப்பதால் அடிக்கடி விபத்துகள் மற்றும் உயிரிழப்புகள் ஏற்படுகின்றன. சாலையோரத்தில் நிறுத்தப்படும் வாகனங்கள் மீது பின்னால் வரும் வாகனங்கள் மோதி விபத்து ஏற்படும் அபாயமும் உள்ளது. விபத்துகளை தடுக்க இந்த மதுக்கடையை வேறு இடத்திற்கு மாற்ற சம்பந்தப்பட்ட அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்.\n\n📍 இடம்: மூலிமங்கலம், சேலம்-கரூர் தேசிய நெடுஞ்சாலை\nℹ️ மக்கள் கவனத்திற்கு: அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nMulimangalam liquor shop danger on Salem-Karur highway | Karur news\n📍 Mulimangalam, Karur | 29 Nov 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Mulimangalam #KarurNews #கரூர்",
+   "prompts": "A row of two-wheelers and a few cars are parked crookedly along the shoulder of a busy two-lane national highway in Mulimangalam, Karur district, right in front of a TASMAC liquor shop with its shutter half-open. Several men in shirts and veshti stand near the shop entrance, some holding small bags, while a lorry and a private bus speed past on the tarmac just beside the parked bikes. The road is a wide Tamil Nadu national highway with a side junction leading off toward a village, lined with dusty shoulders, a low compound wall, and a few roadside tea stalls in the background. The men are seen from behind or far away, slightly blurred, and one man is weaving across the lane near the edge of the road. The scene is in bright daylight with a hazy sky. Camera at eye level, 35 mm, wide enough to show the highway, the shop front and the parked vehicles together. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the roadside edge of the national highway in Mulimangalam, where two-wheelers and a car are parked tightly on the narrow shoulder with their rear wheels almost touching the moving traffic lane. A stretch of worn tarmac, loose gravel and a broken edge of the road sits beside the parked vehicles, with a blurred lorry passing by in the background. A few empty liquor bottles and a crumpled plastic bag lie on the dusty shoulder near a low wall, showing the danger of drinkers crossing the road. The light is bright daytime sunlight, and the camera is at low-to-eye level, 35 mm, focused on the parked vehicles and the highway edge with the shop barely visible behind them. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://pukaarpetti.dailythanthi.com/transportation/news-68975",
+   "published": "2026-11-29T20:57:23+05:30",
+   "verification": "DRAFT (groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft groq/qwen/qwen3.8-27b, 1 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795964516/karur360/iogftd4adldk2wsmn3kf.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795964519/karur360/w7emtz5ycgnjjjcymr68.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795971693/karur360/gacl5gwu2txrr2aqisgs.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795971696/karur360/gegvl0ubprewn9v9nyel.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "பழனிசாமி: த.வெ.க. நேற்று பெய்த மழையில் முளைத்த காளான்",
+   "english_headline": "Palaniswami calls TVK a mushroom that sprouted after yesterday's rain; explains why Senthil Balaji left AIADMK",
+   "category": "Government & Services",
+   "location": "Karur, Karur district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல்",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் த.வெ.க. காளான் என பழனிசாமி",
+    "hl2": "செந்தில் பாலாஜி வெளியேற்றம்",
+    "slides": [
+     {
+      "title": "பழனிசாமி விமர்சனம்",
+      "lines": [
+       "கரூர் மாவட்ட அ.தி.மு.க. ஆலோசனைக் கூட்டம் நடைபெற்றது",
+       "த.வெ.க. நேற்று பெய்த மழையில் முளைத்த காளான் என விமர்சனம்",
+       "முதல்வர் விஜய் அ.தி.மு.க.வை தீர்ந்துபோன கட்சி என"
+      ]
+     },
+     {
+      "title": "செந்தில் பாலாஜி",
+      "lines": [
+       "2017ல் செந்தில் பாலாஜி ஒரு கோரிக்கையைக் கேட்டார்",
+       "விஜயபாஸ்கர் கோரிக்கையை நிறைவேற்றவிடவில்லை என பழனிசாமி",
+       "அதனால் செந்தில் பாலாஜி அ.தி.மு.க.விலிருந்து வெளியேறினார்"
+      ]
+     },
+     {
+      "title": "த.வெ.க. ஆட்சி",
+      "lines": [
+       "ஆறு மாத த.வெ.க. ஆட்சியில் பெண் அதிகாரிக்கும் பாதுகாப்பு",
+       "அ.தி.மு.க. வழக்குப் போட்டு த.வெ.க. எம்.எல்.ஏ. மீது",
+       "த.வெ.க. அரசு ரூ.1,25,000 கோடி கடன் வாங்கப் போவதாகக் கூறினார்"
+      ]
+     },
+     {
+      "title": "தொகுதி மறுவரையறை",
+      "lines": [
+       "தொகுதி மறுவரையறையால் தமிழகத் தொகுதிகள் குறையாது என அமித் ஷா",
+       "தமிழகத்தில் லோக்சபா தொகுதி 59 ஆக உயரும் என பழனிசாமி",
+       "மசோதாவை ஆதரிக்காவிட்டால் தொகுதி குறையும் ஆபத்து உள்ளதாக"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் நடைபெற்ற அ.தி.மு.க. ஆலோசனைக் கூட்டத்தில், த.வெ.க. நேற்று பெய்த மழையில் முளைத்த காளான் என்று பழனிசாமி கடுமையாக விமர்சனம் செய்தார். இதையடுத்து, முன்னாள் அமைச்சர் எம்.ஆர்.விஜயபாஸ்கர் சுயநலத்தால் த.வெ.க.வுக்குச் சென்றுவிட்டதாகக் குற்றம்சாட்டினார். மேலும், 2017ல் முதல்வர் அறையில் செந்தில் பாலாஜி ஒரு கோரிக்கையைக் கேட்டதாகவும், விஜயபாஸ்கர் அதை நிறைவேற்றவிடவில்லை என்பதால் அவர் கட்சியை விட்டு வெளியேறினார் என்றும் தெரிவித்தார். விஜயபாஸ்கர் சம்மதித்திருந்தால் செந்தில் பாலாஜி அ.தி.மு.க.விலேயே இருந்திருப்பார் என்று கூறினார். முதல்வர் விஜய் அ.தி.மு.க.வை தீர்ந்துபோன கட்சி என்று விமர்சித்ததற்கும் பதிலளித்தார். ஆறு மாத த.வெ.க. ஆட்சியில் பெண் அதிகாரிக்கும் பாதுகாப்பு இல்லை என்றார். அ.தி.மு.க. வழக்குப் போட்டுத்தான் த.வெ.க. சட்டமன்ற உறுப்பினர் மீது நடவடிக்கை எடுக்க வைத்தது என்றார். த.வெ.க. அரசு ரூ.1,25,000 கோடி கடன் வாங்கப் போவதாகவும், அது மக்கள் தலையில் வரியாக விழும் என்றும் எச்சரித்தார். தொகுதி மறுவரையறையால் தமிழகத் தொகுதிகள் குறையாது என அமித் ஷா கூறியுள்ளதாக பழனிசாமி தெரிவித்தார். தமிழகத்தில் லோக்சபா தொகுதி 59 ஆக உயரும் என்றார். மசோதாவை ஆதரிக்காவிட்டால் தொகுதி குறையும் ஆபத்து உள்ளது என்று எச்சரித்தார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🗣️ த.வெ.க. நேற்று பெய்த மழையில் முளைத்த காளான் - பழனிசாமி விமர்சனம்\n\n📰 முழு விவரம்:\nகரூர் மாவட்ட அ.தி.மு.க. செயல்வீரர்கள் ஆலோசனைக் கூட்டம் நேற்று நடைபெற்றது. அதில் அ.தி.மு.க. பொதுச்செயலர் பழனிசாமி பேசினார். முதல்வர் விஜய் அ.தி.மு.க.வை தீர்ந்துபோன கட்சி என விமர்சித்ததற்கும் பதிலளித்தார். 2017ல் செந்தில் பாலாஜி ஒரு கோரிக்கையைக் கேட்டதாகவும், விஜயபாஸ்கர் அதை நிறைவேற்றவிடவில்லை என்பதால் அவர் அ.தி.மு.க.விலிருந்து வெளியேறியதாகவும் பழனிசாமி கூறினார். ஆறு மாத த.வெ.க. ஆட்சியில் பெண் அதிகாரிக்கும் பாதுகாப்பு இல்லை என்றார். த.வெ.க. அரசு ரூ.1,25,000 கோடி கடன் வாங்கப் போவதாகவும், அது வரியாக மக்கள் தலையில் விழும் என்றும் கூறினார்.\n🏛️ தொகுதி மறுவரையறையால் தமிழகத் தொகுதிகள் குறையாது என அமித் ஷா கூறியுள்ளதாக பழனிசாமி தெரிவித்தார். தமிழகத்தில் லோக்சபா தொகுதிகள் 59 ஆக உயரும் என்றார்.\n⚠️ மசோதாவை ஆதரிக்காவிட்டால் தொகுதி குறையும் ஆபத்து உள்ளது என எச்சரித்தார்.\n\nPalaniswami says TVK is a mushroom sprouted after rain | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 29 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #அதிமுக #கரூர்",
+   "prompts": "A row of AIADMK party workers in white shirts and veshti sit on plastic chairs in a Karur city party hall as a senior leader stands at a podium with a bunch of microphones and speaks, his back partly turned toward the audience. Behind him hangs a plain backdrop with a few party flags tied to poles on either side. The hall is a rectangular room with tiled floor, ceiling fans turned on, and a few tube lights glowing in the late afternoon. Most people in the front rows are seen from behind, some with folded hands or notebooks on their laps, their faces softly blurred. Through an open side door, wet tarmac and puddles from yesterday's rain are visible outside. The shot is taken at eye level from the back of the hall, about 35 mm, wide enough to show the podium, the seated cadres and the room, with a bit of foreground chairs in focus. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a cluster of professional microphones clipped onto a wooden podium in a Karur party hall, with a sheet of paper and a glass of water placed on top of the podium. In the soft-focus background, the blurred shoulders and heads of seated AIADMK cadres are visible, along with a single party flag on a pole. A few drops of rainwater glisten on the window glass behind, signalling the recent downpour. The lighting is warm and indoor, with the microphones in sharp focus in the foreground. Camera: slightly high, shallow depth of field, 50 mm lens, no readable text or logos anywhere in the frame. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/palaniswami-on-senthil-balaji-s-exit-from-aiadmk/4389516",
+   "published": "2026-11-29T21:48:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: numbers not found in the article: 125000; caption misses facts of the article (put every one in 📰 முழு விவரம்): 32 ('தமிழகத்தில், 32 ஆண்டுகள் ஆட்சியில் இருந்த அ.தி.மு.க.,வை, ‘தீ'); 25,000 ('த.வெ.க., அரசில், ஒரு லட்சத்து, 25,000 கோடி ரூபாய் கடன் வாங்க')",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795971716/karur360/qduaad0pkqe3tfmbozon.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1795971719/karur360/vm3xuikgdmncqerpmzyg.jpg"
    ]
   }
  ]
