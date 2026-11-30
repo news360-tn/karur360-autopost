@@ -3,45 +3,101 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/madrashighcourt-dissatisfaction-over-sit-handling-gemveeramani-case",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Nov/30/கரூா்-மாவட்டத்தில்-விவசாயிகளுக்கு-இதுவரை-ரூ-2-கோடி-பயிா்க்-கடன்-ஆட்சியா்-தகவல்",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/news/madrashighcourt-dissatisfacti",
-  "NOT filed (N) பணம் கொடுக்கல் வாங்கல் விஷயத்தில்தான் அதிக கவனம் ச: not Karur district news (the story's first lines name another place and no Karur place)",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 75 min",
-  "filed: 0 Karur district stories (target 1), reels only",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
+  "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "ok gemini/gemini-3.5-flash (22s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
   "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (4s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/openai/gpt-oss-120b (2s)"
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கரூர் மாவட்டத்தில் விவசாயிகளுக்கு இதுவரை ரூ.2 கோடி பயிர்க் கடன்",
+   "english_headline": "Karur district: Rs 2.04 crore new crop loans given to farmers so far, Collector says",
+   "category": "Government & Services",
+   "location": "L.N.Samudram, Karur district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பயிர்க் கடன்",
+    "loc": "எல்.என்.சமுத்திரம்",
+    "hl1": "எல்.என்.சமுத்திரம்: விவசாயிகளுக்கு ரூ.2",
+    "hl2": "ரூ.2.04 கோடி வழங்கப்பட்டது",
+    "slides": [
+     {
+      "title": "எவ்வளவு கடன்?",
+      "lines": [
+       "இதுவரை <b>ரூ.2.04 கோடி</b> புதிய பயிர்க் கடன் வழங்கப்பட்டது",
+       "கரூர் மாவட்ட ஆட்சியர் ச.பிரசன்னா ராமசாமி தகவல்",
+       "தமிழக அரசின் பயிர்க்கடன் திட்டத்தில் வழங்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "எங்கே",
+      "lines": [
+       "எல்.என்.சமுத்திரம் தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கம்",
+       "ஆட்சியர் நேரில் பார்வையிட்டார்",
+       "பயனாளிகளுக்குப் புதிய கடன் வழங்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "இதுவரை நிலவரம்",
+      "lines": [
+       "<b>385 விவசாயிகளுக்கு ரூ.2.86 கோடி</b> தள்ளுபடி",
+       "<b>291 விவசாயிகளுக்கு ரூ.1.79 கோடி</b> புதிய கடன்",
+       "<b>நவ.29</b>: 22 விவசாயிகளுக்கு ரூ.25 லட்சம் கடன்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "எல் என் சமுத்திரம் கூட்டுறவு கடன் சங்கத்தில் விவசாயிகளுக்கு இதுவரை ரூ.2 கோடிக்கு மேல் புதிய பயிர்க் கடன் வழங்கப்பட்டுள்ளது. கரூர் மாவட்ட ஆட்சியர் ச பிரசன்னா ராமசாமி இந்தத் தகவலைத் தெரிவித்தார். மொத்தம் ரூ.2.04 கோடி புதிய பயிர்க் கடன் வழங்கப்பட்டுள்ளது. தமிழக அரசின் பயிர்க்கடன் திட்டத்தில் பயன்பெற்ற விவசாயிகளுக்குப் புதிய கடன் வழங்கும் பணிகளை ஆட்சியர் திங்கள்கிழமை பார்வையிட்டார். கரூர் மாவட்டத்தில் 385 விவசாயிகளுக்கு ரூ.2.86 கோடி கடன் தள்ளுபடி செய்யப்பட்டுள்ளது. நவம்பர் 28ஆம் தேதி வரை 291 விவசாயிகளுக்கு ரூ.1.79 கோடி புதிய பயிர்க் கடன் வழங்கப்பட்டுள்ளது. திங்கள்கிழமை நவம்பர் 29ஆம் தேதி 22 விவசாயிகளுக்கு ரூ.25 லட்சம் கடன் வழங்கப்பட்டது. நிகழ்ச்சியில் கரூர் மண்டல கூட்டுறவுச் சங்கங்களின் இணைப்பதிவாளர் ரா அபிராமி, கரூர் சரக துணைப்பதிவாளர் கா சுபாஷினி, எல் என் சமுத்திரம் சங்க செயலாட்சியர் மு சந்திரன் ஆகியோர் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 எல்.என்.சமுத்திரம் கூட்டுறவு சங்கத்தில் விவசாயிகளுக்கு ரூ.2 கோடிக்கு மேல் பயிர்க் கடன்\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் விவசாயிகளுக்கு இதுவரை ரூ.2.04 கோடி புதிய பயிர்க் கடன் வழங்கப்பட்டுள்ளது என்று மாவட்ட ஆட்சியர் ச.பிரசன்னா ராமசாமி தெரிவித்தார்.\nஎல்.என்.சமுத்திரம் தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கத்தில் தமிழக அரசின் பயிர்க்கடன் திட்டத்தில் பயன்பெற்ற விவசாயிகளுக்குப் புதிய கடன் வழங்கும் பணிகளை ஆட்சியர் திங்கள்கிழமை பார்வையிட்டார்.\nகரூர் மாவட்டத்தில் தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கங்களில் 385 விவசாயிகளுக்கு ரூ.2.86 கோடி தள்ளுபடி செய்யப்பட்டுள்ளது.\nநவம்பர் 28ஆம் தேதி வரை 291 விவசாயிகளுக்கு ரூ.1.79 கோடி புதிய பயிர்க் கடன் வழங்கப்பட்டுள்ளது.\nதிங்கள்கிழமை (நவம்பர் 29) 22 விவசாயிகளுக்கு ரூ.25 லட்சம் கடன் வழங்கப்பட்டது.\nநிகழ்ச்சியில் கரூர் மண்டல கூட்டுறவுச் சங்கங்களின் இணைப்பதிவாளர் ரா.அபிராமி, கரூர் சரக துணைப்பதிவாளர் கா.சுபாஷினி, எல்.என்.சமுத்திரம் சங்க செயலாட்சியர் மு.சந்திரன் ஆகியோர் பங்கேற்றனர்.\n\nKarur farmers crop loan Rs 2 crore | Karur news\n📍 எல்.என்.சமுத்திரம், கரூர் மாவட்டம் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A District Collector in formal attire stands beside three cooperative officials as they together present new crop loan approvals to a group of farmers. The gathering takes place inside the EL.N. Samudram starting agriculture cooperative credit society office, a modest brick building with a simple verandah typical of Karur’s rural cooperative halls. From behind, the Collector and officials face a line of twenty‑two farmers, all turned slightly away, wearing traditional shirts and veshti or simple shirts and trousers, listening attentively. No vehicles are visible; the interior shows only the wooden floor and a few chairs. The scene is lit by natural daylight streaming through a high window, giving a clear view. Shot from eye level with a 35 mm lens, wide enough to capture the whole group and the interior walls. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide‑angle view captures the front façade of the EL.N. Samudram agricultural cooperative society building in L.N. Samudram, Karur district. The modest brick structure features a tiled roof, a small porch with a concrete step, and an open doorway through which the gathering can be seen. In front of the entrance, the District Collector, three cooperative officials, and the twenty‑two farmers stand in a loose semi‑circle, all viewed from behind, their backs to the camera, creating a clear sense of the event’s scale. The surrounding area shows a paved lane typical of Karur’s town outskirts, with a few parked two‑wheelers out of frame. Daylight illuminates the scene, and the camera is positioned slightly above eye level with a 35 mm lens to encompass the building and participants. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Nov/30/கரூா்-மாவட்டத்தில்-விவசாயிகளுக்கு-இதுவரை-ரூ-2-கோடி-பயிா்க்-கடன்-ஆட்சியா்-தகவல்",
+   "published": "2026-11-30T19:25:41.053Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261130/88146f32b9070f04.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261130/e157608bc39c8a81.jpg"
+   ]
+  }
+ ]
 }
