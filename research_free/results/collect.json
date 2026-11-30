@@ -3,109 +3,113 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.hindutamil.in/news/business/raising-european-countries-public-debt-burden-explainer",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/trader-gets-3-life-sentences-in-police-custody/4390346",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.hindutamil.in/news/business/raising-european-cou",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/trader-gets-3",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (5s)",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (6s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/openai/gpt-oss-120b (1s)",
+  "ok groq/openai/gpt-oss-120b (5s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (3s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "ஐரோப்பிய நாடுகளில் மக்களின் கடன் சுமை அதிகரிப்பு",
-   "english_headline": "Debt burden on people rising across European countries as inflation hits a 3-year high",
-   "category": "Business & Prices",
-   "location": "unknown",
+   "tamil_headline": "கரூரில் இடியாப்ப வியாபாரிக்கு 3 ஆயுள் தண்டனை",
+   "english_headline": "Karur idiyappam vendor gets three life sentences in POCSO case; police honoured",
+   "category": "Crime & Safety",
+   "location": "Karur, Karur district",
    "importance": "Medium",
-   "scope": "local",
+   "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பொருளாதாரம்",
-    "loc": "ஐரோப்பா",
-    "hl1": "ஐரோப்பாவில் கடன் சுமை அதிகரிப்பு",
-    "hl2": "பணவீக்கம் <b>4%</b> ஆக",
+    "cat": "போக்சோ வழக்கு",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் வியாபாரிக்கு 3 ஆயுள் தண்டனை",
+    "hl2": "போலீசாருக்கு பாராட்டு",
     "slides": [
      {
-      "title": "பணவீக்க நிலை",
+      "title": "தண்டனை விவரம்",
       "lines": [
-       "ஐரோப்பிய நாடுகளில் பணவீக்கம் 3 ஆண்டுகளில் இல்லாத அளவு உயர்வு",
-       "2025 டிசம்பரில் <b>2%</b> ஆக இருந்தது",
-       "2026 அக்டோபரில் <b>4%</b> ஆக இரண்டு மடங்கானது"
+       "போக்சோ வழக்கில் பக்ருதீனுக்கு <b>3 ஆயுள் தண்டனை</b>",
+       "கரூர் மகளிர் விரைவு நீதிமன்றம் தீர்ப்பளித்தது",
+       "தீர்ப்பு கடந்த மாதம் <b>10</b> ஆம் தேதி வழங்கப்பட்டது"
       ]
      },
      {
-      "title": "விலை உயர்வு",
+      "title": "குற்றம் என்ன?",
       "lines": [
-       "எரிபொருள் பணவீக்கம் அக்டோபரில் <b>21%</b> ஆக உயர்வு",
-       "2000 முதல் அத்தியாவசியப் பொருட்களின் விலை <b>69%</b> உயர்வு",
-       "ஊதிய உயர்வை விட விலை வேகமாக உயர்கிறது"
+       "பசுபதிபாளையம் தொழிற்பேட்டை பகுதியைச் சேர்ந்தவர் பக்ருதீன்",
+       "கடந்த ஆண்டு டிசம்பரில் <b>3 சிறுமியருக்கு</b> பாலியல் தொல்லை",
+       "கரூர் மகளிர் போலீசார் கைது செய்தனர்"
       ]
      },
      {
-      "title": "மக்கள் நிலை",
+      "title": "போலீசாருக்கு",
       "lines": [
-       "குடும்பங்கள் சேமிப்பைக் கரைத்து கடன் அட்டை, தனிநபர் கடனை",
-       "சத்தான உணவைக் குறைத்து மலிவான உணவுக்கு மாறுகின்றனர்",
-       "ஹீட்டர் பயன்பாட்டையும் குறைத்துள்ளனர்"
-      ]
-     },
-     {
-      "title": "எதிர்காலம்",
-      "lines": [
-       "ஐரோப்பிய மத்திய வங்கி: 2027 முற்பகுதி வரை பணவீக்கம் <b>3-4%</b>",
-       "போர் தணிந்தால் 2028-ல் முழுமையான மீட்சி",
-       "வேலையின்மையும் பின்லாந்து <b>9.7%</b>, ஸ்வீடன் <b>8.8%</b>"
+       "இன்ஸ்பெக்டர் சுமதி, ஏட்டு சபீதா, பெண் போலீஸ் சித்ரா பாராட்டு",
+       "திருச்சியில் நடந்த நிகழ்ச்சியில் சான்றிதழ் வழங்கப்பட்டது",
+       "மத்திய மண்டல ஐ.ஜி. பாலகிருஷ்ணன் சான்றிதழ் வழங்கினார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "ஐரோப்பிய நாடுகளில் மக்களின் பணவீக்கம் மூன்று ஆண்டுகளில் இல்லாத அளவுக்கு உயர்ந்துள்ளது. 2025 டிசம்பரில் 2 சதவீதமாக இருந்த பணவீக்கம், 2026 அக்டோபரில் 4 சதவீதமாக இரண்டு மடங்கானது. அக்டோபரில் எரிபொருள் பணவீக்கம் 21 சதவீதமாக உயர்ந்துள்ளது. இது 2022 டிசம்பருக்குப் பிறகு அதிகபட்சமாகும். மத்திய கிழக்குப் போர் மற்றும் புவிசார் அரசியல் பதற்றத்தால் எரிபொருள் விநியோகம் பாதிக்கப்பட்டதே இதற்கு முக்கியக் காரணம். யூரோஸ்டாட் தரவுப்படி, 2000 ஆம் ஆண்டை விட அத்தியாவசியப் பொருட்களின் விலை 69 சதவீதம் உயர்ந்துள்ளது. ஊதிய உயர்வை விட விலை வேகமாக உயர்வதால், குடும்பங்கள் சேமிப்பைக் கரைத்து கடன் அட்டைகள், தனிநபர் கடன்களை நம்பியுள்ளன. மக்கள் சத்தான காய்கறி, பழம், இறைச்சியைக் குறைத்து மலிவான உணவுக்கு மாறுகின்றனர். ஐரோப்பிய மத்திய வங்கி, 2027 முற்பகுதி வரை பணவீக்கம் 3 முதல் 4 சதவீதம் வரை நீடிக்கும் என கணித்துள்ளது. போர் தணிந்தால், 2028 ஆம் ஆண்டில் முழுமையான மீட்சி ஏற்படும் என்று கூறப்படுகிறது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "💸 ஐரோப்பாவில் பணவீக்கம் 4% – மக்களின் கடன் சுமை அதிகரிப்பு\n\n📰 முழு விவரம்:\nஐரோப்பிய நாடுகளில் பணவீக்கம் கடந்த மூன்று ஆண்டுகளில் இல்லாத அளவுக்கு உயர்ந்துள்ளது. 2025 டிசம்பரில் 2 சதவீதமாக இருந்த பணவீக்கம், 2026 அக்டோபரில் 4 சதவீதமாக இரண்டு மடங்கானது.\n⛽ மத்திய கிழக்குப் போர் மற்றும் புவிசார் அரசியல் பதற்றத்தால் எரிபொருள் விநியோகம் பாதிக்கப்பட்டு, அக்டோபரில் எரிபொருள் பணவீக்கம் 21 சதவீதமாக உயர்ந்தது. 2022 டிசம்பருக்குப் பிறகு இதுவே உச்சம்.\n📊 யூரோஸ்டாட் தரவுப்படி, 2000 ஆம் ஆண்டை விட அத்தியாவசியப் பொருட்களின் விலை 69 சதவீதம் உயர்ந்துள்ளது. இதில் ஐந்தில் இரண்டு பங்கு உயர்வு கடந்த நான்கு ஆண்டுகளில் மட்டுமே நிகழ்ந்துள்ளது.\n💳 ஊதிய உயர்வை விட அத்தியாவசியப் பொருட்களின் விலை வேகமாக உயர்வதால், குடும்பங்கள் சேமிப்பைக் கரைத்து கடன் அட்டைகள், தனிநபர் கடன்களை நம்பியுள்ளன.\n🏠 பெல்ஜியத்தில் 300 யூரோவுக்கு கிடைத்த மாணவர் தங்குமிடம் இப்போது 900 யூரோவாக உயர்ந்துள்ளது. பிரிட்டனில் 25 சதவீத குடும்பங்கள் வருமானத்தில் 40 சதவீதத்துக்கும் அதிகமாக வாடகைக்கே செலவிடுகின்றன.\n🥦 மக்கள் சத்தான காய்கறி, பழம், இறைச்சியைக் குறைத்து மலிவான உணவுக்கு மாறுகின்றனர். குளிர்காலத்தில் ஹீட்டர் பயன்பாட்டையும் குறைத்துள்ளனர்.\n🔮 ஐரோப்பிய மத்திய வங்கி கணிப்புப்படி, 2027 முற்பகுதி வரை பணவீக்கம் 3 முதல் 4 சதவீதம் வரை நீடிக்கும். போர் தணிந்தால் 2028 இல் முழுமையான மீட்சி ஏற்படும்.\n\nEurope debt burden rising, inflation 4% | Karur news\n📍 ஐரோப்பா | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A line of European families stands behind a glass barrier at a bank lobby, each person seen from behind, holding briefcases or bags, waiting to speak with a teller. The setting is a modern bank interior with marble floor, high ceilings and rows of empty chairs. The people wear casual winter coats, reflecting the cold season mentioned in the article. No faces are visible; the focus is on the queue and the teller’s desk where a clerk in a neutral shirt extends a loan agreement toward the first person. Bright daylight streams through large windows, illuminating the scene. The camera is at eye level with a 35 mm lens, wide enough to capture the whole lobby. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of a loan agreement lies on a polished wooden table, the paper’s edges slightly curled and a silver‑toned pen resting across it. Beside the document a partially visible credit card is placed, its numbers blurred beyond readability. A small cup of coffee and a folded newspaper sit nearby, suggesting a waiting area. The lighting is soft, coming from an overhead fixture that casts gentle shadows, emphasizing the texture of the paper. The camera is positioned slightly above the table, using a 35 mm lens to focus on the document while keeping the background out of focus, highlighting the object that signals the borrowing activity. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.hindutamil.in/news/business/raising-european-countries-public-debt-burden-explainer",
-   "published": "2026-11-30T11:10:42Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('- அமெரிக்க முட்டுக்கட்டை முயற்சியும் பின்புலமும் ஐரோப்பிய நாடுகளில் அதிகரிக்கும் மக்களின் கடன் சுமை - ஒரு நிலவரப் பார்வை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown; caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('ஊதிய உயர்வை விட அத்தியாவசியப் பொருட்களின் விலை வேகமாக உயருவத'); 6 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 1 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 7 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 100 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ'); 335 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "reel_script": "கரூரில் போக்சோ வழக்கில் இடியாப்ப வியாபாரிக்கு மூன்று ஆயுள் தண்டனை விதிக்கப்பட்டுள்ளது. பசுபதிபாளையம் தொழிற்பேட்டையைச் சேர்ந்த பக்ருதீன் (44 வயது) என்பவரே இதற்குக் காரணம். கடந்த ஆண்டு டிசம்பரில் 3 சிறுமியருக்கு பாலியல் தொல்லை கொடுத்தார். இதையடுத்து கரூர் மகளிர் போலீசார் அவரைக் கைது செய்து விரைவு நீதிமன்றத்தில் வழக்குத் தொடர்ந்தனர். கடந்த மாதம் 10ஆம் தேதி கரூர் மகளிர் விரைவு நீதிமன்றம் தீர்ப்பளித்தது. நீதிபதி தங்கவேல் பக்ருதீனுக்கு மூன்று ஆயுள் தண்டனை விதித்தார். தற்போது பக்ருதீன் திருச்சி மத்திய சிறையில் அடைக்கப்பட்டுள்ளார். மேலும், இந்த வழக்கில் சிறப்பாகப் புலன் விசாரணை செய்த மூன்று போலீசாருக்குப் பாராட்டுச் சான்றிதழ் வழங்கப்பட்டது. அப்போதைய கரூர் மகளிர் போலீஸ் இன்ஸ்பெக்டர் சுமதி, நீதிமன்ற போலீஸ் ஏட்டு சபீதா, பெண் போலீஸ் சித்ரா ஆகியோருக்கு திருச்சியில் நடந்த நிகழ்ச்சியில் மத்திய மண்டல ஐ.ஜி. பாலகிருஷ்ணன் சான்றிதழ் வழங்கினார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ கரூரில் வியாபாரிக்கு 3 ஆயுள் தண்டனை: போலீசாருக்கு பாராட்டு\n\n📰 முழு விவரம்:\nபசுபதிபாளையம் தொழிற்பேட்டையைச் சேர்ந்த இடியாப்ப வியாபாரி பக்ருதீன் (44 வயது), போக்சோ வழக்கில் மூன்று ஆயுள் தண்டனை பெற்றார். கடந்த ஆண்டு டிசம்பரில் 3 சிறுமியருக்கு பாலியல் தொல்லை கொடுத்ததாக அவர் மீது வழக்குப் பதிவு செய்யப்பட்டது.\nகரூர் மகளிர் போலீசார் கைது செய்து விரைவு நீதிமன்றத்தில் வழக்குத் தொடர்ந்தனர். கடந்த மாதம் 10ஆம் தேதி கரூர் மகளிர் விரைவு நீதிமன்றம் நீதிபதி தங்கவேல் மூலம் தீர்ப்பளித்தது. தண்டனைக்குப் பின் பக்ருதீன் திருச்சி மத்திய சிறையில் அடைக்கப்பட்டார்.\nசிறப்பாகப் புலன் விசாரணை செய்த போலீசாருக்கு திருச்சியில் நடந்த நிகழ்ச்சியில் மத்திய மண்டல ஐ.ஜி. பாலகிருஷ்ணன் பாராட்டுச் சான்றிதழ் வழங்கினார். சான்றிதழ் பெற்றவர்கள்: அப்போதைய கரூர் மகளிர் போலீஸ் இன்ஸ்பெக்டர் சுமதி, நீதிமன்ற போலீஸ் ஏட்டு சபீதா, பெண் போலீஸ் சித்ரா.\n\nKarur POCSO case three life sentences, police honoured | Karur news\n📍 கரூர் | 30 நவம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A senior police officer in a khaki uniform stands at a podium, handing a framed certificate to a woman police officer in a khaki uniform. The recipient holds the certificate with both hands, facing away from the camera. Three other women in khaki police uniforms stand in a line behind the recipient, waiting their turn. The setting is a formal government hall with a plain white wall and a stage. The lighting is bright and even, typical of an indoor event. The camera is at eye level, 35 mm, capturing the interaction between the officer and the recipient. The focus is on the act of awarding the certificate, highlighting the professional recognition. No readable text is visible on the certificates or uniforms. The scene conveys a sense of official procedure and respect. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a stack of framed appreciation certificates resting on a wooden table. The frames are simple and dark, with the certificates inside appearing blank or blurred to avoid readable text. In the background, slightly out of focus, the khaki uniforms of the police officers are visible, standing near the table. The lighting highlights the texture of the paper and the wood grain of the table. The camera is slightly high, looking down at the certificates. This detail shot emphasizes the tangible result of the police work mentioned in the news, focusing on the object of the award ceremony without showing faces or readable details. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/trader-gets-3-life-sentences-in-police-custody/4390346",
+   "published": "2026-11-30T18:44:50+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261130/82f963328a36bc5a.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261130/b5ebc85f0b11b1d9.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261130/7ba9d2a49c609ca8.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261130/61b1c546c5579e4c.jpg"
    ]
   }
  ]
