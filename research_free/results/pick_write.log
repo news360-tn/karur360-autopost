@@ -1,13 +1,6 @@
-writing [N]: ராயனூரில் கபடி போட்டி
-writing [N]: பூவன் வாழைத்தார் ரூ.400க்கு விற்பனை
+writing [N]: ஐரோப்பிய நாடுகளில் அதிகரிக்கும் மக்களின் கடன் சுமை - ஒரு நில
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -18,95 +11,68 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (16s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (9s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3-flash-preview (30s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 2 gemini/gemini-3-flash-preview: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (10s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (6s)
-factcheck by gemini/gemini-3-flash-preview: 2 problems
-  The reel script claims farmers are happy (மகிழ்ச்சி அடைந்துள்ளனர்), which is an invented detail not found in the article
-  The caption claims traders bought competitively (போட்டி போட்டு), which is an invented detail not mentioned in the article
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  fact-check: The reel script claims farmers are happy (மகிழ்ச்சி அடைந்துள்ளனர்), which is an invented detail not found in the article
-  fact-check: The caption claims traders bought competitively (போட்டி போட்டு), which is an invented detail not mentioned in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (11s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (5s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 2 gemini/gemini-3-flash-preview: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (11s)
-proofread rejected (1 problems)
-  hl2 longer than 28 characters
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (45s)
-proofread rejected (2 problems)
-  hl2 longer than 28 characters
-  caption needs 5 hashtags (Instagram max), has 8
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 89 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('- அமெரிக்க முட்டுக்கட்டை முயற்சியும் பின்புலமும் ஐரோப்பிய நாடுகளில் அதிகரிக்கும் மக்களின் கடன் சுமை - ஒரு நிலவரப் பார்வை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('ஊதிய உயர்வை விட அத்தியாவசியப் பொருட்களின் விலை வேகமாக உயருவத'); 6 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 1 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 7 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 100 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ'); 335 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  reel_script must tell how the story ENDED, as the article's last lines say ('- அமெரிக்க முட்டுக்கட்டை முயற்சியும் பின்புலமும் ஐரோப்பிய நாடுகளில் அதிகரிக்கும் மக்களின் கடன் சுமை - ஒரு நிலவரப் பார்வை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('ஊதிய உயர்வை விட அத்தியாவசியப் பொருட்களின் விலை வேகமாக உயருவத'); 300 ('அவை:போர்ச் சூழல்:ரஷ்யா - உக்ரைன் போர் மற்றும் ஈரான் - அமெரிக'); 900 ('அவை:போர்ச் சூழல்:ரஷ்யா - உக்ரைன் போர் மற்றும் ஈரான் - அமெரிக')
+  known issue meta_article: caption talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('- அமெரிக்க முட்டுக்கட்டை முயற்சியும் பின்புலமும் ஐரோப்பிய நாடுகளில் அதிகரிக்கும் மக்களின் கடன் சுமை - ஒரு நிலவரப் பார்வை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('ஊதிய உயர்வை விட அத்தியாவசியப் பொருட்களின் விலை வேகமாக உயருவத'); 6 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 1 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 7 ('2026 அக்டோபர் நிலவரப்படி லிதுவேனியாவில் பணவீக்கம் 6.1 சதவீதம'); 100 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ'); 335 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (7 problems)
+  slide 3 line 1 longer than 60 characters
+  slide 4 line 1 longer than 60 characters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script must tell how the story ENDED, as the article's last lines say ('- அமெரிக்க முட்டுக்கட்டை முயற்சியும் பின்புலமும் ஐரோப்பிய நாடுகளில் அதிகரிக்கும் மக்களின் கடன் சுமை - ஒரு நிலவரப் பார்வை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('ஊதிய உயர்வை விட அத்தியாவசியப் பொருட்களின் விலை வேகமாக உயருவத'); 100 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ'); 335 ('கிழக்கு ஐரோப்பிய நாடான ஹங்கேரியில் 2000-ஆம் ஆண்டில் 100 யூரோ'); 300 ('அவை:போர்ச் சூழல்:ரஷ்யா - உக்ரைன் போர் மற்றும் ஈரான் - அமெரிக'); 900 ('அவை:போர்ச் சூழல்:ரஷ்யா - உக்ரைன் போர் மற்றும் ஈரான் - அமெரிக'); 25 ('பிரிட்டனில் 25 சதவீத குடும்பங்கள் அவர்களின் வருமானத்தில் 40 ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (1s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 ok groq/openai/gpt-oss-120b (3s)
-ok gemini/gemini-3-flash-preview (5s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Grand Kabaddi tournament held in Rayanur'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1632","first":"RN-306"}
+images made: 2 for 'Debt burden on people rising across Euro'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1833","first":"RN-308"}
 posting job started at once
-real photo: vision check resting (free quota busy)
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Banana prices rise in Krishnarayapuram: '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-1633","first":"RN-307"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/boovan-banana-on-sale-for-rs-400/4390010
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/kabaddi-match-at-rayannur/4390003
-candidate filter: collected=2
-to write: 2 Karur district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+manual link added: https://www.hindutamil.in/news/business/raising-european-countries-public-debt-burden-explainer
+candidate filter: collected=1
+to write: 1 Karur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Karur; time left 79 min
+try (N) manual=True: https://www.hindutamil.in/news/business/raising-european-cou
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 75 min
-filed: 2 Karur district stories (target 2), reels only
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
+filed: 1 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
