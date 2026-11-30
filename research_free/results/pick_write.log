@@ -1,0 +1,197 @@
+writing [N]: நீண்ட நேரம் வாகனங்களை நிறுத்துவதால் விபத்து அச்சம்
+writing [N]: வெறிநாய் கடித்து 9 ஆடுகள் பலி
+writing [N]: விபத்து ஏற்படும் பகுதிகளில் பேரிகார்டு வைக்க கோரிக்கை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (16s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Missing the name of the farmer (Chandrasekhar) in the reel_script, which is a key detail identifying the victim in the article.
+  The caption states 'அப்பகுதி மக்கள்' (people of that area) made the demand, whereas the article specifies the demand is from 'விவசாயிகள்' (farmers); this is a slight inaccuracy in the source of the demand.
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: Missing the name of the farmer (Chandrasekhar) in the reel_script, which is a key detail identifying the victim in the article.
+  fact-check: The caption states 'அப்பகுதி மக்கள்' (people of that area) made the demand, whereas the article specifies the demand is from 'விவசாயிகள்' (farmers); this is a slight inaccuracy in the source of the demand.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'மில்கேட் அருகே நீண்ட நேரம் வாகன நிறுத்தம்' -> 'மில்கேட் அருகே நீண்ட வாகன நிறுத்தம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (9s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script says the stray dogs attacked during grazing (and the article says the same), but the phrase 'மேய்ச்சலில் இருந்த 9 ஆடுகளைக் கடித்துக் குதறின' is fine; however the caption and reel_script say the injured goats 'பரிதாபமாக உயிரிழந்தன' referring to the 9 animals, which is consistent. Problem found instead: the slides_spec line 'மானாவாரி நிலத்தில் மேய்ச்சலில் இருந்தபோது தாக்குதல்' and the slide title 'விவசாயிகளின்' is an incomplete, ungrammatical heading that has no clear meaning in Tamil.
+  The reel_script states 'மேய்ச்சலில் இருந்த 9 ஆடுகளைக் கடித்துக் குதறின' and then 'அந்த ஆடுகளும் பரிதாபமாக உயிரிழந்தன', which mixes the 9 bitten animals with an unclear 'also' claim; the article says the injured animals died, which is fine, but the slide line 'விவசாயி' is shown as the only party and the caption's 'விவசாயிகள் கோரிக்கை வைத்துள்ளனர்' attributes the demand to farmers, whereas the article says only 'கோரிக்கை எழுந்துள்ளது' without specifying who made it, so this attribution is an invented detail.
+proofread rejected (2 problems)
+  fact-check: The reel_script says the stray dogs attacked during grazing (and the article says the same), but the phrase 'மேய்ச்சலில் இருந்த 9 ஆடுகளைக் கடித்துக் குதறின' is fine; however the caption and reel_script say the injured goats 'பரிதாபமாக உயிரிழந்தன' referring to the 9 animals, which is consistent. Problem found instead: the slides_spec line 'மானாவாரி நிலத்தில் மேய்ச்சலில் இருந்தபோது தாக்குதல்' and the slide title 'விவசாயிகளின்' is an incomplete, ungrammatical heading that has no clear meaning in Tamil.
+  fact-check: The reel_script states 'மேய்ச்சலில் இருந்த 9 ஆடுகளைக் கடித்துக் குதறின' and then 'அந்த ஆடுகளும் பரிதாபமாக உயிரிழந்தன', which mixes the 9 bitten animals with an unclear 'also' claim; the article says the injured animals died, which is fine, but the slide line 'விவசாயி' is shown as the only party and the caption's 'விவசாயிகள் கோரிக்கை வைத்துள்ளனர்' attributes the demand to farmers, whereas the article says only 'கோரிக்கை எழுந்துள்ளது' without specifying who made it, so this attribution is an invented detail.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption's slide-style summary states 'காவல் துறை பேரிகார்டுகளை வைத்துள்ளது' generally, but the article says barricades were placed at specific junctions (Kodangipatti, Venkakalpatti, Veerarakkiyam, Sukkaliyur, Manmangalam); the reel_script lists these, so this is consistent, but the slides_spec line 'சில இடங்களில்' is fine. However, the reel_script omits nothing important.
+  The reel_script says 'விபத்து அதிகம் நடைபெறுகின்றன' for the village road junction areas, consistent with the article; no clear error found in facts, but the caption's 'விபத்தைத் தடுக்க பேரிகார்டுகள் வைக்க வேண்டும் என பொதுமக்கள் எதிர்பார்க்கின்றனர்' is accurate.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption's slide-style summary states 'காவல் துறை பேரிகார்டுகளை வைத்துள்ளது' generally, but the article says barricades were placed at specific junctions (Kodangipatti, Venkakalpatti, Veerarakkiyam, Sukkaliyur, Manmangalam); the reel_script lists these, so this is consistent, but the slides_spec line 'சில இடங்களில்' is fine. However, the reel_script omits nothing important.
+  fact-check: The reel_script says 'விபத்து அதிகம் நடைபெறுகின்றன' for the village road junction areas, consistent with the article; no clear error found in facts, but the caption's 'விபத்தைத் தடுக்க பேரிகார்டுகள் வைக்க வேண்டும் என பொதுமக்கள் எதிர்பார்க்கின்றனர்' is accurate.
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'கரூரில் தேசிய சாலைகளில் பேரிகார்டு கோரிக்கை' -> 'கரூரில் தேசிய பேரிகார்டு கோரிக்கை'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the road widening and median barrier run 'சுங்ககேட் பகுதியிலிருந்து கலெக்டர் அலுவலகம் வரை' — this matches the article, so not a problem; however the slides_spec line 'தான்தோன்றிமலையிலிருந்து கரூர் நோக்கி வரும் வாகனங்கள் வளைய' is a truncated, ungrammatical Tamil sentence with no clear meaning
+  The slides_spec 'என்ன நடக்கிறது?' slide line 'வர்த்தக நிறுவனங்களின் 4 சக்கர வாகனங்கள் நீண்ட நேரம்' is an incomplete sentence lacking a clear predicate, making its meaning unclear
+  The slides_spec 'ஆபத்து' slide says 'வாகன ஓட்டிகள் கவலை தெரிவித்துள்ளனர்' (drivers expressed concern), which is not stated in the article; the article says drivers and public made a demand, not that they expressed worry
+  The reel_script claims the vehicles are stopped because of the road widening/median context ('இதையடுத்து' linkage), mixing the road-widening fact with the consequence in a way that implies causation not stated in the article
+  The reel_script says 'தனியார் மருத்துவமனை வழியாக வரும் வாகனங்களும் இங்கு நிறுத்தப்படுகின்றன' — the article says the 4-wheelers from commercial establishments come via the private hospital route, so the hospital-route vehicles are described as a separate group, mixing two facts into one sentence
+proofread rejected (5 problems)
+  fact-check: The reel_script says the road widening and median barrier run 'சுங்ககேட் பகுதியிலிருந்து கலெக்டர் அலுவலகம் வரை' — this matches the article, so not a problem; however the slides_spec line 'தான்தோன்றிமலையிலிருந்து கரூர் நோக்கி வரும் வாகனங்கள் வளைய' is a truncated, ungrammatical Tamil sentence with no clear meaning
+  fact-check: The slides_spec 'என்ன நடக்கிறது?' slide line 'வர்த்தக நிறுவனங்களின் 4 சக்கர வாகனங்கள் நீண்ட நேரம்' is an incomplete sentence lacking a clear predicate, making its meaning unclear
+  fact-check: The slides_spec 'ஆபத்து' slide says 'வாகன ஓட்டிகள் கவலை தெரிவித்துள்ளனர்' (drivers expressed concern), which is not stated in the article; the article says drivers and public made a demand, not that they expressed worry
+  fact-check: The reel_script claims the vehicles are stopped because of the road widening/median context ('இதையடுத்து' linkage), mixing the road-widening fact with the consequence in a way that implies causation not stated in the article
+  fact-check: The reel_script says 'தனியார் மருத்துவமனை வழியாக வரும் வாகனங்களும் இங்கு நிறுத்தப்படுகின்றன' — the article says the 4-wheelers from commercial establishments come via the private hospital route, so the hospital-route vehicles are described as a separate group, mixing two facts into one sentence
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '9 goats killed after stray dogs attack i'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0829","first":"RN-291"}
+posting job started at once
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Vehicles parked for long hours near Milg'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0830","first":"RN-292"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Karur residents demand barricades at acc'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261130-0830","first":"RN-293"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/requests-to-have-a-pericard-in-accident-prone-areas/4390005
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/parking-for-long-periods-of-time-can-lead-to-accidents/4390006
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/9-goats-die-after-being-bitten-by-rabbits/4390013
+candidate filter: collected=3
+to write: 3 Karur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Karur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
+filed: 3 Karur district stories (target 3), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
