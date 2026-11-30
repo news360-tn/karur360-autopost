@@ -1,41 +1,6 @@
-14:08:14 location re-check failed (stays held): RN-85 404 Client Error: Not Found for url: https://www.dinamalar.com/news/tamil-nadu-d
-14:08:17 hold lifted: RN-119 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-14:08:19 hold lifted: RN-147 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-14:08:19 hold lifted: RN-151 - not grounded: location 'உழவர்' is not in the article - the location IS in the article (checked again)
-14:08:19 hold lifted: RN-151 - not grounded: location 'சந்தை' is not in the article - the location IS in the article (checked again)
-14:08:23 1 held news to fix: ['RN-298']
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (21s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (29s)
-attempt 2 gemini/gemini-3.6-flash: 1 problems
-  numbers not found in the article: 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (20s)
-attempt 3 gemini/gemini-3.6-flash: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (27s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (49s)
-factcheck by gemini/gemini-3.6-flash: 0 problems
-attempt 4 gemini/gemini-3.6-flash: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (12s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-14:11:23 RN-298 FIXED - posts with the corrected text: புஞ்சை புகழூர் வடக்கில் வேளாண் கல்லூரி மாணவர்கள் கள ஆய்வு
+03:12:26 location re-check failed (stays held): RN-85 404 Client Error: Not Found for url: https://www.dinamalar.com/news/tamil-nadu-d
+03:12:29 hold lifted: RN-119 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+03:12:32 hold lifted: RN-147 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+03:12:33 hold lifted: RN-151 - not grounded: location 'உழவர்' is not in the article - the location IS in the article (checked again)
+03:12:33 hold lifted: RN-151 - not grounded: location 'சந்தை' is not in the article - the location IS in the article (checked again)
+03:12:38 0 held news to fix: []
