@@ -3,114 +3,113 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://tamil.oneindia.com/news/karur/karur-stampede-case-cbi-likely-to-file-chargesheet-soon-new-names-may-be-added-849949.html",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/change-in-train-services-passing-through-karur",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://tamil.oneindia.com/news/karur/karur-stampede-case-cb",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/change-in-train-",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 75 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (40s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (18s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (13s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (13s)",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (38s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (7s)",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (13s)",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (11s)",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (10s)",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் கூட்ட நெரிசல் வழக்கு: விரைவில் சிபிஐ குற்றப்பத்திரிகை - புதிய பெயர்கள் சேர்ப்பு?",
-   "english_headline": "Karur crowd crush case: CBI to file charge sheet soon; new names likely to be added",
-   "category": "Crime & Safety",
+   "tamil_headline": "கரூர் வழியாக செல்லும் ரெயில் சேவைகளில் மாற்றம்: இன்றும் நாளை மறுநாளும் பராமரிப்புப் பணி",
+   "english_headline": "Train services via Karur changed today and day after due to track maintenance between Erode and Karur",
+   "category": "Roads & Transport",
    "location": "Karur city, Karur district",
    "importance": "High",
-   "scope": "district",
+   "scope": "",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வழக்கு அப்டேட்",
-    "loc": "கரூர் நகரம்",
-    "hl1": "கரூரில் 41 பேர் பலியான வழக்கு",
-    "hl2": "விரைவில் சிபிஐ",
+    "cat": "ரெயில் சேவை மாற்றம்",
+    "loc": "கரூர்",
+    "hl1": "கரூர் வழியாக ரெயில் சேவையில் மாற்றம்",
+    "hl2": "இன்றும், நாளை மறுநாளும்",
     "slides": [
      {
-      "title": "என்ன நடக்கிறது?",
+      "title": "ஏன் மாற்றம்?",
       "lines": [
-       "விரைவில் நீதிமன்றத்தில் <b>குற்றப்பத்திரிகை</b> தாக்கல்",
-       "சிபிஐ விசாரணை இறுதிக்கட்டத்தை எட்டியது",
-       "புதிய பெயர்கள் சேர்க்கப்பட வாய்ப்புள்ளதாகத் தகவல்"
+       "ஈரோடு-கரூர் இடையே <b>தண்டவாள பராமரிப்பு</b> பணிகள்",
+       "இன்று (செவ்வாய்க்கிழமை) மற்றும் நாளை மறுநாள் (வியாழக்கிழமை)",
+       "கரூர் வழியாக செல்லும் சில ரெயில்களில் மாற்றம்"
       ]
      },
      {
-      "title": "பின்னணி என்ன?",
+      "title": "ரெயில் மாற்றங்கள்",
       "lines": [
-       "<b>2025 செப்டம்பர் 27</b>-ல் தவெக பொதுக்கூட்டம்",
-       "கூட்ட நெரிசலில் சிக்கி <b>41 பேர்</b> உயிரிழப்பு",
-       "பெண்கள், குழந்தைகள் உட்பட பலர் பலி"
+       "செங்கோட்டை-ஈரோடு எக்ஸ்பிரஸ் (16846): <b>காலை 5.20</b>",
+       "பாலக்காடு டவுன்-திருச்சி எக்ஸ்பிரஸ் (16844): <b>காலை",
+       "கோயம்புத்தூர்-நாகர்கோவில் எக்ஸ்பிரஸ் (16322): <b>காலை 8</b>"
       ]
      },
      {
-      "title": "விசாரணை விவரம்",
+      "title": "பணிகள் முடிந்த",
       "lines": [
-       "உச்ச நீதிமன்ற உத்தரவால் <b>சிபிஐ</b> விசாரணை",
-       "நீதிபதி அஜய் ரஸ்தோகி குழு கண்காணிப்பு",
-       "முதல்வரிடம் <b>7 மணி நேரம்</b> விசாரணை நடந்தது"
+       "செங்கோட்டை-ஈரோடு ரெயில் கரூர்-ஈரோடு இடையே முன்பதிவில்லாத",
+       "பாலக்காடு ரெயில் கொடுமுடி-திருச்சி இடையே முன்பதிவில்லாத",
+       "கோயம்புத்தூர்-நாகர்கோவில் ரெயில் கோவை-திண்டுக்கல் இடையே"
       ]
      },
      {
-      "title": "யார் மீது",
+      "title": "நிற்காத நிலையங்கள்",
       "lines": [
-       "பாதுகாப்புப் பணியில் தவறிய அதிகாரிகள் மீது நடவடிக்கை?",
-       "முக்கிய நபர்களின் பெயர்கள் இடம்பெற வாய்ப்பு",
-       "அரசியல் வட்டாரத்தில் பெரும் பரபரப்பு"
+       "கோயம்புத்தூர்-நாகர்கோவில் ரெயில் கொடுமுடி, புகழூர், கரூர்",
+       "போத்தனூர், கிணத்துக்கடவு, பொள்ளாச்சி வழியாகச் செல்லும்",
+       "தெற்கு ரெயில்வே சேலம் கோட்டம் செய்திக்குறிப்பு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூரில் 41 பேர் பலியான வழக்கில் விரைவில் சிபிஐ குற்றப்பத்திரிகை தாக்கல் செய்யப்பட உள்ளது. கடந்த 2025ஆம் ஆண்டு செப்டம்பர் 27ஆம் தேதி கரூரில் நடைபெற்ற த வெ க பொதுக்கூட்டத்தில் கடும் கூட்ட நெரிசல் ஏற்பட்டது. 10,000 பேர் வருவார்கள் என எதிர்பார்க்கப்பட்ட நிலையில் 27,000க்கும் மேற்பட்டோர் திரண்டதால் தள்ளுமுள்ளு உண்டானது. இந்த விபத்தில் பெண்கள் மற்றும் குழந்தைகள் உட்பட மொத்தம் 41 பேர் உயிரிழந்தனர். உச்ச நீதிமன்ற உத்தரவின் பேரில் 2025 அக்டோபர் 13ஆம் தேதி இந்த வழக்கு சிபிஐ வசம் ஒப்படைக்கப்பட்டது. ஓய்வுபெற்ற உச்ச நீதிமன்ற நீதிபதி அஜய் ரஸ்தோகி தலைமையிலான குழு இந்த விசாரணையை கண்காணித்து வருகிறது. இந்த வழக்கில் தமிழக முதலமைச்சரிடம் கடந்த மார்ச் 15ஆம் தேதி சிபிஐ அதிகாரிகள் 7 மணி நேரம் விசாரணை நடத்தினர். தற்போது இறுதி கட்டத்தை எட்டியுள்ள இந்த வழக்கில் விரைவில் நீதிமன்றத்தில் குற்றப்பத்திரிகை தாக்கல் செய்யப்பட உள்ளது. இதில் பாதுகாப்பு ஏற்பாடுகளில் தவறிழைத்த அதிகாரிகள் மற்றும் சில முக்கிய நபர்களின் பெயர்கள் புதிதாக சேர்க்கப்பட வாய்ப்புள்ளதாகத் தெரிகிறது. பாதிக்கப்பட்ட குடும்பங்களுக்கு உரிய நீதி கிடைக்க வேண்டும் என்பதே மக்களின் எதிர்பார்ப்பாக உள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚖️ கரூர் கூட்ட நெரிசல் வழக்கு: விரைவில் சிபிஐ குற்றப்பத்திரிகை தாக்கல்!\n\n📰 முழு விவரம்:\nகரூரில் 41 பேர் உயிரிழந்த கூட்ட நெரிசல் வழக்கில் சிபிஐ விசாரணையை முடித்து விரைவில் குற்றப்பத்திரிகை தாக்கல் செய்ய உள்ளது. இதில் புதிய பெயர்கள் சேர்க்கப்பட வாய்ப்புள்ளதாகத் தகவல் வெளியாகியுள்ளது.\n🗓️ சம்பவம்: 27 செப்டம்பர் 2025 அன்று கரூரில் நடந்த தவெக பொதுக்கூட்டத்தில் 10,000 பேருக்குப் பதில் 27,000 பேர் திரண்டதால் நெரிசல் ஏற்பட்டது.\n📊 பாதிப்பு: இந்தத் துயரச் சம்பவத்தில் பெண்கள், குழந்தைகள் உட்பட 41 பேர் உயிரிழந்தனர்.\n👮 நடவடிக்கை: உச்ச நீதிமன்ற உத்தரவுப்படி 13 அக்டோபர் 2025 முதல் சிபிஐ விசாரித்து வருகிறது. நீதிபதி அஜய் ரஸ்தோகி குழு இதனை கண்காணித்து வருகிறது.\n🔍 மார்ச் 15 அன்று தமிழக முதலமைச்சரிடம் சிபிஐ 7 மணி நேரம் விசாரணை நடத்திய நிலையில், தற்போது அதிகாரிகள் மற்றும் முக்கிய நபர்கள் மீது குற்றப்பத்திரிகை தாக்கல் செய்யப்பட உள்ளது.\n\nKarur crowd crush case CBI charge sheet update | Karur news\n📍 Karur city, Karur | 01 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurCity #CrimeNews #கரூர்",
-   "prompts": "A white police jeep with a blue and red light bar is parked prominently in front of the main gate of the Karur District Police Headquarters, signifying the active CBI investigation into the crowd crush case. The government building features the typical yellow-ochre and white facade seen in Tamil Nadu public offices. Three police officers in khaki uniforms stand near the gate with their backs to the camera, maintaining security at the entrance. In the distance, the hazy outline of Karur city buildings and a few passing two-wheelers can be seen under the bright midday sun. The camera is positioned at eye level from across the street, using a 35mm lens to capture the official atmosphere of the location where the legal documents are being processed. The scene reflects the tension and gravity of the upcoming charge sheet filing. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot focuses on a thick stack of white legal documents, the CBI charge sheet, resting on a heavy wooden desk inside a Karur government office. The papers are bound together by a traditional red cotton file string, with several smaller folders tucked underneath. Beside the documents sits a blue ink stamp pad and a pair of spectacles, indicating the formal administrative work involved in adding new names to the case. Only the blurred arm of an official in a khaki uniform sleeve is visible at the very edge of the frame, reaching for a pen. The indoor lighting is bright, highlighting the texture of the paper and the red string. This detail shot emphasizes the legal weight of the investigation into the tragic event that claimed 41 lives, focusing entirely on the evidence and the formal process. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://tamil.oneindia.com/news/karur/karur-stampede-case-cbi-likely-to-file-chargesheet-soon-new-names-may-be-added-849949.html",
-   "published": "2026-12-01T15:59:17+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 4 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் வழியாக செல்லும் சில ரெயில் சேவைகளில் இன்றும் நாளை மறுநாளும் மாற்றம் செய்யப்பட்டுள்ளது. ஈரோடு-கரூர் ரெயில் நிலையங்களுக்கு இடையே தண்டவாள பராமரிப்புப் பணிகள் நடைபெறுவதே இதற்குக் காரணம். இன்று செவ்வாய்க்கிழமை மற்றும் நாளை மறுநாள் வியாழக்கிழமை இந்த மாற்றம் அமலில் இருக்கும். செங்கோட்டை-ஈரோடு எக்ஸ்பிரஸ் ரெயில் காலை 5.20 மணிக்கு செங்கோட்டையில் இருந்து புறப்படும். பராமரிப்புப் பணிகள் காரணமாக அந்த ரெயில் கரூர் ரெயில் நிலையம் வரை மட்டுமே இயக்கப்படும். பாலக்காடு டவுன்-திருச்சி எக்ஸ்பிரஸ் ரெயில் காலை 6.30 மணிக்கு பாலக்காடு டவுனில் இருந்து புறப்படும். அந்த ரெயில் கொடுமுடி ரெயில் நிலையம் வரை மட்டுமே இயக்கப்படும். கோயம்புத்தூர்-நாகர்கோவில் எக்ஸ்பிரஸ் ரெயில் காலை 8 மணிக்கு கோவையில் இருந்து புறப்படும். இந்த ரெயில் கோவை-திண்டுக்கல் இடையே வழித்தடம் மாற்றப்பட்டுள்ளது. இதனால் கொடுமுடி, புகழூர், கரூர் ரெயில் நிலையங்களில் அது நிற்காது. பணிகள் முடிந்த பின் செங்கோட்டை மற்றும் பாலக்காடு ரெயில்கள் முன்பதிவில்லாத சிறப்பு ரெயில்களாக இயக்கப்படும். தெற்கு ரெயில்வே சேலம் கோட்டம் வெளியிட்டுள்ள செய்திக்குறிப்பில் இந்த தகவல் தெரிவிக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 கரூர் வழியாக ரெயில் சேவையில் இன்றும் நாளை மறுநாளும் மாற்றம்\n\n📰 முழு விவரம்:\nஈரோடு-கரூர் ரெயில் நிலையங்களுக்கு இடையே தண்டவாள பராமரிப்புப் பணிகள் நடைபெறுவதால், இன்று (செவ்வாய்க்கிழமை) மற்றும் நாளை மறுநாள் (வியாழக்கிழமை) கரூர் வழியாக செல்லும் சில ரெயில்களில் மாற்றம் செய்யப்பட்டுள்ளது.\n🚆 செங்கோட்டை-ஈரோடு எக்ஸ்பிரஸ் (வண்டி எண்: 16846): காலை 5.20 மணிக்கு செங்கோட்டையில் இருந்து புறப்பட்டு, கரூர் ரெயில் நிலையம் வரை மட்டும் இயக்கப்படும்.\n🚆 பாலக்காடு டவுன்-திருச்சி எக்ஸ்பிரஸ் (வண்டி எண்: 16844): காலை 6.30 மணிக்கு பாலக்காடு டவுன் ரெயில் நிலையத்தில் இருந்து புறப்பட்டு, கொடுமுடி ரெயில் நிலையம் வரை மட்டும் இயக்கப்படும்.\n🚆 கோயம்புத்தூர்-நாகர்கோவில் எக்ஸ்பிரஸ் (வண்டி எண்: 16322): காலை 8 மணிக்கு கோவையில் இருந்து புறப்பட்டு, கோவை-திண்டுக்கல் இடையே வழித்தடம் மாற்றப்பட்டுள்ளது. இதனால் கொடுமுடி, புகழூர், கரூர் ரெயில் நிலையங்களில் நிற்காது.\n🔁 பணிகள் முடிந்த பின், செங்கோட்டை-ஈரோடு மற்றும் பாலக்காடு டவுன்-திருச்சி ரெயில்கள் முன்பதிவில்லாத சிறப்பு ரெயில்களாக இயக்கப்படும். இவை வழக்கமாக அந்த ரெயில்கள் நிற்கும் அனைத்து நிறுத்தங்களிலும் நின்று செல்லும்.\n📞 தகவல்: தெற்கு ரெயில்வே சேலம் கோட்டம் செய்திக்குறிப்பு\n\nKarur train service changes maintenance | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்\n\nNEW_LINE_FOR_SPACING",
+   "prompts": "A small crew of railway maintenance workers in khaki uniforms is repairing the steel rails on the open‑air railway line that runs between Erode and Karur. The work site is a flat stretch of track bordered by low scrub and a distant silhouette of Karur station’s platform roof. The workers are seen from behind, one crouching beside a rail while another holds a wrench, both focused on aligning a temporary wooden sleeper. A maintenance trolley loaded with tools and an orange safety cone sit beside the track. The scene is set in early morning light with a clear sky, casting soft shadows on the rails. The camera is positioned at eye level, using a 35 mm lens, framing enough of the track and the workers to convey the maintenance activity. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view of a section of the same railway line shows a steel rail lying on a wooden sleeper, with a bright orange safety cone placed at the edge. A steel hammer and a set of rail‑spike tools rest on a small metal tray beside the rail, indicating ongoing work. The ground is dry and the early‑morning light highlights the metallic sheen of the rail and the vivid colour of the cone. No faces are visible; only a blurred hand of a worker adjusts the hammer. The camera is slightly elevated, using a 35 mm lens to focus tightly on the rail, sleeper, and maintenance tools, providing a clear detail of the objects that signal the track‑maintenance operation. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/change-in-train-services-passing-through-karur",
+   "published": "2026-12-01T12:24:32Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இந்த ரெயிலானது தண்டவாள பராமரிப்பு பணிகள் காரணமாக மேற்கண்ட 2 ')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796122969/karur360/ilrat4t8zb4b5f2icoud.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796122978/karur360/fdhrmma7jicojnypoalp.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796130074/karur360/qtuscoiyw0gy1c2joutk.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796130077/karur360/ep3k9ru2r73rzsvfioi6.jpg"
    ]
   }
  ]
