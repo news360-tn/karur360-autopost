@@ -3,39 +3,127 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/cbi-files-chargesheet-karur-stampede-deathcase",
-  "candidate filter: collected=1",
-  "to write: 1 Karur district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Karur; time left 79 min",
+  "manual link added: https://www.dinakaran.com/news/cbi-files-chargesheet-karur-stampede-deathcase/amp",
+  "manual link added: https://www.vikatan.com/government-and-politics/mister-kazhugu-politics-and-current-affairs-06-december-2026",
+  "candidate filter: collected=2",
+  "to write: 2 Karur district candidates (max 2 stories)",
+  "round: top 2 of 2 candidates",
+  "candidates waiting: 2 Karur; time left 79 min",
+  "try (N) manual=True: https://www.vikatan.com/government-and-politics/mister-kazhu",
   "try (N) manual=True: https://www.dinakaran.com/news/cbi-files-chargesheet-karur-s",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
   "NOT filed (N) கரூரில் விஜய் பிரசாரம் செய்தபோது நெரிசலில் 41 பேர்: duplicate after write",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min",
-  "filed: 0 Karur district stories (target 1), reels only",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 77 min",
+  "filed: 1 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (39s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (2s)"
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok groq/qwen/qwen3.8-27b (1s)"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கரூர் வழக்கு வேகமெடுக்கும்: முதல்வர் விஜய்க்கு சிக்கலா?",
+   "english_headline": "Karur case likely to gain speed; DMK agreed to back delimitation bill, conditions reportedly set for TVK government",
+   "category": "Government & Services",
+   "location": "Tamil Nadu (state politics); Karur district case",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல் செய்தி",
+    "loc": "தமிழ்நாடு",
+    "hl1": "தமிழ்நாடு: கரூர் வழக்கு வேகமெடுக்கும்",
+    "hl2": "41 பேர் உயிரிழந்த வழக்கு",
+    "slides": [
+     {
+      "title": "என்ன நடக்கிறது?",
+      "lines": [
+       "கரூர் த.வெ.க பிரசாரத்தில் <b>41 பேர்</b> உயிரிழந்த வழக்கு",
+       "தொகுதி மறுவரையறை மசோதாவை தி.மு.க ஆதரிக்க முடிவு",
+       "இதற்கு முன் சில நிபந்தனைகள் வைக்கப்பட்டதாகத் தகவல்"
+      ]
+     },
+     {
+      "title": "தி.மு.க நிலைப்பாடு",
+      "lines": [
+       "பா.ஜ.க பக்கம் நெருங்கும் முடிவை தி.மு.க எடுத்தது",
+       "கூட்டணிக் கட்சிகள் த.வெ.க பக்கம் சென்றதாகத் தகவல்",
+       "சோனியா காந்தி ஸ்டாலினைச் சந்தித்தார் என்று தகவல்"
+      ]
+     },
+     {
+      "title": "அடுத்தது என்ன?",
+      "lines": [
+       "த.வெ.க அரசில் உள்ளோர் மீது வழக்குகள் வரக்கூடும் என்று பேச்சு",
+       "குதிரைப் பேரம் புகார் வழக்கும் வேகமெடுக்கும் என்று தகவல்",
+       "இவை அனைத்தும் கேட்கப்பட்ட தகவல்கள் மட்டுமே"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "தமிழ்நாடு அரசியலில் கரூர் வழக்கு விரைவில் வேகமெடுக்கும் என்று தகவல் வெளியாகியுள்ளது. கரூரில் த வெ க பிரசாரத்தின்போது 41 பேர் உயிரிழந்த வழக்கு இதில் அடங்கும். தொகுதி மறுவரையறை சட்ட மசோதாவை ஆதரிக்க தி மு க முடிவெடுத்ததாகக் கூறப்படுகிறது. அதற்கு முன் சில நிபந்தனைகள் பா ஜ க தரப்பில் வைக்கப்பட்டதாகத் தகவல் உள்ளது. த வெ க அரசில் முக்கியப் பொறுப்பில் உள்ளோர் மீது வழக்குகள் பாயக்கூடும் என்று பேசப்படுகிறது. முதல்வர் விஜய் மீதும் வழக்குகள் வாயிலாக நெருக்கடி வரக்கூடும் என்று கூறப்படுகிறது. சட்டசபைத் தேர்தலுக்குப் பின் அ ம மு க சட்டமன்ற உறுப்பினர்மன்னார்குடி காமராஜ் மீதான குதிரைப் பேரம் புகார் வழக்கும் வேகமெடுக்கும் என்று தகவல் உள்ளது. இவை அனைத்தும் செய்தி வட்டாரங்களில் பேசப்படும் தகவல்கள் மட்டுமே. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ கரூர் வழக்கு வேகமெடுக்கும் என தகவல்; முதல்வர் விஜய்க்கு சிக்கலா?\n\n📰 முழு விவரம்:\nகரூரில் த.வெ.க பிரசாரத்தின்போது 41 பேர் உயிரிழந்த வழக்கு விரைவில் வேகமெடுக்கும் என்று தகவல் வெளியாகியுள்ளது.\nதொகுதி மறுவரையறை சட்ட மசோதாவை ஆதரிக்க தி.மு.க முடிவெடுத்ததாகவும், அதற்கு முன் சில நிபந்தனைகள் பா.ஜ.க தரப்பில் வைக்கப்பட்டதாகவும் கூறப்படுகிறது.\nத.வெ.க அரசில் உள்ளோர் மீது வழக்குகள் வாயிலாக நெருக்கடி வரக்கூடும் என்றும், முதல்வர் விஜய் மீதும் சிக்கல் ஏற்படலாம் என்றும் பேசப்படுகிறது.\nஅ.ம.மு.க எம்.எல்.ஏ மன்னார்குடி காமராஜ் மீதான குதிரைப் பேரம் புகார் வழக்கும் வேகமெடுக்கும் என்று தகவல் உள்ளது.\nஇவை அனைத்தும் செய்தி வட்டாரங்களில் பேசப்படும் தகவல்கள் மட்டுமே; அதிகாரப்பூர்வ உறுதி இல்லை.\nஇந்த நிலவரங்களை பகிர்ந்து மக்களுக்குத் தெரியப்படுத்துங்கள்.\n\nKarur case may gain speed, political news Tamil Nadu | Karur news\n📍 தமிழ்நாடு | 02 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #தமிழ்நாடு",
+   "prompts": "A group of politicians from DMK, BJP and TVK sit around a long table discussing the delimitation bill, seen from behind so faces are not visible. PLACE: an interior conference room in a government building in Karur district, with plain walls and a muted colour scheme typical of official meeting spaces. PEOPLE: three party delegations, each represented by a few members in formal shirts and trousers, all turned toward the centre of the table, gesturing with hands. VEHICLES / OBJECTS: a simple wooden table, a few stacked folders and notepads placed centrally; no vehicles are in view. TIME + LIGHT + WEATHER: daylight filtering through high windows, bright indoor lighting, clear weather outside. CAMERA: eye‑level, 35 mm lens, framing the whole room to capture the participants and the table. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of the conference table showing a stack of official folders labelled “Delimitation Bill” (labels blurred to avoid readable text), a pen and a glass of water, indicating the legislative discussion underway. PLACE: the same government conference room in Karur district, with a plain wall and a muted ceiling visible in the background. PEOPLE: only the backs of the politicians’ chairs are visible, no faces; the focus is on the documents they are handling. VEHICLES / OBJECTS: the stack of folders, a pen, a water glass, and the wooden tabletop. TIME + LIGHT + WEATHER: indoor lighting bright, daylight visible through windows, no weather elements. CAMERA: slightly high angle, 35 mm lens, tight framing on the table to highlight the documents as the key detail of the story. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.vikatan.com/government-and-politics/mister-kazhugu-politics-and-current-affairs-06-december-2026",
+   "published": "2026-12-01T22:29:59Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 95 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796166037/karur360/shi1e2p0zetkjsulaiyq.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796166043/karur360/ihlsnottcprex8dvi43b.jpg"
+   ]
+  }
+ ]
 }
