@@ -3,12 +3,12 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/change-in-train-services-passing-through-karur",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/01/கரூா்-தலைமை-அஞ்சல்-நிலையத்தை-இந்திய-கம்யூ-கட்சியினா்-முற்றுகை",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/change-in-train-",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
@@ -23,93 +23,95 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (38s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok groq/openai/gpt-oss-120b (4s)",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (3s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் வழியாக செல்லும் ரெயில் சேவைகளில் மாற்றம்: இன்றும் நாளை மறுநாளும் பராமரிப்புப் பணி",
-   "english_headline": "Train services via Karur changed today and day after due to track maintenance between Erode and Karur",
-   "category": "Roads & Transport",
-   "location": "Karur city, Karur district",
-   "importance": "High",
-   "scope": "",
+   "tamil_headline": "கரூர் தலைமை அஞ்சல் நிலையம் முற்றுகை: இந்திய கம்யூ. கட்சியினர் 38 பேர் கைது",
+   "english_headline": "38 CPI(M) members arrested in Karur for blockading the head post office against the central government",
+   "category": "Crime & Safety",
+   "location": "Karur head post office, Karur district",
+   "importance": "Medium",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "ரெயில் சேவை மாற்றம்",
-    "loc": "கரூர்",
-    "hl1": "கரூர் வழியாக ரெயில் சேவையில் மாற்றம்",
-    "hl2": "இன்றும், நாளை மறுநாளும்",
+    "cat": "போராட்டம் கைது",
+    "loc": "கரூர் தலைமை அஞ்சல் நிலையம்",
+    "hl1": "கரூர் அஞ்சல் நிலையம் முற்றுகை",
+    "hl2": "38 பேர் கைது",
     "slides": [
      {
-      "title": "ஏன் மாற்றம்?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "ஈரோடு-கரூர் இடையே <b>தண்டவாள பராமரிப்பு</b> பணிகள்",
-       "இன்று (செவ்வாய்க்கிழமை) மற்றும் நாளை மறுநாள் (வியாழக்கிழமை)",
-       "கரூர் வழியாக செல்லும் சில ரெயில்களில் மாற்றம்"
+       "கரூர் தலைமை அஞ்சல் நிலையத்தை கம்யூனிஸ்ட் கட்சியினர்",
+       "செவ்வாய்க்கிழமை கண்டன ஆர்ப்பாட்டத்துக்குப் பின் இந்த",
+       "போலீசார் <b>38 பேரை</b> கைது செய்தனர்"
       ]
      },
      {
-      "title": "ரெயில் மாற்றங்கள்",
+      "title": "யார் பங்கேற்றனர்?",
       "lines": [
-       "செங்கோட்டை-ஈரோடு எக்ஸ்பிரஸ் (16846): <b>காலை 5.20</b>",
-       "பாலக்காடு டவுன்-திருச்சி எக்ஸ்பிரஸ் (16844): <b>காலை",
-       "கோயம்புத்தூர்-நாகர்கோவில் எக்ஸ்பிரஸ் (16322): <b>காலை 8</b>"
+       "மாவட்டச் செயலர் கே.கலாராணி தலைமையில் ஆர்ப்பாட்டம் நடந்தது",
+       "இந்திய தேசிய மாதா சம்மேளன மாநிலச் செயலர் மு.கண்ணகி",
+       "மாவட்ட நிர்வாகக்குழு உறுப்பினர்கள் எம்.லட்சுமிகாந்தன்"
       ]
      },
      {
-      "title": "பணிகள் முடிந்த",
+      "title": "ஏன் போராட்டம்?",
       "lines": [
-       "செங்கோட்டை-ஈரோடு ரெயில் கரூர்-ஈரோடு இடையே முன்பதிவில்லாத",
-       "பாலக்காடு ரெயில் கொடுமுடி-திருச்சி இடையே முன்பதிவில்லாத",
-       "கோயம்புத்தூர்-நாகர்கோவில் ரெயில் கோவை-திண்டுக்கல் இடையே"
+       "2 கோடி இளைஞர்களுக்கு வேலை தருவதாகக் கூறி வேலை வழங்கவில்லை",
+       "4 தொழிலாளர் சட்டத் தொகுப்புகள் கார்ப்பரேட் நிறுவனங்களுக்கு",
+       "மத்திய அரசை கண்டித்து ஆர்ப்பாட்டம்"
       ]
      },
      {
-      "title": "நிற்காத நிலையங்கள்",
+      "title": "என்ன முடிவு?",
       "lines": [
-       "கோயம்புத்தூர்-நாகர்கோவில் ரெயில் கொடுமுடி, புகழூர், கரூர்",
-       "போத்தனூர், கிணத்துக்கடவு, பொள்ளாச்சி வழியாகச் செல்லும்",
-       "தெற்கு ரெயில்வே சேலம் கோட்டம் செய்திக்குறிப்பு"
+       "14 ஆண்கள், 24 பெண்கள் என மொத்தம் <b>38 பேர்</b> கைது",
+       "கரூர் நகர காவல் நிலையத்தினர் கைது செய்து தனியார்",
+       "மண்டபத்தில் அடைத்தனர்; மாலையில் அனைவரும் விடுவிக்கப்பட்டனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் வழியாக செல்லும் சில ரெயில் சேவைகளில் இன்றும் நாளை மறுநாளும் மாற்றம் செய்யப்பட்டுள்ளது. ஈரோடு-கரூர் ரெயில் நிலையங்களுக்கு இடையே தண்டவாள பராமரிப்புப் பணிகள் நடைபெறுவதே இதற்குக் காரணம். இன்று செவ்வாய்க்கிழமை மற்றும் நாளை மறுநாள் வியாழக்கிழமை இந்த மாற்றம் அமலில் இருக்கும். செங்கோட்டை-ஈரோடு எக்ஸ்பிரஸ் ரெயில் காலை 5.20 மணிக்கு செங்கோட்டையில் இருந்து புறப்படும். பராமரிப்புப் பணிகள் காரணமாக அந்த ரெயில் கரூர் ரெயில் நிலையம் வரை மட்டுமே இயக்கப்படும். பாலக்காடு டவுன்-திருச்சி எக்ஸ்பிரஸ் ரெயில் காலை 6.30 மணிக்கு பாலக்காடு டவுனில் இருந்து புறப்படும். அந்த ரெயில் கொடுமுடி ரெயில் நிலையம் வரை மட்டுமே இயக்கப்படும். கோயம்புத்தூர்-நாகர்கோவில் எக்ஸ்பிரஸ் ரெயில் காலை 8 மணிக்கு கோவையில் இருந்து புறப்படும். இந்த ரெயில் கோவை-திண்டுக்கல் இடையே வழித்தடம் மாற்றப்பட்டுள்ளது. இதனால் கொடுமுடி, புகழூர், கரூர் ரெயில் நிலையங்களில் அது நிற்காது. பணிகள் முடிந்த பின் செங்கோட்டை மற்றும் பாலக்காடு ரெயில்கள் முன்பதிவில்லாத சிறப்பு ரெயில்களாக இயக்கப்படும். தெற்கு ரெயில்வே சேலம் கோட்டம் வெளியிட்டுள்ள செய்திக்குறிப்பில் இந்த தகவல் தெரிவிக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚆 கரூர் வழியாக ரெயில் சேவையில் இன்றும் நாளை மறுநாளும் மாற்றம்\n\n📰 முழு விவரம்:\nஈரோடு-கரூர் ரெயில் நிலையங்களுக்கு இடையே தண்டவாள பராமரிப்புப் பணிகள் நடைபெறுவதால், இன்று (செவ்வாய்க்கிழமை) மற்றும் நாளை மறுநாள் (வியாழக்கிழமை) கரூர் வழியாக செல்லும் சில ரெயில்களில் மாற்றம் செய்யப்பட்டுள்ளது.\n🚆 செங்கோட்டை-ஈரோடு எக்ஸ்பிரஸ் (வண்டி எண்: 16846): காலை 5.20 மணிக்கு செங்கோட்டையில் இருந்து புறப்பட்டு, கரூர் ரெயில் நிலையம் வரை மட்டும் இயக்கப்படும்.\n🚆 பாலக்காடு டவுன்-திருச்சி எக்ஸ்பிரஸ் (வண்டி எண்: 16844): காலை 6.30 மணிக்கு பாலக்காடு டவுன் ரெயில் நிலையத்தில் இருந்து புறப்பட்டு, கொடுமுடி ரெயில் நிலையம் வரை மட்டும் இயக்கப்படும்.\n🚆 கோயம்புத்தூர்-நாகர்கோவில் எக்ஸ்பிரஸ் (வண்டி எண்: 16322): காலை 8 மணிக்கு கோவையில் இருந்து புறப்பட்டு, கோவை-திண்டுக்கல் இடையே வழித்தடம் மாற்றப்பட்டுள்ளது. இதனால் கொடுமுடி, புகழூர், கரூர் ரெயில் நிலையங்களில் நிற்காது.\n🔁 பணிகள் முடிந்த பின், செங்கோட்டை-ஈரோடு மற்றும் பாலக்காடு டவுன்-திருச்சி ரெயில்கள் முன்பதிவில்லாத சிறப்பு ரெயில்களாக இயக்கப்படும். இவை வழக்கமாக அந்த ரெயில்கள் நிற்கும் அனைத்து நிறுத்தங்களிலும் நின்று செல்லும்.\n📞 தகவல்: தெற்கு ரெயில்வே சேலம் கோட்டம் செய்திக்குறிப்பு\n\nKarur train service changes maintenance | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்\n\nNEW_LINE_FOR_SPACING",
-   "prompts": "A small crew of railway maintenance workers in khaki uniforms is repairing the steel rails on the open‑air railway line that runs between Erode and Karur. The work site is a flat stretch of track bordered by low scrub and a distant silhouette of Karur station’s platform roof. The workers are seen from behind, one crouching beside a rail while another holds a wrench, both focused on aligning a temporary wooden sleeper. A maintenance trolley loaded with tools and an orange safety cone sit beside the track. The scene is set in early morning light with a clear sky, casting soft shadows on the rails. The camera is positioned at eye level, using a 35 mm lens, framing enough of the track and the workers to convey the maintenance activity. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view of a section of the same railway line shows a steel rail lying on a wooden sleeper, with a bright orange safety cone placed at the edge. A steel hammer and a set of rail‑spike tools rest on a small metal tray beside the rail, indicating ongoing work. The ground is dry and the early‑morning light highlights the metallic sheen of the rail and the vivid colour of the cone. No faces are visible; only a blurred hand of a worker adjusts the hammer. The camera is slightly elevated, using a 35 mm lens to focus tightly on the rail, sleeper, and maintenance tools, providing a clear detail of the objects that signal the track‑maintenance operation. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/change-in-train-services-passing-through-karur",
-   "published": "2026-12-01T12:24:32Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இந்த ரெயிலானது தண்டவாள பராமரிப்பு பணிகள் காரணமாக மேற்கண்ட 2 ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "கரூர் தலைமை அஞ்சல் நிலையத்தை முற்றுகையிட்டு 38 பேரை போலீசார் கைது செய்துள்ளனர். கரூர் மாவட்ட இந்திய கம்யூனிஸ்ட் கட்சி சார்பில் பாஜக அரசைக் கண்டித்து செவ்வாய்க்கிழமை தலைமை அஞ்சல் நிலையம் முன் கண்டன ஆர்ப்பாட்டம் நடைபெற்றது. மாவட்டச் செயலர் கே.கலாராணி தலைமையில் நடைபெற்ற இந்த ஆர்ப்பாட்டத்தில், இந்திய தேசிய மாதா சம்மேளன மாநிலச் செயலர் மு.கண்ணகி சிறப்புரையாற்றினார். மாவட்ட நிர்வாகக்குழு உறுப்பினர்கள் எம்.லட்சுமிகாந்தன், ஆர்.தங்கவேல் உள்ளிட்டோர் பங்கேற்றனர். தேர்தல் வாக்குறுதியின்படி 2 கோடி இளைஞர்களுக்கு வேலை தரவில்லை என்றும், கார்ப்பரேட் நிறுவனங்களுக்கு ஆதரவாக 4 தொழிலாளர் சட்டத் தொகுப்புகளை மத்திய அரசு நிறைவேற்றியதாகவும் கண்டனம் தெரிவிக்கப்பட்டது. ஆர்ப்பாட்டம் முடிந்ததும் போராட்டக்காரர்கள் திடீரென தலைமை அஞ்சல் நிலையத்தை முற்றுகையிட்டனர். இதையடுத்து கரூர் நகர காவல் நிலையத்தினர் 14 ஆண்கள், 24 பெண்கள் என மொத்தம் 38 பேரைக் கைது செய்து தனியார் மண்டபத்தில் அடைத்தனர். இந்நிலையில் மாலையில் அனைவரும் விடுவிக்கப்பட்டனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚩 கரூர் அஞ்சல் நிலையம் முற்றுகை: கம்யூனிஸ்ட் கட்சியினர் 38 பேர் கைது\n\n📰 முழு விவரம்:\nகரூர் மாவட்ட இந்திய கம்யூனிஸ்ட் கட்சி சார்பில் பாஜக அரசைக் கண்டித்து செவ்வாய்க்கிழமை தலைமை அஞ்சல் நிலையம் முன் கண்டன ஆர்ப்பாட்டம் நடைபெற்றது.\nஆர்ப்பாட்டம் முடிந்ததும் போராட்டக்காரர்கள் தலைமை அஞ்சல் நிலையத்தை முற்றுகையிட்டனர்.\nகரூர் நகர காவல் நிலையத்தினர் 14 ஆண்கள், 24 பெண்கள் என மொத்தம் 38 பேரைக் கைது செய்து தனியார் மண்டபத்தில் அடைத்தனர். மாலையில் அனைவரும் விடுவிக்கப்பட்டனர்.\n\n📍 இடம்: கரூர் தலைமை அஞ்சல் நிலையம்\n🗓️ நாள்: டிசம்பர் 1, 2026 (செவ்வாய்க்கிழமை)\n👮 நடவடிக்கை: 38 பேர் கைது; மாலையில் விடுவிப்பு\nℹ️ கண்டனம்: 2 கோடி இளைஞர்களுக்கு வேலை வழங்காதது, 4 தொழிலாளர் சட்டத் தொகுப்புகள் குறித்து\n\nKarur post office blockade, 38 arrested | Karur news\n📍 கரூர் தலைமை அஞ்சல் நிலையம், கரூர் | 02 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A group of 38 protesters, consisting of 14 men and 24 women, blockades the entrance of the Karur head post office. The scene is set in front of the large, official government post office building in Karur city, with its distinct architectural style. The protesters are seen from behind, forming a dense crowd at the main gate, preventing entry. They are dressed in casual clothes, with women in sarees and salwar kameez, and men in shirts and trousers. Tamil Nadu police officers in khaki uniforms stand in a line facing the crowd, maintaining order. The atmosphere is tense but orderly. Daylight illuminates the scene, casting shadows from the building. The camera is at eye level, 35 mm, wide enough to capture the full width of the post office entrance and the crowd blocking it. No readable text or logos are visible on the building or people. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the Karur head post office entrance gate, where the blockade occurred. The focus is on the metal gate and the steps leading up to the office, now empty of the crowd but showing signs of the recent disturbance. Police officers in khaki uniforms are seen in the background, slightly blurred, moving away from the gate after the arrests. The ground shows footprints and slight disorder. The building facade is visible in the background, with its official look. Daylight provides clear visibility. The camera is slightly high, looking down at the gate and steps, emphasizing the location of the event. No readable text, signs, or logos are visible. The scene conveys the aftermath of the blockade and arrest. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/01/கரூா்-தலைமை-அஞ்சல்-நிலையத்தை-இந்திய-கம்யூ-கட்சியினா்-முற்றுகை",
+   "published": "2026-12-01T18:33:00.000Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796130074/karur360/qtuscoiyw0gy1c2joutk.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796130077/karur360/ep3k9ru2r73rzsvfioi6.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796151961/karur360/hx9hslwlqtatcqa8ff8k.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796151965/karur360/gajonmla3h6ev7hhwncp.jpg"
    ]
   }
  ]
