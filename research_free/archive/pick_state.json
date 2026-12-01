@@ -67,7 +67,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-02T04:26:58.292613+05:30",
-   "picked_at": "2026-12-02T04:29:37.925171+05:30"
+   "picked_at": "2026-12-02T04:29:37.925171+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "Cd3545b1": {
    "id": "Cd3545b1",
@@ -80,7 +81,8 @@
    "score": 3.07,
    "power_cut": false,
    "listed_at": "2026-12-02T04:26:58.292613+05:30",
-   "picked_at": "2026-12-02T04:29:37.925174+05:30"
+   "picked_at": "2026-12-02T04:29:37.925174+05:30",
+   "posted": true
   }
  },
  "rounds": {
@@ -558,7 +560,10 @@
    "written": [
     "Cd3545b1",
     "Ce6fd236"
-   ]
+   ],
+   "refused": {
+    "Ce6fd236": "not filed: duplicate after write"
+   }
   }
  },
  "retry": {},
