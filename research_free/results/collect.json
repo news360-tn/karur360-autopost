@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/call-for-applications-for-the-post-of-physical-education-teacher/4390835",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/groundnut-distribution-scam-investigation/4390839",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/chinna-varapalayam-peoples-petition-opposes-free-patta-on-temple-utilities-land/4390824",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/kalyana-pashupateshwara-temple-near-demands-parking-of-vehicles-elsewhere/4390826",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/somavara-festival-puja-at-pashupateshwarar-temple/4390821",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-town-punch-ordinary-meeting/4390842",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -27,8 +27,8 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -39,239 +39,231 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok gemini/gemini-3.5-flash (12s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok groq/qwen/qwen3.8-27b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (4s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (1s)"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் மாவட்டத்தில் உடற்கல்வி ஆசிரியர் பணிக்கு விண்ணப்பிக்க அழைப்பு",
-   "english_headline": "Applications invited for physical education teacher post in Chinnamanaickenpatti and Punnam government Adi Dravidar school, Karur district; last date 5 Dec",
-   "category": "Education",
-   "location": "Chinnamanaickenpatti and Punnam, Karur district",
+   "tamil_headline": "கரூர் கல்யாண பசுபதீஸ்வரர் கோவிலில் சோமவார சிறப்பு பூஜை",
+   "english_headline": "Special Somavaram puja held at Karur Kalyana Pasupatheeswarar temple",
+   "category": "Temples & Events",
+   "location": "Kalyana Pasupatheeswarar Temple, Karur city, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வேலைவாய்ப்பு",
-    "loc": "சின்னமநாயக்கன்பட்டி, புன்னம்",
-    "hl1": "புன்னம் பள்ளியில் உடற்கல்வி ஆசிரியர் பணி",
-    "hl2": "விண்ணப்பம்: டிச. 5க்குள்",
+    "cat": "கோவில் விழா",
+    "loc": "கரூர்",
+    "hl1": "கரூர் கோவிலில் சோமவார சிறப்பு பூஜை",
+    "hl2": "108 சங்காபிஷேகம் நடந்தது",
     "slides": [
      {
-      "title": "என்ன பணி?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "உடற்கல்வி ஆசிரியர் பணியிடம் காலியாக உள்ளது",
-       "சின்னமநாயக்கன்பட்டி, புன்னம் அரசு ஆதிதிராவிடர் நல",
-       "தற்காலிக தொகுப்பூதியத்தில் நிரப்பப்படுகிறது"
+       "கல்யாண பசுபதீஸ்வரர் கோவிலில் சிறப்பு பூஜை",
+       "இரண்டாவது சோமவாரத்தையொட்டி நடைபெற்றது",
+       "நேற்று சிறப்பு பூஜை நடைபெற்றது"
       ]
      },
      {
-      "title": "யார்",
+      "title": "சிறப்பு நிகழ்வுகள்",
       "lines": [
-       "உரிய கல்வித் தகுதி பெற்றவர்கள்",
-       "கல்விச் சான்றுகளுடன் எழுத்துமூல விண்ணப்பம்",
-       "நேரடியாகவோ, தபால் மூலமாகவோ அனுப்பலாம்"
+       "மூலவருக்கு சிறப்பு பூஜை, அபிஷேகம்",
+       "<b>108</b> சங்காபிஷேகம் நடைபெற்றது",
+       "சிறப்பு அலங்காரத்தில் மூலவர் அருள்பாலித்தார்"
       ]
      },
      {
-      "title": "கடைசி நாள்",
+      "title": "சோமவாரம் என்றால்?",
       "lines": [
-       "<b>டிசம்பர் 5</b>க்குள் விண்ணப்பிக்க வேண்டும்",
-       "மாவட்ட ஆதிதிராவிடர் மற்றும் பழங்குடியினர் நல அலுவலகம்",
-       "கலெக்டர் அலுவலக வளாகம், முதல் தளம், அறை எண் <b>114</b>"
+       "கார்த்திகை மாத திங்கள் கிழமையே சோமவாரம்",
+       "ஆண்டுதோறும் சிவன் கோவில்களில் சிறப்பு பூஜை",
+       "பக்தர்கள் பெருமளவில் பங்கேற்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "புன்னம் அரசு பள்ளியில் உடற்கல்வி ஆசிரியர் பணிக்கு விண்ணப்பங்கள் வரவேற்கப்படுகின்றன. கரூர் மாவட்டத்தில் சின்னமநாயக்கன்பட்டி, புன்னம் அரசு ஆதிதிராவிடர் நல மேல்நிலைப் பள்ளியில் உடற்கல்வி ஆசிரியர் பணியிடம் காலியாக உள்ளது. மேலும், இந்தப் பணியிடம் பள்ளி மேலாண்மைக் குழு மூலம் தற்காலிக தொகுப்பூதியத்தில் நிரப்பப்படுகிறது. இதனால், உரிய கல்வித் தகுதி பெற்றவர்கள் கல்விச் சான்றுகளுடன் எழுத்துமூல விண்ணப்பத்தை அனுப்ப வேண்டும். விண்ணப்பங்களை நேரடியாகவோ அல்லது தபால் மூலமாகவோ அனுப்பலாம். கடைசி நாள் டிசம்பர் 5ஆம் தேதி ஆகும். விண்ணப்பத்தை மாவட்ட ஆதிதிராவிடர் மற்றும் பழங்குடியினர் நல அலுவலகத்துக்கு அனுப்ப வேண்டும். முகவரி: கலெக்டர் அலுவலக வளாகம், முதல் தளம், அறை எண் 114, கரூர்-639007. இதைக் கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🎓 புன்னம் அரசு பள்ளியில் உடற்கல்வி ஆசிரியர் பணி: டிச. 5க்குள் விண்ணப்பிக்கலாம்\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம், சின்னமநாயக்கன்பட்டி, புன்னம் அரசு ஆதிதிராவிடர் நல மேல்நிலைப் பள்ளியில் காலியாக உள்ள உடற்கல்வி ஆசிரியர் பணியிடம் நிரப்பப்படுகிறது. இப்பணி பள்ளி மேலாண்மைக் குழு மூலம் தற்காலிக தொகுப்பூதியத்தில் நிரப்பப்படுகிறது. உரிய கல்வித் தகுதி பெற்றவர்கள் கல்விச் சான்றுகளுடன் எழுத்துமூல விண்ணப்பம் அனுப்ப வேண்டும். கலெக்டர் பிரசன்னா ராமசாமி இதைத் தெரிவித்துள்ளார்.\n📍 இடம்: சின்னமநாயக்கன்பட்டி, புன்னம் அரசு ஆதிதிராவிடர் நல மேல்நிலைப் பள்ளி\n🗓️ கடைசி நாள்: டிசம்பர் 5க்குள்\n📮 விண்ணப்பிக்கும் முகவரி: மாவட்ட ஆதிதிராவிடர் மற்றும் பழங்குடியினர் நல அலுவலகம், கலெக்டர் அலுவலக வளாகம், முதல் தளம், அறை எண் 114, கரூர்-639007\nℹ️ மக்கள் கவனத்திற்கு: விண்ணப்பங்களை நேரடியாகவோ, தபால் மூலமாகவோ அனுப்பலாம்.\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nPhysical education teacher post Punnam school Karur | Karur news\n📍 புன்னம், கரூர் மாவட்டம் | 01 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Punnam",
-   "prompts": "A group of school students in Tamil Nadu uniform stand in a neat row on the playground of a government Adi Dravidar higher secondary school in a village near Karur city, seen from behind, while a sports teacher in a shirt and trousers stands at the side with a whistle around his neck. The school is a single-storey block with a tiled roof, a plain compound wall and a bare red-earth ground with a few trees at the edge, under clear daylight. Behind the students a notice board is mounted on the veranda wall, its text not readable from this distance. A few sports cones and a skipping rope lie on the ground near the teacher's feet, and paddy fields show in the far background. Camera at eye level, 35 mm lens, wide enough to show the school building and the open playground together. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of white application envelopes and a bundle of education certificate files resting on a wooden table inside a government office room, with a man's hand in a shirt sleeve placing one more envelope on top. Behind the table is a green-painted office wall with a tube light and a steel almirah, and a ceiling fan above. The office is on the first floor of a government building in the Collectorate campus of Karur, with a window letting in soft daylight. The table top is plain and worn, and the envelopes are sealed with plain paper, with no readable writing. Camera at slightly high angle, 35 mm lens, shallow depth of field keeping the envelopes sharp and the office background softly blurred. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/call-for-applications-for-the-post-of-physical-education-teacher/4390835",
-   "published": "2026-12-01T05:32:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (114); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "கரூர் கல்யாண பசுபதீஸ்வரர் கோவிலில் நேற்று சோமவார சிறப்பு பூஜை நடைபெற்றது. இது இரண்டாவது சோமவாரத்தையொட்டி நடைபெற்ற பூஜையாகும். இதையடுத்து மூலவருக்கு சிறப்பு பூஜை மற்றும் அபிஷேகம் நடைபெற்றது. மேலும் 108 சங்காபிஷேகம் நடைபெற்றது. பின்னர் சிறப்பு அலங்காரத்தில் மூலவர் பக்தர்களுக்கு அருள்பாலித்தார். கார்த்திகை மாத திங்கள் கிழமையை சோமவாரம் என அழைப்பது வழக்கம். ஆண்டுதோறும் இந்த மாதத்தில் சிவன் கோவில்களில் சிறப்பு பூஜைகள் நடைபெறும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🙏 கரூர் கோவிலில் இரண்டாவது சோமவார சிறப்பு பூஜை\n\n📰 முழு விவரம்:\nகரூர் கல்யாண பசுபதீஸ்வரர் கோவிலில் நேற்று சோமவாரத்தையொட்டி சிறப்பு பூஜை நடைபெற்றது.\nகார்த்திகை மாத திங்கள் கிழமையை சோமவாரம் என அழைப்பது வழக்கம். சோமன் என்றால் பார்வதியுடன் இணைந்திருக்கும் ஈஸ்வரன் என்பது பொருள்.\nஇரண்டாவது சோமவாரத்தையொட்டி மூலவருக்கு சிறப்பு பூஜை, அபிஷேகம் நடைபெற்றது.\n🔔 108 சங்காபிஷேகம் நடைபெற்றது.\nதொடர்ந்து சிறப்பு அலங்காரத்தில் மூலவர் பக்தர்களுக்கு அருள்பாலித்தார்.\n\nKarur Somavaram puja at Pasupatheeswarar temple | Karur news\n📍 கல்யாண பசுபதீஸ்வரர் கோவில், கரூர் | 01 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A row of priests and devotees perform a special abhishekam at the Kalyana Pasupatheeswarar Temple in Karur city during the Somavaram puja. Behind them, a gopuram tower of the Shiva temple rises against a clear daytime sky, its carved stucco figures visible. The priests, seen from behind, wear white veshti and bare upper bodies with sacred threads, pouring water from brass pots over the lingam. Devotees in sarees and dhotis stand in the temple courtyard with folded hands, some holding flower garlands and oil lamps. Rows of polished brass sangu vessels are lined up for the 108 sangabhishekam ritual. Daylight, eye-level camera at 35 mm, wide enough to show the temple gopuram and the courtyard crowd. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of rows of brass sangu vessels, arranged in circles for the 108 sangabhishekam ritual at the Kalyana Pasupatheeswarar Temple in Karur. The shiny metal vessels catch the warm light of oil lamps (vilakku) placed nearby, with marigold and jasmine flowers scattered on the stone floor. In the soft background, a priest's hands, seen from behind, hold a brass pot over the vessels, and a corner of the carved Shiva temple pillar is visible. Daylight mixed with lamp glow, no readable text, close-up at 50 mm with shallow depth of field to keep the sangu vessels sharp. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/somavara-festival-puja-at-pashupateshwarar-temple/4390821",
+   "published": "2026-12-01T05:23:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/06be108b12c76e27.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/4c2ba8161a6c8e55.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/4951bfd4df13f8cd.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/b45ca128fe4467ec.jpg"
    ]
   },
   {
-   "tamil_headline": "கோவில் நிலத்தில் பட்டா: சின்ன வரப்பாளையம் மக்கள் எதிர்ப்பு",
-   "english_headline": "Chinna Varapalayam villagers oppose free house-plot patta on temple-use land, submit petition to Karur collector",
+   "tamil_headline": "கிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்தில் சாலை, குடிநீர், மின்விளக்கு தீர்மானங்கள் நிறைவேற்றம்",
+   "english_headline": "Krishnarayapuram town panchayat passes resolutions on road repairs, borewell and streetlights",
    "category": "Government & Services",
-   "location": "Chinna Varapalayam, Kadambankurichi panchayat, Karur district",
+   "location": "Krishnarayapuram town, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பட்டா எதிர்ப்பு",
-    "loc": "சின்ன வரப்பாளையம்",
-    "hl1": "கோவில் நிலத்தில் பட்டா: மக்கள் எதிர்ப்பு",
-    "hl2": "கலெக்டரிடம் மனு",
+    "cat": "உள்ளாட்சி கூட்டம்",
+    "loc": "கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரத்தில் பல தீர்மானங்கள்",
+    "hl2": "சாலை, குடிநீர், மின்விளக்கு",
     "slides": [
      {
-      "title": "என்ன பிரச்னை?",
+      "title": "கூட்டம் நடந்தது",
       "lines": [
-       "கடம்பங்குறிச்சி பஞ்.சின் சின்ன வரப்பாளையத்தில் மனு",
-       "மதுரைவீரன் கோவில் எதிர்ப்புறம் அரசு நத்தம் நிலம்",
-       "வெளிநபர்களுக்கு இலவச பட்டா வழங்க எதிர்ப்பு"
+       "கிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்து சாதாரணக் கூட்டம் நேற்று",
+       "தலைவர் சேதுமணி தலைமை வகித்தார்",
+       "துணைத் தலைவர் வளர்மதி, வார்டு கவுன்சிலர்கள் பங்கேற்றனர்"
       ]
      },
      {
-      "title": "நிலத்தின் பயன்",
+      "title": "சாலை, குடிநீர்",
       "lines": [
-       "கிராம மக்கள் பல ஆண்டுகளாக பொது தேவைகளுக்கு",
-       "அன்னதானம், பொங்கல், கிடா வெட்டுதல் நடைபெறும் இடம்",
-       "சமுதாய கூட திருமண வாகனங்கள் நிறுத்தும் இடம்"
+       "தார்ச்சாலை, சிமென்ட் சாலைகளில் உள்ள பள்ளங்களைச் சீரமைக்க",
+       "வார்டு 13, 14ல் கோவக்குளம், குச்சிப்பட்டியில் ஆழ்குழாய்",
+       "நகர்புற மேம்பாட்டு இயக்கத்தில் சிமென்ட் கான்கிரீட் சாலை"
       ]
      },
      {
-      "title": "மக்கள் கோரிக்கை",
+      "title": "பிற தீர்மானங்கள்",
       "lines": [
-       "வெளிநபர்களுக்கான பட்டா வழங்கலை ரத்து செய்யுங்கள்",
-       "எஞ்சிய இடத்தில் <b>50</b> ஏழை குடும்பங்களுக்கு பட்டா",
-       "வீடற்ற கிராமக் குடும்பங்களுக்கு முன்னுரிமை"
+       "வளையார்பாளையம் கோவில் அருகே மினி பவர் சின்டெக்ஸ் தொட்டி",
+       "சுக்காமேடு பால் கம்பெனி கிழக்குப் புறம் ராஜகோபால் வீடு வரை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சின்ன வரப்பாளையத்தில் கோவில் நிலத்தில் பட்டா வழங்குவதற்கு மக்கள் எதிர்ப்பு தெரிவித்துள்ளனர். கரூர் மாவட்டம், கடம்பங்குறிச்சி பஞ்சாயத்துக்கு உட்பட்ட சின்ன வரப்பாளையத்தில் மதுரைவீரன் கோவில் அமைந்துள்ளது. கோவில் எதிர்ப்புறம் உள்ள அரசு நத்தம் புறம்போக்கு நிலத்தை கிராம மக்கள் பல ஆண்டுகளாகப் பொது தேவைகளுக்குப் பயன்படுத்தி வருகின்றனர். கோவில் விழாக்களில் அன்னதானம், பொங்கல் வைத்தல், கிடா வெட்டுதல் ஆகிய சடங்குகள் இங்கு நடைபெறுகின்றன. அருகிலுள்ள சமுதாய கூடத்தில் நடைபெறும் திருமண நிகழ்ச்சிகளுக்கு வரும் வாகனங்களும் இங்கு நிறுத்தப்படுகின்றன. இந்நிலையில், இந்த கிராமத்திற்கு சம்பந்தமில்லாத அருகிலுள்ள கிராமத்தை சேர்ந்தவர்களுக்கு இலவச வீட்டுமனை பட்டா வழங்க நடவடிக்கை எடுக்கப்பட்டு வருவதாகத் தெரிகிறது. எவ்வித முன்னறிவிப்பும் இல்லாமல் இந்நடவடிக்கை நடைபெறுவதாக மக்கள் குற்றஞ்சாட்டுகின்றனர். இதனால் வெளிநபர்களுக்கான பட்டா வழங்கும் நடவடிக்கையை ரத்து செய்ய வேண்டும் என மக்கள் கோரியுள்ளனர். கோவில் மற்றும் சமுதாய கூட பொதுப் பயன்பாட்டுக்குப் போக எஞ்சியுள்ள இடத்தில், இக்கிராமத்தைச் சேர்ந்த வீடற்ற 50 ஏழை, எளிய குடும்பங்களுக்கு முன்னுரிமை அடிப்படையில் இலவச வீட்டுமனை பட்டா வழங்க வேண்டும் என்றும் மனுவில் கோரப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏘️ கோவில் நிலத்தில் பட்டா: சின்ன வரப்பாளையம் மக்கள் எதிர்ப்பு\n\n📰 முழு விவரம்:\nகரூர் கலெக்டர் குறைதீர் கூட்டத்தில் சின்ன வரப்பாளையம் மக்கள் மனு அளித்தனர். கோவில் பயன்பாட்டு நிலத்தில் வெளிநபர்களுக்கு இலவச வீட்டுமனை பட்டா வழங்குவதை எதிர்த்து அந்த மனு அளிக்கப்பட்டது.\nமதுரைவீரன் கோவில் எதிர்ப்புறம் உள்ள அரசு நத்தம் புறம்போக்கு நிலத்தை கிராம மக்கள் பல ஆண்டுகளாகப் பயன்படுத்தி வருகின்றனர். அன்னதானம், பொங்கல், கிடா வெட்டுதல் ஆகிய சடங்குகளும், திருமண வாகன நிறுத்தமும் இங்கு நடைபெறுகின்றன.\nஇந்த கிராமத்திற்கு சம்பந்தமில்லாத அருகிலுள்ள கிராமத்தினருக்குப் பட்டா வழங்க நடவடிக்கை எடுக்கப்படுவதாக மக்கள் தெரிவித்துள்ளனர். வெளிநபர்களுக்கான பட்டா நடவடிக்கையை ரத்து செய்ய வேண்டும் என மனுவில் கோரப்பட்டுள்ளது.\nகோவில், சமுதாய கூட பொதுப் பயன்பாட்டுக்குப் போக எஞ்சிய இடத்தில், வீடற்ற 50 ஏழை, எளிய குடும்பங்களுக்கு முன்னுரிமை அடிப்படையில் இலவச வீட்டுமனை பட்டா வழங்க வேண்டும் என்றும் கோரப்பட்டுள்ளது.\n\nChinna Varapalayam temple land patta protest | Karur news\n📍 சின்ன வரப்பாளையம், கடம்பங்குறிச்சி பஞ்., கரூர் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A group of villagers stands in a line inside a government office hall, facing a table where officials are seated. The main action is the submission of a petition. The place is the Karur Collector's office, a formal government building with tiled floors and wooden furniture. The people are villagers from Chinna Varapalayam; men wear simple shirts and trousers, women wear sarees, all seen from behind or at a distance, standing respectfully. On the table, a stack of documents, specifically the petition, is visible. The officials, in formal attire, are seated behind the table. The lighting is bright, typical of an indoor government office during the day. The camera is at eye level, 35 mm, capturing the interaction between the villagers and the officials without showing faces clearly. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot of a hand holding a folded paper document, the petition, being placed on a wooden table. The paper is plain white, with no readable text visible, representing the formal complaint. In the blurred background, the edge of a government office table and the arm of an official in a shirt can be seen. The focus is entirely on the document, symbolizing the villagers' request regarding the temple land in Chinna Varapalayam. The lighting is soft and even, highlighting the texture of the paper. The camera is slightly high, looking down at the table, 35 mm lens, ensuring the document is the central subject while keeping the background indistinct to avoid identifying specific individuals or readable text. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/chinna-varapalayam-peoples-petition-opposes-free-patta-on-temple-utilities-land/4390824",
-   "published": "2026-12-01T05:25:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'சின்ன வரப்பாளையம்', e.g. 'சின்ன வரப்பாளையம்: ...' or 'சின்ன வரப்பாளையம்-இல் ...' - viewers share news of their own area",
+   "reel_script": "கிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்தில் நேற்று நடந்த சாதாரணக் கூட்டத்தில் பல தீர்மானங்கள் நிறைவேற்றப்பட்டன. தலைவர் சேதுமணி தலைமை வகித்தார். டவுன் பஞ்சாயத்து பகுதிகளில் உள்ள தார்ச்சாலை, சிமென்ட் சாலைகளின் பள்ளங்கள், குழிகளைப் பராமரிக்கும் பணி மேற்கொள்ளப்படும். வார்டு 13, 14ல் கோவக்குளம், குச்சிப்பட்டி பகுதிகளில் ஆழ்குழாய் அமைத்து மினி பவர் பம்பு பொருத்தப்படும். நகர்புற மேம்பாட்டு இயக்கத்தின் கீழ் சிமென்ட் கான்கிரீட் சாலை பலப்படுத்தப்படும். வளையார்பாளையம் விநாயகர் மற்றும் பகவதியம்மன் கோவில் அருகே உள்ள மினி பவர் சின்டெக்ஸ் தொட்டி பொதுமக்களுக்கு இடையூறாக இருப்பதால் வேறு இடத்திற்கு மாற்றப்படும். சுக்காமேடு பால் கம்பெனி கிழக்குப் புறம் ராஜகோபால் வீடு வரை புதிதாக மின்கம்பி இழுத்து தெருவிளக்கு அமைக்கப்படும். துணைத் தலைவர் வளர்மதி, வார்டு கவுன்சிலர்கள், அலுவலர்கள் உள்பட பலர் கலந்துகொண்டனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏘️ கிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்தில் சாலை, குடிநீர், மின்விளக்கு தீர்மானங்கள்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்து சாதாரணக் கூட்டம் நேற்று நடந்தது. தலைவர் சேதுமணி தலைமை வகித்தார்.\nடவுன் பஞ்சாயத்து பகுதிகளில் தார்ச்சாலை, சிமென்ட் சாலைகளின் பள்ளங்கள், குழிகளைச் சீரமைக்கும் பணி மேற்கொள்ளப்படும். வார்டு 13, 14ல் கோவக்குளம், குச்சிப்பட்டியில் ஆழ்குழாய் அமைத்து மினி பவர் பம்பு பொருத்தப்படும். நகர்புற மேம்பாட்டு இயக்கத்தின் கீழ் சிமென்ட் கான்கிரீட் சாலை பலப்படுத்தப்படும்.\n🛕 வளையார்பாளையம் விநாயகர், பகவதியம்மன் கோவில் அருகே உள்ள மினி பவர் சின்டெக்ஸ் தொட்டி பொதுமக்களுக்கு இடையூறாக இருப்பதால் வேறு இடத்திற்கு மாற்றப்படும்.\n💡 சுக்காமேடு பால் கம்பெனி கிழக்குப் புறம் ராஜகோபால் வீடு வரை புதிய மின்கம்பி இழுத்து தெருவிளக்கு அமைக்கப்படும்.\n👥 துணைத் தலைவர் வளர்மதி, வார்டு கவுன்சிலர்கள், அலுவலர்கள் பலர் கலந்துகொண்டனர்.\n\nKrishnarayapuram town panchayat meeting resolutions | Karur news\n📍 கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A panchayat president and ward councillors sit at a long table in a town panchayat meeting hall in Krishnarayapuram town, Karur district, discussing resolutions on road repairs, borewells and streetlights. Seen from the back of the room, a row of councillors and officials in shirts, veshtis and sarees sit behind a table covered with files, papers and a microphone, while the president sits at the centre under a ceiling fan. Plain white walls, a framed portrait-free notice board and tube lights give the government office a simple look. Daylight comes through barred windows. Camera at eye level, 35 mm, wide enough to show the whole hall and the table. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of meeting resolution papers and a file lying open on a government table in Krishnarayapuram town panchayat hall, with a pen and a steel water tumbler beside them. The papers show printed Tamil lines of resolutions, slightly out of focus so no words are readable. Behind the table, a councillor's hand rests on a file while another sits blurred in the background wearing a shirt and veshti. Soft daylight from a window falls across the paper stack. Camera slightly high, 35 mm, shallow depth of field on the papers. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-town-punch-ordinary-meeting/4390842",
+   "published": "2026-12-01T05:36:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (13); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'",
    "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/7a39b950c2eb3ebd.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/a86922e0fe5bdc7a.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/7a418be895a16833.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/6cad9d87375b284c.jpg"
    ]
   },
   {
-   "tamil_headline": "மாயனூர் மையத்தில் நிலக்கடலை வினியோக முறைகேடு புகார்: விசாரணை",
-   "english_headline": "Irregularity alleged in groundnut distribution at Mayanur agriculture centre; probe conducted",
-   "category": "Government & Services",
-   "location": "Mayanur, Krishnarayapuram taluk, Karur district",
+   "tamil_headline": "கல்யாண பசுபதீஸ்வரர் கோவில் அருகே லாரிகளை வேறு இடத்தில் நிறுத்த கோரிக்கை",
+   "english_headline": "Residents urge district administration to move lorries parked near Kalyana Pasupatheeswarar temple in Karur city",
+   "category": "Roads & Transport",
+   "location": "Karur city, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வேளாண் துறை",
-    "loc": "மாயனூர், கிருஷ்ணராயபுரம்",
-    "hl1": "மாயனூரில் நிலக்கடலை முறைகேடு புகார்",
-    "hl2": "வேளாண் உதவி இயக்குனர்",
+    "cat": "போக்குவரத்து",
+    "loc": "கரூர் நகரம்",
+    "hl1": "கரூர் நகரம்: கோவில் அருகே லாரி நிறுத்தம்",
+    "hl2": "வேறு இடத்தில் நிறுத்த",
     "slides": [
      {
-      "title": "என்ன புகார்?",
+      "title": "என்ன பிரச்சனை?",
       "lines": [
-       "நிலக்கடலை வினியோகத்தில் முறைகேடு நடந்ததாகப் புகார்",
-       "விவசாயிகளுக்கு வழங்கும் விதைகள் தனி நபர்களுக்கு அதிகமாக",
-       "புகாரின்படி விசாரணை நடத்தப்பட்டது"
+       "கல்யாண பசுபதீஸ்வரர் கோவில் அருகே லாரிகள் நிறுத்தப்படுகின்றன",
+       "தெற்கு மடாக வீதியில் பல ஆண்டுகளாக வாகனங்கள் நிற்கின்றன",
+       "குடியிருப்புகளை மறைத்து லாரிகள் நிறுத்தப்படுகின்றன"
       ]
      },
      {
-      "title": "யார் விசாரித்தது?",
+      "title": "மக்கள் சிரமம்",
       "lines": [
-       "மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் வேளாண்மை உதவி",
-       "தாந்தோணி வட்டார உதவி இயக்குனர் பார்த்திபன் விசாரணை",
-       "விதை விற்பனை அலுவலர்களிடம் விசாரணை"
+       "500க்கும் மேற்பட்ட குடியிருப்புகள் உள்ளன",
+       "வாகன நெரிசல் அதிகரித்து வருகிறது",
+       "கலெக்டர் அலுவலகத்தில் புகார் கொடுத்தும் பயனில்லை"
       ]
      },
      {
-      "title": "மையம் பற்றி",
+      "title": "மக்களின் கோரிக்கை",
       "lines": [
-       "மாயனூரில் வட்டார வேளாண்மை விரிவாக்க மையம் உள்ளது",
-       "மானியத்தில் நெல், நிலக்கடலை, உளுந்து, நுண்ணூட்டச்சத்து உரம்",
-       "விவசாயிகள் மானிய விலையில் பெறுகின்றனர்"
+       "லாரிகள், மினி வேன்களை வேறு இடத்தில் நிறுத்த வேண்டும்",
+       "பக்தர்கள் மற்றும் குடியிருப்போர் வசதிக்காக நடவடிக்கை",
+       "மாவட்ட நிர்வாகம் நடவடிக்கை எடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கிருஷ்ணராயபுரம் அருகே மாயனூரில் நிலக்கடலை வினியோகத்தில் முறைகேடு நடந்ததாகப் புகார் எழுந்துள்ளது. புகாரின்படி மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் வேளாண்மை உதவி இயக்குனர் ஆய்வு செய்து விசாரணை நடத்தினார். மாயனூரில் உள்ள வட்டார வேளாண்மை விரிவாக்க மையத்தில் விவசாயிகளுக்கு மானியத்தில் நெல், நிலக்கடலை, உளுந்து மற்றும் நுண்ணூட்டச்சத்து உரம் விற்கப்படுகின்றன. விவசாயிகளுக்கு வழங்கப்படும் விதைகள் முறையாக விற்கப்படாமல் தனி நபர்களுக்கு அதிகமாக விற்கப்பட்டதாக புகார் வந்தது. இதையடுத்து தாந்தோணி வட்டார உதவி இயக்குனர் பார்த்திபன் விதை விற்பனை அலுவலர்கள் மற்றும் உதவி இயக்குனர் பொறுப்பு அலுவலர்களிடம் விசாரணை நடத்தினார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 மாயனூரில் நிலக்கடலை வினியோக முறைகேடு புகார்: விசாரணை\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் வட்டார வேளாண்மை விரிவாக்க மையத்தில் நிலக்கடலை வினியோகத்தில் முறைகேடு நடந்ததாகப் புகார் வந்தது. புகாரின்படி மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் வேளாண்மை உதவி இயக்குனர் ஆய்வு செய்து விசாரணை நடத்தினார்.\nவிவசாயிகளுக்கு வழங்கப்படும் விதைகள் முறையாக விற்கப்படாமல் தனி நபர்களுக்கு அதிகமாக விற்கப்பட்டதாக புகார் எழுந்தது. இதையடுத்து தாந்தோணி வட்டார உதவி இயக்குனர் பார்த்திபன், விதை விற்பனை அலுவலர்கள், உதவி இயக்குனர் பொறுப்பு அலுவலர்களிடம் விசாரணை நடத்தினார்.\n📍 இடம்: மாயனூர், கிருஷ்ணராயபுரம்\n🏢 மையம்: மாயனூரில் உள்ள வட்டார வேளாண்மை விரிவாக்க மையம்\n🌾 மானியத்தில் நெல், நிலக்கடலை, உளுந்து, நுண்ணூட்டச்சத்து உரம் விற்கப்படுகின்றன.\n\nMayanur groundnut distribution irregularity probe | Karur news\n📍 மாயனூர், கரூர் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
-   "prompts": "An Assistant Director of Agriculture stands at a desk inside a government office, reviewing documents while two seed sales officers stand nearby, facing him. The room is a simple, functional government hall with concrete walls and a tiled floor, typical of an Agriculture Extension Centre in rural Karur. The official, a man in a shirt and trousers, holds a file, while the officers, also in shirts, wait attentively. On the desk, there are stacks of paper and a ledger, representing the distribution records under scrutiny. In the background, shelves hold sacks of agricultural produce, including groundnut seeds, indicating the context of the inquiry. The lighting is bright daylight coming from a window, casting soft shadows. The camera is at eye level, 35 mm, capturing the interaction and the office environment without showing readable text on the papers. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a wooden table inside the Agriculture Extension Centre, where several open sacks of groundnut seeds are placed. The seeds are visible, light brown and raw, spilling slightly from the burlap sacks. Next to the sacks, a stack of official registers and a pen lie on the table, symbolizing the audit of distribution records. The background is slightly blurred, showing the interior of the office with concrete pillars and a door leading outside. The focus is sharp on the texture of the groundnuts and the burlap, highlighting the commodity in question. The lighting is natural daylight, illuminating the details of the seeds and the paper. The camera is slightly high, looking down at the table, 35 mm lens, ensuring no readable text is visible on the documents. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/groundnut-distribution-scam-investigation/4390839",
-   "published": "2026-12-01T05:34:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் நகரில் கோவில் அருகே லாரிகளை நிறுத்துவதால் மக்கள் சிரமம். கரூர் நகர மையத்தில் உள்ள பிரசித்தி பெற்ற கல்யாண பசுபதீஸ்வரர் கோவில் அருகே லாரிகளும் மினி வேன்களும் பல ஆண்டுகளாக நிறுத்தப்படுகின்றன. கோவிலுக்கு அருகில் உள்ள தெற்கு மடாக வீதியில் இந்த வாகனங்கள் நிறுத்தப்படுகின்றன. குடியிருப்புகளை மறைத்து லாரிகள் நிற்பதால் அப்பகுதி மக்கள் பெரும் சிரமப்படுகின்றனர். அந்தப் பகுதியில் 500க்கும் மேற்பட்ட குடியிருப்புகள் உள்ளன. இக்கோவிலுக்கு கரூர் மாவட்டம் மட்டுமின்றி நாமக்கல், திண்டுக்கல், ஈரோடு, திருச்சி பகுதிகளிலிருந்தும் நாள்தோறும் பக்தர்கள் வருகின்றனர். வாகனங்களின் எண்ணிக்கை பெருகியதால் தற்போது போக்குவரத்து நெரிசல் ஏற்படுகிறது. இது குறித்து மாவட்ட கலெக்டர் அலுவலகத்தில் புகார் கொடுத்தும் பயனில்லை என பொதுமக்கள் கூறுகின்றனர். லாரிகள் மற்றும் மினி வேன்களை வேறு இடத்தில் நிறுத்த மாவட்ட நிர்வாகம் நடவடிக்கை எடுக்க வேண்டும் என மக்கள் கோருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚛 கரூர் நகரில் கோவில் அருகே லாரிகள் நிறுத்தம்: வேறு இடத்தில் நிறுத்த கோரிக்கை\n\n📰 முழு விவரம்:\nகரூர் நகர மையத்தில் உள்ள பிரசித்தி பெற்ற கல்யாண பசுபதீஸ்வரா கோவிலுக்கு அருகில் உள்ள தெற்கு மடாக வீதியில் லாரிகளும் மினி வேன்களும் பல ஆண்டுகளாக நிறுத்தப்பட்டு வருகின்றன.\nகுடியிருப்புகளை மறைத்து லாரிகள் நிறுத்தப்படுவதால் அப்பகுதி மக்கள் பெரும் சிரமப்படுகின்றனர்.\nகரூர் மாவட்டம் மட்டுமின்றி நாமக்கல், திண்டுக்கல், ஈரோடு, திருச்சி பகுதிகளிலிருந்தும் நாள்தோறும் பக்தர்கள் கோவிலுக்கு வருகின்றனர்.\nவாகனங்களின் எண்ணிக்கை பெருகி போக்குவரத்து நெரிசல் ஏற்படுவதாகப் பொதுமக்கள் கூறுகின்றனர்.\nஇது குறித்து மாவட்ட கலெக்டர் அலுவலகத்தில் புகார் கொடுத்தும் பயனில்லை என மக்கள் தெரிவித்தனர்.\n\n📍 இடம்: தெற்கு மடாக வீதி, கல்யாண பசுபதீஸ்வரா கோவில் அருகில், கரூர் நகரம்\nℹ️ மக்கள் கோரிக்கை: லாரிகள், மினி வேன்களை வேறு இடத்தில் நிறுத்த மாவட்ட நிர்வாகம் நடவடிக்கை எடுக்க வேண்டும்.\n\nKarur temple area lorry parking complaint | Karur news\n📍 கரூர் நகரம், கரூர் மாவட்டம் | 1 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A row of parked lorries and mini vans lines a narrow South Madaga Street in central Karur city, pressed close against residential houses beside the Kalyana Pasupatheeswarar temple. The heavy lorries, some with their cargo bodies raised high, block the view of the homes behind them, while the gopuram of the temple rises in the distance above the rooftops. Small groups of residents in shirts, veshtis and sarees stand at the roadside, seen from behind, looking toward the parked vehicles with concern. A few devotees walk toward the temple gate carrying flower baskets. Two-wheelers and an autorickshaw squeeze past the lorries on the narrow road, adding to the congestion. It is bright daylight with soft sun, shot at eye level on a 35 mm lens wide enough to show the street, the temple tower and the crowded homes together. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the rear side of a parked lorry on a Karur street, its tail and loading body filling most of the frame, pressed tightly against the wall of a residential house whose window and doorway are partly hidden behind it. Dusty tyres sit on the rough tarmac, and a thin line of roadside drain runs along the kerb. In the blurred background, a woman in a saree stands at a doorstep looking at the vehicle, seen from behind and out of focus. Plain daylight, no readable marks, camera at slightly high eye level on a 35 mm lens, showing the crowding of the vehicle against the homes. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/kalyana-pashupateshwara-temple-near-demands-parking-of-vehicles-elsewhere/4390826",
+   "published": "2026-12-01T05:26:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 500 ('500க்கும் மேற்பட்ட குடியிருப்புகளும் உள்ளன.இந்நிலையில், கோவி')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/80a46ac885571ab8.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/c58d3b31e206f8a0.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/d8ee49f36dd4a8d9.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261201/a251af888ea28ccc.jpg"
    ]
   }
  ]
