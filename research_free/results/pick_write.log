@@ -1,4 +1,4 @@
-writing [N]: கரூா் தலைமை அஞ்சல் நிலையத்தை இந்திய கம்யூ. கட்சியினா் முற்று
+writing [N]: கரூரில் விஜய் பிரசாரம் செய்தபோது நெரிசலில் 41 பேர் பலியான வழ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -20,62 +20,43 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message"
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 2 problems
-  Incorrect organization name used in slide 2 line 2 – article says “மாதா் சம்மேளன” (Indian National Mother Sammelan) but draft writes “மாதர் சம்மேளன”, which is not in the article
-  Reel script (and slides) omit the participation of district executive committee members M. லட்சுமிகாந்தன் and ஆா்.தங்கவேல், a detail mentioned in the article
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Incorrect organization name used in slide 2 line 2 – article says “மாதா் சம்மேளன” (Indian National Mother Sammelan) but draft writes “மாதர் சம்மேளன”, which is not in the article
-  fact-check: Reel script (and slides) omit the participation of district executive committee members M. லட்சுமிகாந்தன் and ஆா்.தங்கவேல், a detail mentioned in the article
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 93 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('அதன்படி கடந்த ஜனவரி 15, 18, 19 ஆகிய 3 நாள் டெல்லியில் உள்ள ச'); 11 ('இதைத் தொடர்ந்து, ஜூன் 11ம் தேதி சிபிஐ எஸ்பி பிரவீன் குமார் த'); 10 ('இதைத் தொடர்ந்து, ஜூன் 11ம் தேதி சிபிஐ எஸ்பி பிரவீன் குமார் த'); 3 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ'); 5 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ'); 10 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  stray Tamil sign '்' after 'ா' in «ய மாதா் சம»
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 2 problems
-  Reel script typo/spacing error in "பா ஜ க" makes the party name unclear
-  Reel script omits the named district executive committee members (M. Latchumigan, A. Thangavel) mentioned in the article
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Reel script typo/spacing error in "பா ஜ க" makes the party name unclear
-  fact-check: Reel script omits the named district executive committee members (M. Latchumigan, A. Thangavel) mentioned in the article
+  reel_script has 97 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('அதன்படி கடந்த ஜனவரி 15, 18, 19 ஆகிய 3 நாள் டெல்லியில் உள்ள ச'); 3 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (6s)
+proofread rejected (3 problems)
+  reel_script has 84 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption must contain the exact follow line
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('அதன்படி கடந்த ஜனவரி 15, 18, 19 ஆகிய 3 நாள் டெல்லியில் உள்ள ச'); 10 ('இதைத் தொடர்ந்து, ஜூன் 11ம் தேதி சிபிஐ எஸ்பி பிரவீன் குமார் த'); 3 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ'); 10 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ'); 2 ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ'); வாங்கல் ('இதில் சம்மனோடு வாங்கல் இன்ஸ்பெக்டர் சையது அலாவுதீன், டவுன் எ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:ge
-real photo: vision check out of free quota
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 50 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 50 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for '38 CPI(M) members arrested in Karur for '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-0036","first":"RN-328"}
-posting job started at once
+ok groq/openai/gpt-oss-120b (2s)
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/01/கரூா்-தலைமை-அஞ்சல்-நிலையத்தை-இந்திய-கம்யூ-கட்சியினா்-முற்றுகை
+manual link added: https://www.dinakaran.com/news/cbi-files-chargesheet-karur-stampede-deathcase
 candidate filter: collected=1
 to write: 1 Karur district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Karur; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
-filed: 1 Karur district stories (target 1), reels only
+try (N) manual=True: https://www.dinakaran.com/news/cbi-files-chargesheet-karur-s
+NOT filed (N) கரூரில் விஜய் பிரசாரம் செய்தபோது நெரிசலில் 41 பேர்: duplicate after write
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min
+filed: 0 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+stories: 0
