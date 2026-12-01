@@ -1,11 +1,11 @@
-writing [N]: சாலை அமைக்க இதுவரை நிதி ஒதுக்கவில்லை கரூர் மாநகராட்சி கூட்டத
-writing [N]: தென்கரை பாசன வாய்க்காலில் கழிவுநீர் கலப்பதை தடுக்க கோரிக்கை
-writing [N]: இல்லம் தேடி ரேஷன் வரும் 5, 7, 8ல் சப்ளை
+writing [N]: கோவில் பயன்பாட்டு நிலத்தில் இலவச பட்டா வழங்க எதிர்ப்பு: சின்
+writing [N]: உடற்கல்வி ஆசிரியர் பணி விண்ணப்பிக்க அழைப்பு
+writing [N]: நிலக்கடலை வினியோகத்தில் முறைகேடு: விசாரணை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -27,152 +27,160 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'குளித்தலை', e.g. 'குளித்தலை: ...' or 'குளித்தலை-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleafail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (7s)
-attempt 2 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.5-flash (17s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok gemini/gemini-3.5-flash (18s)
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3.5-flash (12s)
 attempt 1 gemini/gemini-3.5-flash: 1 problems
-  numbers not found in the article: 45
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 4 problems
-  reel_script states the canal joins the Kaveri river, but the article states it joins the Kaveri river AND the Uyakkondan canal.
-  reel_script omits the specific locations (Mahathana Puram, Thanneerpalli, Marudhur, Pettavay Thalai, Thogai Karai) mentioned in the article's description of the canal's route.
-  reel_script omits the specific sewage drain locations (Periyapalam, Rajendram Panchayat) listed in the article, only mentioning general areas.
-  slides_spec slide 2 line 3 is an incomplete sentence fragment ('வாய்க்கால் மாயனூர் கதவணையிலிருந்து தொடங்கி காவிரியில்') and omits the Uyakkondan canal destination.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: reel_script states the canal joins the Kaveri river, but the article states it joins the Kaveri river AND the Uyakkondan canal.
-  fact-check: reel_script omits the specific locations (Mahathana Puram, Thanneerpalli, Marudhur, Pettavay Thalai, Thogai Karai) mentioned in the article's description of the canal's route.
-  fact-check: reel_script omits the specific sewage drain locations (Periyapalam, Rajendram Panchayat) listed in the article, only mentioning general areas.
-  fact-check: slides_spec slide 2 line 3 is an incomplete sentence fragment ('வாய்க்கால் மாயனூர் கதவணையிலிருந்து தொடங்கி காவிரியில்') and omits the Uyakkondan canal destination.
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கரூர் மாநகராட்சி', e.g. 'கரூர் மாநகராட்சி: ...' or 'கரூர் மாநகராட்சி-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has numbers without their meaning (114); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
   slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok groq/qwen/qwen3.8-27b (2s)
+  reel_script has numbers without their meaning (114); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 56 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (114); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சின்னமநாயக்கன்பட்டி' and the news itself, e.g. 'சின்னமநாயக்கன்பட்டி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'சின்ன வரப்பாளையம்', e.g. 'சின்ன வரப்பாளையம்: ...' or 'சின்ன வரப்பாளையம்-இல் ...' - viewers share news of their own area
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 4 must have 2-3 lines
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (5s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  reel_script says 'ராஜேந்திரம் பஞ்சாயத்தில் உள்ள தண்ணீர்பள்ளி, கீழ தண்ணீர்பள்ளி, பட்டவர்த்தி, ராஜேந்திரம் பகுதிகள்' — the article lists the area as 'ராஜேந்திரம் பஞ்., தண்ணீர்பள்ளி, கீழ தண்ணீர்பள்ளி, பட்டவர்த்தி, ராஜேந்திரம்'; the reel's wording places Thanneerpalli/Keezha Thanneerpalli/Pattavarthi/Rajendram all inside Rajendram Panchayat, which the article does not state explicitly.
-  reel_script says the canal 'குளித்தலை வழியாகச் செல்கிறது' and that the water is contaminated 'குளித்தலை பகுதியில்' – acceptable, but reel_script omits the important detail that the drains are from 'குளித்தலை நகராட்சி' only for the first group; the second group (ராஜேந்திரம் பஞ்) is described consistently, so no omission here.
-  The reel_script states the demand is addressed to the 'மாவட்ட நிர்வாகம்' and that the drains should be stopped 'நிரந்தரமாக' – article says 'நிரந்தரமாக நிறுத்தம் செய்ய வேண்டும்' – consistent.
-  reel_script sentence 'இதையடுத்து, குளித்தலை நகராட்சியின் மணத்தட்டை, ... பகுதிகளின் கழிவுநீர் வடிகால்கள்' – 'இதையடுத்து' (as a result) implies a causal link to the preceding sentence that the article does not state, an invented connection.
-proofread rejected (4 problems)
-  fact-check: reel_script says 'ராஜேந்திரம் பஞ்சாயத்தில் உள்ள தண்ணீர்பள்ளி, கீழ தண்ணீர்பள்ளி, பட்டவர்த்தி, ராஜேந்திரம் பகுதிகள்' — the article lists the area as 'ராஜேந்திரம் பஞ்., தண்ணீர்பள்ளி, கீழ தண்ணீர்பள்ளி, பட்டவர்த்தி, ராஜேந்திரம்'; the reel's wording places Thanneerpalli/Keezha Thanneerpalli/Pattavarthi/Rajendram all inside Rajendram Panchayat, which the article does not state explicitly.
-  fact-check: reel_script says the canal 'குளித்தலை வழியாகச் செல்கிறது' and that the water is contaminated 'குளித்தலை பகுதியில்' – acceptable, but reel_script omits the important detail that the drains are from 'குளித்தலை நகராட்சி' only for the first group; the second group (ராஜேந்திரம் பஞ்) is described consistently, so no omission here.
-  fact-check: The reel_script states the demand is addressed to the 'மாவட்ட நிர்வாகம்' and that the drains should be stopped 'நிரந்தரமாக' – article says 'நிரந்தரமாக நிறுத்தம் செய்ய வேண்டும்' – consistent.
-  fact-check: reel_script sentence 'இதையடுத்து, குளித்தலை நகராட்சியின் மணத்தட்டை, ... பகுதிகளின் கழிவுநீர் வடிகால்கள்' – 'இதையடுத்து' (as a result) implies a causal link to the preceding sentence that the article does not state, an invented connection.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2srr1e1bt7fg6rbnvkmqe` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 918, Requested 733. Please try again in 39.06s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the seed distribution complaint was about the Mayanur centre not selling seeds properly ('விதைகள் முறையாக விற்கப்படவில்லை'); the article says seeds were sold improperly/excessively to individuals, not that they were not sold — mischaracterized as a non-sale
+  reel_script and slides_spec describe the Krishnarayapuram/Mayanur complaint as a groundnut distribution irregularity while the article states the complaint concerned seed sales; the draft conflates 'நிலக்கடலை வினியோகம்' with the seed irregularity (the headline and caption also use this framing, which the article itself uses for the centre's title but the reel's description of the cause is inconsistent)
+  reel_script claims the enquiry 'நடைபெற்றது' by the Thandhondri assistant director applies to the same inquiry; the article says Parthiban (Thandhondri) inquired with seed sales officers and acting officers — the draft's phrasing 'உதவி இயக்குனர் பொறுப்பு அலுவலர்கள்' is rendered as a separate group in the reel, acceptable, but the slide 'விதை விற்பனை அலுவலர்களிடம் விசாரணை நடந்தது' omits the acting assistant director officers, an important part of who was questioned
+  reel_script describes the Mayanur centre as 'மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் விவசாயிகளுக்கான விதைகள்' and slides place it as in 'மாயனூரில்' — location is consistent, but slide 2 'கிருஷ்ணராயபுரம் அருகே' contradicts the article's 'கிருஷ்ணராயபுரம் வட்டார வேளாண்மை விரிவாக்க மையத்தில்' (the centre is the Krishnarayapuram block centre, located at Mayanur), creating an inconsistent place claim
+  reel_script says 'விசாரணை நடைபெற்றது' with no mention that the outcome/result is not reported — minor, but slides_spec loc 'மாயனூர், கிருஷ்ணராயபுரம்' and cat 'அரசு சேவை' are not sourced; the category label is an invented classification detail
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the seed distribution complaint was about the Mayanur centre not selling seeds properly ('விதைகள் முறையாக விற்கப்படவில்லை'); the article says seeds were sold improperly/excessively to individuals, not that they were not sold — mischaracterized as a non-sale
+  fact-check: reel_script and slides_spec describe the Krishnarayapuram/Mayanur complaint as a groundnut distribution irregularity while the article states the complaint concerned seed sales; the draft conflates 'நிலக்கடலை வினியோகம்' with the seed irregularity (the headline and caption also use this framing, which the article itself uses for the centre's title but the reel's description of the cause is inconsistent)
+  fact-check: reel_script claims the enquiry 'நடைபெற்றது' by the Thandhondri assistant director applies to the same inquiry; the article says Parthiban (Thandhondri) inquired with seed sales officers and acting officers — the draft's phrasing 'உதவி இயக்குனர் பொறுப்பு அலுவலர்கள்' is rendered as a separate group in the reel, acceptable, but the slide 'விதை விற்பனை அலுவலர்களிடம் விசாரணை நடந்தது' omits the acting assistant director officers, an important part of who was questioned
+  fact-check: reel_script describes the Mayanur centre as 'மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் விவசாயிகளுக்கான விதைகள்' and slides place it as in 'மாயனூரில்' — location is consistent, but slide 2 'கிருஷ்ணராயபுரம் அருகே' contradicts the article's 'கிருஷ்ணராயபுரம் வட்டார வேளாண்மை விரிவாக்க மையத்தில்' (the centre is the Krishnarayapuram block centre, located at Mayanur), creating an inconsistent place claim
+  fact-check: reel_script says 'விசாரணை நடைபெற்றது' with no mention that the outcome/result is not reported — minor, but slides_spec loc 'மாயனூர், கிருஷ்ணராயபுரம்' and cat 'அரசு சேவை' are not sourced; the category label is an invented classification detail
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2srr1e1bt7fg6rbnvkmqe` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1536. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-real photo: no picture on the source page -> AI pictures
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok groq/qwen/qwen3.8-27b (2s)
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft says the complaint was about seed sales (விதை விற்பனை) and that seeds were sold to individuals, but the article says groundnut (நிலக்கடலை) distribution irregularity; the headline, reel_script, slides and caption all misstate the subject as seeds.
+  The article says the complaint concerned the distribution of groundnut (நிலக்கடலை வினியோகம்), not 'seed sale' in general; the draft's specific claim that seeds meant for farmers were sold in excess to individuals is only loosely supported (article says seeds sold to individuals more than allowed) and the framing as 'விதை விற்பனை முறைகேடு' differs from the article.
+  The reel_script says the complaint was 'வந்தது' and that the agriculture assistant director conducted an inspection in Mayanur, which matches the article, but the slides say the inquiry was by 'தாந்தோணி வட்டார உதவி இயக்குனர் பார்த்திபன்' (accurate) while the 'யார் விசாரணை' slide and caption merge two different inquirers into one sentence, mixing the Thandoni official's inquiry with the Mayanur inspection.
+  The reel_script omits the key fact that the Thandoni assistant director was the one who conducted the inquiry into the seed sales officers and acting assistant director officials as a separate step; instead it conflates the Mayanur inspection and the Thandoni inquiry in a way that blurs who did what.
+  The slides claim 'விவசாயிகள் நேரடியாகப் பயன்பெறும் மையம்' (a center where farmers directly benefit) and the 'கிருஷ்ணராயபுரம் வட்டார வேளாண் விரிவாக்க மையம் தொடர்புடையது' line, which are interpretive additions not stated in the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft says the complaint was about seed sales (விதை விற்பனை) and that seeds were sold to individuals, but the article says groundnut (நிலக்கடலை) distribution irregularity; the headline, reel_script, slides and caption all misstate the subject as seeds.
+  fact-check: The article says the complaint concerned the distribution of groundnut (நிலக்கடலை வினியோகம்), not 'seed sale' in general; the draft's specific claim that seeds meant for farmers were sold in excess to individuals is only loosely supported (article says seeds sold to individuals more than allowed) and the framing as 'விதை விற்பனை முறைகேடு' differs from the article.
+  fact-check: The reel_script says the complaint was 'வந்தது' and that the agriculture assistant director conducted an inspection in Mayanur, which matches the article, but the slides say the inquiry was by 'தாந்தோணி வட்டார உதவி இயக்குனர் பார்த்திபன்' (accurate) while the 'யார் விசாரணை' slide and caption merge two different inquirers into one sentence, mixing the Thandoni official's inquiry with the Mayanur inspection.
+  fact-check: The reel_script omits the key fact that the Thandoni assistant director was the one who conducted the inquiry into the seed sales officers and acting assistant director officials as a separate step; instead it conflates the Mayanur inspection and the Thandoni inquiry in a way that blurs who did what.
+  fact-check: The slides claim 'விவசாயிகள் நேரடியாகப் பயன்பெறும் மையம்' (a center where farmers directly benefit) and the 'கிருஷ்ணராயபுரம் வட்டார வேளாண் விரிவாக்க மையம் தொடர்புடையது' line, which are interpretive additions not stated in the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Karur Corporation meeting: Mayor Kavitha'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0831","first":"RN-313"}
+images made: 2 for 'Applications invited for physical educat'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'மாயனூரில் நிலக்கடலை வினியோக முறைகேடு புகார்' -> 'மாயனூரில் நிலக்கடலை முறைகேடு புகார்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-1030","first":"RN-316"}
 posting job started at once
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Demand to stop sewage mixing into Thenka'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0832","first":"RN-314"}
+images made: 2 for 'Chinna Varapalayam villagers oppose free'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-1031","first":"RN-317"}
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Missing important fact: The article states that the center also sells 'other pulses' (இதர தனியங்கள்), but the reel_script and slides_spec omit this item from the list of subsidized goods.
+  Ungrammatical/Incomplete sentence in slides_spec: The line 'மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் வேளாண்மை உதவி' in the 'யார் விசாரித்தது?' slide is an incomplete phrase (missing the noun 'இயக்குனர்' or verb) and does not form a clear sentence.
+proofread rejected (2 problems)
+  fact-check: Missing important fact: The article states that the center also sells 'other pulses' (இதர தனியங்கள்), but the reel_script and slides_spec omit this item from the list of subsidized goods.
+  fact-check: Ungrammatical/Incomplete sentence in slides_spec: The line 'மாயனூர் வேளாண்மை விரிவாக்க மையத்தில் வேளாண்மை உதவி' in the 'யார் விசாரித்தது?' slide is an incomplete phrase (missing the noun 'இயக்குனர்' or verb) and does not form a clear sentence.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (1s)
 real photo: no picture on the source page -> AI pictures
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Karur: 'Illam Thedi Ration' home deliver'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0832","first":"RN-315"}
+images made: 2 for 'Irregularity alleged in groundnut distri'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-1031","first":"RN-318"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/demand-to-stop-discharge-of-sewage-into-the-south-bank-irrigation-channel/4390823
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mayor-accuses-karur-corporation-of-not-allocating-funds-for-road-construction/4390840
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/household-rations-to-be-supplied-on-5th-7th-8th/4390825
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/call-for-applications-for-the-post-of-physical-education-teacher/4390835
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/groundnut-distribution-scam-investigation/4390839
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/chinna-varapalayam-peoples-petition-opposes-free-patta-on-temple-utilities-land/4390824
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -184,7 +192,7 @@ auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
 filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
