@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-01 | `de7a99f` | Facebook: no fixed 24 h wait after a Meta block - Meta's own time, else re-check in 15 min; a blocked news waits and posts when Facebook allows again |
-| 2026-12-01 | `8c01553` | stories shared / Instagram pause |
-| 2026-12-01 | `791cdff` | stories shared / Instagram pause |
-| 2026-12-01 | `b27f711` | stories shared / Instagram pause |
-| 2026-12-01 | `c9228e6` | Pause YouTube auto-upload (Google Cloud YouTube project restricted); Instagram and Facebook unchanged |
-| 2026-12-01 | `fb44bbe` | stories shared / Instagram pause |
-| 2026-12-01 | `ae445fb` | stories shared / Instagram pause |
-| 2026-12-01 | `7d1a56b` | stories shared / Instagram pause |
-| 2026-12-01 | `6390428` | stories shared / Instagram pause |
-| 2026-12-01 | `af43038` | stories shared / Instagram pause |
-| 2026-12-01 | `e9b9e8a` | stories shared / Instagram pause |
-| 2026-12-01 | `bf379c0` | stories shared / Instagram pause |
-| 2026-12-01 | `a546a10` | pick: written and posted |
-| 2026-12-01 | `fe944a1` | pick: picked news saved |
-| 2026-12-01 | `2ed0ff0` | pick: list sent |
-| 2026-12-01 | `8406630` | stories shared / Instagram pause |
-| 2026-12-01 | `9d40e2a` | stories shared / Instagram pause |
-| 2026-12-01 | `e02d4e7` | stories shared / Instagram pause |
-| 2026-12-01 | `19107e2` | powercut: notices written |
-| 2026-12-01 | `83861ef` | stories shared / Instagram pause |
-| 2026-12-01 | `daaa30b` | stories shared / Instagram pause |
-| 2026-12-01 | `530e2c9` | stories shared / Instagram pause |
-| 2026-12-01 | `aa58c5d` | autofix: corrected held news |
-| 2026-12-01 | `c17d799` | powercut: notices written |
-| 2026-12-01 | `bbea2cb` | stories shared / Instagram pause |
-| 2026-12-01 | `ce99dee` | stories shared / Instagram pause |
-| 2026-12-01 | `653e91e` | stories shared / Instagram pause |
-| 2026-12-01 | `14b1137` | stories shared / Instagram pause |
-| 2026-12-01 | `94fe1a7` | stories shared / Instagram pause |
-| 2026-12-01 | `7525cda` | stories shared / Instagram pause |
+| 2026-12-02 | `6f2e1e5` | chore: remove unused torchaudio stub and stale copied docs |
+| 2026-12-02 | `6c7ff75` | stories shared / Instagram pause |
+| 2026-12-02 | `84f8d00` | stories shared / Instagram pause |
+| 2026-12-02 | `a4a1a90` | stories shared / Instagram pause |
+| 2026-12-02 | `635e6ba` | stories shared / Instagram pause |
+| 2026-12-02 | `833497c` | goldrate posted |
+| 2026-12-02 | `5e65ac9` | stories shared / Instagram pause |
+| 2026-12-02 | `00ac94f` | stories shared / Instagram pause |
+| 2026-12-02 | `74c6833` | stories shared / Instagram pause |
+| 2026-12-02 | `b0e7599` | stories shared / Instagram pause |
+| 2026-12-02 | `187d187` | stories shared / Instagram pause |
+| 2026-12-02 | `f134e65` | stories shared / Instagram pause |
+| 2026-12-02 | `19f0f10` | stories shared / Instagram pause |
+| 2026-12-02 | `ae20538` | stories shared / Instagram pause |
+| 2026-12-02 | `57c9dc5` | pick: written and posted |
+| 2026-12-02 | `712b2b3` | pick: list sent |
+| 2026-12-02 | `dd55d6f` | stories shared / Instagram pause |
+| 2026-12-02 | `039ad2f` | stories shared / Instagram pause |
+| 2026-12-02 | `a5b89a5` | stories shared / Instagram pause |
+| 2026-12-02 | `ea54117` | pick: written and posted |
+| 2026-12-02 | `3ad1799` | facebook RN-330 |
+| 2026-12-02 | `14510ab` | posted RN-330 |
+| 2026-12-02 | `167da09` | stories shared / Instagram pause |
+| 2026-12-02 | `16122d1` | stories shared / Instagram pause |
+| 2026-12-02 | `ea33b0c` | stories shared / Instagram pause |
+| 2026-12-02 | `553f74f` | stories shared / Instagram pause |
+| 2026-12-02 | `1a59bf6` | stories shared / Instagram pause |
+| 2026-12-02 | `1fa9a65` | history posted |
+| 2026-12-02 | `f020cf8` | stories shared / Instagram pause |
+| 2026-12-02 | `c356a5d` | facebook RN-331 |
 <!-- recent-changes:end -->
