@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-03 | `fab7bbb` | reel design B: logo ring below Instagram's top overlay, in line with the top-left tag |
+| 2026-12-03 | `0906f5e` | stories shared / Instagram pause |
 | 2026-12-03 | `c01a202` | reel design B: top-left tag as the earlier design (name, category + date, source, place); one steady headline box from scene 2 to the end card |
 | 2026-12-03 | `50a5f10` | stories shared / Instagram pause |
 | 2026-12-03 | `2b1dc96` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-03 | `3eb71f8` | stories shared / Instagram pause |
 | 2026-12-03 | `9509587` | stories shared / Instagram pause |
 | 2026-12-03 | `6f03a62` | stories shared / Instagram pause |
-| 2026-12-03 | `73fedf4` | stories shared / Instagram pause |
-| 2026-12-03 | `c4e083a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
