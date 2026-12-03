@@ -1,9 +1,10 @@
-writing [N]: ஒடிசாவில் இருந்து காரில் கடத்தி வரப்பட்ட 6 கிலோ கஞ்சா பறிமுத
-writing [N]: தோழிக்கு கொலை மிரட்டல்: இளைஞா் மீது வழக்குப் பதிவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: நூல் விலை 40சதவீதம் வரை உயா்வு: கரூரில் ஜவுளி உற்பத்தி முடங்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,152 +20,55 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: தி.மு.க., – எம்.பி., கலாநிதி மகன் மீதான வன்கொடுமை தடுப்பு சட
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 48 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன'); 28 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன'); 26 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன'); 27 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன')
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('நாட்டில் ஏற்றுமதி செய்யும் வீட்டு உபயோக ஜவுளி ஏற்றுமதியில் க'); 25,000 ('நாட்டில் ஏற்றுமதி செய்யும் வீட்டு உபயோக ஜவுளி ஏற்றுமதியில் க'); 16 ('அதற்கு அடுத்தபடியாக 16-ஆம் நம்பா் நூலும், 20-ஆம் நம்பா் நூல்'); 200 ('இதேபோல ரூ.200-க்கு விற்கப்பட்ட 16-ஆம் நம்பா் நூல் பிப்ரவரி ம'); 16 ('இதேபோல ரூ.200-க்கு விற்கப்பட்ட 16-ஆம் நம்பா் நூல் பிப்ரவரி ம'); 274 ('இதேபோல ரூ.200-க்கு விற்கப்பட்ட 16-ஆம் நம்பா் நூல் பிப்ரவரி ம')
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 3 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  sentence 1 (one-line story) has 27 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 102 ('அதன்படி, விருதுநகரைச் சேர்ந்த ஆதிநாராயணன், சென்னை மாநகராட்சி')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 13 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'திருக்காடுதுறை', e.g. 'திருக்காடுதுறை: ...' or 'திருக்காடுதுறை-இல் ...' - viewers share news of their own area
-  stray Tamil sign 'ா' after 'ா' in «யது காா்த்»
-  stray Tamil sign '்' after 'ா' in «து காா்த்த»
-  stray Tamil sign 'ா' after 'ா' in «து, காா்த்»
-  stray Tamil sign '்' after 'ா' in «ு, காா்த்த»
-  stray Tamil sign 'ா' after 'ா' in «ில் காா்த்»
-  stray Tamil sign '்' after 'ா' in «ல் காா்த்த»
-  stray Tamil sign 'ா' after 'ா' in «யர் காா்த்»
-  stray Tamil sign '்' after 'ா' in «ர் காா்த்த»
-  stray Tamil sign 'ா' after 'ா' in «ில் காா்த்»
-  stray Tamil sign '்' after 'ா' in «ல் காா்த்த»
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('இப்போது திடீரென விலை 30 முதல் 40 சதவீதம் வரை உயா்ந்த நிலையில'); 356 ('திடீரென நூல் விலை உயா்வதால் வாடிக்கையாளா்களிடம் ஏற்றுமதி ஒப்'); 27 ('காரணம் கேட்டால், இந்தியாவில் பருத்தி அதிகம் விளையும் மகாராஷ்'); 14 ('காரணம் கேட்டால், இந்தியாவில் பருத்தி அதிகம் விளையும் மகாராஷ்'); 3 ('காரணம் கேட்டால், இந்தியாவில் பருத்தி அதிகம் விளையும் மகாராஷ்'); 248 ('காரணம் கேட்டால், இந்தியாவில் பருத்தி அதிகம் விளையும் மகாராஷ்')
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  slide 3 line 3 longer than 60 characters
+  reel_script has 194 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 48 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன'); 28 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன'); 26 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன'); 27 ('தெருவைச் சோ்ந்த திருநங்கைகளான ரேவதி (48), பிந்து (28), ஜமுன')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 170 ('காரணம் கேட்டால், இந்தியாவில் பருத்தி அதிகம் விளையும் மகாராஷ்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 96 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 2 line 2 is cut off mid-phrase ('ந்த 32 வயது கோபிநாத்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('சேர்ந்த 32 வயது கோபிநாத்') - rewrite so it does not happen again
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (3 problems)
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 10 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'திருக்காடுதுறை', e.g. 'திருக்காடுதுறை: ...' or 'திருக்காடுதுறை-இல் ...' - viewers share news of their own area
-  stray Tamil sign 'ா' after 'ா' in «ும் காா்த்»
-  stray Tamil sign '்' after 'ா' in «ம் காா்த்த»
-  stray Tamil sign 'ா' after 'ா' in «து, காா்த்»
-  stray Tamil sign '்' after 'ா' in «ு, காா்த்த»
-  stray Tamil sign 'ா' after 'ா' in «ில் காா்த்»
-  stray Tamil sign '்' after 'ா' in «ல் காா்த்த»
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('தோழியிடம் நகை மற்றும் பணத்தை வாங்கிக்கொண்டு கொலை மிரட்டல் வி'); 32 ('காா்த்திகாவிடம் கடந்த ஓராண்டுக்கு முன், தனது பள்ளிப் பருவ நண')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2srr1e1bt7fg6rbnvkmqe` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1790. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+ok groq/openai/gpt-oss-120b (2s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('தி.மு.க., – எம்.பி., கலாநிதி மகன் மீதான வன்கொடுமை தடுப்பு சட்ட வழக்கு ரத்து') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 26 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 102 ('அதன்படி, விருதுநகரைச் சேர்ந்த ஆதிநாராயணன், சென்னை மாநகராட்சி')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2srr1e1bt7fg6rbnvkmqe` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1384. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-real photo skipped (photo uploaded 2026-11-10 (older than the news)): https://media.dinamani.com/dinamani/2026-11-10/dixz3fgw/%E0%AE%B5%E0%AE%B4%E0%AE%95%E0%AF%
-real photo skipped (photo uploaded 2026-11-10 (older than the news)): https://media.dinamani.com/dinamani/2026-11-10/dixz3fgw/வழக்கு?w=1200&h=675&auto=format%2C
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:ge
+real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-images made: 2 for 'Youth booked for death threat to friend '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0430","first":"RN-352"}
+images made: 2 for 'Yarn prices up to 40% higher: Karur text'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0631","first":"RN-354"}
 posting job started at once
-real photo skipped (photo uploaded 2026-07-25 (older than the news)): https://media.dinamani.com/dinamani/2026-07-25/wxso4koq/%E0%AE%AA%E0%AE%B1%E0%AE%BF%E0%AE%
-real photo skipped (photo uploaded 2026-07-25 (older than the news)): https://media.dinamani.com/dinamani/2026-07-25/wxso4koq/பறிமுதல்?w=1200&h=675&auto=format%
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for '6 kg ganja smuggled in car from Odisha s'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0430","first":"RN-353"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/02/case-registered-against-youth
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/02/6-kg-of-ganja-smuggled-by-car-from-odisha-seized
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/prevention-of-atrocities-act-case-against-dmk-mp-doctor-s-son-quashed/4392272
-candidate filter: collected=3
-to write: 3 Karur district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/prevention-of
+manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/03/yarn-prices-rise-by-up-to-40-percent-textile-production-in-karur-faces-risk-of-coming-to-a-standstill
+candidate filter: collected=1
+to write: 1 Karur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Karur; time left 79 min
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-NOT filed (N) தி.மு.க., – எம்.பி., கலாநிதி மகன் மீதான வன்கொடுமை : not Karur district news (the story's first lines name another place and no Karur place)
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Karur district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
+filed: 1 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":1} 
-stories: 2
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
