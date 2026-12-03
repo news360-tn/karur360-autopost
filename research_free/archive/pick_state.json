@@ -39,7 +39,8 @@
    "score": 8.0,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-03T20:26:42.872830+05:30"
+   "listed_at": "2026-12-03T20:26:42.872830+05:30",
+   "picked_at": "2026-12-03T20:29:04.808068+05:30"
   },
   "C8dbef02": {
    "id": "C8dbef02",
@@ -52,7 +53,8 @@
    "score": 5.0,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-03T20:26:42.872830+05:30"
+   "listed_at": "2026-12-03T20:26:42.872830+05:30",
+   "picked_at": "2026-12-03T20:29:04.808070+05:30"
   }
  },
  "rounds": {
@@ -656,8 +658,18 @@
    ],
    "sent": false,
    "deadline": "2026-12-03T21:26:42.872830+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 2 by insights",
+    "ids": [
+     "C7a884dd",
+     "C8dbef02"
+    ],
+    "at": "2026-12-03T20:29:04.808059+05:30"
+   },
+   "written": [
+    "C7a884dd",
+    "C8dbef02"
+   ]
   }
  },
  "retry": {},
