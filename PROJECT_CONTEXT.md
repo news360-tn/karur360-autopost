@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-03 | `bfeef57` | News: drop News18 (not working); normal posts also 13:00-16:00 IST; Facebook news cap 8 -> 12 on the six pages |
+| 2026-12-03 | `13e1084` | stories shared / Instagram pause |
+| 2026-12-03 | `6022d86` | stories shared / Instagram pause |
+| 2026-12-03 | `ace8456` | stories shared / Instagram pause |
+| 2026-12-03 | `5afa948` | stories shared / Instagram pause |
+| 2026-12-03 | `d253305` | stories shared / Instagram pause |
+| 2026-12-03 | `3eb71f8` | stories shared / Instagram pause |
+| 2026-12-03 | `9509587` | stories shared / Instagram pause |
+| 2026-12-03 | `6f03a62` | stories shared / Instagram pause |
+| 2026-12-03 | `73fedf4` | stories shared / Instagram pause |
 | 2026-12-03 | `c4e083a` | stories shared / Instagram pause |
 | 2026-12-03 | `bbe3287` | pictures: 3 per news, colourful square pictures for every design, camera moves on design B |
 | 2026-12-03 | `20a3850` | stories shared / Instagram pause |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-03 | `8e85400` | stories shared / Instagram pause |
 | 2026-12-03 | `1fea482` | stories shared / Instagram pause |
 | 2026-12-03 | `bbe69c2` | stories shared / Instagram pause |
-| 2026-12-03 | `3c1dd45` | stories shared / Instagram pause |
-| 2026-12-03 | `df46b03` | stories shared / Instagram pause |
-| 2026-12-03 | `1598cc3` | stories shared / Instagram pause |
-| 2026-12-03 | `1046778` | stories shared / Instagram pause |
-| 2026-12-03 | `4f9067e` | pick: written and posted |
-| 2026-12-03 | `34db07d` | pick: picked news saved |
-| 2026-12-03 | `26ad9b9` | stories shared / Instagram pause |
-| 2026-12-03 | `e8cccc6` | pick: picked news saved |
-| 2026-12-03 | `9828d0e` | pick: list sent |
-| 2026-12-03 | `7881894` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
