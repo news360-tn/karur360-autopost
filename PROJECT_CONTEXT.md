@@ -87,6 +87,22 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-03 | `6ed1eac` | reel design B: move date, category, location below Instagram's top overlay |
+| 2026-12-03 | `2bd1682` | stories shared / Instagram pause |
+| 2026-12-03 | `2c83baf` | facebook RN-364 |
+| 2026-12-03 | `c2a0774` | posted RN-364 |
+| 2026-12-03 | `924aed9` | goldrate posted |
+| 2026-12-03 | `bd8867b` | stories shared / Instagram pause |
+| 2026-12-03 | `e311540` | stories shared / Instagram pause |
+| 2026-12-03 | `370d38b` | pick: picked news saved |
+| 2026-12-03 | `dee47da` | pick: picked news saved |
+| 2026-12-03 | `9b9dd13` | pick: list sent |
+| 2026-12-03 | `00ed25e` | stories shared / Instagram pause |
+| 2026-12-03 | `90c3173` | stories shared / Instagram pause |
+| 2026-12-03 | `78f1c9c` | stories shared / Instagram pause |
+| 2026-12-03 | `69c0d1b` | stories shared / Instagram pause |
+| 2026-12-03 | `f48b005` | facebook RN-365 |
+| 2026-12-03 | `5d2ae37` | posted RN-365 |
 | 2026-12-03 | `bfeef57` | News: drop News18 (not working); normal posts also 13:00-16:00 IST; Facebook news cap 8 -> 12 on the six pages |
 | 2026-12-03 | `13e1084` | stories shared / Instagram pause |
 | 2026-12-03 | `6022d86` | stories shared / Instagram pause |
@@ -101,20 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-03 | `bbe3287` | pictures: 3 per news, colourful square pictures for every design, camera moves on design B |
 | 2026-12-03 | `20a3850` | stories shared / Instagram pause |
 | 2026-12-03 | `8e6e5a3` | stories shared / Instagram pause |
-| 2026-12-03 | `b0a8e95` | stories shared / Instagram pause |
-| 2026-12-03 | `bdd2b03` | stories shared / Instagram pause |
-| 2026-12-03 | `c20624e` | stories shared / Instagram pause |
-| 2026-12-03 | `5b378ae` | stories shared / Instagram pause |
-| 2026-12-03 | `b0731de` | stories shared / Instagram pause |
-| 2026-12-03 | `61af0e8` | stories shared / Instagram pause |
-| 2026-12-03 | `2c3373e` | reels: review fixes - sponsored reels keep the existing design, config switches shown |
-| 2026-12-03 | `4139fd6` | stories shared / Instagram pause |
-| 2026-12-03 | `2d0c722` | stories shared / Instagram pause |
-| 2026-12-03 | `ed2e69e` | reels: 3-design rotation (existing / new template / combined) and music by news tone |
-| 2026-12-03 | `fcaf8e1` | stories shared / Instagram pause |
-| 2026-12-03 | `a176f48` | stories shared / Instagram pause |
-| 2026-12-03 | `24c5f89` | stories shared / Instagram pause |
-| 2026-12-03 | `8e85400` | stories shared / Instagram pause |
-| 2026-12-03 | `1fea482` | stories shared / Instagram pause |
-| 2026-12-03 | `bbe69c2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
