@@ -132,7 +132,7 @@
   "free_images": {
     "note": "owner 13 Nov (new pages): 2 pictures per reel - the news article's own photos first (vision-checked: this news, a real photo, not a file photo); one usable photo -> the second picture is a closer crop of it; none -> 2 AI pictures from the free services (FAL only when all fail)",
     "cloudflare_for_writing": false,
-    "pictures_per_reel": 2
+    "pictures_per_reel": 3
   },
   "writers": {
     "note": "owner 30 Oct: free writing models in this order; a provider without its key is skipped; Claude (paid) only after all of them. Gemma 4 is ready but NOT in the order: 30 Oct test on a real story gave 503 (high demand) / 500 - add \"gemma\" here once writer-compare proves it. Cerebras removed 30 Oct: it now needs a card (only $5 trial credit, then paid). Sarvam taken out of the live order 30 Oct: writer-compare gave empty answers (finish_reason length) on 3 real stories - add \"sarvam\" back once writer-compare shows it writes",
@@ -182,5 +182,7 @@
   "story_catchup_tries": 2,
   "ig_limits_note": "owner 21 Nov (Trichy 20-21 Nov: the story catch-up tried the same stories every run - 400+ tries - and Instagram then refused every new post from 10:30 IST, Media Creation Limit 2207069): 'too many posts made' pauses the page ig_create_pause_hours, 'too many requests' ig_rate_pause_min, and a story that fails story_catchup_tries times is given up. Nothing is lost - the news posts after the pause.",
   "ig_block_pause_note": "owner 21 Nov: when Instagram says 'action is blocked' (2207051), the page's posting waits this many hours instead of trying every few minutes (that makes the block longer); its news is posted afterwards",
-  "story_reserve_note": "owner 21 Nov: stories stop when 30 of Instagram's 50 posts a day are used - the last 20 are kept for NEWS (with a story for every news, stories filled the limit and Coimbatore's news waited at 48/50). A story that has to wait is posted later by the story catch-up."
+  "story_reserve_note": "owner 21 Nov: stories stop when 30 of Instagram's 50 posts a day are used - the last 20 are kept for NEWS (with a story for every news, stories filled the limit and Coimbatore's news waited at 48/50). A story that has to wait is posted later by the story catch-up.",
+  "design_rotation": true,
+  "music_by_mood": true
 }
