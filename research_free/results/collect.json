@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-due-to-lack-of-lights-on-railway-bridge/4393011",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/women-workers-block-bus-for-taking-it-in-front-of-them/4393115",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/motorists-find-it-difficult-to-drive-with-broken-guide-board-in-karur/4393020",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/passengers-suffer-as-private-buses-take-alternate-route-due-to-duty-hike/4393032",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/pedestrians-suffer-due-to-potholes-on-road/4393018",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/people-stage-protest-demanding-extension-of-tarpaulin/4393019",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -17,7 +17,7 @@
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,240 +25,305 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok gemini/gemini-3.6-flash (17s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (19s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.6-flash (20s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (30s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.5-flash for 10 min",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.5-flash for 10 min",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.5-flash for 10 min",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
+  "ok gemini/gemini-3-flash-preview (22s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (19s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
+  "switching away from gemini/gemini-3-flash-preview for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (2s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (2s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூரில் உடைந்த வழிகாட்டி பலகைகள்: வாகன ஓட்டிகள் அவதி",
-   "english_headline": "Broken direction boards in Karur district leave motorists struggling to find their way",
+   "tamil_headline": "காந்திகிராமம் சாலையில் குண்டும் குழியுமாக மாறிய பாதை: வாகன ஓட்டிகள் அவதி",
+   "english_headline": "Potholed road at Gandhigramam on Karur-Trichy road troubles motorists for months; poor street lights add to night-time falls",
    "category": "Roads & Transport",
-   "location": "Karur district",
+   "location": "Gandhigramam, Karur-Trichy road, Karur district",
    "importance": "Medium",
-   "scope": "district",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
     "cat": "சாலை பிரச்சனை",
-    "loc": "கரூர் மாவட்டம்",
-    "hl1": "கரூரில் வழிகாட்டி பலகைகள் உடைப்பு",
-    "hl2": "வாகன ஓட்டிகள் பெரும் அவதி",
+    "loc": "காந்திகிராமம், கரூர்",
+    "hl1": "காந்திகிராமம் சாலையில் குண்டும் குழியும்",
+    "hl2": "வாகன ஓட்டிகள் அவதி",
     "slides": [
      {
       "title": "என்ன பிரச்சனை?",
       "lines": [
-       "பல இடங்களில் வழிகாட்டி பலகைகள் உடைந்துள்ளன",
-       "சில பலகைகளில் ஊர்களின் பெயர் அழிந்துள்ளது",
-       "சில பலகைகள் தொங்கிய நிலையில் உள்ளன"
+       "கரூர் அருகே காந்திகிராமத்தில் சாலை குண்டும் குழியுமாக உள்ளது",
+       "பல மாதங்களாக சாலை இதே நிலையில் உள்ளது",
+       "கரூர் - திருச்சி சாலையில் வாகன ஓட்டிகள் சிரமப்படுகின்றனர்"
       ]
      },
      {
-      "title": "யாருக்கு சிரமம்?",
+      "title": "யார்",
       "lines": [
-       "கரூருக்கு வரும் வெளியூர் வாகன ஓட்டிகள்",
-       "லாரி, கார், வேன், கன்டெய்னர் லாரி ஓட்டுநர்கள்",
-       "வழி தெரியாமல் பெரும் அவதிப்படுகின்றனர்"
+       "அரசு மருத்துவக் கல்லூரி மருத்துவமனை அமைந்துள்ள பகுதி",
+       "தனியார் மருத்துவமனைகள், ஓட்டல்கள், வீடுகள் உள்ளன",
+       "24 மணி நேரமும் ஆம்புலன்ஸ்கள் இந்தச் சாலையில் செல்கின்றன"
       ]
      },
      {
-      "title": "என்ன கோரிக்கை?",
+      "title": "இரவில் ஆபத்து",
       "lines": [
-       "உடைந்த பலகைகளை அகற்ற வேண்டும்",
-       "புதிய வழிகாட்டி பலகைகளை வைக்க வேண்டும்",
-       "நெடுஞ்சாலை துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்"
+       "அப்பகுதியில் மின் விளக்குகள் சரிவர எரிவதில்லை",
+       "இரவில் டூவீலர்களில் செல்வோர் சாலையில் தவறி விழுகின்றனர்",
+       "குண்டும் குழியுமான சாலையை சீரமைக்க கோரிக்கை"
+      ]
+     },
+     {
+      "title": "அதிகாரிகளிடம்",
+      "lines": [
+       "மாநகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்",
+       "நெடுஞ்சாலைத் துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்",
+       "சாலையைச் சீரமைக்க வேண்டும் என மக்கள் எதிர்பார்க்கின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் மாவட்டத்தில் பல இடங்களில் வழிகாட்டி பலகைகள் உடைந்துள்ளதால் வாகன ஓட்டிகள் பெரும் அவதிப்படுகின்றனர். நெடுஞ்சாலை துறை சார்பில் வைக்கப்பட்டிருந்த இந்த பலகைகளில் ஊர்களின் பெயர்கள் அழிந்துள்ளன. மேலும், சில பலகைகள் உடைந்து தொங்கிய நிலையில் உள்ளன. இந்நிலையில், கரூர் நகரைச் சுற்றி மதுரை, சேலம், திருச்சி தேசிய நெடுஞ்சாலைகளும், கோவை, ஈரோடு மாநில நெடுஞ்சாலைகளும் செல்கின்றன. இதனால், லாரி, கார், வேன் மற்றும் கன்டெய்னர் லாரிகள் தினமும் கரூருக்கு வந்து செல்கின்றன. கரூருக்கு வரும் வெளியூர் வாகன ஓட்டிகள் வழி தெரியாமல் சிரமப்படுகின்றனர். இதையடுத்து, உடைந்த வழிகாட்டி பலகைகளை அகற்றிவிட்டு, புதிய பலகைகளை வைக்க வேண்டும் என வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛣️ கரூரில் உடைந்த வழிகாட்டி பலகைகள்: வாகன ஓட்டிகள் பெரும் அவதி\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் பல இடங்களில் நெடுஞ்சாலை துறை சார்பில் வைக்கப்பட்டுள்ள வழிகாட்டி பலகைகள் உடைந்த நிலையில் உள்ளன.\nசில பலகைகளில் ஊர்களின் பெயர்கள் அழிந்துள்ளன; சில பலகைகள் தொங்கிய நிலையில் உள்ளன.\nகரூருக்கு வரும் வெளியூர் வாகன ஓட்டிகள் வழி தெரியாமல் பெரும் அவதிப்படுகின்றனர்.\nஉடைந்த பலகைகளை அகற்றிவிட்டு, புதிய வழிகாட்டி பலகைகளை நெடுஞ்சாலை துறை அதிகாரிகள் வைக்க வேண்டும் என வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர்.\n\nKarur broken direction boards, motorists struggle | Karur news\n📍 கரூர் மாவட்டம் | 03 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Roads",
-   "prompts": "A large, rusted highway direction board hangs at a precarious angle from a bent metal pole on the shoulder of a busy national highway. The board is visibly damaged, with sections of the metal face missing and the painted surface faded to a dull grey, indicating severe weathering. In the background, a steady stream of heavy goods vehicles, including container lorries and vans, moves along the multi-lane road, illustrating the high traffic volume that relies on these signs. The highway cuts through a semi-urban landscape with sparse greenery and distant industrial structures typical of the Karur district periphery. The scene is captured in bright daylight under a clear sky, highlighting the contrast between the functional road and the defunct signage. The camera is positioned at eye level, 35 mm, wide enough to show the extent of the damage and the flow of traffic. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a single, severely damaged direction board panel attached to a concrete pole. The metal surface is corroded, with large patches of paint peeling away to reveal rusted iron underneath. The structural support brackets are bent, causing the board to tilt sharply downward. No readable text or symbols are visible, only the blank, weathered metal surface that once displayed town names. The background is a soft blur of the highway and passing vehicles, keeping the focus entirely on the broken object. The lighting is harsh midday sun, casting sharp shadows that emphasize the texture of the rust and the depth of the damage. The camera is slightly high, 35 mm, focusing tightly on the broken sign to convey the neglect and the confusion it causes for motorists. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/motorists-find-it-difficult-to-drive-with-broken-guide-board-in-karur/4393020",
-   "published": "2026-12-03T06:40:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/7e995648137dbb8b.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/34e72fd4ffe6873e.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "மாரி கவுண்டன்பாளையத்தில் ரயில்வே பாலத்தில் மின் விளக்கு இல்லாததால் ஓட்டுனர்கள் அவதி",
-   "english_headline": "Maari Goundanpalayam railway bridge has no street lights, drivers and residents suffer; people demand lights be installed",
-   "category": "Roads & Transport",
-   "location": "Maari Goundanpalayam, near Karur, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "பொதுமக்கள் கோரிக்கை",
-    "loc": "மாரி கவுண்டன்பாளையம், கரூர்",
-    "hl1": "மாரி கவுண்டன்பாளையம் விளக்கு இல்லை",
-    "hl2": "வழிப்பறி புகார்; மின்",
-    "slides": [
-     {
-      "title": "எங்கே?",
-      "lines": [
-       "கரூர் அருகே மாரி கவுண்டன்பாளையத்தில் ரயில்வே பாலம்",
-       "வாங்கல் - மண்மங்கலம் இடையே உள்ள பாலம்",
-       "வாகனங்கள் செல்ல கட்டப்பட்ட பாலம்"
-      ]
-     },
-     {
-      "title": "என்ன பிரச்சினை?",
-      "lines": [
-       "பாலத்தில் மின் விளக்கு அமைக்கப்படவில்லை",
-       "இரவு நேரங்களில் வழிப்பறி நடப்பதாகப் புகார்",
-       "வாகன ஓட்டிகள், பொதுமக்கள் பெரும் அவதி"
-      ]
-     },
-     {
-      "title": "ஏன் அதிக வாகனம்?",
-      "lines": [
-       "வாங்கல் - மோகனூர் காவிரி உயர்மட்ட பாலத்துக்குப் பிறகு",
-       "சேலம் தேசிய நெடுஞ்சாலையிலிருந்து வாகனங்கள் அதிகம்",
-       "மோகனூர், காட்டுபுத்தூர் செல்ல இந்த பாலம் வழி"
-      ]
-     },
-     {
-      "title": "கோரிக்கை",
-      "lines": [
-       "உடனடியாக மின் விளக்குகள் அமைக்க வேண்டும்",
-       "பொதுமக்கள், வாகன ஓட்டிகள் எதிர்பார்ப்பு",
-       "அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "மாரி கவுண்டன்பாளையம் ரயில்வே பாலத்தில் மின் விளக்கு இல்லாததால் வாகன ஓட்டிகள் அவதிப்படுகின்றனர். கரூர் அருகே வாங்கல் - மண்மங்கலம் இடையே உள்ள இந்த பாலம், ரயில்வே பாதை அமைக்கும்போது வாகனங்கள் செல்ல கட்டப்பட்டது. ஆனால் அப்போது மின் விளக்கு அமைக்கப்படவில்லை. வாங்கல் - மோகனூர் இடையே காவிரி ஆற்றின் குறுக்கே உயர்மட்ட பாலம் கட்டப்பட்ட பிறகு, இந்த வழியாக வாகனங்கள் அதிகமாகச் செல்கின்றன. சேலம் தேசிய நெடுஞ்சாலையிலிருந்து, நாமக்கல் மாவட்டம் மோகனூர், திருச்சி மாவட்டம் காட்டுபுத்தூர் பகுதிகளுக்கு இந்த பாலம் வழியாக வாகனங்கள் செல்கின்றன. சில நேரங்களில் இரவு நேரங்களில் பாலத்தில் வழிப்பறி நடப்பதாகப் புகார் எழுந்துள்ளது. எனவே பாலத்தில் உடனடியாக மின் விளக்குகளை அமைக்க நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள், வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛤️ மாரி கவுண்டன்பாளையம் ரயில்வே பாலத்தில் மின் விளக்கு இல்லை\n\n📰 முழு விவரம்:\nகரூர் அருகே வாங்கல் - மண்மங்கலம் இடையே மாரி கவுண்டன்பாளையத்தில் உள்ள ரயில்வே பாலத்தில் மின் விளக்குகள் அமைக்கப்படவில்லை.\nவாங்கல் - மோகனூர் இடையே காவிரி ஆற்றின் குறுக்கே உயர்மட்ட பாலம் கட்டப்பட்ட பிறகு, சேலம் தேசிய நெடுஞ்சாலையிலிருந்து மோகனூர், காட்டுபுத்தூர் பகுதிகளுக்கு வாகனங்கள் இந்த பாலம் வழியாக அதிகமாகச் செல்கின்றன.\nஇரவு நேரங்களில் பாலத்தில் வழிப்பறி நடப்பதாகப் புகார் எழுந்துள்ளது.\n📍 இடம்: மாரி கவுண்டன்பாளையம், வாங்கல் - மண்மங்கலம் இடையே, கரூர் அருகே\nℹ️ கோரிக்கை: பாலத்தில் உடனடியாக மின் விளக்குகள் அமைக்க வேண்டும் என பொதுமக்கள், வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர்.\nஇந்தப் பகுதியில் செல்வோர் கவனமாக இருங்கள். தேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nMaari Goundanpalayam railway bridge no street lights | Karur news\n📍 மாரி கவுண்டன்பாளையம், கரூர் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A line of two-wheelers and a lorry crosses a concrete road overbridge over the railway tracks in Maari Goundanpalayam near Karur, at night, with no street lights on the bridge. Only the headlamps of the vehicles light the dark road surface and the grey concrete parapet walls. A few commuters on motorcycles ride slowly, seen from behind, and a town bus waits at the far end of the span. Below, the railway tracks run into the darkness beside a Karur-Salem line embankment, with a few distant houses and tree silhouettes on the flat Karur countryside. Vehicles bunch up on the unlit bridge, showing the danger faced by drivers. Camera at eye level, 35 mm, wide enough to show the full bridge and the tracks beneath, night exposure with warm headlight glow. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the bare concrete parapet and the dark road surface of a railway overbridge in Karur at night, with no lamp posts or street light fittings on the railing. A single two-wheeler's headlight beam falls across the cracked tarmac and the edge of the bridge, while the rails of the railway line glint faintly in the darkness far below. A pair of commuters' shadows stretch across the bridge deck as they ride past. The emptiness of the unlit concrete span shows the lack of lighting. Camera slightly high, 35 mm, shallow depth of field, night with only vehicle headlights as light source. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-due-to-lack-of-lights-on-railway-bridge/4393011",
-   "published": "2026-12-03T06:35:00+05:30",
+   "reel_script": "கரூர் காந்திகிராமத்தில் சாலை பல மாதங்களாக குண்டும் குழியுமாக உள்ளது. இதனால் வாகன ஓட்டிகள் சிரமப்படுகின்றனர். கரூர் - திருச்சி சாலையில் அரசு மருத்துவக் கல்லூரி மருத்துவமனை, தனியார் மருத்துவமனைகள் உள்ளன. இந்தச் சாலையில் 24 மணி நேரமும் ஆம்புலன்ஸ் வாகனங்கள் சென்று வருகின்றன. தனியார் மருத்துவமனைகள், ஓட்டல்கள், தங்கும் விடுதிகள், வர்த்தக நிறுவனங்கள் மற்றும் ஏராளமான வீடுகளும் இந்தப் பகுதியில் உள்ளன. அப்பகுதியில் மின் விளக்குகள் சரிவர எரியவில்லை. இதனால் இரவு நேரத்தில் டூவீலர்களில் செல்வோர் சாலையில் தவறி விழுகின்றனர். எனவே குண்டும் குழியுமான சாலையை சீரமைக்க மாநகராட்சி மற்றும் நெடுஞ்சாலைத் துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 காந்திகிராமம் சாலையில் குண்டும் குழி: வாகன ஓட்டிகள் அவதி\n\n📰 முழு விவரம்:\nகரூர் அருகே காந்திகிராமத்தில், கரூர் - திருச்சி சாலை பல மாதங்களாக குண்டும் குழியுமாக உள்ளது. இதனால் வாகன ஓட்டிகள் பெரும் சிரமம் அடைகின்றனர்.\nஇந்தப் பகுதியில் அரசு மருத்துவக் கல்லூரி மருத்துவமனை, தனியார் மருத்துவமனைகள், ஓட்டல்கள், தங்கும் விடுதிகள், வர்த்தக நிறுவனங்கள் மற்றும் ஏராளமான வீடுகள் உள்ளன. அரசு மற்றும் தனியார் மருத்துவமனைகளுக்கு 24 மணி நேரமும் ஆம்புலன்ஸ்கள் சென்று வருகின்றன.\n🌃 அப்பகுதியில் மின் விளக்குகள் சரிவர எரியாததால், இரவு நேரத்தில் டூவீலர்களில் செல்வோர் சாலையில் தவறி விழுகின்றனர்.\n🛠️ குண்டும் குழியுமான சாலையைச் சீரமைக்க மாநகராட்சி மற்றும் நெடுஞ்சாலைத் துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என மக்கள் கோருகின்றனர்.\n\nGandhigramam Karur road potholes, two-wheeler riders fall at night | Karur news\n📍 காந்திகிராமம், கரூர் மாவட்டம் | 03 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Gandhigramam #KarurNews #கரூர்",
+   "prompts": "A two-wheeler rider steers carefully around a deep, water-filled pothole on the Karur-Trichy road at Gandhigramam, Karur city, while a car and an ambulance wait behind in the same lane. The road is a busy urban arterial with a worn, cracked tarred surface, broken edges and loose gravel, lined on one side by the compound wall of a government medical college hospital, private clinic signboards (text not readable), a row of small shops, and a few two-storey houses. A few other two-wheelers, a cycle and a town bus are visible at a distance, with uneven patches of old repair along the road. Daylight, slightly overcast, with a faint sheen of wet tar from earlier rain. Two riders and a driver are seen from behind and far away. Camera at eye level, 35 mm lens, wide enough to show the full stretch of damaged road and the hospital frontage. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a deep, crumbling pothole on the Karur-Trichy road at Gandhigramam, its edges broken into jagged chunks of tar and loose gravel, filled with muddy rainwater that reflects the grey sky. A two-wheeler's front tyre and a rider's leg in dark trousers are visible at the edge of the frame, slightly out of focus, as if swerving around it. Beside the hole, a dim, unlit street light pole stands on the roadside with its lamp head dark, giving a sense of poor night visibility. The surrounding area is ordinary urban road, with footpath kerbs and a bit of dust. Daylight, overcast. Camera low and close, 50 mm lens, shallow depth of field, focused on the pothole and the unlit pole behind it. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/pedestrians-suffer-due-to-potholes-on-road/4393018",
+   "published": "2026-12-03T06:38:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/4d4d7a4f575f2e0e.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/389181c3bdb44e4f.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/e0417d10ab14288a.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/df1ee8070d4b69c9.jpg"
    ]
   },
   {
-   "tamil_headline": "குளித்தலையில் பஸ் முன்கூட்டியே சென்றதால் பெண் தொழிலாளர்கள் போராட்டம்",
-   "english_headline": "Women farm workers protest at Kulithalai bus stand after buses left ahead of schedule",
+   "tamil_headline": "நெரூர் தார்ச்சாலை விரிவாக்கம்: பணிகள் தொடங்கக் கோரி மக்கள் மறியல்",
+   "english_headline": "Neru residents block road over delayed Rs 26 crore widening of Neru-Thirumukkudalur tar road",
    "category": "Roads & Transport",
-   "location": "Kulithalai bus stand, Kulithalai taluk, Karur district",
+   "location": "Neru, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பேருந்து பிரச்சனை",
-    "loc": "குளித்தலை",
-    "hl1": "குளித்தலையில் பஸ் முன்கூட்டியே",
-    "hl2": "பெண் தொழிலாளர்கள் முற்றுகை",
+    "cat": "சாலை மறியல்",
+    "loc": "நெரூர், கரூர் மாவட்டம்",
+    "hl1": "நெரூரில் சாலை விரிவாக்கம் கோரி மறியல்",
+    "hl2": "ரூ.26 கோடி நிதி ஒதுக்கீடு",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "குளித்தலை பஸ் ஸ்டாண்டில் அரசு பஸ் முற்றுகை",
-       "நேற்று முன்தினம் இரவு <b>8:30</b> மணியளவில் போராட்டம்",
-       "பெண் விவசாயக் கூலித் தொழிலாளர்கள் ஈடுபட்டனர்"
+       "நெரூர் பஸ் ஸ்டாப் பகுதியில் பொதுமக்கள் சாலை மறியல்",
+       "அரசு பஸ்சை சிறைபிடித்து போராட்டம்",
+       "நேற்று காலை நடைபெற்றது"
       ]
      },
      {
-      "title": "ஏன் பிரச்சனை?",
+      "title": "பின்னணி",
       "lines": [
-       "பஸ்கள் வழக்கமான நேரத்துக்கு முன்பே புறப்பட்டன",
-       "காலை <b>6:00</b> மணி பஸ் <b>5:50</b> மணிக்குச் சென்றது",
-       "இதனால் <b>40</b>க்கும் மேற்பட்டோர் வேலைக்குச் செல்ல முடியவில்லை"
+       "நெரூர் முதல் திருமுக்கூடலூர் வரை சாலை விரிவாக்கம்",
+       "தி.மு.க. ஆட்சியில் முடிவு செய்யப்பட்டது",
+       "முதல் கட்டமாக <b>26 கோடி ரூபாய்</b> ஒதுக்கீடு"
       ]
      },
      {
-      "title": "அதிகாரிகள்",
+      "title": "அதிகாரி தகவல்",
       "lines": [
-       "போக்குவரத்து இன்ஸ்பெக்டர், கிளை மேலாளர் பேச்சுவார்த்தை",
-       "இனி சரியான நேரத்தில் அல்லது தாமதமாக இயக்க உத்தரவு",
-       "போராட்டம் கைவிடப்பட்டு 15 நிமிடத்தில் கலைந்தனர்"
+       "கரூர் நெடுஞ்சாலைத் துறை உதவி பொறியாளர் சதாசிவம்",
+       "சாலை விரிவாக்கத்துக்கு நடவடிக்கை எடுக்கப்படும் என",
+       "மக்கள் மறியலை கைவிட்டனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை பஸ் ஸ்டாண்டில் அரசு பஸ் முன்கூட்டியே புறப்பட்டதால் பெண் தொழிலாளர்கள் போராட்டம் நடத்தினர். நேற்று முன்தினம் இரவு 8:30 மணியளவில் பெண் விவசாயக் கூலித் தொழிலாளர்கள் அரசு பஸ்சை முற்றுகையிட்டனர். குளித்தலை அருகே பரளி, மேட்டுமருதூர், கூடலூர், வாலாந்தூர், கருங்களாப்பள்ளி கிராமங்களைச் சேர்ந்த தொழிலாளர்கள் திருச்சி மாவட்டம் எரக்குடி பகுதியில் நெல் நடவு மற்றும் களை எடுக்கும் பணிகளில் 10 ஆண்டுகளுக்கு மேலாக ஈடுபட்டு வருகின்றனர். வழக்கமாக காலை 6:00 மணிக்கு குளித்தலை பஸ் ஸ்டாண்டில் புறப்படும் பஸ், கடந்த இரண்டு நாட்களாக 5:50 மணிக்கே சென்றுவிட்டது. முசிறி பஸ் ஸ்டாண்டிலும் 6:20 மணி பஸ் 6:15 மணிக்குச் சென்றது. இதனால் 40க்கும் மேற்பட்ட பெண் தொழிலாளர்கள் வேலைக்குச் செல்ல முடியாமல் பாதிக்கப்பட்டனர். போக்குவரத்து இன்ஸ்பெக்டர், கிளை மேலாளர் மணிவேல் மற்றும் காவல் உதவி ஆய்வாளர் பாரதி ஆகியோர் பேச்சுவார்த்தை நடத்தினர். இனி பொதுமக்களுக்கு சரியான நேரத்தில் அல்லது தாமதமாக பஸ் இயக்க வேண்டும் என டிரைவர், நடத்துனரிடம் தெரிவிக்கப்பட்டது. இதையடுத்து போராட்டம் கைவிடப்பட்டது. பஸ் ஸ்டாண்டில் 15 நிமிடம் பரபரப்பு நிலவியது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚌 குளித்தலையில் பஸ் முன்கூட்டியே சென்றதால் பெண் தொழிலாளர்கள் போராட்டம்\n\n📰 முழு விவரம்:\nகுளித்தலை பஸ் ஸ்டாண்டில் நேற்று முன்தினம் இரவு 8:30 மணியளவில் பெண் விவசாயக் கூலித் தொழிலாளர்கள் அரசு பஸ்சை முற்றுகையிட்டு போராட்டம் நடத்தினர்.\nகுளித்தலை அருகே பரளி, மேட்டுமருதூர், கூடலூர், வாலாந்தூர், கருங்களாப்பள்ளி கிராமங்களைச் சேர்ந்த தொழிலாளர்கள் திருச்சி மாவட்டம் எரக்குடி பகுதியில் நெல் நடவு, களை எடுக்கும் பணிகளில் ஈடுபடுகின்றனர்.\n🕘 வழக்கமாக குளித்தலையில் காலை 6:00 மணிக்கும், முசிறியில் 6:20 மணிக்கும் புறப்படும் பஸ்கள், கடந்த இரண்டு நாட்களாக 5:50 மற்றும் 6:15 மணிக்கே சென்றுவிட்டன.\n👥 இதனால் 40க்கும் மேற்பட்ட பெண் தொழிலாளர்கள் வேலைக்குச் செல்ல முடியாமல் பாதிக்கப்பட்டனர்.\n👮 போக்குவரத்து இன்ஸ்பெக்டர், அரசு போக்குவரத்துப் பணிமனை கிளை மேலாளர் மணிவேல், எஸ்.ஐ. பாரதி ஆகியோர் பேச்சுவார்த்தை நடத்தினர். இனி பொதுமக்களுக்கு சரியான நேரத்தில் அல்லது தாமதமாக பஸ் இயக்க டிரைவர், நடத்துனரிடம் தெரிவிக்கப்பட்டது.\n✅ இதையடுத்து போராட்டம் கைவிடப்பட்டது. பஸ் ஸ்டாண்டில் 15 நிமிடம் பரபரப்பு நிலவியது.\n\nKulithalai bus left early, women workers protest | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A group of about 40 women farm labourers in cotton sarees stand in a crowd blocking a TNSTC government town bus at the Kulithalai bus stand during the night, around 8:30 pm. The bus stand is lit by overhead lamps, with other town buses parked in the bays and shop shutters closed behind. Women in sarees and towels slung over shoulders stand in front of the bus door, arms folded or hands raised, some carrying cloth bags and water bottles used for field work. Two police constables in khaki stand at the edge of the crowd, and a transport official in a shirt talks with a few women. Seen from a slightly high eye-level angle at about 35 mm, wide enough to show the bus, the crowd and the bus stand platform, with the night sky and sodium light giving a warm glow. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the front destination board and door of a parked red-and-white TNSTC government town bus at the Kulithalai bus stand at night, with a few women's feet and a cloth bag visible at the bottom edge of the frame. The bus bonnet and front wheel are in sharp focus under the bus stand lamps, and behind it blurred women in sarees and khaki-clad police stand in a loose cluster. A bundle of rice seedlings or a farm sack lies on the platform. The scene shows the stopped bus that the women are protesting, with the bus stand's concrete pillars and tube lights in the background. Shot at about 35 mm, eye level, night light with a shallow depth of field. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/women-workers-block-bus-for-taking-it-in-front-of-them/4393115",
-   "published": "2026-12-03T07:01:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('குளித்தலை அருகே பரளி, மேட்டுமருதூர், கூடலூர், வாலாந்தூர், கர')",
+   "reel_script": "கரூர் அருகே நெரூரில் தார்ச்சாலை விரிவாக்கப் பணிகள் தொடங்கக் கோரி பொதுமக்கள் சாலை மறியலில் ஈடுபட்டனர். நேற்று காலை நெரூர் தென்பாகம் உள்ளிட்ட பல்வேறு கிராமப் பகுதிகளைச் சேர்ந்த மக்கள், நெரூர் பஸ் ஸ்டாப் பகுதியில் அரசு பஸ்சை சிறைபிடித்து மறியல் செய்தனர். கரூர் மாவட்டம் நெரூர் முதல் திருமுக்கூடலூர் வரை, புதுப்பாளையம், அரங்கநாதன் பேட்டை வழியாக தார்ச்சாலையை விரிவாக்கம் செய்ய தி.மு.க. ஆட்சியில் முடிவு செய்யப்பட்டது. அதற்காக முதல் கட்டமாக 26 கோடி ரூபாய் நிதி ஒதுக்கப்பட்டது. ஆனால், ஆட்சி மாற்றத்துக்குப் பிறகு சாலைப் பணிகள் தொடங்கப்படவில்லை. இதனால் அதிருப்தியடைந்த மக்கள் போராட்டத்தில் ஈடுபட்டனர். தகவல் அறிந்த கரூர் நெடுஞ்சாலைத் துறை கோட்ட உதவி பொறியாளர் சதாசிவம், சாலை விரிவாக்கத்துக்கு நடவடிக்கை எடுக்கப்படும் என உறுதி அளித்தார். இதையடுத்து மக்கள் மறியலைக் கைவிட்டனர். பின்னர் கரூர் - நெரூர் சாலையில் போலீசார் போக்குவரத்தை சீர் செய்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 நெரூரில் சாலை விரிவாக்கம் கோரி பொதுமக்கள் மறியல்\n\n📰 முழு விவரம்:\nகரூர் அருகே நெரூர் பஸ் ஸ்டாப் பகுதியில் நேற்று காலை பொதுமக்கள் சாலை மறியலில் ஈடுபட்டனர். நெரூர் தென்பாகம் உள்ளிட்ட பல்வேறு கிராமப் பகுதி மக்கள் அரசு பஸ்சை சிறைபிடித்து போராட்டம் நடத்தினர்.\n\nநெரூர் முதல் திருமுக்கூடலூர் வரை புதுப்பாளையம், அரங்கநாதன் பேட்டை வழியாக தார்ச்சாலையை விரிவாக்கம் செய்ய தி.மு.க. ஆட்சியில் முடிவு செய்யப்பட்டது. முதல் கட்டமாக 26 கோடி ரூபாய் நிதியும் ஒதுக்கப்பட்டது.\n\nஆனால், ஆட்சி மாற்றத்துக்குப் பிறகு சாலைப் பணிகள் தொடங்கப்படவில்லை என மக்கள் அதிருப்தி தெரிவித்தனர்.\n\n📍 இடம்: நெரூர் பஸ் ஸ்டாப், கரூர் மாவட்டம்\n👮 நடவடிக்கை: கரூர் நெடுஞ்சாலைத் துறை கோட்ட உதவி பொறியாளர் சதாசிவம், சாலை விரிவாக்கத்துக்கு நடவடிக்கை எடுக்கப்படும் என தெரிவித்தார். இதையடுத்து மக்கள் மறியலைக் கைவிட்டனர். பின்னர் போலீசார் கரூர் - நெரூர் சாலையில் போக்குவரத்தை சீர் செய்தனர்.\n\nஉங்கள் பகுதி சாலைப் பிரச்சினைகளைப் பகிருங்கள்.\n\nNeru road widening protest, Karur | Karur news\n📍 நெரூர், கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Neru #KarurNews #கரூர்",
+   "prompts": "A group of villagers sit and stand across a narrow tar road at a bus stop in Neru village near Karur city, halting a Tamil Nadu state government bus that stands with its front blocked on the road. The protest is about the stalled Rs 26 crore widening of the Neru to Thirumukkudalur road. Seen from a distance behind the crowd, men in shirts and veshti and women in cotton sarees sit on the cracked, narrow black tar surface, some holding up handwritten placards. The bus is a red and white state transport bus with passengers visible through its windows. Along the roadside there is a small bus shelter, a few two-wheelers parked at the edge, and open paddy fields and banana plants stretching beyond. Morning daylight, soft and clear. Shot at eye level with a 35 mm lens, wide enough to show the village road, the stopped bus and the protesting crowd. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a cracked, worn stretch of narrow tar road at the edge of Neru village, showing the uneven, patched surface that residents are protesting about. Loose gravel and pot-marks are visible along the edge where the bitumen has broken away, with a faded white edge line and dusty roadside shoulder. In the background, slightly out of focus, a few villagers stand with their backs to the camera and a state transport bus is parked on the road. Morning daylight with a warm, dry look, banana leaves and paddy fields at the frame edges. Shot at a low angle with a 35 mm lens, shallow depth of field to isolate the damaged road surface. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/people-stage-protest-demanding-extension-of-tarpaulin/4393019",
+   "published": "2026-12-03T06:39:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/f87ded641ca2f3d0.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/6e1e38e139cd1a04.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "அரவக்குறிச்சி: சுங்க கட்டண உயர்வால் மாற்று பாதையில் தனியார் பஸ்கள், பயணிகள் அவதி",
+   "english_headline": "Aravakurichi: private buses take alternate route after toll hike, passengers suffer for over 15 days",
+   "category": "Roads & Transport",
+   "location": "Aravakurichi, Karur district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பேருந்து பயணம்",
+    "loc": "அரவக்குறிச்சி",
+    "hl1": "அரவக்குறிச்சி: மாற்று பாதையில் பஸ்கள்",
+    "hl2": "15 நாளுக்கும் மேல் பயணிகள்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "வேலன்செட்டியூர் சுங்கச்சாவடியில் கட்டணம் உயர்வு",
+       "கரூர் - திண்டுக்கல் தனியார் பஸ்கள் மாற்று பாதையில்",
+       "<b>15 நாட்களுக்கும்</b> மேலாக இந்த நிலை நீடிக்கிறது"
+      ]
+     },
+     {
+      "title": "மாற்று பாதை",
+      "lines": [
+       "கரூரிலிருந்து பள்ளப்பட்டி வழியாக திண்டுக்கல் செல்லும் பஸ்கள்",
+       "சொக்கலாபுரம், பங்கார்பாடி வழியாக செல்கின்றன",
+       "பயணிகளுக்கு கூடுதல் நேரம் ஆகிறது"
+      ]
+     },
+     {
+      "title": "யார் பாதிப்பு?",
+      "lines": [
+       "வேலைக்கு செல்வோர், மாணவர்கள்",
+       "மருத்துவமனைக்கு செல்லும் நோயாளிகள்",
+       "தனியார் பஸ் உரிமையாளர்களும் நஷ்டத்தில்"
+      ]
+     },
+     {
+      "title": "அதிகாரிகளுக்கு",
+      "lines": [
+       "பஸ்கள் வழக்கமான வழித்தடத்தில் இயக்கப்பட வேண்டும்",
+       "போக்குவரத்து துறையும் சுங்கச்சாவடி நிர்வாகமும் நடவடிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அரவக்குறிச்சி பகுதியில் தனியார் பஸ்கள் 15 நாட்களுக்கும் மேலாக மாற்று பாதையில் இயக்கப்படுகின்றன. சேலம் - மதுரை தேசிய நெடுஞ்சாலையில் உள்ள வேலன்செட்டியூர் சுங்கச்சாவடியில் கடந்த மாதம் கட்டணம் உயர்த்தப்பட்டது. இதனால் கரூர் - திண்டுக்கல் இடையே இயக்கப்படும் தனியார் பஸ்கள் சுங்கக் கட்டணத்தைத் தவிர்க்க, சொக்கலாபுரம் மற்றும் பங்கார்பாடி வழியாகச் செல்கின்றன. கரூரிலிருந்து பள்ளப்பட்டி வழியாக திண்டுக்கல் செல்லும் பஸ்களும், திண்டுக்கல்லிலிருந்து கரூர் நோக்கி வரும் பஸ்களும் இதே பாதையில் செல்கின்றன. இதனால் பயணிகள் கூடுதல் நேரம் பயணிக்க வேண்டியுள்ளது. வேலைக்குச் செல்வோர், மாணவர்கள் மற்றும் மருத்துவமனைக்குச் செல்லும் நோயாளிகள் பெரிதும் பாதிக்கப்பட்டுள்ளனர். தனியார் பஸ் உரிமையாளர்களும் இயக்கச் செலவுகளால் நஷ்டத்தைச் சந்திப்பதாகத் தெரிவித்துள்ளனர். பஸ்கள் வழக்கமான வழித்தடத்தில் இயக்கப்படவும், பயணிகளின் சிரமத்தைப் போக்கவும் போக்குவரத்துத் துறை அதிகாரிகளும் சுங்கச்சாவடி நிர்வாகமும் உரிய நடவடிக்கை எடுக்க வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚌 அரவக்குறிச்சி: சுங்க கட்டண உயர்வால் 15 நாட்களுக்கும் மேலாக பயணிகள் அவதி\n\n📰 முழு விவரம்:\nசேலம் - மதுரை தேசிய நெடுஞ்சாலையில் உள்ள வேலன்செட்டியூர் சுங்கச்சாவடியில் கடந்த மாதம் கட்டணம் உயர்த்தப்பட்டது.\nஇதனால் கரூர் - திண்டுக்கல் இடையே இயக்கப்படும் தனியார் பஸ்கள் வழக்கமான வழித்தடத்தைத் தவிர்த்து சொக்கலாபுரம், பங்கார்பாடி வழியாகச் செல்கின்றன.\nகரூரிலிருந்து பள்ளப்பட்டி வழியாக திண்டுக்கல் செல்லும் பஸ்களும், திண்டுக்கல்லிலிருந்து கரூர் நோக்கி வரும் பஸ்களும் கடந்த 15 நாட்களுக்கும் மேலாக மாற்று பாதையில் இயக்கப்படுகின்றன.\nவேலைக்குச் செல்வோர், பள்ளி, கல்லூரி மாணவர்கள், மருத்துவமனைக்குச் செல்லும் நோயாளிகள், அன்றாடத் தேவைகளுக்காக கரூர், திண்டுக்கல் நகரங்களுக்குச் செல்லும் பொதுமக்கள் பாதிக்கப்பட்டுள்ளனர்.\nஇந்த வழித்தடத்தில் ஏற்கனவே இலவச அரசு பஸ்கள் இயக்கப்படும் நிலையில், சுங்க கட்டண உயர்வு மற்றும் இயக்கச் செலவுகளால் தனியார் பஸ்களும் நஷ்டத்தைச் சந்திப்பதாக பஸ் உரிமையாளர்கள் தெரிவித்துள்ளனர்.\nபஸ்கள் வழக்கமான வழித்தடத்தில் இயக்கப்படவும், பயணிகளின் சிரமத்தைப் போக்கவும் போக்குவரத்துத் துறை அதிகாரிகள் மற்றும் சுங்கச்சாவடி நிர்வாகம் உரிய நடவடிக்கை எடுக்க வேண்டும்.\n\nAravakurichi private buses alternate route toll hike | Karur news\n📍 அரவக்குறிச்சி, கரூர் மாவட்டம் | 03 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
+   "prompts": "A private passenger bus turns off a rural road in Aravakurichi, Karur district, onto a narrow diversion lane lined with palm trees, avoiding the national highway toll. The road is a single-lane tar road with dusty shoulders, a few two-wheelers and an autorickshaw passing, and low concrete houses and paddy fields on either side. Several passengers in the bus are visible through its windows, office-goers and school students in Tamil Nadu school uniform, seen from behind or far away. Only the bus, the road and the people's silhouettes are shown, with no readable signboards or bus numbers. The bus is painted in plain colours and moves slowly along the village lane. Daylight, clear sky with some haze. Camera at eye level, 35 mm, wide enough to show the rural road and the bus together. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a bus passenger's hand gripping a metal handrail inside a crowded private bus, with a bag of school books and a steel tiffin carrier resting on the seat beside, the window showing a glimpse of a dusty village road with paddy fields and a distant toll barrier arm raised beyond. The passengers are seen only partly and from behind, slightly blurred. Daylight through the window, warm and mild. Camera close and slightly high, 35 mm, focused on the handrail and seat while keeping the road visible through the glass. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/passengers-suffer-as-private-buses-take-alternate-route-due-to-duty-hike/4393032",
+   "published": "2026-12-03T06:42:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 98 words; need 99-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/ea1b7e32b365939a.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/070ee3256aac8c31.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/889d84a308eb44c8.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/b84f657d2a3052f4.jpg"
    ]
   }
  ]
