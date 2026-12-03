@@ -3,134 +3,74 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/high-court-orders-extension-registration-documents-temple-lands-in-karur/amp",
-  "manual link added: https://www.dinakaran.com/district/karur-031226-3/amp",
+  "manual link added: https://tamil.samayam.com/tamil-nadu/news/cm-vijay-norway-visit-karur-cbi-investigation-on-dec-7-behind-political-controversy/articleshow/136411819.cms",
+  "manual link added: https://www.dinakaran.com/news/high-court-orders-extension-registration-documents-temple-lands-in-karur",
   "candidate filter: collected=2",
   "to write: 2 Karur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
   "candidates waiting: 2 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/district/karur-031226-3/amp",
   "try (N) manual=True: https://www.dinakaran.com/news/high-court-orders-extension-r",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/cm-vijay-norway-vi",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
   "filed: 2 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
-  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (3s)",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok gemini/gemini-3-flash-preview (45s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "தோகைமலை அருகே பெண்ணை தாக்கியதாக 3 பேர் மீது வழக்கு",
-   "english_headline": "Three men booked for attacking a woman near Thogaimalai, Karur district",
-   "category": "Crime & Safety",
-   "location": "Thogaimalai, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குற்றச் செய்தி",
-    "loc": "தோகைமலை, கரூர் மாவட்டம்",
-    "hl1": "தோகைமலை அருகே பெண்ணை 3 பேர் மீது வழக்கு",
-    "hl2": "போலீசார் விசாரணை",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "தோகைமலை அருகே சுதா (38 வயது) என்ப பெண் தாக்கப்பட்டார்",
-       "முன்விரோதத்தில் 3 பேர் வீட்டுக்குள் புகுந்து தாக்கினர்",
-       "சுதா தோகைமலை தனியார் மருத்துவமனையில் சிகிச்சை பெற்றார்"
-      ]
-     },
-     {
-      "title": "பின்னணி",
-      "lines": [
-       "சமூக வலைதளத்தில் தவறாகப் பரப்பியது தொடர்பாக முன்விரோதம்",
-       "இரு தரப்பினருக்கும் இடையே பிரச்சனை இருந்து வந்தது",
-       "8.11.2026 அன்று சுதா குடும்பத்துடன்"
-      ]
-     },
-     {
-      "title": "வழக்கு",
-      "lines": [
-       "ரஞ்சித் (எ) பாலசுப்பிரமணி, சங்கர், மகேந்திரன் மீது வழக்கு",
-       "சுதா தோகைமலை போலீசில் புகார் அளித்தார்",
-       "போலீசார் விசாரணை நடத்தி வருகின்றனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "தோகைமலை அருகே பெண் ஒருவரைத் தாக்கிய 3 பேர் மீது வழக்குப் பதிவு செய்யப்பட்டுள்ளது. கரூர் மாவட்டம் நாகனூர் ஊராட்சி வத்தப்பிள்ளையூர் பகுதியைச் சேர்ந்த தமிழ்ச்செல்வம் மனைவி சுதா, 38 வயது பெண். தொண்டமாங்கிணம் ஊராட்சி எரிச்சலூர் பகுதியைச் சேர்ந்த ரஞ்சித் (எ) பாலசுப்பிரமணி, சங்கர், மகேந்திரன் ஆகிய 3 பேரும் சுதா குறித்து சமூக வலைதளத்தில் தவறாகப் பரப்பியதாகத் தெரிகிறது. இது தொடர்பாக இரு தரப்பினருக்கும் இடையே பிரச்சனை ஏற்பட்டு, முன்விரோதம் இருந்து வந்ததாகக் கூறப்படுகிறது. கடந்த 8.11.2026 அன்று சுதா தனது குடும்பத்துடன் சாப்பிட்டுக் கொண்டிருந்தபோது, அங்கு சென்ற 3 பேரும் தகாத வார்த்தைகளால் திட்டி, அத்துமீறி நுழைந்து, சுதாவைத் தாக்கி மிரட்டியதாகத் தெரிகிறது. காயமடைந்த சுதா, தோகைமலை பகுதியில் உள்ள தனியார் மருத்துவமனையில் சிகிச்சை பெற்றார். இதுகுறித்து சுதா தோகைமலை போலீசில் புகார் அளித்தார். புகாரின் அடிப்படையில் 3 பேர் மீதும் வழக்குப் பதிவு செய்த போலீசார் விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 தோகைமலை அருகே பெண்ணைத் தாக்கிய 3 பேர் மீது வழக்கு\n\n📰 முழு விவரம்:\nதோகைமலை அருகே நாகனூர் ஊராட்சி வத்தப்பிள்ளையூர் பகுதியைச் சேர்ந்த தமிழ்ச்செல்வம் மனைவி சுதா (38 வயது) என்பவரை, தொண்டமாங்கிணம் ஊராட்சி எரிச்சலூர் பகுதியைச் சேர்ந்த ரஞ்சித் (எ) பாலசுப்பிரமணி, சங்கர், மகேந்திரன் ஆகிய 3 பேர் தாக்கியதாகப் புகார் கூறப்பட்டுள்ளது.\nசுதா குறித்து 3 பேரும் சமூக வலைதளத்தில் தவறாகப் பரப்பியதாகத் தெரிகிறது. இது தொடர்பாக சுதா தரப்பினருக்கும் ரஞ்சித் (எ) பாலசுப்பிரமணி, சங்கர், மகேந்திரன் தரப்பினருக்கும் பிரச்சனை ஏற்பட்டு, முன்விரோதம் இருந்ததாகக் கூறப்படுகிறது.\n🗓️ கடந்த 8.11.2026 அன்று சுதா குடும்பத்துடன் சாப்பிட்டுக் கொண்டிருந்தபோது, 3 பேரும் அத்துமீறி நுழைந்து தகாத வார்த்தைகளால் திட்டி, தாக்கி மிரட்டியதாகத் தெரிகிறது.\n🏥 காயமடைந்த சுதா தோகைமலை பகுதியில் உள்ள தனியார் மருத்துவமனையில் சிகிச்சை பெற்றார்.\n👮 சுதா தோகைமலை போலீசில் புகார் அளித்தார். அதன் பேரில் 3 பேர் மீதும் வழக்குப் பதிவு செய்த போலீசார் விசாரணை நடத்தி வருகின்றனர்.\n\nThogaimalai woman attacked, three booked | Karur news\n📍 தோகைமலை, கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Thogaimalai #KarurNews #கரூர்",
-   "prompts": "A Tamil Nadu police officer in khaki uniform stands at the gate of a modest village house near Thogaimalai in Karur district, taking a written complaint from a woman seen from behind in a cotton saree. The house has a red-oxide tiled roof, a green-painted wooden door frame and a small concrete courtyard with a neem tree in the background. Two family members, a man in a white shirt and a young girl in a yellow salwar, stand quietly beside her, looking down. A two-wheeler is parked near the gate, and the officer holds a notebook. It is bright morning sun with a clear deep-blue sky and a few clouds, giving strong light and shadow with rich, natural colours in the saree and paint. The mood is serious and respectful, with softer daylight and calm tones, shot with a professional DSLR at 35 mm, eye level, the main subject large and in the centre with a clean simple foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close-up of a wooden dining mat on the floor of a modest village house in Thogaimalai, with a steel plate, a tumbler of water and a half-eaten meal of rice and sambar, showing the moment of interruption. Beside it lies a folded cotton saree in deep maroon, and a few steel utensils are scattered. The floor is cement with a faded red-oxide finish, and soft light from a window falls across the plate, with warm shadows and crisp detail. The colours are rich but natural: the red of the saree, the bright steel and the green of a banana leaf. The mood is calm and sombre, with muted tones and softer daylight, shot with a professional DSLR at 35 mm, eye level and slightly high, the plate large and in the centre with a clean simple foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
-   "source": "https://www.dinakaran.com/district/karur-031226-3/amp",
-   "published": "2026-12-03T05:56:12+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/f10606e34d93e417.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/c463c1c92663da15.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் கோயில் நிலங்கள் பத்திரப்பதிவுக்கு இடைக்காலத் தடை நீட்டிப்பு",
-   "english_headline": "High Court extends interim stay on registration of Karur temple inam lands; final hearing on 17th",
+   "tamil_headline": "கரூர் வழக்கில் சிபிஐ அறிக்கை டிச. 7ல் தாக்கல்; முதல்வர் விஜய் நார்வே பயணம் திட்டம்",
+   "english_headline": "CBI report on Karur stampede case may be filed on Dec 7; CM Vijay plans Norway trip the same day",
    "category": "Government & Services",
    "location": "Karur district",
    "importance": "High",
@@ -138,48 +78,117 @@
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "நீதிமன்ற உத்தரவு",
+    "cat": "கரூர் வழக்கு",
     "loc": "கரூர் மாவட்டம்",
-    "hl1": "கோயில் நிலப் தடை நீட்டிப்பு",
-    "hl2": "17ம் தேதி இறுதி விசாரணை",
+    "hl1": "டிச. 7ல் கரூர் வழக்கு சிபிஐ அறிக்கை",
+    "hl2": "விஜய் நார்வே பயணம் திட்டம்",
     "slides": [
      {
-      "title": "என்ன உத்தரவு?",
+      "title": "சிபிஐ அறிக்கை",
       "lines": [
-       "கோயில் இனாம் நிலங்களைப் பத்திரப்பதிவு செய்ய விதிக்கப்பட்ட",
-       "உயர் நீதிமன்றக் கிளை இந்த உத்தரவைப் பிறப்பித்தது"
+       "கரூர் கூட்ட நெரிசல் வழக்கு விசாரணை அறிக்கை <b>டிசம்பர்",
+       "41 பேர் உயிரிழந்த சம்பவம் தொடர்பான அறிக்கை",
+       "தாமதம், அனுமதி, வெளியேற வழி குறித்து விடை கிடைக்கும் என"
       ]
      },
      {
-      "title": "எப்போது விசாரணை?",
+      "title": "முதல்வர் பயணம்",
       "lines": [
-       "வழக்கின் இறுதி விசாரணை <b>17ம் தேதி</b> நடைபெறும்",
-       "நீதிபதிகள் இதைத் தெரிவித்தனர்"
+       "டிசம்பர் 7 முதல் 12 வரை முதல்வர் விஜய் நார்வே பயணம் திட்டம்",
+       "முதலீடுகளை ஈர்ப்பதற்காக பயணம் என கூறப்படுகிறது",
+       "மத்திய அரசிடம் அனுமதி கேட்கப்பட்டுள்ளதாக தகவல்"
       ]
      },
      {
-      "title": "கவனிக்க வேண்டியவை",
+      "title": "நோபல் விழா",
       "lines": [
-       "கோயில் இனாம் நிலங்கள் தொடர்பான பத்திரப்பதிவுகளில் கவனம் தேவை",
-       "இறுதி முடிவுக்கு 17ம் தேதி வரை காத்திருங்கள்"
+       "டிசம்பர் 10 ஓஸ்லோவில் அமைதிக்கான நோபல் பரிசு விழா",
+       "நவநீதம் பிள்ளைக்கு 2026 அமைதிக்கான நோபல் பரிசு",
+       "விழாவில் பங்கேற்க முதல்வருக்கு அழைப்பு"
+      ]
+     },
+     {
+      "title": "மத்திய அரசு",
+      "lines": [
+       "பயணத்திற்கு மத்திய அரசு மறுப்பு தெரிவித்ததாக கூறப்படுகிறது",
+       "மத்திய அரசின் அறிவிப்புக்குப் பிறகு முடிவு என தமிழக அரசு",
+       "இவை அனைத்தும் கூறப்படும் தகவல்களே"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் மாவட்டத்தில் கோயில் இனாம் நிலங்களைப் பத்திரப்பதிவு செய்வதற்கான இடைக்காலத் தடை நீட்டிக்கப்பட்டுள்ளது. இந்த உத்தரவை உயர் நீதிமன்றக் கிளை பிறப்பித்துள்ளது. கோயில் இனாம் நிலங்களைப் பத்திரப்பதிவு செய்வதற்கு முன்பு விதிக்கப்பட்ட இடைக்காலத் தடையே இப்போது நீட்டிக்கப்பட்டுள்ளது. இந்த வழக்கின் இறுதி விசாரணை வரும் 17ஆம் தேதி நடைபெறும் என்று நீதிபதிகள் தெரிவித்தனர். இறுதி முடிவு வரும் வரை பொதுமக்கள் இதுகுறித்த அறிவிப்புகளைக் கவனித்து வாருங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚖️ கரூர் கோயில் நிலங்கள் பத்திரப்பதிவுக்கு இடைக்காலத் தடை நீட்டிப்பு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் கோயில் இனாம் நிலங்களைப் பத்திரப்பதிவு செய்ய விதிக்கப்பட்ட இடைக்காலத் தடையை உயர் நீதிமன்றக் கிளை நீட்டித்து உத்தரவிட்டுள்ளது.\n🗓️ நாள்: வரும் 17ஆம் தேதி வழக்கின் இறுதி விசாரணை நடைபெறும் என நீதிபதிகள் தெரிவித்துள்ளனர்.\n\nKarur temple land registration stay extended by High Court | Karur news\n📍 கரூர் மாவட்டம் | 03 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A row of judges and lawyers in black coats and white bands sit in a high-ceilinged Tamil Nadu High Court courtroom, their faces turned away from the camera, as a senior judge presides from a raised wooden bench in the centre. Warm daylight streams through tall arched windows, casting soft golden light across the polished wooden floor and the deep maroon curtains. In the foreground, lawyers in black gowns sit at a long wooden table stacked with bound case files, while a few litigants in cotton shirts and sarees sit far back on wooden benches, seen from behind. The colours are rich and dignified: dark wood, deep red and cream walls, black robes and white bands, with crisp detail and strong contrast in the light. The mood is formal, respectful and calm. Shot on a professional DSLR, 35 mm, eye level, the judges' bench large and central in the frame, with a clean wooden table in the foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close-up of a stack of old bound legal documents and a pen resting on a dark wooden table, with a small brass desk bell beside them, while a blurred courtroom with judges' benches and a window of soft daylight sits in the background. The case files show their age with worn edges and faded covers, and the warm wood tones contrast with the crisp white paper. A few lawyers in black coats are visible far behind, slightly out of focus, while a faint view of a temple gopuram beyond the courtroom window hints at Karur's temple lands. The light is clean morning daylight with soft shadows, colours rich and natural, mood calm and serious. Shot on a professional DSLR, 35 mm, the documents large and in the centre of the frame, with a clean foreground of polished wood. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
-   "source": "https://www.dinakaran.com/news/high-court-orders-extension-registration-documents-temple-lands-in-karur/amp",
-   "published": "2026-12-03T15:28:17+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "reel_script": "கரூர் வழக்கில் சிபிஐ அறிக்கை டிசம்பர் 7ஆம் தேதி தாக்கல் செய்யப்படலாம். கரூர் கூட்ட நெரிசல் சம்பவத்தில் 41 பேர் உயிரிழந்தனர். இந்த வழக்கில் சிபிஐ விசாரணை அறிக்கை டிசம்பர் 7ஆம் தேதி தாக்கல் செய்யப்பட உள்ளதாகக் கூறப்படுகிறது. கூட்டத்தில் விஜய் தாமதமாக வந்தாரா, அனுமதியின்றி அதிகக் கூட்டம் கூட்டப்பட்டதா, வெளியேற வழியும் குடிநீர் வசதியும் இல்லாமல் போனதற்கு யார் காரணம் என்ற கேள்விகளுக்கு விசாரணையில் விடை கிடைக்கும் எனத் தகவல். இதே நாளில் முதல்வர் விஜய் முதலீடுகளை ஈர்க்க நார்வே செல்ல திட்டமிட்டுள்ளதாகக் கூறப்படுகிறது. டிசம்பர் 7 முதல் 12ஆம் தேதி வரை அவர் பயணம் செய்ய உள்ளார். இந்தப் பயணத்துக்கு மத்திய அரசிடம் அனுமதி கேட்கப்பட்டுள்ளது. ஆனால் பயணத்திற்கு மத்திய அரசு மறுப்பு தெரிவித்ததாகக் கூறப்படுகிறது. டிசம்பர் 10ஆம் தேதி ஓஸ்லோவில் நடைபெறும் அமைதிக்கான நோபல் பரிசு விழாவிலும் அவர் பங்கேற்க அழைப்பு விடுக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ கரூர் வழக்கு: சிபிஐ அறிக்கை டிச. 7ல் தாக்கல்?\n\n📰 முழு விவரம்:\n41 பேர் உயிரிழந்த கரூர் கூட்ட நெரிசல் சம்பவம் தொடர்பான சிபிஐ விசாரணை அறிக்கை டிசம்பர் 7ஆம் தேதி தாக்கல் செய்யப்பட உள்ளதாகக் கூறப்படுகிறது. முதல்வர் விஜய் டிசம்பர் 7 முதல் 12 வரை நார்வே செல்ல திட்டமிட்டுள்ளதாகவும், அதற்கு மத்திய அரசிடம் அனுமதி கேட்கப்பட்டுள்ளதாகவும் தகவல். மத்திய அரசு மறுப்பு தெரிவித்ததாகக் கூறப்படுகிறது. டிசம்பர் 10ஆம் தேதி ஓஸ்லோவில் நடைபெறும் அமைதிக்கான நோபல் பரிசு விழாவில் பங்கேற்க முதல்வருக்கு அழைப்பு விடுக்கப்பட்டுள்ளது.\n📅 சிபிஐ அறிக்கை: டிசம்பர் 7\n✈️ நார்வே பயணம்: டிசம்பர் 7 – 12\n🏅 நோபல் விழா: டிசம்பர் 10, ஓஸ்லோ\n\nKarur case CBI report Dec 7, CM Vijay Norway trip | Karur news\n📍 கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #KarurNews #கரூர் #Karur",
+   "prompts": "A government official in a crisp white shirt sits at a long wooden table in a Tamil Nadu state government office, a stack of case files and a neat bundle of papers placed in front of him, while two aides in formal shirts stand behind, seen from behind and slightly blurred. The room is a government secretariat hall in Karur district's administrative context with cream-painted walls, a tall window letting in soft daylight, and a framed plain wall behind the table. The atmosphere is serious and subdued: warm soft daylight, muted cream and wood tones with a deep blue file folder as the one accent, calm and respectful. Shot as a professional DSLR photo, 35 mm, eye level, the table and papers large and centred, clean simple foreground of polished floor, no readable text or faces. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close-up of a neat stack of official case files and a bound report sitting on a polished wooden table, with a few loose papers beside them and a ballpoint pen resting across the top, in a government office in Karur district. Soft morning light from a side window falls across the paper and wood, creating gentle shadows; the palette is calm cream paper, warm brown wood and a dark blue folder. Shot as a professional DSLR photo, 35 mm, slightly high angle, the stack of files large and centred in the frame, clean blurred background, no readable text or logos. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide view of a state government meeting hall in Karur district with rows of wooden chairs and a long table at the front, a few officials and diplomats in formal clothes seen from behind, sitting and standing near the table, while a small group of onlookers waits near the doorway. Bright clear daylight comes through tall windows, with a clear deep-blue sky visible outside, warm cream walls and a green potted plant adding colour. Calm, respectful mood with natural colours. Shot as a professional DSLR photo, 35 mm, eye level from the back of the room, the table and group centred, clean foreground of chair backs, no readable text, signboards or recognisable faces. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://tamil.samayam.com/tamil-nadu/news/cm-vijay-norway-visit-karur-cbi-investigation-on-dec-7-behind-political-controversy/articleshow/136411819.cms",
+   "published": "2026-12-03T15:13:35+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/fb14eff1f3e7529d.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/77300afdbb97d28e.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/dad83d40aedec3c5.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/4cb9c38443774671.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/b637914ede46a367.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கரூர் கோயில் நில பதிவு தடை 17ம் தேதி வரை நீட்டிப்பு",
+   "english_headline": "Karur High Court extends stay on temple land registration till Dec 17",
+   "category": "Government & Services",
+   "location": "Karur district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "நீதிமன்ற உத்தரவு",
+    "loc": "கரூர் மாவட்டம்",
+    "hl1": "கரூர் கோயில் நில பதிவு தடை நீட்டிப்பு",
+    "hl2": "17ம் தேதி இறுதி விசாரணை",
+    "slides": [
+     {
+      "title": "நீதிமன்ற உத்தரவு",
+      "lines": [
+       "கரூர் மாவட்ட கோயில் இனாம் நிலங்கள்",
+       "பத்திரப்பதிவு செய்ய இடைக்கால தடை",
+       "உயர் நீதிமன்றம் உத்தரவு பிறப்பித்தது"
+      ]
+     },
+     {
+      "title": "தடை நீட்டிப்பு",
+      "lines": [
+       "இடைக்கால தடை நீட்டிப்பு செய்யப்பட்டது",
+       "வரும் <b>17</b>ம் தேதி இறுதி விசாரணை",
+       "நீதிபதிகள் இந்த தகவலை தெரிவித்தனர்"
+      ]
+     },
+     {
+      "title": "அடுத்த படி",
+      "lines": [
+       "17ம் தேதி வழக்கின் இறுதி விசாரணை நடைபெறும்",
+       "அதற்கு முன் பதிவு செயல்முறை நிறுத்தம்",
+       "மக்கள் இந்த தேதியை கவனிக்க வேண்டும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூர் மாவட்ட கோயில் இனாம் நிலங்கள் பத்திரப்பதிவு செய்ய இடைக்கால தடை நீட்டிப்பு செய்யப்பட்டது. உயர் நீதிமன்றக் கிளை இந்த உத்தரவை பிறப்பித்தது. கோயில் இனாம் நிலங்களை பத்திரப்பதிவு செய்ய முன்வைக்கப்பட்ட வழக்கு தொடர்ந்துள்ளது. நீதிபதிகள் வரும் 17ம் தேதி இந்த வழக்கின் இறுதி விசாரணை நடைபெறும் என தெரிவித்தனர். இதற்கு முன் பத்திரப்பதிவு செயல்முறை நிறுத்தம் செய்யப்பட்டுள்ளது. 17ம் தேதி வரை இந்த இடைக்கால தடை நிலைபெறும். மாவட்ட மக்கள் இந்த நீதிமன்ற உத்தரவை கவனமாக பார்த்துக்கொள்ள வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ கரூர் கோயில் இனாம் நிலங்கள் பத்திரப்பதிவு தடை 17ம் தேதி வரை நீட்டிப்பு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் உள்ள கோயில் இனாம் நிலங்களை பத்திரப்பதிவு செய்ய முன்வைக்கப்பட்ட வழக்கில் உயர் நீதிமன்றம் முக்கிய உத்தரவு பிறப்பித்துள்ளது. நீதிமன்றம் பத்திரப்பதிவு செய்ய விதிக்கப்பட்ட இடைக்கால தடையை நீட்டிப்பு செய்துள்ளது. நீதிபதிகள் வரும் 17ம் தேதி இந்த வழக்கின் இறுதி விசாரணை நடைபெறும் என தெரிவித்தனர். 17ம் தேதி வரை கோயில் இனாம் நிலங்கள் பத்திரப்பதிவு செயல்முறை நிறுத்தம் செய்யப்பட்டுள்ளது. மாவட்ட மக்கள் இந்த நீதிமன்ற உத்தரவை கவனமாக பார்த்துக்கொள்ள வேண்டும்.\n\n📍 இடம்: கரூர் மாவட்டம்\n🗓️ நாள்: 17ம் தேதி\nℹ️ மக்கள் கவனத்திற்கு: 17ம் தேதி வரை பத்திரப்பதிவு தடை நிலைபெறும்\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nKarur temple land registration stay extended | Karur news\n📍 Karur district | 03 Dec 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n#Karur360 #Karur #KarurNews #கரூர் #TempleLand",
+   "prompts": "A row of lawyers in black coats and white shirts sit on wooden benches inside a high court courtroom in Karur district, a stack of legal files and land documents lying on the table in front of them, while a judge's bench stands empty and sunlit under tall ceiling fans. The room has cream-painted walls, a carved wooden dais and a Tamil Nadu state emblem-free plain back wall. Morning light falls through tall windows, creating strong shadows across the polished floor. Colours are rich and natural: deep brown wood, white shirts, black coats, and a bright blue file folder. Seen from behind at eye level with a professional DSLR, 35 mm lens, the main bench and stacked documents large and centred, a clean simple foreground of wooden bench backs. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nClose-up detail of a neat pile of old land registration papers tied with red cloth on a wooden table inside a government office in Karur, a brass inkwell and a rubber stamp placed beside them. The paper edges are slightly yellowed and the ink looks dark and crisp. Soft warm light from a nearby window falls across the table, creating gentle shadows and rich textures. Background is softly blurred with a glimpse of a wooden almirah full of bound registers. Colours are warm and natural: cream paper, deep red cloth, brown wood. Captured at eye level with a 35 mm lens, the document bundle large and centred, calm and respectful in mood. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinakaran.com/news/high-court-orders-extension-registration-documents-temple-lands-in-karur",
+   "published": "2026-12-03T15:28:17+05:30",
+   "verification": "DRAFT (groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft groq/qwen/qwen3.8-27b, 1 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/cb40db4bc5e3b5ca.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/101471aa0cd35dea.jpg"
    ]
   }
  ]
