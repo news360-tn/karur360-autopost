@@ -3,21 +3,29 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-call-to-apply-for-milling-training/4391860",
-  "candidate filter: collected=1",
-  "to write: 1 Karur district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/02/case-registered-against-youth",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/02/6-kg-of-ganja-smuggled-by-car-from-odisha-seized",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/prevention-of-atrocities-act-case-against-dmk-mp-doctor-s-son-quashed/4392272",
+  "candidate filter: collected=3",
+  "to write: 3 Karur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/prevention-of",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "NOT filed (N) தி.மு.க., – எம்.பி., கலாநிதி மகன் மீதான வன்கொடுமை : not Karur district news (the story's first lines name another place and no Karur place)",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
-  "filed: 1 Karur district stories (target 1), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min",
+  "filed: 2 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
@@ -25,90 +33,180 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர்: சி.என்.சி. மில்லிங் பயிற்சிக்கு தாட்கோ மூலம் விண்ணப்பிக்கலாம்",
-   "english_headline": "Karur: Apply for free four-month CNC milling training through TAHDCO",
-   "category": "Education",
-   "location": "Karur district",
-   "importance": "High",
-   "scope": "district",
+   "tamil_headline": "தோழிக்கு கொலை மிரட்டல்: இளைஞர் மீது வழக்கு",
+   "english_headline": "Youth booked for death threat to friend who asked back gold and cash",
+   "category": "Crime & Safety",
+   "location": "Thirukkadudurai, Karur district",
+   "importance": "Medium",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பயிற்சி வாய்ப்பு",
-    "loc": "கரூர் மாவட்டம்",
-    "hl1": "கரூரில் இலவச சி.என்.சி. பயிற்சி",
-    "hl2": "பிளஸ் 2 படித்தவர்கள்",
+    "cat": "குற்றச் செய்தி",
+    "loc": "திருக்காடுதுறை",
+    "hl1": "திருக்காடுதுறை: தோழிக்கு மிரட்டல்",
+    "hl2": "இளைஞர் மீது வழக்குப் பதிவு",
     "slides": [
      {
-      "title": "பயிற்சி என்ன?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "மில்லிங் மெசின் ஆப்பரேட்டர் பயிற்சி",
-       "நான்கு மாத காலம் <b>இலவசம்</b>",
-       "தாட்கோ, மத்திய பெட்ரோ கெமிக்கல்ஸ் நிறுவனம் சார்பில்"
+       "தோழியிடம் நகையும் பணமும் வாங்கிய இளைஞர்",
+       "கொலை மிரட்டல் விடுத்ததாகப் புகார்",
+       "போலீசார் வழக்குப் பதிந்து விசாரணை"
       ]
      },
      {
-      "title": "யார் சேரலாம்?",
+      "title": "யார்? எங்கே?",
       "lines": [
-       "எஸ்.சி., எஸ்.டி. பிரிவு பிளஸ் 2 தேர்ச்சி பெற்றவர்கள்",
-       "வயது <b>18 முதல் 35</b> வரை",
-       "குடும்ப வருமானம் ஆண்டுக்கு <b>₹4 லட்சத்துக்குள்</b>"
+       "கரைப்பாளையம் கணக்கன்காடு பகுதி பெண், <b>26</b> வயது",
+       "பொத்தனூரைச் சேர்ந்த <b>32</b> வயது கோபிநாத்",
+       "திருக்காடுதுறை அருகே பேருந்து நிறுத்தம்"
       ]
      },
      {
-      "title": "வேலை வாய்ப்பு",
+      "title": "பின்னணி",
       "lines": [
-       "பயிற்சி முடிந்ததும் தகுதியானவர்களுக்கு வேலை",
-       "ஆரம்ப மாத சம்பளம் <b>₹18,000 முதல் ₹22,000</b> வரை",
-       "இருபாலரும் விண்ணப்பிக்கலாம்"
+       "ஓராண்டுக்கு முன் <b>9 பவுன்</b> தங்க நகைகள் வாங்கினார்",
+       "மேலும் <b>ரூ.2.25 லட்சம்</b> கடனாக வாங்கினார்",
+       "நீண்ட நாள் ஆகியும் திருப்பித் தரவில்லை"
       ]
      },
      {
-      "title": "விண்ணப்பிக்க",
+      "title": "புகார்",
       "lines": [
-       "தாட்கோ இணையதளத்தில் பதிவு செய்யலாம்",
-       "தாட்கோ இணையதள முகவரி: www.tahdco.com",
-       "கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார்"
+       "செவ்வாய்க்கிழமை நகை, பணம் கேட்டபோது மிரட்டல்",
+       "புதன்கிழமை வேலாயுதம்பாளையம் காவல் நிலையத்தில் புகார்",
+       "காவல் ஆய்வாளர் நந்தகுமார் விசாரிக்கிறார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் மாவட்டத்தில் பிளஸ் 2 தேர்ச்சி பெற்ற எஸ்.சி., எஸ்.டி. இளைஞர்களுக்கு இலவச சி.என்.சி. மில்லிங் பயிற்சி வாய்ப்பு கிடைத்துள்ளது. தாட்கோ மற்றும் மத்திய பெட்ரோ கெமிக்கல்ஸ் பொறியியல் மற்றும் தொழில்நுட்ப நிறுவனம் சார்பில் இந்தப் பயிற்சி நடத்தப்படுகிறது. மில்லிங் மெசின் ஆப்பரேட்டர் மற்றும் புரோகிராமர் பயிற்சி நான்கு மாத காலம் நடைபெறும். இருபாலரும் இதில் சேரலாம். வயது 18 முதல் 35க்குள் இருக்க வேண்டும். குடும்ப வருமானம் ஆண்டுக்கு 4 லட்சம் ரூபாய்க்குள் இருக்க வேண்டும். பயிற்சி முடிந்ததும் தகுதியானவர்களுக்கு ஆரம்ப மாத சம்பளம் 18,000 முதல் 22,000 ரூபாய் வரை வேலை வாய்ப்பு ஏற்படுத்தித் தரப்படும். பயிற்சியில் சேர விரும்புவோர் தாட்கோ இணையதளத்தில் பதிவு செய்யலாம் என கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛠️ கரூரில் இலவச சி.என்.சி. மில்லிங் பயிற்சி: பிளஸ் 2 படித்தவர்களுக்கு வேலை வாய்ப்பு\n\n📰 முழு விவரம்:\nதாட்கோ மற்றும் மத்திய பெட்ரோ கெமிக்கல்ஸ் பொறியியல் மற்றும் தொழில்நுட்ப நிறுவனம் சார்பில் எஸ்.சி., எஸ்.டி. பிரிவில் பிளஸ் 2 தேர்ச்சி பெற்ற இருபாலருக்கு, மில்லிங் மெசின் ஆப்பரேட்டர் மற்றும் புரோகிராமர் (சி.என்.சி. மில்லிங்) திறன் பயிற்சி நான்கு மாத காலம் இலவசமாக வழங்கப்படுகிறது.\nபயிற்சி முடிந்ததும் தகுதியானவர்களுக்கு ஆரம்ப மாத சம்பளம் 18,000 முதல் 22,000 ரூபாய் வரை வேலை வாய்ப்பு ஏற்படுத்தித் தரப்படும்.\n\n👥 தகுதி: வயது 18 முதல் 35க்குள்; குடும்ப வருமானம் ஆண்டுக்கு 4 லட்சம் ரூபாய்க்குள்\n📝 விண்ணப்பிக்கும் முறை: தாட்கோ இணையதளத்தில் பதிவு செய்யலாம்\n🌐 இணையதள முகவரி: www.tahdco.com\n📢 கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார்.\n\nKarur free CNC milling training TAHDCO | Karur news\n📍 கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #வேலைவாய்ப்பு #கரூர்",
-   "prompts": "Inside a bright industrial training workshop in Karur district, a row of CNC milling machines stands on a concrete floor, with a young instructor in a plain shirt and trousers standing beside one machine while two young trainees, a man and a woman in a salwar, watch from behind as a metal workpiece is being cut. The room is a practical skill-training institute with tall windows, overhead tube lights, and a few computer monitors on steel benches along the wall. The trainees are seen from behind and at a distance, slightly blurred, while the instructor gestures toward the machine's control panel. Daylight comes through the windows, the air looks clean and orderly, and the scene feels calm and focused. Shot at eye level on a 35 mm lens, wide enough to show the whole machine row and the people in the room. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a CNC milling machine's cutting head and clamp holding a small metal workpiece, with fine metal shavings scattered on the steel table and a set of precision cutting tools arranged neatly beside it. In the soft background, out of focus, a trainee in a shirt stands at the machine's control screen, seen from behind. The machine surface is clean and gleaming under overhead workshop lights, showing the precision of the training. Daylight from nearby windows gives a crisp, even light. Shot at slightly high angle on a 35 mm lens, focused on the milling head and tools with shallow depth of field. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-call-to-apply-for-milling-training/4391860",
-   "published": "2026-12-02T08:58:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: source/outlet name or link appears: www.; slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 2 validator problem(s)",
+   "reel_script": "திருக்காடுதுறை அருகே நகை, பணம் வாங்கிய இளைஞர் மீது கொலை மிரட்டல் வழக்கு பதிவு. கரைப்பாளையம் கணக்கன்காடு பகுதியைச் சேர்ந்த 26 வயது பெண், தனியார் வங்கியில் பணியாற்றி வருகிறார். அவரிடம் ஓராண்டுக்கு முன், பள்ளித் தோழரான பொத்தனூரைச் சேர்ந்த 32 வயது கோபிநாத் 9 பவுன் தங்க நகைகளை வாங்கி அடகு வைத்தார். மேலும் ரூ.2.25 லட்சம் கடனாகவும் வாங்கினார். நீண்ட நாட்களாகியும் நகைகளையும் பணத்தையும் கோபிநாத் திருப்பித் தரவில்லை. செவ்வாய்க்கிழமை திருக்காடுதுறை அருகே ஆலமரத்து மேடு பேருந்து நிறுத்தத்தில் கோபிநாத் நின்றிருந்தார். அப்போது பெண் அவரிடம் சென்று நகையையும் பணத்தையும் திருப்பிக் கேட்டார். அதற்கு கோபிநாத் தகாத வார்த்தைகளால் திட்டி கொலை மிரட்டல் விடுத்ததாகக் கூறப்படுகிறது. இது குறித்து புதன்கிழமை வேலாயுதம்பாளையம் காவல் நிலையத்தில் புகார் அளிக்கப்பட்டது. காவல் ஆய்வாளர் நந்தகுமார் கோபிநாத் மீது வழக்குப் பதிவு செய்து விசாரித்து வருகிறார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🔪 திருக்காடுதுறை அருகே தோழிக்கு கொலை மிரட்டல்: இளைஞர் மீது வழக்கு\n\n📰 முழு விவரம்:\nகரைப்பாளையம் கணக்கன்காடு பகுதியைச் சேர்ந்த 26 வயது பெண், தோழியான பொத்தனூர் கோபிநாத் 32 என்பவரிடம் 9 பவுன் தங்க நகைகளையும் ரூ.2.25 லட்சம் பணத்தையும் கொடுத்திருந்தார். நீண்ட நாட்களாகியும் திருப்பித் தராததால், செவ்வாய்க்கிழமை பேருந்து நிறுத்தத்தில் கேட்டபோது கொலை மிரட்டல் விடுத்ததாகக் கூறப்படுகிறது. புதன்கிழமை வேலாயுதம்பாளையம் காவல் நிலையத்தில் புகார் அளிக்கப்பட்டு, காவல் ஆய்வாளர் நந்தகுமார் வழக்குப் பதிவு செய்து விசாரிக்கிறார்.\n📍 இடம்: திருக்காடுதுறை அருகே ஆலமரத்து மேடு பேருந்து நிறுத்தம்\n🗓️ நாள்: செவ்வாய்க்கிழமை (சம்பவம்), புதன்கிழமை (புகார்)\n👮 நடவடிக்கை: கோபிநாத் மீது வழக்குப் பதிவு, விசாரணை நடைபெறுகிறது\n\nThirukkadudurai death threat case registered | Karur news\n📍 திருக்காடுதுறை, கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A young woman in a cotton saree stands at a rural roadside bus stop near Thirukkadudurai in Karur district, facing a man in a shirt and trousers who stands a few steps away with his back partly turned, as if in a heated exchange. The bus stop is a simple concrete shelter on a narrow two-lane road lined with paddy fields and a few banana plants, with a two-wheeler parked at the edge and a private bus passing in the distance. Daylight, a clear afternoon with soft sun. Camera at eye level, 35 mm, wide enough to show the shelter, road and open fields, both figures seen from behind or in profile and at a distance, faces not visible. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a small pile of gold jewellery and a bundle of cash notes resting on a wooden table at a police station, with a khaki-uniformed police officer's sleeve visible at the edge of the frame. The jewellery is a few gold chains and bangles, warm and glossy under a tube light, and the notes are folded in a neat stack. The background is a plain government office wall with a calendar-free white surface. Indoor daylight from a window, shot at slightly high angle, 35 mm close framing, shallow depth of field so only the objects are sharp. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/02/case-registered-against-youth",
+   "published": "2026-12-02T22:33:53.662Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slide 2 line 2 is cut off mid-phrase ('ந்த 32 வயது கோபிநாத்') - write a complete short phrase; known issue card_cut_mid_phrase: card cut off mid-phrase ('சேர்ந்த 32 வயது கோபிநாத்') - rewrite so it does not happen again",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261202/c96c4883e8a65d49.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261202/6a620d8f25edd3cb.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261202/f46b02edf188bbc6.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261202/08eddea76d6fa53c.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "வாங்கல் அருகே காரில் கடத்திய 6 கிலோ கஞ்சா பறிமுதல்: 7 பேர் கைது",
+   "english_headline": "6 kg ganja smuggled in car from Odisha seized at Vangal near Karur; 7 arrested",
+   "category": "Crime & Safety",
+   "location": "Vangal, Karur district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கஞ்சா பறிமுதல்",
+    "loc": "வாங்கல், கரூர்",
+    "hl1": "வாங்கலில் 6 கிலோ கஞ்சா பறிமுதல்",
+    "hl2": "7 பேர் கைது",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "ஒடிசாவில் இருந்து கரூருக்கு காரில் கடத்திய <b>6 கிலோ</b>",
+       "வாங்கல் போலீஸார் வாகனத் தணிக்கையில் பிடித்தனர்",
+       "கரூர் - மோகனூர் மேம்பாலம் அருகே புதன்கிழமை அதிகாலை"
+      ]
+     },
+     {
+      "title": "யார் கைது?",
+      "lines": [
+       "3 திருநங்கைகள் உள்பட <b>7 பேர்</b> கைது",
+       "ரேவதி (48 வயது), பிந்து (28 வயது), ஜமுனா (26 வயது)",
+       "திவாகர் (27 வயது), கங்காதரன் (26 வயது), மோகன் (28 வயது), சுரேஷ்குமார் (27 வயது)"
+      ]
+     },
+     {
+      "title": "அடுத்து என்ன?",
+      "lines": [
+       "கரூரில் விற்பனை செய்ய கடத்தியதாக விசாரணையில் தெரிய வந்தது",
+       "கஞ்சா, கடத்தலுக்கு பயன்படுத்திய கார் பறிமுதல்",
+       "7 பேரும் கரூர் குற்றவியல் நடுவர் நீதிமன்றத்தில் ஆஜர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "வாங்கல் அருகே காரில் கடத்திய 6 கிலோ கஞ்சா பறிமுதல். ஒடிசா மாநிலத்தில் இருந்து கரூருக்கு காரில் கடத்தி வரப்பட்ட 6 கிலோ கஞ்சாவை போலீஸார் புதன்கிழமை பறிமுதல் செய்தனர். கரூர் மாவட்டம், வாங்கல் காவல் நிலைய எல்லைக்குள் வாங்கல், கரூர் - மோகனூர் மேம்பாலம் அருகே புதன்கிழமை அதிகாலை வாகனத் தணிக்கையின்போது காரை நிறுத்தி சோதனை செய்தனர். அதில் 2 மூட்டைகளில் சுமார் 6 கிலோ கஞ்சா இருந்தது தெரியவந்தது. காரில் கஞ்சா கடத்தி வந்த கரூர் வ உ சி தெருவைச் சேர்ந்த 3 திருநங்கைகள் உள்பட 7 பேரை போலீஸார் கைது செய்தனர். ரேவதி (48 வயது), பிந்து (28 வயது), ஜமுனா (26 வயது), திவாகர் (27 வயது), கங்காதரன் (26 வயது), மோகன் (28 வயது), சுரேஷ்குமார் (27 வயது) ஆகியோர் கைதானவர்கள். ஒடிசாவில் இருந்து கரூர் பகுதியில் விற்பனை செய்வதற்காக கஞ்சா கடத்தி வந்தது விசாரணையில் தெரியவந்தது. கஞ்சா மற்றும் கடத்தலுக்குப் பயன்படுத்திய காரும் பறிமுதல் செய்யப்பட்டன. கைதான 7 பேரையும் கரூர் குற்றவியல் நடுவர் நீதிமன்றத்தில் ஆஜர்படுத்தி சிறையில் அடைத்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚫 வாங்கலில் காரில் கடத்திய 6 கிலோ கஞ்சா பறிமுதல்: 7 பேர் கைது\n\n📰 முழு விவரம்:\nஒடிசா மாநிலத்தில் இருந்து கரூருக்கு காரில் கடத்தி வரப்பட்ட 6 கிலோ கஞ்சாவை போலீஸார் புதன்கிழமை பறிமுதல் செய்தனர்.\nகரூர் - மோகனூர் மேம்பாலம் அருகே புதன்கிழமை அதிகாலை வாகனத் தணிக்கையின்போது காரில் 2 மூட்டைகளில் சுமார் 6 கிலோ கஞ்சா இருந்தது தெரியவந்தது.\nகாரில் கஞ்சா கடத்தி வந்த கரூர் வ.உ.சி. தெருவைச் சேர்ந்த 3 திருநங்கைகள் உள்பட 7 பேர் கைது செய்யப்பட்டனர்.\nகைதானவர்கள்: ரேவதி (48 வயது), பிந்து (28 வயது), ஜமுனா (26 வயது), திவாகர் (27 வயது), கங்காதரன் (26 வயது), மோகன் (28 வயது), சுரேஷ்குமார் (27 வயது).\nஒடிசாவில் இருந்து கரூர் பகுதியில் விற்பனை செய்வதற்காக கஞ்சா கடத்தி வந்தது விசாரணையில் தெரியவந்தது.\n👮 நடவடிக்கை: கஞ்சா மற்றும் கடத்தலுக்குப் பயன்படுத்திய கார் பறிமுதல். 7 பேரும் கரூர் குற்றவியல் நடுவர் நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு சிறையில் அடைக்கப்பட்டனர்.\n\nKarur ganja seized at Vangal, 7 arrested | Karur news\n📍 வாங்கல், கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Vangal #KarurNews #கரூர்",
+   "prompts": "Early morning on the approach road near the Karur-Mohanur flyover at Vangal, Karur, the first light of dawn over the road. A Tamil Nadu police constable in khaki uniform stands beside a stopped car on the roadside, seen from behind and far away, while another officer leans toward the open boot. Two-wheelers and an autorickshaw wait in the lane, and a concrete flyover pillar rises in the background. A few men seen from behind stand at a distance by the roadside. The scene feels routine and tense, with the vehicle check underway. Eye level, 35 mm lens, wide enough to show the flyover and the road, soft natural pre-dawn light, slightly blurred figures. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on the open boot of a stopped car at a vehicle check on a Karur road at Vangal, early morning light. Two large bulky sacks of dried ganja, tied and stacked inside the car boot, are the focus, with a police officer's gloved hand in khaki sleeve partly visible resting on the sack. The car's interior is dimly visible behind, and the flyover road and a khaki-clad constable blur in the background. No readable text, no faces. Shot at slightly high angle, 35 mm, shallow depth of field, cool early morning daylight. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/02/6-kg-of-ganja-smuggled-by-car-from-odisha-seized",
+   "published": "2026-12-02T22:39:50.340Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: slide 2 line 3 longer than 60 characters",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261202/e0106fadeb2bb4f6.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261202/8b3cb363e6deb9c5.jpg"
    ]
   }
  ]
