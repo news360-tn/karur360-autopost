@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/interaction-programme-at-karur--college/4393110",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/free-medical-camp-for-differently-abled-students/4393101",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/national-bronze-for-athalakam-karur-school-student-for-schools/4393109",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-due-to-lack-of-lights-on-railway-bridge/4393011",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/women-workers-block-bus-for-taking-it-in-front-of-them/4393115",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/motorists-find-it-difficult-to-drive-with-broken-guide-board-in-karur/4393020",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -17,7 +17,7 @@
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,268 +25,240 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok gemini/gemini-3-flash-preview (10s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (10s)",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/qwen/qwen3.8-27b (0s)",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok groq/qwen/qwen3.8-27b (2s)",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் எம்.குமாரசாமி பொறியியல் கல்லூரியில் தலைமைத்துவ கலந்துரையாடல்",
-   "english_headline": "Leadership discussion held at Karur M. Kumaraswamy Engineering College; 500+ students from Karur and Namakkal schools attend",
-   "category": "Education",
-   "location": "Karur M. Kumaraswamy Engineering College, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "கல்வி",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் தலைமைத்துவ கலந்துரையாடல்",
-    "hl2": "500க்கும் மேற்பட்ட மாணவர்கள்",
-    "slides": [
-     {
-      "title": "நிகழ்ச்சி",
-      "lines": [
-       "கரூர் எம்.குமாரசாமி பொறியியல் கல்லூரியில் கலந்துரையாடல்",
-       "தலைப்பு: 'தலைமைத்துவ உருவாக்கம்'",
-       "கல்லூரித் தலைவர் ராமகிருஷ்ணன் தலைமை வகித்தார்"
-      ]
-     },
-     {
-      "title": "சிறப்பு",
-      "lines": [
-       "பல நிறுவனங்களின் அதிகாரிகள் உரையாற்றினர்",
-       "தொழில் வெற்றிக்கான தலைமைத்துவப் பண்புகள் குறித்து பேசினர்",
-       "தொடர்புத்திறன், முடிவெடுக்கும் ஆற்றல் வலியுறுத்தப்பட்டது"
-      ]
-     },
-     {
-      "title": "மாணவர்கள்",
-      "lines": [
-       "கரூர், நாமக்கல் மாவட்டப் பள்ளிகளில் இருந்து பங்கேற்பு",
-       "<b>500க்கும் மேற்பட்ட</b> மாணவர்கள் கலந்து கொண்டனர்",
-       "கல்லூரி நிர்வாகிகள் பலரும் நிகழ்ச்சியில் பங்கேற்றனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூரில் 500க்கும் மேற்பட்ட மாணவர்கள் பங்கேற்ற தலைமைத்துவ கலந்துரையாடல் நடைபெற்றது. கரூர் எம்.குமாரசாமி பொறியியல் கல்லூரியில் 'தலைமைத்துவ உருவாக்கம்' என்ற தலைப்பில் இந்நிகழ்ச்சி நடைபெற்றது. கல்லூரித் தலைவர் ராமகிருஷ்ணன் தலைமை வகித்தார். நேச்சுரல்ஸ் நிறுவனத்தின் இணை நிறுவனரும் நிர்வாக இயக்குனருமான குமாரவேல் உள்ளிட்ட பல நிறுவனங்களின் அதிகாரிகள் சிறப்பு விருந்தினர்களாகப் பங்கேற்று உரையாற்றினர். தொழில் வாழ்க்கையில் வெற்றி பெறத் தேவையான தலைமைத்துவப் பண்புகள், தொடர்புத்திறன், குழுவாகச் செயல்படும் திறன், முடிவெடுக்கும் ஆற்றல் ஆகியவை குறித்து அவர்கள் பேசினர். மேலும், தொடர்ச்சியான கற்றலின் முக்கியத்துவமும் வலியுறுத்தப்பட்டது. இதையடுத்து, கரூர், நாமக்கல் மாவட்டங்களைச் சேர்ந்த பல பள்ளிகளில் இருந்து மாணவர்கள் கலந்து கொண்டனர். கல்லூரி அறங்காவலர் விஜயா ராமகிருஷ்ணன் உள்ளிட்ட நிர்வாகிகளும் நிகழ்ச்சியில் கலந்து கொண்டனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🎓 கரூர் கல்லூரியில் 500க்கும் மேற்பட்ட மாணவர்கள் பங்கேற்ற தலைமைத்துவ கலந்துரையாடல்\n\n📰 முழு விவரம்:\nகரூர் எம்.குமாரசாமி பொறியியல் கல்லூரியில் 'தலைமைத்துவ உருவாக்கம்' என்ற தலைப்பில் கலந்துரையாடல் நிகழ்ச்சி நடைபெற்றது. கல்லூரித் தலைவர் ராமகிருஷ்ணன் தலைமை வகித்தார். பல நிறுவனங்களின் அதிகாரிகள் சிறப்பு விருந்தினர்களாகப் பங்கேற்று, தொழில் வெற்றிக்குத் தேவையான தலைமைத்துவப் பண்புகள், தொடர்புத்திறன், குழுவாகச் செயல்படும் திறன், முடிவெடுக்கும் ஆற்றல், தொழில்முறை அணுகுமுறை மற்றும் தொடர்ச்சியான கற்றலின் முக்கியத்துவம் குறித்து பேசினர்.\n👥 கரூர், நாமக்கல் மாவட்டங்களைச் சேர்ந்த பல்வேறு பள்ளிகளில் இருந்து 500க்கும் மேற்பட்ட மாணவர்கள் பங்கேற்றனர்.\n\nKarur college leadership talk, 500+ students | Karur news\n📍 கரூர் எம்.குமாரசாமி பொறியியல் கல்லூரி, கரூர் | 03 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A leadership development discussion is underway on the main stage of an engineering college auditorium. The setting is the Karur M. Kumaraswamy Engineering College campus, featuring a formal stage with a backdrop and multiple microphones. In the foreground, seen from behind, are over 500 students from Karur and Namakkal schools, seated in organized rows on plastic chairs, facing the stage. The students are dressed in school uniforms, appearing attentive. On the stage, a panel of six corporate guests and the college principal are seated in chairs, with one speaker standing at a podium addressing the crowd. The atmosphere is formal and educational. Daylight illuminates the hall through large windows. The camera is positioned at a slightly high angle, 35 mm lens, capturing the scale of the audience and the stage setup. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the stage area at the engineering college shows the corporate guests seated in a row. The focus is on the microphones and the formal seating arrangement, highlighting the professional nature of the event. The guests, men in shirts and trousers, are seen from a distance, slightly blurred, emphasizing the context of the leadership discussion. The background shows the college hall interior with neutral walls and lighting. No readable text or logos are visible. The scene conveys the seriousness of the educational session. Daylight and indoor lighting mix. The camera is at eye level, 35 mm, focusing on the objects and the group of speakers without showing clear faces. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/interaction-programme-at-karur--college/4393110",
-   "published": "2026-12-03T07:00:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 11 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/300ac089011e7b5b.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/698338372a6252dc.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் பள்ளி மாணவருக்கு தேசிய அளவில் தடகளப் போட்டியில் வெண்கலம்",
-   "english_headline": "Karur school student wins bronze in national school athletics meet at Shivpuri, Madhya Pradesh",
-   "category": "Education",
-   "location": "Karur city, Karur district",
+   "tamil_headline": "கரூரில் உடைந்த வழிகாட்டி பலகைகள்: வாகன ஓட்டிகள் அவதி",
+   "english_headline": "Broken direction boards in Karur district leave motorists struggling to find their way",
+   "category": "Roads & Transport",
+   "location": "Karur district",
    "importance": "Medium",
    "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பள்ளி சாதனை",
-    "loc": "கரூர்",
-    "hl1": "தேசிய தடகளத்தில் கரூர் மாணவர்",
-    "hl2": "400 மீ. தடை ஓட்டத்தில்",
+    "cat": "சாலை பிரச்சனை",
+    "loc": "கரூர் மாவட்டம்",
+    "hl1": "கரூரில் வழிகாட்டி பலகைகள் உடைப்பு",
+    "hl2": "வாகன ஓட்டிகள் பெரும் அவதி",
     "slides": [
      {
-      "title": "எங்கே நடந்தது?",
+      "title": "என்ன பிரச்சனை?",
       "lines": [
-       "மத்திய பிரதேசம் சிவபுரியில் போட்டி",
-       "இந்திய பள்ளி விளையாட்டு கூட்டமைப்பு நடத்தியது",
-       "28 மாநிலங்களைச் சேர்ந்த மாணவர்கள் பங்கேற்பு"
+       "பல இடங்களில் வழிகாட்டி பலகைகள் உடைந்துள்ளன",
+       "சில பலகைகளில் ஊர்களின் பெயர் அழிந்துள்ளது",
+       "சில பலகைகள் தொங்கிய நிலையில் உள்ளன"
       ]
      },
      {
-      "title": "வெண்கலப் பதக்கம்",
+      "title": "யாருக்கு சிரமம்?",
       "lines": [
-       "கரூர் வெற்றி விநாயகா மெட்ரிக் மேல்நிலைப் பள்ளி மாணவர்",
-       "400 மீட்டர் தடை ஓட்டத்தில் <b>54.19 வினாடி</b>களில் ஓடினார்",
-       "தமிழ்நாடு சார்பில் வெண்கலப் பதக்கம் வென்றார்"
+       "கரூருக்கு வரும் வெளியூர் வாகன ஓட்டிகள்",
+       "லாரி, கார், வேன், கன்டெய்னர் லாரி ஓட்டுநர்கள்",
+       "வழி தெரியாமல் பெரும் அவதிப்படுகின்றனர்"
       ]
      },
      {
-      "title": "அடுத்த வாய்ப்பு",
+      "title": "என்ன கோரிக்கை?",
       "lines": [
-       "பிளஸ் 2 மாணவர் பைரவன் தேர்வாகியுள்ளார்",
-       "<b>ஜனவரி</b> மாதம் ஹரியானாவில் 800 மீட்டர் ஓட்டம்",
-       "தமிழ்நாடு அணி சார்பில் கலந்து கொள்கிறார்"
-      ]
-     },
-     {
-      "title": "பாராட்டு",
-      "lines": [
-       "பள்ளித் தாளாளர் ஆர்த்தி சாமிநாதன் பாராட்டினார்",
-       "பள்ளிச் செயலர் சாமிநாதன், ஆலோசகர்கள் பாராட்டினர்",
-       "பயிற்சி அளித்த உடற்கல்வி ஆசிரியர்களுக்கும் பாராட்டு"
+       "உடைந்த பலகைகளை அகற்ற வேண்டும்",
+       "புதிய வழிகாட்டி பலகைகளை வைக்க வேண்டும்",
+       "நெடுஞ்சாலை துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் பள்ளி மாணவர் தேசிய அளவிலான தடகளப் போட்டியில் வெண்கலம் வென்றார். மத்திய பிரதேச மாநிலம் சிவபுரியில் இந்திய பள்ளி விளையாட்டு கூட்டமைப்பு சார்பில் தடகளப் போட்டிகள் நடைபெற்றன. 28 மாநிலங்களைச் சேர்ந்த பள்ளி மாணவ, மாணவியர் இதில் கலந்து கொண்டனர். தமிழ்நாட்டின் சார்பில் கரூர் வெற்றி விநாயகா மெட்ரிக் மேல்நிலைப் பள்ளியின் பிளஸ் 2 மாணவர் பவின்குமார் கலந்து கொண்டார். அவர் 400 மீட்டர் தடை தாண்டும் ஓட்டத்தில் 54.19 வினாடிகளில் ஓடி வெண்கலப் பதக்கம் வென்றார். மற்றொரு பிளஸ் 2 மாணவர் பைரவன் தேசிய அளவிலான போட்டியில் தேர்வாகியுள்ளார். ஜனவரி மாதம் ஹரியானா மாநிலத்தில் நடைபெறும் 800 மீட்டர் ஓட்டத்தில் அவர் தமிழ்நாடு அணி சார்பில் கலந்து கொள்கிறார். வெற்றி பெற்ற மாணவருக்கும் பயிற்சி அளித்த உடற்கல்வி ஆசிரியர்களுக்கும் பள்ளித் தாளாளர் ஆர்த்தி சாமிநாதன், பள்ளிச் செயலர் சாமிநாதன், ஆலோசகர்கள் பழனியப்பன், நல்லசாமி, தர்மலிங்கம், பள்ளி முதல்வர் சுகுமார் ஆகியோர் பாராட்டு தெரிவித்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🥉 கரூர் பள்ளி மாணவர் தேசிய தடகளத்தில் வெண்கலம்\n\n📰 முழு விவரம்:\nமத்திய பிரதேசம் சிவபுரியில் இந்திய பள்ளி விளையாட்டு கூட்டமைப்பு சார்பில் நடைபெற்ற தடகளப் போட்டியில் 28 மாநிலங்களைச் சேர்ந்த மாணவர்கள் கலந்து கொண்டனர்.\nதமிழ்நாடு சார்பில் கரூர் வெற்றி விநாயகா மெட்ரிக் மேல்நிலைப் பள்ளியின் பிளஸ் 2 மாணவர் பவின்குமார், 400 மீட்டர் தடை தாண்டும் ஓட்டத்தில் 54.19 வினாடிகளில் ஓடி வெண்கலப் பதக்கம் வென்றார்.\nமற்றொரு பிளஸ் 2 மாணவர் பைரவன் தேசிய அளவிலான போட்டியில் தேர்வாகி, ஜனவரி மாதம் ஹரியானாவில் நடைபெறும் 800 மீட்டர் ஓட்டத்தில் தமிழ்நாடு அணி சார்பில் கலந்து கொள்கிறார்.\n\n👏 பாராட்டு: பள்ளித் தாளாளர் ஆர்த்தி சாமிநாதன், பள்ளிச் செயலர் சாமிநாதன், ஆலோசகர்கள் பழனியப்பன், நல்லசாமி, தர்மலிங்கம், பள்ளி முதல்வர் சுகுமார் ஆகியோர் வெற்றி பெற்ற மாணவருக்கும் பயிற்சி அளித்த உடற்கல்வி ஆசிரியர்களுக்கும் பாராட்டு தெரிவித்தனர்.\n\nKarur student bronze national school athletics | Karur news\n📍 கரூர் நகரம், கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A Plus 2 school athlete in a Tamil Nadu school track uniform runs over a hurdle on a red athletics track during a national school athletics meet, with a row of hurdles stretching ahead and other athletes in lanes behind him. The setting is a standard outdoor synthetic track in Shivpuri, Madhya Pradesh, with a green grass infield, a small stand of spectators in the far background and a blue sky overhead in bright daylight. Competitors from other states wear team tracksuits and bibs, some sitting on the infield waiting their turn. The runner is seen from the side and slightly behind, mid-stride with arms pumping and one leg lifted over the hurdle. The camera is at eye level, about 35 mm, wide enough to show the full track, lanes and the race in progress. No readable text or logos are visible on the track or clothing. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a bronze medal resting on a folded Tamil Nadu team tracksuit beside a pair of worn athletics spikes and a set of starting-block marks on a red track surface. The medal hangs from a plain ribbon and catches soft daylight, with the blurred shape of a row of hurdles and the edge of the Shivpuri track in the background. A small coach or teacher's hand, seen only from behind and out of focus, rests at the edge of the frame. The lighting is natural daylight, the camera is at slightly high angle at about 35 mm, and the frame is tight enough to show the medal, the spikes and the track texture clearly. No readable text, numbers or logos appear anywhere in the picture. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/national-bronze-for-athalakam-karur-school-student-for-schools/4393109",
-   "published": "2026-12-03T07:00:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் மாவட்டத்தில் பல இடங்களில் வழிகாட்டி பலகைகள் உடைந்துள்ளதால் வாகன ஓட்டிகள் பெரும் அவதிப்படுகின்றனர். நெடுஞ்சாலை துறை சார்பில் வைக்கப்பட்டிருந்த இந்த பலகைகளில் ஊர்களின் பெயர்கள் அழிந்துள்ளன. மேலும், சில பலகைகள் உடைந்து தொங்கிய நிலையில் உள்ளன. இந்நிலையில், கரூர் நகரைச் சுற்றி மதுரை, சேலம், திருச்சி தேசிய நெடுஞ்சாலைகளும், கோவை, ஈரோடு மாநில நெடுஞ்சாலைகளும் செல்கின்றன. இதனால், லாரி, கார், வேன் மற்றும் கன்டெய்னர் லாரிகள் தினமும் கரூருக்கு வந்து செல்கின்றன. கரூருக்கு வரும் வெளியூர் வாகன ஓட்டிகள் வழி தெரியாமல் சிரமப்படுகின்றனர். இதையடுத்து, உடைந்த வழிகாட்டி பலகைகளை அகற்றிவிட்டு, புதிய பலகைகளை வைக்க வேண்டும் என வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🛣️ கரூரில் உடைந்த வழிகாட்டி பலகைகள்: வாகன ஓட்டிகள் பெரும் அவதி\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் பல இடங்களில் நெடுஞ்சாலை துறை சார்பில் வைக்கப்பட்டுள்ள வழிகாட்டி பலகைகள் உடைந்த நிலையில் உள்ளன.\nசில பலகைகளில் ஊர்களின் பெயர்கள் அழிந்துள்ளன; சில பலகைகள் தொங்கிய நிலையில் உள்ளன.\nகரூருக்கு வரும் வெளியூர் வாகன ஓட்டிகள் வழி தெரியாமல் பெரும் அவதிப்படுகின்றனர்.\nஉடைந்த பலகைகளை அகற்றிவிட்டு, புதிய வழிகாட்டி பலகைகளை நெடுஞ்சாலை துறை அதிகாரிகள் வைக்க வேண்டும் என வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர்.\n\nKarur broken direction boards, motorists struggle | Karur news\n📍 கரூர் மாவட்டம் | 03 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Roads",
+   "prompts": "A large, rusted highway direction board hangs at a precarious angle from a bent metal pole on the shoulder of a busy national highway. The board is visibly damaged, with sections of the metal face missing and the painted surface faded to a dull grey, indicating severe weathering. In the background, a steady stream of heavy goods vehicles, including container lorries and vans, moves along the multi-lane road, illustrating the high traffic volume that relies on these signs. The highway cuts through a semi-urban landscape with sparse greenery and distant industrial structures typical of the Karur district periphery. The scene is captured in bright daylight under a clear sky, highlighting the contrast between the functional road and the defunct signage. The camera is positioned at eye level, 35 mm, wide enough to show the extent of the damage and the flow of traffic. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a single, severely damaged direction board panel attached to a concrete pole. The metal surface is corroded, with large patches of paint peeling away to reveal rusted iron underneath. The structural support brackets are bent, causing the board to tilt sharply downward. No readable text or symbols are visible, only the blank, weathered metal surface that once displayed town names. The background is a soft blur of the highway and passing vehicles, keeping the focus entirely on the broken object. The lighting is harsh midday sun, casting sharp shadows that emphasize the texture of the rust and the depth of the damage. The camera is slightly high, 35 mm, focusing tightly on the broken sign to convey the neglect and the confusion it causes for motorists. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/motorists-find-it-difficult-to-drive-with-broken-guide-board-in-karur/4393020",
+   "published": "2026-12-03T06:40:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/ec0f174d79c05f86.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/57e7ce00bc2dfef3.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/7e995648137dbb8b.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/34e72fd4ffe6873e.jpg"
    ]
   },
   {
-   "tamil_headline": "கரூர் கவுண்டம்பாளையத்தில் மாற்றுத்திறனாளி மாணவர்களுக்கு இலவச மருத்துவ முகாம்",
-   "english_headline": "Free medical camp for differently abled students held at Karur Goundampalayam government high school",
-   "category": "Health",
-   "location": "Goundampalayam, Karur district",
+   "tamil_headline": "மாரி கவுண்டன்பாளையத்தில் ரயில்வே பாலத்தில் மின் விளக்கு இல்லாததால் ஓட்டுனர்கள் அவதி",
+   "english_headline": "Maari Goundanpalayam railway bridge has no street lights, drivers and residents suffer; people demand lights be installed",
+   "category": "Roads & Transport",
+   "location": "Maari Goundanpalayam, near Karur, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மருத்துவ முகாம்",
-    "loc": "கவுண்டம்பாளையம், கரூர்",
-    "hl1": "கவுண்டம்பாளையத்தில் இலவச மருத்துவ முகாம்",
-    "hl2": "மாற்றுத்திறனாளி",
+    "cat": "பொதுமக்கள் கோரிக்கை",
+    "loc": "மாரி கவுண்டன்பாளையம், கரூர்",
+    "hl1": "மாரி கவுண்டன்பாளையம் விளக்கு இல்லை",
+    "hl2": "வழிப்பறி புகார்; மின்",
     "slides": [
      {
-      "title": "முகாம் எங்கே?",
+      "title": "எங்கே?",
       "lines": [
-       "கரூர் கவுண்டம்பாளையம் அரசு உயர்நிலைப் பள்ளியில் முகாம்",
-       "ஒருங்கிணைந்த பள்ளி கல்வித் துறை சார்பில் நடத்தப்பட்டது",
-       "கலெக்டர் பிரசன்னா ராமசாமி முகாமைத் தொடங்கி வைத்தார்"
+       "கரூர் அருகே மாரி கவுண்டன்பாளையத்தில் ரயில்வே பாலம்",
+       "வாங்கல் - மண்மங்கலம் இடையே உள்ள பாலம்",
+       "வாகனங்கள் செல்ல கட்டப்பட்ட பாலம்"
       ]
      },
      {
-      "title": "வழங்கப்பட்ட",
+      "title": "என்ன பிரச்சினை?",
       "lines": [
-       "மருத்துவ சான்றிதழ், தேசிய அடையாள அட்டை பதிவு மற்றும்",
-       "இலவச ரயில், பஸ் பயண சலுகை, உதவி உபகரணங்கள், உதவித்தொகை பதிவு",
-       "முதலமைச்சர் மருத்துவ காப்பீடு மூலம் அறுவை சிகிச்சை பதிவும்"
+       "பாலத்தில் மின் விளக்கு அமைக்கப்படவில்லை",
+       "இரவு நேரங்களில் வழிப்பறி நடப்பதாகப் புகார்",
+       "வாகன ஓட்டிகள், பொதுமக்கள் பெரும் அவதி"
       ]
      },
      {
-      "title": "ஆலோசனைகள்",
+      "title": "ஏன் அதிக வாகனம்?",
       "lines": [
-       "குழந்தைகள் நல, மனநல, எலும்பு மூட்டு மருத்துவர் ஆலோசனை",
-       "காது மூக்கு தொண்டை, கண் மருத்துவர் ஆலோசனை வழங்கப்பட்டது",
-       "முகாமில் 50 மாணவர்கள் பரிசோதனைக்கு கலந்துகொண்டனர்"
+       "வாங்கல் - மோகனூர் காவிரி உயர்மட்ட பாலத்துக்குப் பிறகு",
+       "சேலம் தேசிய நெடுஞ்சாலையிலிருந்து வாகனங்கள் அதிகம்",
+       "மோகனூர், காட்டுபுத்தூர் செல்ல இந்த பாலம் வழி"
       ]
      },
      {
-      "title": "பரிசோதனை விவரம்",
+      "title": "கோரிக்கை",
       "lines": [
-       "கண் பரிசோதனை: <b>5</b> மாணவர்கள்",
-       "காது பரிசோதனை: <b>4</b> மாணவர்கள்",
-       "மனநல பரிசோதனை: <b>27</b> மாணவர்கள், உடல் இயக்க குறைபாடு"
+       "உடனடியாக மின் விளக்குகள் அமைக்க வேண்டும்",
+       "பொதுமக்கள், வாகன ஓட்டிகள் எதிர்பார்ப்பு",
+       "அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் கவுண்டம்பாளையம் அரசு உயர்நிலைப் பள்ளியில் மாற்றுத்திறனாளி மாணவர்களுக்கு மருத்துவ முகாம் நடைபெற்றது. ஒருங்கிணைந்த பள்ளி கல்வித் துறை சார்பில் இந்த முகாம் நடத்தப்பட்டது. கலெக்டர் பிரசன்னா ராமசாமி முகாமைத் தொடங்கி வைத்தார். இந்த முகாமில் மருத்துவ சான்றிதழ் வழங்கப்பட்டது. தேசிய அடையாள அட்டைக்கான பதிவு மற்றும் புதுப்பித்தல் நடைபெற்றது. இலவச ரயில், பஸ் பயண சலுகைக்கான பதிவும், உதவி உபகரணங்கள் மற்றும் உதவித்தொகைக்கான பதிவும் நடைபெற்றது. குழந்தைகள் நல, மனநல, எலும்பு மூட்டு, காது மூக்கு தொண்டை மற்றும் கண் மருத்துவர்கள் ஆலோசனை வழங்கினர். முதலமைச்சர் மருத்துவ காப்பீடு திட்டத்தின் மூலம் அறுவை சிகிச்சைக்கான பதிவும் நடைபெற்றது. கண் பரிசோதனைக்கு 5 மாணவர்களும், காது பரிசோதனைக்கு 4 மாணவர்களும் கலந்துகொண்டனர். மனநல பரிசோதனைக்கு 27 மாணவர்களும், உடல் இயக்க குறைபாடு பரிசோதனைக்கு 14 மாணவர்களும் கலந்துகொண்டனர். சப்-கலெக்டர் நிர்மல் ராமசாமி, மாவட்ட மாற்றுத்திறனாளிகள் நல அலுவலர் சந்திரமோகன், முதன்மை கல்வி அலுவலர் ராஜு உள்பட பலர் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏥 கவுண்டம்பாளையத்தில் மாற்றுத்திறனாளி மாணவர்களுக்கு இலவச மருத்துவ முகாம்\n\n📰 முழு விவரம்:\nகரூர் கவுண்டம்பாளையம் அரசு உயர்நிலைப் பள்ளியில், ஒருங்கிணைந்த பள்ளி கல்வித் துறை சார்பில் மாற்றுத்திறனாளி மாணவர்களுக்கு மருத்துவ முகாம் நடைபெற்றது. கலெக்டர் பிரசன்னா ராமசாமி முகாமைத் தொடங்கி வைத்தார்.\nமருத்துவ சான்றிதழ் வழங்குதல், தேசிய அடையாள அட்டை பதிவு மற்றும் புதுப்பித்தல், இலவச ரயில், பஸ் பயண சலுகைக்கான பதிவு, உதவி உபகரணங்கள் மற்றும் உதவித்தொகைக்கான பதிவு ஆகியவை நடைபெற்றன.\nகுழந்தைகள் நல, மனநல, எலும்பு மூட்டு, காது மூக்கு தொண்டை மற்றும் கண் மருத்துவர்கள் ஆலோசனை வழங்கினர். முதலமைச்சர் மருத்துவ காப்பீடு திட்டத்தின் மூலம் அறுவை சிகிச்சைக்கான பதிவும் நடைபெற்றது.\n👓 கண் பரிசோதனை: 5 மாணவர்கள்\n👂 காது பரிசோதனை: 4 மாணவர்கள்\n🧠 மனநல பரிசோதனை: 27 மாணவர்கள்\n🦽 உடல் இயக்க குறைபாடு பரிசோதனை: 14 மாணவர்கள்\nசப்-கலெக்டர் நிர்மல் ராமசாமி, மாவட்ட மாற்றுத்திறனாளிகள் நல அலுவலர் சந்திரமோகன், முதன்மை கல்வி அலுவலர் ராஜு உள்பட பலர் பங்கேற்றனர்.\n\nFree medical camp for differently abled students in Karur Goundampalayam | Karur news\n📍 கவுண்டம்பாளையம், கரூர் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A group of differently abled students sit in wheelchairs and on chairs under a shaded veranda at a government high school in Goundampalayam, Karur, as doctors in white coats conduct a free medical camp. Set in a school courtyard with a plain single-storey government school building with tiled roof and a few trees, the scene shows a row of registration tables covered with paper forms and files, with a doctor examining a child's eyes at a folding table and a counter for national disability ID registration nearby. Students are seen mostly from behind or from a distance, wearing Tamil Nadu school uniform of white shirts and blue or dark skirts and trousers, some using wheelchairs and crutches. Officials in formal shirts and sarees stand near the tables overseeing the camp, a few parents sit on benches holding files. The camp is held in daylight with soft natural light through the veranda. Camera at eye level, 35 mm lens, wide enough to show the school building, the camp tables and the crowd of students in one frame. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a registration table at the disability medical camp in a Karur government school, showing stacks of application forms, a set of eye-test equipment and a pair of wheelchairs parked beside a wooden bench. Paper files, pens and a small box of assistive device forms lie on a plain table covered with a white cloth, with a blurred school wall and green school trees in the background. A pair of hands of a doctor in a white coat rests on a file, and a student in Tamil Nadu school uniform sits at a distance, seen from behind. Daylight from the side, soft shadows, no readable text on any forms. Camera slightly high, 50 mm lens, shallow depth of field to focus on the forms and the wheelchairs. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/free-medical-camp-for-differently-abled-students/4393101",
-   "published": "2026-12-03T06:57:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: numbers not found in the article: 50",
+   "reel_script": "மாரி கவுண்டன்பாளையம் ரயில்வே பாலத்தில் மின் விளக்கு இல்லாததால் வாகன ஓட்டிகள் அவதிப்படுகின்றனர். கரூர் அருகே வாங்கல் - மண்மங்கலம் இடையே உள்ள இந்த பாலம், ரயில்வே பாதை அமைக்கும்போது வாகனங்கள் செல்ல கட்டப்பட்டது. ஆனால் அப்போது மின் விளக்கு அமைக்கப்படவில்லை. வாங்கல் - மோகனூர் இடையே காவிரி ஆற்றின் குறுக்கே உயர்மட்ட பாலம் கட்டப்பட்ட பிறகு, இந்த வழியாக வாகனங்கள் அதிகமாகச் செல்கின்றன. சேலம் தேசிய நெடுஞ்சாலையிலிருந்து, நாமக்கல் மாவட்டம் மோகனூர், திருச்சி மாவட்டம் காட்டுபுத்தூர் பகுதிகளுக்கு இந்த பாலம் வழியாக வாகனங்கள் செல்கின்றன. சில நேரங்களில் இரவு நேரங்களில் பாலத்தில் வழிப்பறி நடப்பதாகப் புகார் எழுந்துள்ளது. எனவே பாலத்தில் உடனடியாக மின் விளக்குகளை அமைக்க நடவடிக்கை எடுக்க வேண்டும் என பொதுமக்கள், வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🛤️ மாரி கவுண்டன்பாளையம் ரயில்வே பாலத்தில் மின் விளக்கு இல்லை\n\n📰 முழு விவரம்:\nகரூர் அருகே வாங்கல் - மண்மங்கலம் இடையே மாரி கவுண்டன்பாளையத்தில் உள்ள ரயில்வே பாலத்தில் மின் விளக்குகள் அமைக்கப்படவில்லை.\nவாங்கல் - மோகனூர் இடையே காவிரி ஆற்றின் குறுக்கே உயர்மட்ட பாலம் கட்டப்பட்ட பிறகு, சேலம் தேசிய நெடுஞ்சாலையிலிருந்து மோகனூர், காட்டுபுத்தூர் பகுதிகளுக்கு வாகனங்கள் இந்த பாலம் வழியாக அதிகமாகச் செல்கின்றன.\nஇரவு நேரங்களில் பாலத்தில் வழிப்பறி நடப்பதாகப் புகார் எழுந்துள்ளது.\n📍 இடம்: மாரி கவுண்டன்பாளையம், வாங்கல் - மண்மங்கலம் இடையே, கரூர் அருகே\nℹ️ கோரிக்கை: பாலத்தில் உடனடியாக மின் விளக்குகள் அமைக்க வேண்டும் என பொதுமக்கள், வாகன ஓட்டிகள் எதிர்பார்க்கின்றனர்.\nஇந்தப் பகுதியில் செல்வோர் கவனமாக இருங்கள். தேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nMaari Goundanpalayam railway bridge no street lights | Karur news\n📍 மாரி கவுண்டன்பாளையம், கரூர் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A line of two-wheelers and a lorry crosses a concrete road overbridge over the railway tracks in Maari Goundanpalayam near Karur, at night, with no street lights on the bridge. Only the headlamps of the vehicles light the dark road surface and the grey concrete parapet walls. A few commuters on motorcycles ride slowly, seen from behind, and a town bus waits at the far end of the span. Below, the railway tracks run into the darkness beside a Karur-Salem line embankment, with a few distant houses and tree silhouettes on the flat Karur countryside. Vehicles bunch up on the unlit bridge, showing the danger faced by drivers. Camera at eye level, 35 mm, wide enough to show the full bridge and the tracks beneath, night exposure with warm headlight glow. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the bare concrete parapet and the dark road surface of a railway overbridge in Karur at night, with no lamp posts or street light fittings on the railing. A single two-wheeler's headlight beam falls across the cracked tarmac and the edge of the bridge, while the rails of the railway line glint faintly in the darkness far below. A pair of commuters' shadows stretch across the bridge deck as they ride past. The emptiness of the unlit concrete span shows the lack of lighting. Camera slightly high, 35 mm, shallow depth of field, night with only vehicle headlights as light source. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-due-to-lack-of-lights-on-railway-bridge/4393011",
+   "published": "2026-12-03T06:35:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/4d4d7a4f575f2e0e.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/389181c3bdb44e4f.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "குளித்தலையில் பஸ் முன்கூட்டியே சென்றதால் பெண் தொழிலாளர்கள் போராட்டம்",
+   "english_headline": "Women farm workers protest at Kulithalai bus stand after buses left ahead of schedule",
+   "category": "Roads & Transport",
+   "location": "Kulithalai bus stand, Kulithalai taluk, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பேருந்து பிரச்சனை",
+    "loc": "குளித்தலை",
+    "hl1": "குளித்தலையில் பஸ் முன்கூட்டியே",
+    "hl2": "பெண் தொழிலாளர்கள் முற்றுகை",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "குளித்தலை பஸ் ஸ்டாண்டில் அரசு பஸ் முற்றுகை",
+       "நேற்று முன்தினம் இரவு <b>8:30</b> மணியளவில் போராட்டம்",
+       "பெண் விவசாயக் கூலித் தொழிலாளர்கள் ஈடுபட்டனர்"
+      ]
+     },
+     {
+      "title": "ஏன் பிரச்சனை?",
+      "lines": [
+       "பஸ்கள் வழக்கமான நேரத்துக்கு முன்பே புறப்பட்டன",
+       "காலை <b>6:00</b> மணி பஸ் <b>5:50</b> மணிக்குச் சென்றது",
+       "இதனால் <b>40</b>க்கும் மேற்பட்டோர் வேலைக்குச் செல்ல முடியவில்லை"
+      ]
+     },
+     {
+      "title": "அதிகாரிகள்",
+      "lines": [
+       "போக்குவரத்து இன்ஸ்பெக்டர், கிளை மேலாளர் பேச்சுவார்த்தை",
+       "இனி சரியான நேரத்தில் அல்லது தாமதமாக இயக்க உத்தரவு",
+       "போராட்டம் கைவிடப்பட்டு 15 நிமிடத்தில் கலைந்தனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குளித்தலை பஸ் ஸ்டாண்டில் அரசு பஸ் முன்கூட்டியே புறப்பட்டதால் பெண் தொழிலாளர்கள் போராட்டம் நடத்தினர். நேற்று முன்தினம் இரவு 8:30 மணியளவில் பெண் விவசாயக் கூலித் தொழிலாளர்கள் அரசு பஸ்சை முற்றுகையிட்டனர். குளித்தலை அருகே பரளி, மேட்டுமருதூர், கூடலூர், வாலாந்தூர், கருங்களாப்பள்ளி கிராமங்களைச் சேர்ந்த தொழிலாளர்கள் திருச்சி மாவட்டம் எரக்குடி பகுதியில் நெல் நடவு மற்றும் களை எடுக்கும் பணிகளில் 10 ஆண்டுகளுக்கு மேலாக ஈடுபட்டு வருகின்றனர். வழக்கமாக காலை 6:00 மணிக்கு குளித்தலை பஸ் ஸ்டாண்டில் புறப்படும் பஸ், கடந்த இரண்டு நாட்களாக 5:50 மணிக்கே சென்றுவிட்டது. முசிறி பஸ் ஸ்டாண்டிலும் 6:20 மணி பஸ் 6:15 மணிக்குச் சென்றது. இதனால் 40க்கும் மேற்பட்ட பெண் தொழிலாளர்கள் வேலைக்குச் செல்ல முடியாமல் பாதிக்கப்பட்டனர். போக்குவரத்து இன்ஸ்பெக்டர், கிளை மேலாளர் மணிவேல் மற்றும் காவல் உதவி ஆய்வாளர் பாரதி ஆகியோர் பேச்சுவார்த்தை நடத்தினர். இனி பொதுமக்களுக்கு சரியான நேரத்தில் அல்லது தாமதமாக பஸ் இயக்க வேண்டும் என டிரைவர், நடத்துனரிடம் தெரிவிக்கப்பட்டது. இதையடுத்து போராட்டம் கைவிடப்பட்டது. பஸ் ஸ்டாண்டில் 15 நிமிடம் பரபரப்பு நிலவியது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚌 குளித்தலையில் பஸ் முன்கூட்டியே சென்றதால் பெண் தொழிலாளர்கள் போராட்டம்\n\n📰 முழு விவரம்:\nகுளித்தலை பஸ் ஸ்டாண்டில் நேற்று முன்தினம் இரவு 8:30 மணியளவில் பெண் விவசாயக் கூலித் தொழிலாளர்கள் அரசு பஸ்சை முற்றுகையிட்டு போராட்டம் நடத்தினர்.\nகுளித்தலை அருகே பரளி, மேட்டுமருதூர், கூடலூர், வாலாந்தூர், கருங்களாப்பள்ளி கிராமங்களைச் சேர்ந்த தொழிலாளர்கள் திருச்சி மாவட்டம் எரக்குடி பகுதியில் நெல் நடவு, களை எடுக்கும் பணிகளில் ஈடுபடுகின்றனர்.\n🕘 வழக்கமாக குளித்தலையில் காலை 6:00 மணிக்கும், முசிறியில் 6:20 மணிக்கும் புறப்படும் பஸ்கள், கடந்த இரண்டு நாட்களாக 5:50 மற்றும் 6:15 மணிக்கே சென்றுவிட்டன.\n👥 இதனால் 40க்கும் மேற்பட்ட பெண் தொழிலாளர்கள் வேலைக்குச் செல்ல முடியாமல் பாதிக்கப்பட்டனர்.\n👮 போக்குவரத்து இன்ஸ்பெக்டர், அரசு போக்குவரத்துப் பணிமனை கிளை மேலாளர் மணிவேல், எஸ்.ஐ. பாரதி ஆகியோர் பேச்சுவார்த்தை நடத்தினர். இனி பொதுமக்களுக்கு சரியான நேரத்தில் அல்லது தாமதமாக பஸ் இயக்க டிரைவர், நடத்துனரிடம் தெரிவிக்கப்பட்டது.\n✅ இதையடுத்து போராட்டம் கைவிடப்பட்டது. பஸ் ஸ்டாண்டில் 15 நிமிடம் பரபரப்பு நிலவியது.\n\nKulithalai bus left early, women workers protest | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 3 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A group of about 40 women farm labourers in cotton sarees stand in a crowd blocking a TNSTC government town bus at the Kulithalai bus stand during the night, around 8:30 pm. The bus stand is lit by overhead lamps, with other town buses parked in the bays and shop shutters closed behind. Women in sarees and towels slung over shoulders stand in front of the bus door, arms folded or hands raised, some carrying cloth bags and water bottles used for field work. Two police constables in khaki stand at the edge of the crowd, and a transport official in a shirt talks with a few women. Seen from a slightly high eye-level angle at about 35 mm, wide enough to show the bus, the crowd and the bus stand platform, with the night sky and sodium light giving a warm glow. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the front destination board and door of a parked red-and-white TNSTC government town bus at the Kulithalai bus stand at night, with a few women's feet and a cloth bag visible at the bottom edge of the frame. The bus bonnet and front wheel are in sharp focus under the bus stand lamps, and behind it blurred women in sarees and khaki-clad police stand in a loose cluster. A bundle of rice seedlings or a farm sack lies on the platform. The scene shows the stopped bus that the women are protesting, with the bus stand's concrete pillars and tube lights in the background. Shot at about 35 mm, eye level, night light with a shallow depth of field. Photorealistic press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/women-workers-block-bus-for-taking-it-in-front-of-them/4393115",
+   "published": "2026-12-03T07:01:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('குளித்தலை அருகே பரளி, மேட்டுமருதூர், கூடலூர், வாலாந்தூர், கர')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/db95ee75da1db2e0.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/f35d691d287387dd.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/ea1b7e32b365939a.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261203/070ee3256aac8c31.jpg"
    ]
   }
  ]
