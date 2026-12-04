@@ -3,46 +3,216 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/chamba-paddy-plantation-in-chikkal-karur-disrupted-due-to-non-availability-of-labourers/4393580",
-  "candidate filter: collected=1",
-  "to write: 1 Karur district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Karur; time left 79 min",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/gutkha-kidnapped-youth-in-gangster-act-arrested/4394163",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/அமராவதி-ஆற்றில்-மணல்-திருட்டு",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/மதுபோதையில்-இருந்தவா்களை-தட்டிக்கேட்ட-வேன்-ஓட்டுநா்-அடித்துக்-கொலை",
+  "candidate filter: collected=3",
+  "to write: 3 Karur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "NOT filed (N) மே.வங்க தொழிலாளர்கள் வராததால் சிக்கல் கரூரில் சம்ப: duplicate after write",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min",
-  "filed: 0 Karur district stories (target 1), reels only",
+  "NOT filed (N) குட்கா கடத்திய வாலிபர் குண்டர் சட்டத்தில் கைது: not Karur district news (the story's first lines name another place and no Karur place)",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 77 min",
+  "filed: 2 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (2s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கடவூர் அருகே மதுபோதை தகராறில் தட்டிக்கேட்ட வேன் ஓட்டுநர் அடித்துக் கொலை: 3 பேர் கைது",
+   "english_headline": "Van driver beaten to death near Kadavur after questioning drunk men; 3 arrested",
+   "category": "Crime & Safety",
+   "location": "Mailampatti, Kadavur, Karur district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குற்றம்",
+    "loc": "கடவூர், மைலம்பட்டி",
+    "hl1": "கடவூர் அருகே வேன் ஓட்டுநர் கொலை",
+    "hl2": "3 பேர் கைது",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "மதுபோதையில் தகராறு செய்தவர்களைத் தட்டிக்கேட்ட வேன் ஓட்டுநர்",
+       "கடவூர் அருகே புதன்கிழமை இரவு அடித்துக் கொலை",
+       "உயிரிழந்தவர் ஆரிஸ் அலி (<b>36</b>)"
+      ]
+     },
+     {
+      "title": "யார் தாக்கினர்?",
+      "lines": [
+       "அன்சார் அலி (<b>39</b>), அப்துல் ரகுமான் (<b>41</b>), லியாகத் அலி (<b>60</b>)",
+       "மூவரும் மதுபோதையில் வீட்டு முன் தகராறு செய்தனர்",
+       "ஆரிஸ் அலி கேட்டதால் ஆத்திரத்தில் தாக்கினர்"
+      ]
+     },
+     {
+      "title": "போலீஸ் நடவடிக்கை",
+      "lines": [
+       "மைலம்பட்டி அரசு மருத்துவமனையில் சிகிச்சை பலனின்றி உயிரிழப்பு",
+       "சிந்தாமணிப்பட்டி போலீசார் வழக்குப் பதிவு",
+       "<b>3 பேரும்</b> கைது செய்யப்பட்டு விசாரணை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கடவூர் அருகே மதுபோதை தகராறில் தட்டிக்கேட்ட வேன் ஓட்டுநர் அடித்துக் கொலை செய்யப்பட்டார். புதன்கிழமை இரவு மைலம்பட்டி பள்ளிவாசல் தெருவில் இந்தச் சம்பவம் நடந்தது. உயிரிழந்தவர் நயினா முகமது மகன் ஆரிஸ் அலி, 36 வயது வேன் ஓட்டுநர். அன்சார் அலி, அப்துல் ரகுமான், லியாகத் அலி ஆகிய மூவரும் வீட்டின் முன் மதுபோதையில் தகாத வார்த்தைகளில் பேசித் தகராறு செய்தனர். அந்த வழியாக வீட்டுக்குச் சென்ற ஆரிஸ் அலி, பொதுமக்களுக்கு இடையூறாக ஏன் தகராறு செய்கிறீர்கள் எனக் கேட்டார். இதையடுத்து, ஆத்திரமடைந்த மூவரும் சேர்ந்து அவரைக் கடுமையாகத் தாக்கினர். பலத்த காயமடைந்த ஆரிஸ் அலியை அருகில் இருந்தவர்கள் மைலம்பட்டி அரசு மருத்துவமனைக்குக் கொண்டு சென்றனர். சிகிச்சை பலனின்றி அவர் உயிரிழந்தார். சிந்தாமணிப்பட்டி போலீசார் வழக்குப் பதிவு செய்து, மூவரையும் கைது செய்து விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🔪 கடவூர் அருகே தட்டிக்கேட்ட வேன் ஓட்டுநர் அடித்துக் கொலை: 3 பேர் கைது\n\n📰 முழு விவரம்:\nகடவூர் அருகே மைலம்பட்டி பள்ளிவாசல் தெருவைச் சேர்ந்த நயினா முகமது மகன் ஆரிஸ் அலி (36 வயது), வேன் ஓட்டுநர். புதன்கிழமை இரவு இவரது வீட்டின் முன் அன்சார் அலி (39 வயது), அப்துல் ரகுமான் (41 வயது), லியாகத் அலி (60 வயது) ஆகிய மூவரும் மதுபோதையில் தகாத வார்த்தைகளில் பேசி தகராறு செய்தனர்.\nஅந்த வழியாக சென்ற ஆரிஸ் அலி, பொதுவெளியில் மதுபோதையில் ஏன் தகராறு செய்கிறீர்கள் எனக் கேட்டார். ஆத்திரமடைந்த மூவரும் அவரைக் கடுமையாகத் தாக்கினர்.\nபலத்த காயமடைந்த ஆரிஸ் அலியை அருகில் இருந்தவர்கள் மைலம்பட்டி அரசு மருத்துவமனைக்குக் கொண்டு சென்றனர். சிகிச்சை பலனின்றி அவர் உயிரிழந்தார்.\nசிந்தாமணிப்பட்டி போலீசார் வழக்குப் பதிவு செய்து, அன்சார் அலி, அப்துல் ரகுமான், லியாகத் அலி ஆகிய 3 பேரையும் கைது செய்து விசாரிக்கின்றனர்.\n\nKadavur van driver murdered after questioning drunk men, 3 arrested | Karur news\n📍 மைலம்பட்டி, கடவூர், கரூர் மாவட்டம் | 4 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kadavur #KarurNews #கரூர்",
+   "prompts": "Three Tamil Nadu police officers in khaki uniforms stand on the side of a dimly lit main road in Mailampatti, Kadavur, at night. They are escorting three men, who appear disheveled and are being led away from the scene, towards a police vehicle parked nearby. The road is empty of traffic, with streetlights casting a yellowish glow on the asphalt. In the background, the silhouettes of local shops and a school building are visible, indicating the location near Mailampatti school. The atmosphere is tense and serious. The police officers are seen from behind, focusing on the act of arrest. The three men are slightly blurred, emphasizing the police action. The scene is captured with a professional DSLR, 35mm lens, at eye level. The colors are muted due to the night setting, with strong contrast between the dark sky and the artificial street lighting. The mood is somber and respectful, reflecting the gravity of the crime. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close-up shot of the asphalt road surface near the Mailampatti school area, showing faint scuff marks and disturbed dust where the incident occurred. A single police boot in khaki uniform stands at the edge of the frame, indicating the presence of law enforcement. In the blurred background, the rear lights of a police jeep are visible, glowing red in the darkness. The focus is sharp on the texture of the road and the boot, highlighting the location of the crime. The lighting is low, relying on the ambient light from nearby streetlamps and vehicle lights. The colors are dark and desaturated, with the red of the brake lights providing a stark contrast. The camera is positioned low to the ground, creating a dramatic perspective. The scene conveys the aftermath of the violent event without showing any victims or weapons. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide shot of the Mailampatti main road at night, showing the area near the school gate. A police jeep is parked on the side of the road with its blue lights flashing, illuminating the surrounding area. Several police officers in khaki uniforms are seen standing near the vehicle, talking to each other. In the distance, a few onlookers are gathered at a safe distance, watching the police activity. The road is clear of other vehicles. The background features the dark outlines of buildings and trees. The sky is pitch black. The lighting is dominated by the flashing blue and red lights of the police vehicle, creating a dynamic and urgent atmosphere. The camera is positioned at a medium distance, capturing the entire scene. The colors are cool and intense due to the police lights. The mood is one of law enforcement in action, maintaining order after a serious incident. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/மதுபோதையில்-இருந்தவா்களை-தட்டிக்கேட்ட-வேன்-ஓட்டுநா்-அடித்துக்-கொலை",
+   "published": "2026-12-04T00:26:41.516Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): தோகைமலை ('இந்நிலையில் புதன்கிழமை இரவு இவரது வீட்டின் முன் மைலம்பட்டி ப'); பள்ளப்பட்டி ('இந்நிலையில் புதன்கிழமை இரவு இவரது வீட்டின் முன் மைலம்பட்டி ப')",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/07a5907bb5314aeb.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/94280425d89c17ae.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/73bf4f1e005e28b5.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "அமராவதி ஆற்றில் இரவில் மணல் திருட்டு: நடவடிக்கை எடுக்க வலியுறுத்தல்",
+   "english_headline": "Night-time sand theft in Amaravathi river at Karur; social activists urge action",
+   "category": "Crime & Safety",
+   "location": "Amaravathi river, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மணல் திருட்டு",
+    "loc": "கரூர், அமராவதி ஆறு",
+    "hl1": "கரூரில் இரவில் மணல் திருட்டு",
+    "hl2": "10 அடி வரை குழிகள்",
+    "slides": [
+     {
+      "title": "எங்கே?",
+      "lines": [
+       "கரூர் அமராவதி ஆற்றில் மணல் திருட்டு",
+       "திருமாநிலையூர், படித்துறை, கோயம்பள்ளி, தொழிற்பேட்டை பகுதிகள்",
+       "இரவு நேரங்களில் மணல் திருடப்படுகிறது"
+      ]
+     },
+     {
+      "title": "எப்படி?",
+      "lines": [
+       "அதிகாலை <b>3 மணி</b> முதல் <b>5 மணி</b> வரை நடக்கிறது",
+       "இருசக்கர வாகனங்களில் மணல் மூட்டை கட்டிச் செல்கின்றனர்",
+       "கட்டட வேலைக்கு விற்று பணம் பெறுகின்றனர்"
+      ]
+     },
+     {
+      "title": "விளைவு",
+      "lines": [
+       "ஆற்றின் பல பகுதிகளில் சுமார் <b>10 அடி</b> வரை குழிகள்",
+       "சமூக நல ஆர்வலர்கள் நடவடிக்கை கோருகின்றனர்",
+       "அமராவதி ஆற்று உபகோட்ட நீர்வளத்துறை அதிகாரிகள் தடுக்க"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூர் அமராவதி ஆற்றில் இரவு நேரங்களில் மணல் திருட்டு நடப்பதாகப் புகார் எழுந்துள்ளது. திருமாநிலையூர், படித்துறை, கோயம்பள்ளி, தொழிற்பேட்டை பகுதிகளில் சிலர் இரவில் மணலைத் திருடி வருகின்றனர். மர்ம நபர்கள் அதிகாலை 3 மணி முதல் 5 மணி வரை இருசக்கர வாகனங்களில் மணலை மூட்டையாகக் கட்டி எடுத்துச் சென்று விற்பனை செய்கின்றனர். இந்த மணலைக் கட்டட வேலைக்குக் கொடுத்துப் பணம் பெறுகின்றனர். இதனால் ஆற்றின் பல பகுதிகளில் சுமார் 10 அடி வரை குழிகள் காணப்படுகின்றன. இரவில் மணல் திருட்டைத் தடுக்க நடவடிக்கை எடுக்க வேண்டும் என சமூக நல ஆர்வலர்கள் வலியுறுத்தியுள்ளனர். அமராவதி ஆற்று உபகோட்ட நீர்வளத்துறை அதிகாரிகள் மணல் திருட்டைத் தடுக்க வேண்டும் என அவர்கள் கேட்டுக்கொண்டுள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏞️ கரூர் அமராவதி ஆற்றில் இரவில் மணல் திருட்டு: நடவடிக்கை கோரிக்கை\n\n📰 முழு விவரம்:\nகரூர் அமராவதி ஆற்றில் திருமாநிலையூர், படித்துறை, கோயம்பள்ளி, தொழிற்பேட்டை உள்ளிட்ட பகுதிகளில் இரவு நேரங்களில் சிலர் மணலைத் திருடி வருவதாகச் சமூக நல ஆர்வலர்கள் தெரிவித்துள்ளனர்.\nஅதிகாலை 3 மணி முதல் 5 மணி வரை மர்ம நபர்கள் இருசக்கர வாகனங்களில் மணலை மூட்டையாகக் கட்டி எடுத்துச் சென்று விற்பனை செய்கின்றனர். அந்த மணலைக் கட்டட வேலைக்குக் கொடுத்துப் பணம் பெறுகின்றனர்.\nஇதனால் ஆற்றின் பல பகுதிகளில் சுமார் 10 அடி வரை குழிகள் காணப்படுகின்றன.\n\n📍 இடம்: அமராவதி ஆறு, திருமாநிலையூர், படித்துறை, கோயம்பள்ளி, தொழிற்பேட்டை பகுதிகள்\n🕘 நேரம்: இரவு நேரங்களில்; அதிகாலை 3 மணி முதல் 5 மணி வரை\n👮 நடவடிக்கை: மணல் திருட்டைத் தடுக்க அமராவதி ஆற்று உபகோட்ட நீர்வளத்துறை அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என சமூக நல ஆர்வலர்கள் வலியுறுத்தல்\n\nKarur Amaravathi river sand theft at night | Karur news\n📍 அமராவதி ஆறு, கரூர் மாவட்டம் | 4 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Amaravathi",
+   "prompts": "A pre-dawn sand theft in the dry bed of the Amaravathi river at Karur: two men in lungis and shirts stand beside a two-wheeler whose rear carrier is loaded with tied sacks of river sand, while a deep pit dug into the pale sandbank lies beside them. The place is the sandy riverbed of the Amaravathi near Thirumanilaiyur in Karur city, with a low concrete check-dam wall, a dry bank of golden sand, scattered shrubs and a few distant tree lines on the far shore. The men are seen from behind and far away, their clothes in faded blue and white. Their two-wheeler is a dark motorcycle with sacks of sand tied in heavy bundles. The time is early morning just before sunrise: the sky is a deep blue turning to soft peach at the horizon, with a few thin clouds, and the first warm light falls across the sand, giving strong shadows and rich, detailed texture. Colours are natural but vivid: golden sand, deep blue sky, green shrubs, the bright white sacks. The mood is serious and calm. The camera is a professional DSLR with a 35 mm lens at eye level, the two-wheeler and men large and centred, with a clean sandy foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close detail of the sand theft evidence: a row of coarse grey-gold river sand heaped beside a neatly tied white-and-grey gunny sack, with a dug pit in the sandbank behind it, its wet edges showing the depth of the hole. The sack is tied tightly at the top with rope, and loose sand spills onto the dry, cracked riverbed. Behind the pit, the sandy bank of the Amaravathi river rises into soft shadow, with a few dry reeds at the edge. The light is the faint cool glow of early dawn, blended with the first warm rays of sunrise, creating crisp highlights on the sand grains and deep shadows inside the pit. Colours are natural and rich: golden sand, white sack, dark brown earth, a hint of green from the reeds. No people are shown, only the sand, the sack and the pit. The camera is a professional DSLR with a 35 mm lens, slightly high, the sack and pit large and centred with a clean sandy foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide view of the Amaravathi riverbed at Karur at dawn, with several sand pits dug into the sandbanks and a single two-wheeler parked on the river path in the distance. Water pools lie in the bottom of the pits, and a row of low sandbanks stretches toward a line of distant palm trees and the Karur city skyline. The scene shows the riverside of Padithurai area, with a concrete footbridge far off and a few small shops visible on the far bank. The light is the soft golden glow of sunrise, low and warm, with a clear sky of deep blue and a few scattered clouds. Colours are vivid and natural: golden sand, deep blue water, green palms, white sacks. The mood is calm and respectful. The camera is a professional DSLR with a 35 mm lens at eye level, the pits and sandbanks leading the eye to the centre, with a clean sandy foreground and no readable signs. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/அமராவதி-ஆற்றில்-மணல்-திருட்டு",
+   "published": "2026-12-04T00:18:59.791Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/fa37ad55088a0484.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/b948fe3d3ff73f8f.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/8067d3644f6dd207.jpg"
+   ]
+  }
+ ]
 }
