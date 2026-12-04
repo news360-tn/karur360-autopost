@@ -3,195 +3,50 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://tamil.abplive.com/news/tamil-nadu/karur-gandhipuram-reels-instagram-video-youth-kidnapped-281214",
-  "manual link added: https://www.dinakaran.com/district/karur-041226-2/amp",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/rastali-banana-on-sale-for-rs-350/4394152",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/assistant-director-calls-millet-farmers/4394154",
   "candidate filter: collected=2",
   "to write: 2 Karur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
   "candidates waiting: 2 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/district/karur-041226-2/amp",
-  "try (N) manual=True: https://tamil.abplive.com/news/tamil-nadu/karur-gandhipuram-",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
-  "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min",
-  "filed: 2 Karur district stories (target 2), reels only",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "NOT filed (N) ரஸ்தாளி வாழைத்தார் ரூ.350க்கு விற்பனை: all free models failed: no usable answer from the models",
+  "NOT filed (N) சிறுதானிய விவசாயிகளுக்கு உதவி இயக்குனர் அழைப்பு: not Karur district news (the story's first lines name another place and no Karur place)",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 0}, time left 77 min",
+  "filed: 0 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
-  "ok gemini/gemini-3.5-flash (15s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3.6-flash (19s)",
+  "ok gemini/gemini-3.6-flash (20s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (5s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok gemini/gemini-3-flash-preview (52s)",
+  "ok groq/qwen/qwen3.8-27b (12s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "ok groq/qwen/qwen3.8-27b (2s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b"
+  "ok groq/qwen/qwen3.8-27b (2s)"
  ],
- "stories": [
-  {
-   "tamil_headline": "கரூரில் பட்டப்பகலில் பரபரப்பு: இன்ஸ்டாகிராம் ரீல்ஸ் எடுத்த இளைஞர் காரில் கடத்தல்!",
-   "english_headline": "Youth filming Instagram reels abducted in car in broad daylight in Karur city",
-   "category": "Crime & Safety",
-   "location": "Gandhipuram, Karur city, Karur district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "கடத்தல் சம்பவம்",
-    "loc": "காந்திபுரம், கரூர்",
-    "hl1": "கரூரில் பட்டப்பகலில் இளைஞர் கடத்தல்",
-    "hl2": "ரீல்ஸ் எடுத்தபோது கடத்தல்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "கரூர் காந்திபுரம் பகுதியில் சம்பவம்",
-       "இன்ஸ்டாகிராம் ரீல்ஸ் எடுத்த இளைஞர் கடத்தல்",
-       "மர்ம நபர்கள் காரில் கடத்திச் சென்றனர்"
-      ]
-     },
-     {
-      "title": "நண்பர்கள் தகவல்",
-      "lines": [
-       "உடன் வந்த 2 நண்பர்கள் அதிர்ச்சி அடைந்தனர்",
-       "உடனடியாக காவல் நிலையத்துக்குத் தகவல்",
-       "பழைய கார்கள், பைக்குகள் பற்றி ரீல்ஸ் எடுத்த இளைஞர்"
-      ]
-     },
-     {
-      "title": "போலீஸ் விசாரணை",
-      "lines": [
-       "சம்பவ இடத்தில் போலீசார் தீவிர விசாரணை",
-       "சிசிடிவி கேமரா காட்சிகளை ஆய்வு செய்கின்றனர்",
-       "முன்விரோதம் காரணமா எனப் விசாரணை"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூர் காந்திபுரம் பகுதியில் இன்ஸ்டாகிராம் ரீல்ஸ் எடுத்துக்கொண்டிருந்த இளைஞரை மர்ம நபர்கள் காரில் கடத்திச் சென்றனர். கரூர் வஞ்சியம்மன் கோவில் தெருவைச் சேர்ந்த இளைஞர் தனது 2 நண்பர்களுடன் காந்திபுரம் பகுதிக்கு வந்துள்ளார். அங்கு அவர் வீடியோ ரீல்ஸ் எடுத்துக்கொண்டிருந்தபோது, அங்கு வந்த மர்ம நபர்கள் அவரிடம் பேசியபடியே கூட்டிச் சென்று காரில் கடத்தியுள்ளனர். உடன் வந்த நண்பர்கள் இந்தச் சம்பவத்தைக் கண்டு அதிர்ச்சி அடைந்து உடனடியாக காவல்துறைக்குத் தகவல் தெரிவித்தனர். கடத்தப்பட்ட இளைஞர் பழைய இருசக்கர வாகனங்கள் மற்றும் கார்கள் விற்பனை குறித்த ரீல்ஸ் வீடியோக்களைத் தொடர்ந்து வெளியிட்டு வந்துள்ளார். சம்பவ இடத்திற்கு வந்த போலீசார் தீவிர விசாரணை நடத்தி வருகின்றனர். மேலும் அப்பகுதியில் உள்ள சிசிடிவி கேமரா பதிவுகளையும் போலீசார் தீவிரமாக ஆய்வு செய்து வருகின்றனர். முன்விரோதம் காரணமாக கடத்தப்பட்டாரா அல்லது வேறு ஏதேனும் காரணமா என்பது குறித்து போலீசார் விசாரணை மேற்கொண்டு வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கரூரில் பட்டப்பகலில் பரபரப்பு: ரீல்ஸ் எடுத்த இளைஞரை காரில் கடத்திய மர்ம நபர்கள்!\n\n📰 முழு விவரம்:\nகரூர் காந்திபுரம் பகுதியில் இன்ஸ்டாகிராம் ரீல்ஸ் எடுத்துக்கொண்டிருந்த இளைஞரை மர்ம நபர்கள் காரில் கடத்திச் சென்ற சம்பவம் பெரும் பரபரப்பை ஏற்படுத்தியுள்ளது. கரூர் வஞ்சியம்மன் கோவில் தெருவைச் சேர்ந்த இளைஞர், தனது 2 நண்பர்களுடன் காந்திபுரம் பகுதிக்கு ரீல்ஸ் எடுக்க வந்துள்ளார். அப்போது அங்கு வந்த மர்ம நபர்கள் அவரிடம் பேசி, காரில் கடத்திச் சென்றுள்ளனர். கடத்தப்பட்ட இளைஞர் பழைய கார்கள் மற்றும் பைக்குகள் விற்பனை குறித்து ரீல்ஸ் வெளியிட்டு வருபவர். தகவல் அறிந்து வந்த போலீசார் அப்பகுதியில் உள்ள சிசிடிவி கேமராக்களை ஆய்வு செய்து தீவிர விசாரணை நடத்தி வருகின்றனர்.\n\n📍 இடம்: காந்திபுரம், கரூர்\n🗓️ நாள்: 04 டிசம்பர் 2026\n👮 நடவடிக்கை: சிசிடிவி காட்சிகள் ஆய்வு, போலீசார் தீவிர விசாரணை\n\nKarur youth abducted in car while shooting reels | Karur news\n📍 காந்திபுரம், கரூர் | 04 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Gandhipuram #KarurNews #கரூர்",
-   "prompts": "A busy daytime street scene in Gandhipuram area of Karur town, Tamil Nadu. A silver hatchback car with open doors parked near local commercial buildings on a bustling street. In the background, two-wheelers and town buses passing by. Detailed urban environment with shopfronts, bright daylight, wide-angle perspective at eye level, photorealistic style. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nTwo Tamil Nadu police officers standing at an urban street intersection in Karur town during daytime, examining a surveillance CCTV camera mounted on a utility pole. Local shops, parked motorcycles, clear daylight, neutral camera angle, realistic detail. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
-   "source": "https://tamil.abplive.com/news/tamil-nadu/karur-gandhipuram-reels-instagram-video-youth-kidnapped-281214",
-   "published": "2026-12-04T20:05:29+05:30",
-   "verification": "DRAFT (gemini/gemini-3.6-flash) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft gemini/gemini-3.6-flash, 1 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/5bb0ae19e8df512c.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/f27d5483cfda640f.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கரூரில் 3 பேருக்கு பணி நியமன ஆணை: கலெக்டர் பிரசன்னா ராமசாமி வழங்கினார்",
-   "english_headline": "Karur Collector distributes appointment orders to 3 heirs of deceased Anganwadi workers on compassionate grounds",
-   "category": "Government & Services",
-   "location": "Karur District Collectorate, Karur district",
-   "importance": "Medium",
-   "scope": "district",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "பணி நியமனம்",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் 3 பேருக்கு பணி ஆணை",
-    "hl2": "கலெக்டர் வழங்கினார்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "அங்கன்வாடி ஊழியர்களின் வாரிசுகளுக்கு <b>பணி நியமன ஆணை</b>",
-       "கருணை அடிப்படையில் வழங்கப்பட்டது",
-       "கரூர் மாவட்ட ஆட்சியர் அலுவலகத்தில் நிகழ்ச்சி"
-      ]
-     },
-     {
-      "title": "யார் வழங்கியது?",
-      "lines": [
-       "மாவட்ட கலெக்டர் <b>பிரசன்னா ராமசாமி</b> வழங்கினார்",
-       "பணியின் போது காலமான 3 ஊழியர்களின் வாரிசுகள்",
-       "ஒருங்கிணைந்த குழந்தை வளர்ச்சித் திட்டம்"
-      ]
-     },
-     {
-      "title": "யார் பங்கேற்பு?",
-      "lines": [
-       "மாவட்ட திட்ட அலுவலர் <b>ஹரிதா</b> பங்கேற்பு",
-       "துறை சார்ந்த அதிகாரிகள் முன்னிலை",
-       "வாரிசுதாரர்களுக்கு அரசு வேலை உறுதி"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூரில் அங்கன்வாடி ஊழியர்களின் வாரிசுகள் 3 பேருக்கு பணி நியமன ஆணைகள் வழங்கப்பட்டன. கரூர் மாவட்ட ஆட்சியர் அலுவலக கூட்டரங்கில் இந்த நிகழ்ச்சி நடைபெற்றது. ஒருங்கிணைந்த குழந்தை வளர்ச்சித் திட்டத்தின் கீழ் பணியாற்றி, பணியின் போது காலமான 3 ஊழியர்களின் வாரிசுகளுக்கு இந்த ஆணைகள் வழங்கப்பட்டன. கருணை அடிப்படையில் இந்த பணி நியமனங்களை மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி வழங்கினார். இந்த நிகழ்வின் போது ஒருங்கிணைந்த குழந்தை வளர்ச்சித் திட்டப் பணிகள் மாவட்ட திட்ட அலுவலர் ஹரிதா உடனிருந்தார். மேலும் துறை சார்ந்த அரசு அலுவலர்களும் இந்த நிகழ்ச்சியில் கலந்து கொண்டனர். வாரிசுதாரர்களுக்கு அரசு வேலைக்கான ஆணைகளை கலெக்டர் நேரடியாக வழங்கி வாழ்த்தினார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "💼 கரூரில் 3 பேருக்கு பணி நியமன ஆணை - கலெக்டர் வழங்கினார்\n\n📰 முழு விவரம்:\nகரூரில் அங்கன்வாடி ஊழியர்களின் வாரிசுதாரர்களுக்கு கருணை அடிப்படையில் பணி நியமன ஆணைகள் வழங்கப்பட்டன. கரூர் மாவட்ட ஆட்சியர் அலுவலக கூட்டரங்கில் நடைபெற்ற நிகழ்ச்சியில் மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி இந்த ஆணைகளை வழங்கினார். ஒருங்கிணைந்த குழந்தை வளர்ச்சி திட்டப்பணிகளின் கீழ் செயல்பட்டு வரும் அங்கன்வாடி மையங்களில் பணியாற்றி, பணியின் போது காலமான 3 ஊழியர்களின் வாரிசுதாரர்களுக்கு இந்த வேலைவாய்ப்பு வழங்கப்பட்டுள்ளது. மாவட்ட திட்ட அலுவலர் ஹரிதா மற்றும் அரசு அதிகாரிகள் இதில் கலந்து கொண்டனர்.\n\n📍 இடம்: மாவட்ட ஆட்சியர் அலுவலகம், கரூர்\n🗓️ நாள்: 4 டிசம்பர் 2026\n👥 பயனாளிகள்: 3 வாரிசுதாரர்கள்\n👮 நடவடிக்கை: கருணை அடிப்படையில் பணி நியமனம்\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nKarur Collector distributes appointment orders to Anganwadi heirs | Karur news\n📍 Karur District Collectorate, Karur | 04 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #Collector #கரூர்",
-   "prompts": "Inside the Karur District Collectorate meeting hall, a bright and formal room with wooden panels. District Collector Prasanna Ramasamy, a middle-aged Indian man in a formal shirt, is handing over a brown envelope to a young Tamil man and woman standing respectfully. Other officials are seated at a long table in the background. Photo-realistic, professional lighting, wide shot. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close-up of the Karur District Collectorate building exterior, a large white government building with the Tamil Nadu state emblem visible from a distance. Green trees and a clear blue sky. A few people walking near the entrance. Realistic morning light, 35mm lens, sharp detail, no text, no faces. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
-   "source": "https://www.dinakaran.com/district/karur-041226-2/amp",
-   "published": "2026-12-04T05:17:44+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: fact-check: could not be run",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 2 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/d4631d487bc72d9e.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796399320/karur360/zmmpy1injvm4lkctci2k.jpg"
-   ]
-  }
- ]
+ "stories": []
 }
