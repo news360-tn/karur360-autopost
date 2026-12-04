@@ -57,7 +57,8 @@
    "power_cut": false,
    "listed_at": "2026-12-04T06:37:41.774482+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-04T12:25:33.427884+05:30"
+   "picked_at": "2026-12-04T12:25:33.427884+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "Cadcecd9": {
    "id": "Cadcecd9",
@@ -71,7 +72,8 @@
    "power_cut": false,
    "listed_at": "2026-12-04T06:37:41.774482+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-04T12:25:33.427887+05:30"
+   "picked_at": "2026-12-04T12:25:33.427887+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "C723ebab": {
    "id": "C723ebab",
@@ -85,7 +87,8 @@
    "power_cut": false,
    "listed_at": "2026-12-04T06:37:41.774482+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-04T12:25:33.427889+05:30"
+   "picked_at": "2026-12-04T12:25:33.427889+05:30",
+   "refused": "not filed: bad draft: 'scenes'"
   },
   "C5675b90": {
    "id": "C5675b90",
@@ -910,7 +913,12 @@
     "C3726df9",
     "C723ebab",
     "Cadcecd9"
-   ]
+   ],
+   "refused": {
+    "C723ebab": "not filed: bad draft: 'scenes'",
+    "Cadcecd9": "not filed: all free models failed: no usable answer from the models",
+    "C3726df9": "not filed: all free models failed: no usable answer from the models"
+   }
   }
  },
  "retry": {},
