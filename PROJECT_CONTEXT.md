@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-03 | `fab7bbb` | reel design B: logo ring below Instagram's top overlay, in line with the top-left tag |
-| 2026-12-03 | `0906f5e` | stories shared / Instagram pause |
-| 2026-12-03 | `c01a202` | reel design B: top-left tag as the earlier design (name, category + date, source, place); one steady headline box from scene 2 to the end card |
-| 2026-12-03 | `50a5f10` | stories shared / Instagram pause |
-| 2026-12-03 | `2b1dc96` | stories shared / Instagram pause |
-| 2026-12-03 | `6ed1eac` | reel design B: move date, category, location below Instagram's top overlay |
-| 2026-12-03 | `2bd1682` | stories shared / Instagram pause |
-| 2026-12-03 | `2c83baf` | facebook RN-364 |
-| 2026-12-03 | `c2a0774` | posted RN-364 |
-| 2026-12-03 | `924aed9` | goldrate posted |
-| 2026-12-03 | `bd8867b` | stories shared / Instagram pause |
-| 2026-12-03 | `e311540` | stories shared / Instagram pause |
-| 2026-12-03 | `370d38b` | pick: picked news saved |
-| 2026-12-03 | `dee47da` | pick: picked news saved |
-| 2026-12-03 | `9b9dd13` | pick: list sent |
-| 2026-12-03 | `00ed25e` | stories shared / Instagram pause |
-| 2026-12-03 | `90c3173` | stories shared / Instagram pause |
-| 2026-12-03 | `78f1c9c` | stories shared / Instagram pause |
-| 2026-12-03 | `69c0d1b` | stories shared / Instagram pause |
-| 2026-12-03 | `f48b005` | facebook RN-365 |
-| 2026-12-03 | `5d2ae37` | posted RN-365 |
-| 2026-12-03 | `bfeef57` | News: drop News18 (not working); normal posts also 13:00-16:00 IST; Facebook news cap 8 -> 12 on the six pages |
-| 2026-12-03 | `13e1084` | stories shared / Instagram pause |
-| 2026-12-03 | `6022d86` | stories shared / Instagram pause |
-| 2026-12-03 | `ace8456` | stories shared / Instagram pause |
-| 2026-12-03 | `5afa948` | stories shared / Instagram pause |
-| 2026-12-03 | `d253305` | stories shared / Instagram pause |
-| 2026-12-03 | `3eb71f8` | stories shared / Instagram pause |
-| 2026-12-03 | `9509587` | stories shared / Instagram pause |
-| 2026-12-03 | `6f03a62` | stories shared / Instagram pause |
+| 2026-12-04 | `238bea3` | Rotation test: check A-B-C with the rotation on and A-only with it off |
+| 2026-12-04 | `b6e5280` | stories shared / Instagram pause |
+| 2026-12-04 | `2e2fa23` | Use design A only on Karur and Trichy reels (design_rotation off) |
+| 2026-12-04 | `2b35adb` | stories shared / Instagram pause |
+| 2026-12-04 | `8bae9c8` | stories shared / Instagram pause |
+| 2026-12-04 | `b9705bc` | stories shared / Instagram pause |
+| 2026-12-04 | `a2b81a3` | stories shared / Instagram pause |
+| 2026-12-04 | `69dc19e` | stories shared / Instagram pause |
+| 2026-12-04 | `cec0b65` | pick: written and posted |
+| 2026-12-04 | `0c3d19a` | pick: picked news saved |
+| 2026-12-04 | `c2ddb51` | pick: picked news saved |
+| 2026-12-04 | `b04b275` | pick: list sent |
+| 2026-12-04 | `bd045ce` | stories shared / Instagram pause |
+| 2026-12-04 | `ae1700b` | stories shared / Instagram pause |
+| 2026-12-04 | `dbca321` | stories shared / Instagram pause |
+| 2026-12-04 | `3991050` | stories shared / Instagram pause |
+| 2026-12-04 | `b68abeb` | stories shared / Instagram pause |
+| 2026-12-04 | `a099456` | stories shared / Instagram pause |
+| 2026-12-04 | `924e1d0` | stories shared / Instagram pause |
+| 2026-12-04 | `e0e3e19` | stories shared / Instagram pause |
+| 2026-12-04 | `a7934a5` | stories shared / Instagram pause |
+| 2026-12-04 | `7a5e4ac` | stories shared / Instagram pause |
+| 2026-12-04 | `6bcdfda` | stories shared / Instagram pause |
+| 2026-12-04 | `1747c4e` | stories shared / Instagram pause |
+| 2026-12-04 | `118bf1a` | stories shared / Instagram pause |
+| 2026-12-04 | `a5f63e2` | stories shared / Instagram pause |
+| 2026-12-04 | `d726626` | stories shared / Instagram pause |
+| 2026-12-04 | `51f7a38` | stories shared / Instagram pause |
+| 2026-12-04 | `5cb414d` | stories shared / Instagram pause |
+| 2026-12-04 | `0290898` | autofix: corrected held news |
 <!-- recent-changes:end -->
