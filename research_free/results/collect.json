@@ -3,15 +3,16 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-news-of-the-kidnap-was-spread-by-the-police-who-took-away-the-young-man-who-had-taken-the-reels/4394919",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/விபத்து-வழக்கு-டிராக்டா்-ஓட்டுநருக்கு-2-ஆண்டுகள்-சிறை",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "NOT filed (N) ரீல்ஸ் எடுத்த வாலிபரை அழைத்து சென்ற போலீசார் கடத்த: all free models failed: no usable answer from the models",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 79 min",
-  "filed: 0 Karur district stories (target 1), reels only",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
@@ -22,10 +23,80 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (9s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "விபத்து வழக்கில் டிராக்டர் ஓட்டுநருக்கு 2 ஆண்டுகள் சிறை: குளித்தலை நீதிமன்றம் தீர்ப்பு",
+   "english_headline": "Tractor driver sentenced to 2 years in prison for fatal accident in Karur; Kulithalai court verdict",
+   "category": "Crime & Safety",
+   "location": "Chettiyapatti village, Kulithalai taluk, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "நீதிமன்றத் தீர்ப்பு",
+    "loc": "குளித்தலை",
+    "hl1": "குளித்தலையில் நீதிமன்றத் தீர்ப்பு",
+    "hl2": "டிராக்டர்",
+    "slides": [
+     {
+      "title": "என்ன தண்டனை?",
+      "lines": [
+       "விபத்து வழக்கில் ஓட்டுநருக்கு <b>2 ஆண்டுகள்</b> சிறை",
+       "<b>ரூ.1,000</b> அபராதம் விதித்து நீதிமன்றம் தீர்ப்பு",
+       "குளித்தலை குற்றவியல் நடுவர் நீதிமன்றம் உத்தரவு"
+      ]
+     },
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "<b>2021</b> மார்ச் 7-ல் நடந்த சாலை விபத்து",
+       "தவளவீரன்பட்டி சாலையில் நடந்து சென்றவர் மீது மோதல்",
+       "டிராக்டர் மோதியதில் முதியவர் சம்பவ இடத்திலேயே பலி"
+      ]
+     },
+     {
+      "title": "வழக்கு விவரம்",
+      "lines": [
+       "பாலவிடுதி போலீசார் வழக்குப்பதிவு செய்து கைது",
+       "நீதிபதி ஹரிராம் முன்னிலையில் விசாரணை",
+       "குற்றம் நிரூபிக்கப்பட்டதால் சிறைத்தண்டனை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குளித்தலை அருகே விபத்து ஏற்படுத்திய டிராக்டர் ஓட்டுநருக்கு 2 ஆண்டுகள் சிறைத்தண்டனை விதிக்கப்பட்டுள்ளது. கரூர் மாவட்டம் செட்டியபட்டி கிராமத்தைச் சேர்ந்த முதியவர் ஒருவர் கடந்த 2021ஆம் ஆண்டு மார்ச் 7ஆம் தேதி தவளவீரன்பட்டி சாலையில் நடந்து சென்றார். அப்போது எதிரே வந்த டிராக்டர் மோதியதில் அவர் சம்பவ இடத்திலேயே உயிரிழந்தார். இந்த விபத்து குறித்து பாலவிடுதி போலீசார் வழக்குப்பதிவு செய்து டிராக்டர் ஓட்டுநரை கைது செய்தனர். இந்த வழக்கு குளித்தலை குற்றவியல் நடுவர் நீதிமன்றம் 1-ல் நடைபெற்று வந்தது. வழக்கை விசாரித்த நீதிபதி ஹரிராம், டிராக்டர் ஓட்டுநருக்கு 2 ஆண்டுகள் சிறைத்தண்டனை விதித்து தீர்ப்பளித்தார். மேலும் அவருக்கு 1,000 ரூபாய் அபராதமும் விதிக்கப்பட்டுள்ளது. அரசு தரப்பில் வழக்கறிஞர் ஆனந்தகுமார் வாதாடினார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ குளித்தலையில் நீதிமன்றத் தீர்ப்பு: விபத்து வழக்கில் டிராக்டர் ஓட்டுநருக்கு 2 ஆண்டுகள் சிறை\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் செட்டியபட்டி கிராமத்தைச் சேர்ந்த முதியவர் ஒருவர் கடந்த 2021 மார்ச் 7ஆம் தேதி தவளவீரன்பட்டி சாலையில் நடந்து சென்றார். அப்போது எதிரே வந்த டிராக்டர் மோதியதில் அவர் சம்பவ இடத்திலேயே உயிரிழந்தார். இதுகுறித்து பாலவிடுதி போலீசார் வழக்குப்பதிவு செய்து டிராக்டர் ஓட்டுநரை கைது செய்தனர். இந்த வழக்கை விசாரித்த குளித்தலை குற்றவியல் நடுவர் நீதிமன்ற நீதிபதி ஹரிராம், ஓட்டுநருக்கு 2 ஆண்டுகள் சிறைத்தண்டனை மற்றும் 1,000 ரூபாய் அபராதம் விதித்து தீர்ப்பளித்தார்.\n\n📍 இடம்: தவளவீரன்பட்டி சாலை, செட்டியபட்டி, கரூர் மாவட்டம்\n🗓️ சம்பவம்: 2021 மார்ச் 7\n⚖️ தீர்ப்பு: 2026 டிசம்பர் 4\n👮 நடவடிக்கை: ஓட்டுநருக்கு 2 ஆண்டுகள் சிறைத்தண்டனை\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nKulithalai tractor accident court verdict | Karur news\n📍 Chettiyapatti, Karur | 05 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #நீதிமன்றம் #KarurNews",
+   "prompts": "Subject + Action: A judge delivers a two‑year prison sentence to a tractor driver in a courtroom. Place: Inside the Kulithalai district court building, a modest hall with wooden benches and a raised judge’s dais, typical of Karur’s civic architecture. People: A solitary judge in a black robe sits at the bench, a male defendant in a plain white shirt and dhoti stands behind a low rail, two police officers in khaki stand behind him, and a government lawyer in a light shirt holds a folder, all seen from behind or slightly blurred. Vehicles/Objects: A wooden gavel rests on the bench, a sealed court file lies open, and a small wooden chair is empty. Time+Light+Weather: Mid‑day bright interior light streams through high windows, clear sky outside. Colour+Mood: Natural muted tones of brown wood, khaki, white, with a solemn, respectful mood. Camera+Frame: DSLR, 35 mm, eye‑level, the judge’s bench centered, foreground clean, suitable for square and 9:16 crop. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nSubject + Action: A police officer secures the steering wheel of the tractor involved in the fatal crash with a pair of handcuffs. Place: The dusty parking area just outside the Kulithalai court, a paved stretch flanked by low brick walls and a few palm trees typical of a small Karur town. People: One police officer in khaki stands side‑on, his back to the camera, while another officer watches from a short distance, both slightly out of focus. Vehicles/Objects: The tractor, a medium‑size farm tractor with a rust‑red paint, its front wheel turned, and bright yellow handcuffs clasped around the steering column; a police badge glints on the officer’s chest. Time+Light+Weather: Late morning sun casts sharp shadows, clear sky. Colour+Mood: Vivid reds and yellows against earthy browns, a serious but procedural mood. Camera+Frame: DSLR, 35 mm, slightly low angle, tractor occupies the centre, handcuffs in sharp focus, background blurred, works for square and tall crop. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nSubject + Action: The site of the March 7, 2021 collision is shown, with the damaged tractor lying on the side of the Thavalaiviranpatti road. Place: A narrow village road in Chettiyapatti, Kulithalai taluk, bordered by paddy fields and a line of modest thatched houses, typical of Karur’s rural landscape. People: A few villagers in sarees and shirts stand a short distance away, their backs to the camera, observing silently; a police jeep with flashing lights is parked nearby, its driver’s door open. Vehicles/Objects: The tractor, its front bumper crushed, rust‑red paint, and a small wooden cart overturned; the police jeep, white with blue lights; scattered mud and broken wooden planks. Time+Light+Weather: Late afternoon golden light, clear sky, gentle breeze moving palm fronds. Colour+Mood: Warm golden‑orange tones, muted greens of fields, a calm yet somber atmosphere. Camera+Frame: DSLR, 35 mm, eye‑level, wide shot capturing the road curve, tractor central, villagers at the edges, clean foreground, suitable for square and 9:16 crop. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/விபத்து-வழக்கு-டிராக்டா்-ஓட்டுநருக்கு-2-ஆண்டுகள்-சிறை",
+   "published": "2026-12-04T19:50:19.135Z",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('மேலும் இதுதொடா்பாக குளித்தலை குற்றவியல் நடுவா் நீதிமன்றம் 1-')",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796418018/karur360/nun7hnlwqqqmfanrnihd.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796418030/karur360/tncuzhpvtu2qhjybn5p3.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796418054/karur360/cybavzw25qwa75wazq4c.jpg"
+   ]
+  }
+ ]
 }
