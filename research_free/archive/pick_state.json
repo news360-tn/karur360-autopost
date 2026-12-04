@@ -111,7 +111,8 @@
    "score": 6.0,
    "power_cut": false,
    "listed_at": "2026-12-04T06:37:41.774482+05:30",
-   "picked_at": "2026-12-04T22:30:56.284882+05:30"
+   "picked_at": "2026-12-04T22:30:56.284882+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "C82ac89c": {
    "id": "C82ac89c",
@@ -124,7 +125,8 @@
    "score": 5.87,
    "power_cut": false,
    "listed_at": "2026-12-04T06:37:41.774482+05:30",
-   "picked_at": "2026-12-04T22:30:56.284886+05:30"
+   "picked_at": "2026-12-04T22:30:56.284886+05:30",
+   "refused": "not filed: not Karur district news (the story's first lines name another place and no Karur place)"
   },
   "C37a7e60": {
    "id": "C37a7e60",
@@ -901,7 +903,11 @@
    "written": [
     "C82ac89c",
     "Cf6e636d"
-   ]
+   ],
+   "refused": {
+    "C82ac89c": "not filed: not Karur district news (the story's first lines name another place and no Karur place)",
+    "Cf6e636d": "not filed: all free models failed: no usable answer from the models"
+   }
   }
  },
  "retry": {},
