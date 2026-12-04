@@ -5,7 +5,7 @@
   "pick round: only the picked links are written (research_free/pick.py)",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/will-a-roundabout-be-set-up-in-karuppampalayam-block-to-prevent-an-accident/4394155",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/14750-litres-of-aavin-milk-sold-daily-in-karur-collector/4394159",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-are-worried-about-the-fall-in-prices-and-the-fall-in-the-yield-of-moringa/4394149",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/illegal-well-demolition-in-thirumanilaiyur-amaravathi-river/4394164",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,57 +13,187 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "NOT filed (N) விபத்தை தடுக்க கருப்பம்பாளையம் பிரிவில் ரவுண்டானா : all free models failed: no usable answer from the models",
-  "NOT filed (N) கரூரில் தினமும் 14,750 லிட்டர் ஆவின் பால் விற்பனை:: all free models failed: no usable answer from the models",
-  "NOT filed (N) முருங்கை விளைச்சலும் குறைந்து, விலையும் வீழ்ச்சியட: bad draft: 'scenes'",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min",
-  "filed: 0 Karur district stories (target 3), reels only",
+  "NOT filed (N) விபத்தை தடுக்க கருப்பம்பாளையம் பிரிவில் ரவுண்டானா : not Karur district news (the story's first lines name another place and no Karur place)",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 75 min",
+  "filed: 2 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":3}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":2}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.6-flash (30s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok gemini/gemini-3.6-flash (32s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (39s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (7s)",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok gemini/gemini-3.6-flash (27s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (34s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok gemini/gemini-3.5-flash (38s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (26s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (44s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (1s)",
+  "ok gemini/gemini-3.5-flash (30s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (43s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min"
+  "ok gemini/gemini-3.5-flash (48s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (29s)",
+  "ok gemini/gemini-3.5-flash (36s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (26s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok gemini/gemini-3.5-flash (17s)"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "பழநியில் பல்வேறு வளர்ச்சித் திட்டப் பணிகளை ஆட்சியர் நேரில் ஆய்வு",
+   "english_headline": "District Collector Durga inspects ongoing development works and vehicle checkpoint in Palani",
+   "category": "Government & Services",
+   "location": "Palani town, Dindigul district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "ஆய்வுப் பணி",
+    "loc": "பழநி",
+    "hl1": "பழநியில் ஆட்சியர் நேரில் ஆய்வு",
+    "hl2": "வளர்ச்சிப் பணிகள் பார்வை",
+    "slides": [
+     {
+      "title": "எங்கு ஆய்வு?",
+      "lines": [
+       "பழநி பகுதியில் வளர்ச்சித் திட்டப் பணிகள் ஆய்வு",
+       "கணக்கம்பட்டி பள்ளியில் மழைநீர் சேகரிப்பு தொட்டி",
+       "பச்சிளநாயக்கன்பட்டி குளத்தில் கருவேல மரம் அகற்றம்"
+      ]
+     },
+     {
+      "title": "கட்டுமானப் பணிகள்",
+      "lines": [
+       "ஆயக்குடியில் புதிய அரசு மருத்துவமனை கட்டுமானம்",
+       "பழநியாண்டவர் பாலிடெக்னிக் கல்லூரி ஆய்வகம்",
+       "பாலசமுத்திரத்தில் சமுதாயக் கூடப் பணிகள்"
+      ]
+     },
+     {
+      "title": "சோதனைச்சாவடி",
+      "lines": [
+       "கொடைக்கானல் ரோட்டில் சோதனைச்சாவடி ஆய்வு",
+       "<b>12 மீட்டர்</b> மேலுள்ள கனரக வாகனங்களுக்குத் தடை",
+       "போக்குவரத்து நெரிசலைக் குறைக்க தீவிர கண்காணிப்பு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "பழநியில் பல்வேறு வளர்ச்சித் திட்டப் பணிகளை மாவட்ட ஆட்சியர் ஆய்வு செய்தார். மாவட்ட ஆட்சியர் துர்கா இந்த ஆய்வை மேற்கொண்டார். கணக்கம்பட்டி ஊராட்சி ஒன்றியத் தொடக்கப் பள்ளியில் மழைநீர் சேகரிப்புத் தொட்டியைப் பார்வையிட்டார். பச்சிளநாயக்கன்பட்டி சிறுபாசனக் குளத்தில் சீமைக் கருவேல மரங்களை அகற்றும் பணியை ஆய்வு செய்தார். ஆயக்குடியில் புதிய அரசு மருத்துவமனைக் கட்டுமானப் பணிகளைப் பார்வையிட்டார். பழநியாண்டவர் பாலிடெக்னிக் கல்லூரியின் புதிய ஆய்வகக் கட்டுமானப் பணியையும் ஆய்வு செய்தார். பாலசமுத்திரத்தில் சமுதாயக் கூடக் கட்டுமானப் பணிகளை நேரில் பார்வையிட்டார். கொடைக்கானல் சாலையில் 12 மீட்டருக்கு மேல் நீளமுள்ள கனரக வாகனங்களுக்குத் தடை விதிக்கப்பட்டுள்ளது. போக்குவரத்து நெரிசலைக் கட்டுப்படுத்த அமைக்கப்பட்ட சோதனைச்சாவடியையும் ஆட்சியர் ஆய்வு செய்தார். இந்த ஆய்வின் போது வட்டாட்சியர், நகராட்சி ஆணையர் உள்ளிட்ட அதிகாரிகள் உடனிருந்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏛️ பழநியில் பல்வேறு வளர்ச்சித் திட்டப் பணிகளை மாவட்ட ஆட்சியர் துர்கா ஆய்வு செய்தார்\n\n📰 முழு விவரம்:\nபழநி பகுதியில் நடைபெற்று வரும் பல்வேறு வளர்ச்சித் திட்டப் பணிகளை மாவட்ட ஆட்சியர் துர்கா நேரில் பார்வையிட்டு ஆய்வு செய்தார்.\nகணக்கம்பட்டி ஊராட்சி ஒன்றியத் தொடக்கப் பள்ளியில் மழைநீர் சேகரிப்புத் தொட்டி மற்றும் பச்சிளநாயக்கன்பட்டி சிறுபாசனக் குளத்தில் சீமைக் கருவேல மரங்களை அகற்றும் பணிகளைப் பார்வையிட்டார்.\nஆயக்குடியில் புதிய அரசு மருத்துவமனை கட்டுமானம், பழநியாண்டவர் பாலிடெக்னிக் கல்லூரி ஆய்வகம், பாலசமுத்திரத்தில் சமுதாயக் கூடக் கட்டுமானப் பணிகளை ஆய்வு செய்தார்.\nகொடைக்கானல் சாலையில் 12 மீட்டருக்கு மேல் நீளமுள்ள கனரக வாகனங்கள் செல்லத் தடை உள்ள நிலையில், அதனை கண்காணிக்கும் சோதனைச்சாவடியையும் பார்வையிட்டார்.\nஆய்வின் போது வட்டாட்சியர் சஞ்சய்காந்தி, கோயில் இணை ஆணையர் ஹரிஹரன், நகராட்சி ஆணையர் ராஜலட்சுமி, பேரூராட்சி செயலர் சதீஷ்கிருஷ்ணன், வட்டார வளர்ச்சி அலுவலர் பிரபுபாண்டியன் ஆகியோர் உடன் இருந்தனர்.\n\n📍 இடம்: பழநி, திண்டுக்கல் மாவட்டம்\n🗓️ நாள்: 04 டிசம்பர் 2026\n🚛 கட்டுப்பாடு: 12 மீட்டருக்கு மேல் நீளமுள்ள கனரக வாகனங்களுக்குக் கொடைக்கானல் சாலையில் அனுமதி இல்லை\n\nபயனுள்ள தகவலுக்கு Share செய்யுங்கள்\n\nPalani district collector Durga inspection of development works | Karur news\n📍 Palani, Dindigul | 04 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Palani #Government #KarurNews #கரூர்",
+   "prompts": "A senior female District Collector in a formal saree leads a group of government officials in crisp shirts and trousers inspecting an active multi-storey building construction site. The setting is the under-construction government hospital site in Ayakudi near Palani, surrounded by green trees with the distant Western Ghats mountains visible under a clear blue sky. Officials and engineers carrying rolled blue blueprints are viewed from behind and at a distance, examining the brickwork. Concrete mixers, wooden scaffolding frames, stacked red bricks, and steel rebars are placed neatly across the ground. Bright morning sunlight creates vivid contrast, highlighting bright red bricks, pastel sarees, and deep green trees in a progressive civic tone. Professional DSLR camera, 35mm lens, eye-level shot, main inspection group centered. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close-up detail shot of a newly established vehicle inspection checkpoint setup on the asphalt road along Kodaikanal Road near Palani. Red-and-white metal traffic barricades and reflective safety cones block part of the lane to restrict heavy vehicles over 12 meters, while a large multi-axle freight lorry is stopped in the background. Two Tamil Nadu police personnel and transport officials in khaki uniforms stand beside the barrier, viewed from behind as they direct traffic. Dappled sunlight filters through overhead banyan tree branches, creating strong light and shadow. The vibrant red and white of the barricades contrasts against khaki uniforms and dark tarmac. Professional DSLR, 50mm lens, eye level, focusing sharply on the checkpoint barricade setup in the foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide-angle landscape shot of a yellow earthmover machine removing dense thorny Prosopis juliflora trees along the bank of the Pachilanaickenpatti minor irrigation tank near Palani. The wide water body reflects the bright sky, bordered by dry mud embankments and greenery. On the raised bank, a small group of municipal and village officials in shirts and traditional veshtis stand together from behind, watching the machinery clear the land. Bright late-morning sunlight illuminates the bright yellow backhoe loader, brown earth, and vibrant green foliage with high dynamic range and crisp clarity. Professional DSLR camera, 35mm lens, wide eye-level angle, balancing the heavy machinery, water tank, and monitoring officials across the frame. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/14750-litres-of-aavin-milk-sold-daily-in-karur-collector/4394159",
+   "published": "2026-12-04T06:28:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3.6-flash) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3.6-flash, 2 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/7a1177f84064e7b5.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/48cd21735b0b43c2.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/c3fbb27c88eff5c3.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "செய்யூர் நயினார்குப்பத்தில் சேதமடையும் ஆழ்துளை கிணறு: மாற்று இடத்தில் அமைக்க மக்கள் கோரிக்கை",
+   "english_headline": "Damaged borewell on ECR service road causes water shortage in Nayinarkuppam near Cheyyur; residents demand relocation",
+   "category": "Civic Issues",
+   "location": "Nayinarkuppam village, Cheyyur area, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குடிநீர் பிரச்சனை",
+    "loc": "நயினார்குப்பம், செய்யூர்",
+    "hl1": "நயினார்குப்பத்தில் குடிநீர் தட்டுப்பாடு",
+    "hl2": "மாற்று கிணறு அமைக்க கோரிக்கை",
+    "slides": [
+     {
+      "title": "குடிநீர் பிரச்சனை",
+      "lines": [
+       "நயினார்குப்பத்தில் <b>500க்கும் மேற்பட்ட</b> குடும்பங்கள் வசிப்பு",
+       "ஈசிஆர் அணுகுசாலையில் ஆழ்துளை கிணறு அமைந்துள்ளது"
+      ]
+     },
+     {
+      "title": "சேதமடையும் கிணறு",
+      "lines": [
+       "சாலை விரிவாக்க பணியால் வாகனங்கள் மோதி சேதம்",
+       "ஜல்லி, மணல் கொட்டப்பட்டு கிணறு தூர்ந்து வருகிறது"
+      ]
+     },
+     {
+      "title": "பாதிக்கப்பட்ட தெரு",
+      "lines": [
+       "காளியம்மன் கோவில், முத்துமாரியம்மன் கோவில் தெருக்கள்",
+       "வால்தோட்டம், ஆணையன் தோட்டம் பகுதியில் குடிநீர் தட்டுப்பாடு"
+      ]
+     },
+     {
+      "title": "மக்கள் கோரிக்கை",
+      "lines": [
+       "நெடுஞ்சாலை துறை அதிகாரிகள் ஆய்வு செய்ய வலியுறுத்தல்",
+       "வேறொரு இடத்தில் புதிய ஆழ்துளை கிணறு அமைக்க கோரிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "நயினார்குப்பத்தில் சேதமடையும் ஆழ்துளை கிணற்றை மாற்ற மக்கள் கோரிக்கை. செய்யூர் அருகே உள்ள இடைக்கழிநாடு பேரூராட்சிக்கு உட்பட்ட நயினார்குப்பம் கிராமத்தில் 500க்கும் மேற்பட்ட குடும்பங்கள் வசிக்கின்றன. இந்த பகுதியில் காளியம்மன் கோவில் தெரு, வால்தோட்டம், ஆணையன் தோட்டம், முத்துமாரியம்மன் கோவில் தெரு மக்களுக்கு ஆழ்துளை கிணறு மூலம் குடிநீர் விநியோகம் செய்யப்படுகிறது. கிழக்கு கடற்கரை சாலையின் அணுகுசாலையில் இந்த ஆழ்துளை கிணறு அமைந்துள்ளது. தற்போது சாலை விரிவாக்க பணி நடப்பதால் அணுகுசாலையில் செல்லும் வாகனங்கள் மோதி கிணறு அடிக்கடி சேதமடைகிறது. சாலை பணிக்காக கொட்டப்படும் ஜல்லி மற்றும் மணல் காரணமாக ஆழ்துளை கிணறு தூர்ந்து வருகிறது. இதனால் அப்பகுதியில் அடிக்கடி குடிநீர் தட்டுப்பாடு ஏற்பட்டு மக்கள் அவதிப்பட்டு வருகின்றனர். நெடுஞ்சாலை துறை அதிகாரிகள் உரிய ஆய்வு செய்ய வேண்டும் என மக்கள் வலியுறுத்துகின்றனர். வேறு இடத்தில் புதிய ஆழ்துளை கிணறு அமைக்க நடவடிக்கை எடுக்க வேண்டும் என கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚰 செய்யூர் நயினார்குப்பத்தில் சேதமடையும் ஆழ்துளை கிணற்றை மாற்ற மக்கள் கோரிக்கை\n\n📰 முழு விவரம்:\nசெய்யூர் அடுத்த இடைக்கழிநாடு பேரூராட்சி நயினார்குப்பம் கிராமத்தில் 500க்கும் மேற்பட்ட குடும்பங்கள் வசிக்கின்றன. காளியம்மன் கோவில் தெரு, வால்தோட்டம், ஆணையன் தோட்டம், முத்துமாரியம்மன் கோவில் தெரு மக்களுக்கு கிழக்கு கடற்கரை சாலையில் உள்ள ஆழ்துளை கிணறு மூலம் குடிநீர் வழங்கப்படுகிறது. தற்போது ECR சாலை விரிவாக்க பணிகள் நடைபெற்று வரும் நிலையில், அணுகுசாலையில் அமைந்துள்ள ஆழ்துளை கிணற்றில் வாகனங்கள் மோதி அடிக்கடி சேதம் அடைகிறது. மேலும் ஜல்லி மற்றும் மணல் கொட்டப்படுவதால் கிணறு தூர்ந்து குடிநீர் தட்டுப்பாடு ஏற்படுகிறது. நெடுஞ்சாலைத் துறை அதிகாரிகள் ஆய்வு செய்து மாற்று இடத்தில் ஆழ்துளை கிணறு அமைக்க வேண்டும் என அப்பகுதி மக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\n📍 இடம்: நயினார்குப்பம் கிராமம், செய்யூர் அருகே\n👨‍👩‍👧‍👦 பாதிப்பு: 500க்கும் மேற்பட்ட குடும்பங்கள்\n⚠️ பிரச்சனை: ECR சாலை விரிவாக்கத்தால் ஆழ்துளை கிணறு சேதம் & குடிநீர் தட்டுப்பாடு\n🗣️ கோரிக்கை: நெடுஞ்சாலைத் துறை ஆய்வு செய்து மாற்று இடத்தில் கிணறு அமைக்க வேண்டும்\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nCheyyur Nayinarkuppam borewell damage drinking water issue | Karur news\n📍 நயினார்குப்பம், செய்யூர் | 04 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Cheyyur #Nayinarkuppam #KarurNews #கரூர்",
+   "prompts": "Local village women carrying empty plastic water pots gather beside a damaged borewell pipe sticking out of a dusty service road. The scene takes place along an unpaved road shoulder undergoing expansion in Nayinarkuppam near Cheyyur, Karur district, flanked by red soil and green roadside trees. Four women dressed in vivid blue, yellow, and magenta sarees stand with their backs to the camera, holding bright yellow and blue plastic water pots under their arms near the broken pipe. Loose gravel heaps, fine construction sand, and a passing yellow autorickshaw are visible in the background. Bright morning sunlight casts sharp, crisp shadows across the unpaved surface. The overall mood is visually vivid yet serious, highlighting civic hardship through strong dynamic contrast. The shot is captured at eye level with a 35mm lens, placing the damaged borewell centrally in the lower foreground. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA detailed close-up shot captures the broken rim of a PVC borewell casing pipe clogged with heavy gravel and sand on the road edge. Located on the rough shoulder of a service road under construction, the ground shows coarse grey stone gravel, fine river sand, and deep vehicle tire ruts in the damp earth. No recognizable faces are shown, only the lower legs of a couple of villagers in veshtis standing in the soft-focus background. The central focus remains entirely on the damaged pipe mouth choked with stones, with heavy vehicle tire treads imprinted clearly in the red soil right beside it. High-noon daylight illuminates the rough textures of crushed stone and cracked plastic. Rich natural tones emphasize the crisp texture of the gravel and dusty earth. The camera is positioned low, zoomed in closely on the damaged pipe in the center. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide-angle perspective shows a yellow autorickshaw and a two-wheeler carefully navigating past a dirt service road where heaps of sand and a damaged borewell restrict movement. The location is an open rural road stretch in Nayinarkuppam with green banana plants and coconut trees bordering the road under expansion. Three village men wearing plain shirts and veshtis stand together in the distance, seen from behind as they inspect the damaged borewell spot on the road margin. Construction gravel mounds, dusty dirt tracks, and plastic water pots resting on the side frame the area. Warm late-afternoon golden light bathes the entire scene under a clear blue sky. Vibrant shades of red earth, green foliage, and bright vehicle paint give the photo strong visual richness. The shot is taken from a slightly elevated side angle, keeping the borewell location centered within the wider context. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/illegal-well-demolition-in-thirumanilaiyur-amaravathi-river/4394164",
+   "published": "2026-12-04T06:31:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3.5-flash) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3.5-flash, 2 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/21ae8d10d21a372e.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/a1f132d76346b677.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261204/9a66b9c22e0b30e5.jpg"
+   ]
+  }
+ ]
 }
