@@ -199,7 +199,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-05T00:27:33.243323+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-05T04:28:50.009810+05:30"
   },
   "Cd5056f7": {
    "id": "Cd5056f7",
@@ -214,7 +215,8 @@
    "alts": [
     "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/04/%E0%AE%95%E0%AF%81%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BE%E0%AF%8D-%E0%AE%A4%E0%AE%9F%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D-%E0%AE%9A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%87%E0%AE%B0%E0%AF%81-%E0%AE%87%E0%AE%B3%E0%AF%88%E0%AE%9E%E0%AE%BE%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%85%E0%AE%9F%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81"
    ],
-   "listed_at": "2026-12-05T02:28:11.102059+05:30"
+   "listed_at": "2026-12-05T02:28:11.102059+05:30",
+   "picked_at": "2026-12-05T04:28:50.009808+05:30"
   },
   "C03e4453": {
    "id": "C03e4453",
@@ -226,7 +228,8 @@
    "category": "குற்றம்",
    "score": 4.0,
    "power_cut": false,
-   "listed_at": "2026-12-05T02:28:11.102059+05:30"
+   "listed_at": "2026-12-05T02:28:11.102059+05:30",
+   "picked_at": "2026-12-05T04:28:50.009811+05:30"
   },
   "C7996a41": {
    "id": "C7996a41",
@@ -914,8 +917,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-05T05:27:13.851260+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 10 by insights",
+    "ids": [
+     "Cd5056f7",
+     "Cd70d3ac",
+     "C03e4453"
+    ],
+    "at": "2026-12-05T04:28:50.009798+05:30"
+   },
+   "written": [
+    "C03e4453",
+    "Cd5056f7",
+    "Cd70d3ac"
+   ]
   }
  },
  "retry": {},
