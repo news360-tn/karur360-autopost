@@ -110,7 +110,8 @@
    "category": "பொது",
    "score": 6.81,
    "power_cut": false,
-   "listed_at": "2026-12-04T06:37:41.774482+05:30"
+   "listed_at": "2026-12-04T06:37:41.774482+05:30",
+   "picked_at": "2026-12-04T18:31:53.463682+05:30"
   },
   "Cf6e636d": {
    "id": "Cf6e636d",
@@ -172,7 +173,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-04T08:27:59.892538+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-04T18:31:53.463679+05:30"
   },
   "Ccaeecc5": {
    "id": "Ccaeecc5",
@@ -262,7 +264,8 @@
    "category": "ஆன்மிகம்",
    "score": 5.2,
    "power_cut": false,
-   "listed_at": "2026-12-04T18:29:13.108135+05:30"
+   "listed_at": "2026-12-04T18:29:13.108135+05:30",
+   "picked_at": "2026-12-04T18:31:53.463680+05:30"
   }
  },
  "rounds": {
@@ -931,8 +934,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-04T19:29:13.108135+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 12 by insights",
+    "ids": [
+     "C7d4591a",
+     "C223ab11",
+     "Cee4898e"
+    ],
+    "at": "2026-12-04T18:31:53.463670+05:30"
+   },
+   "written": [
+    "C223ab11",
+    "C7d4591a",
+    "Cee4898e"
+   ]
   }
  },
  "retry": {},
