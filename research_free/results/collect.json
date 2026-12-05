@@ -3,111 +3,29 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/protest-against-setting-up-of-solar-plant/4395666",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-6th-state-convention-of-saksham-will-be-held-in-karur-on-20th/4395478",
-  "candidate filter: collected=2",
-  "to write: 2 Karur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Karur; time left 79 min",
+  "candidate filter: collected=1",
+  "to write: 1 Karur district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/protest-again",
   "NOT filed (N) ‘சக் ஷம்’ 6வது மாநில மாநாடு கரூரில் 20ம் தேதி நடக்: all free models failed: no usable answer from the models",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
-  "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 78 min",
-  "filed: 1 Karur district stories (target 2), reels only",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 79 min",
+  "filed: 0 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok gemini/gemini-3-flash-preview (10s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7"
  ],
- "stories": [
-  {
-   "tamil_headline": "குளித்தலை அருகே சோலார் பிளான்ட் அமைப்பதற்கு எதிர்ப்பு: பொதுமக்கள் சாலை மறியல்",
-   "english_headline": "Public block Kulithalai-Manapparai highway protesting against private solar plant near residential area in Magalipatti",
-   "category": "Civic Issues",
-   "location": "Magalipatti, Kazhugur Panchayat, Kulithalai taluk, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சாலை மறியல்",
-    "loc": "மாகாளிப்பட்டி, குளித்தலை",
-    "hl1": "குளித்தலையில் சோலார் எதிர்ப்பு மறியல்",
-    "hl2": "குடியிருப்பு அருகே அமைக்க",
-    "slides": [
-     {
-      "title": "எங்கு நடந்தது?",
-      "lines": [
-       "கழுகூர் ஊராட்சி <b>மாகாளிப்பட்டி</b>",
-       "குடியிருப்பு அருகே தனியார் சோலார் பிளான்ட்",
-       "திட்டத்தை கைவிடக் கோரி மக்கள் எதிர்ப்பு"
-      ]
-     },
-     {
-      "title": "சாலை மறியல்",
-      "lines": [
-       "குளித்தலை - மணப்பாறை நெடுஞ்சாலை",
-       "அ.உடையாபட்டி பேருந்து நிறுத்தம் அருகே மறியல்",
-       "இன்று காலை <b>11 மணி</b> அளவில் போராட்டம்"
-      ]
-     },
-     {
-      "title": "போலீஸ் நடவடிக்கை",
-      "lines": [
-       "தோகைமலை போலீசார் பேச்சுவார்த்தை",
-       "உரிய நடவடிக்கை எடுப்பதாக உறுதி",
-       "மறியலை கைவிட்டு மக்கள் கலைந்து சென்றனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "குளித்தலை அருகே குடியிருப்பு பகுதியில் சோலார் பிளான்ட் அமைப்பதற்கு எதிர்ப்பு தெரிவித்து பொதுமக்கள் சாலை மறியலில் ஈடுபட்டனர். கரூர் மாவட்டம் கழுகூர் ஊராட்சிக்கு உட்பட்ட மாகாளிப்பட்டியில் இந்த சம்பவம் நடந்துள்ளது. அங்குள்ள குடியிருப்பு பகுதிக்கு அருகிலேயே தனியாருக்குச் சொந்தமான சோலார் பிளான்ட் அமைக்கப்பட்டு வருகிறது. இதற்கு அப்பகுதி மக்கள் ஏற்கனவே எதிர்ப்பு தெரிவித்து வந்த நிலையில், இன்று டிசம்பர் 5ஆம் தேதி காலை 11 மணி அளவில் போராட்டத்தில் இறங்கினர். குளித்தலை முதல் மணப்பாறை வரை செல்லும் நெடுஞ்சாலையில், கழுகூர் அ உடையாபட்டி பேருந்து நிறுத்தம் அருகே மக்கள் மறியலில் ஈடுபட்டனர். இதனால் அந்த சாலையில் போக்குவரத்து பாதிக்கப்பட்டது. தகவல் அறிந்து வந்த தோகைமலை போலீசார் மறியலில் ஈடுபட்ட மக்களிடம் பேச்சுவார்த்தை நடத்தினர். உரிய நடவடிக்கை எடுக்கப்படும் என்று போலீசார் உறுதி அளித்ததை அடுத்து, மக்கள் போராட்டத்தைக் கைவிட்டு கலைந்து சென்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛑 குளித்தலை அருகே சாலை மறியல்: குடியிருப்பு பகுதியில் சோலார் பிளான்ட் அமைப்பதற்கு எதிர்ப்பு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் குளித்தலை அருகே கழுகூர் ஊராட்சி மாகாளிப்பட்டியில் தனியாருக்குச் சொந்தமான சோலார் பிளான்ட் அமைக்கப்பட்டு வருகிறது. இது குடியிருப்பு பகுதிக்கு மிக அருகில் அமைப்பதாகக் கூறி அப்பகுதி மக்கள் ஏற்கனவே எதிர்ப்பு தெரிவித்து வந்தனர்.\nஇந்நிலையில், இன்று (டிசம்பர் 5) காலை 11 மணி அளவில் குளித்தலை - மணப்பாறை நெடுஞ்சாலையில் கழுகூர் அ.உடையாபட்டி பேருந்து நிறுத்தம் அருகே பொதுமக்கள் திரண்டு சாலை மறியலில் ஈடுபட்டனர்.\nதகவல் அறிந்து வந்த தோகைமலை போலீசார் மக்களிடம் பேச்சுவார்த்தை நடத்தினர். உரிய நடவடிக்கை எடுக்கப்படும் என போலீசார் உறுதி அளித்ததை அடுத்து, பொதுமக்கள் மறியலைக் கைவிட்டு கலைந்து சென்றனர்.\n\n📍 இடம்: மாகாளிப்பட்டி, கழுகூர்\n🗓️ நாள்: 05 டிசம்பர் 2026\n🕘 நேரம்: காலை 11 மணி\n👮 நடவடிக்கை: தோகைமலை போலீசார் பேச்சுவார்த்தை\n\nKulithalai solar plant protest road blockade | Karur news\n📍 மாகாளிப்பட்டி, கரூர் | 05 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #Thogaimalai #KarurNews",
-   "prompts": "A group of village residents sitting on the asphalt of the Kulithalai-Manapparai highway in Karur district near a rural bus stop, two police officers in khaki uniforms talking to the protesters, a few stopped motorcycles and a bus in the background, rural landscape with neem trees and dry fields, bright morning sunlight, wide eye-level shot. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide view of a private land area in Magalipatti village where solar plant frames are being installed near a cluster of small village houses, a rural road in the foreground, coconut trees and the clear blue sky of Karur district, realistic morning light, no faces, no text. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/protest-against-setting-up-of-solar-plant/4395666",
-   "published": "2026-12-05T21:02:02+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft gemini/gemini-3-flash-preview + proofread groq/qwen/qwen3.8-27b, 1 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261205/94f104da403e40ad.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261205/ff50cae35a5d5430.jpg"
-   ]
-  }
- ]
+ "stories": []
 }
