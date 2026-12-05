@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-04 | `238bea3` | Rotation test: check A-B-C with the rotation on and A-only with it off |
-| 2026-12-04 | `b6e5280` | stories shared / Instagram pause |
-| 2026-12-04 | `2e2fa23` | Use design A only on Karur and Trichy reels (design_rotation off) |
-| 2026-12-04 | `2b35adb` | stories shared / Instagram pause |
-| 2026-12-04 | `8bae9c8` | stories shared / Instagram pause |
-| 2026-12-04 | `b9705bc` | stories shared / Instagram pause |
-| 2026-12-04 | `a2b81a3` | stories shared / Instagram pause |
-| 2026-12-04 | `69dc19e` | stories shared / Instagram pause |
-| 2026-12-04 | `cec0b65` | pick: written and posted |
-| 2026-12-04 | `0c3d19a` | pick: picked news saved |
-| 2026-12-04 | `c2ddb51` | pick: picked news saved |
-| 2026-12-04 | `b04b275` | pick: list sent |
-| 2026-12-04 | `bd045ce` | stories shared / Instagram pause |
-| 2026-12-04 | `ae1700b` | stories shared / Instagram pause |
-| 2026-12-04 | `dbca321` | stories shared / Instagram pause |
-| 2026-12-04 | `3991050` | stories shared / Instagram pause |
-| 2026-12-04 | `b68abeb` | stories shared / Instagram pause |
-| 2026-12-04 | `a099456` | stories shared / Instagram pause |
-| 2026-12-04 | `924e1d0` | stories shared / Instagram pause |
-| 2026-12-04 | `e0e3e19` | stories shared / Instagram pause |
-| 2026-12-04 | `a7934a5` | stories shared / Instagram pause |
-| 2026-12-04 | `7a5e4ac` | stories shared / Instagram pause |
-| 2026-12-04 | `6bcdfda` | stories shared / Instagram pause |
-| 2026-12-04 | `1747c4e` | stories shared / Instagram pause |
-| 2026-12-04 | `118bf1a` | stories shared / Instagram pause |
-| 2026-12-04 | `a5f63e2` | stories shared / Instagram pause |
-| 2026-12-04 | `d726626` | stories shared / Instagram pause |
-| 2026-12-04 | `51f7a38` | stories shared / Instagram pause |
-| 2026-12-04 | `5cb414d` | stories shared / Instagram pause |
-| 2026-12-04 | `0290898` | autofix: corrected held news |
+| 2026-12-05 | `8234bf0` | Remove the B and C reel designs; every page uses design A |
+| 2026-12-05 | `a78ffeb` | stories shared / Instagram pause |
+| 2026-12-05 | `e2b2871` | stories shared / Instagram pause |
+| 2026-12-05 | `c2d9056` | stories shared / Instagram pause |
+| 2026-12-05 | `804675c` | stories shared / Instagram pause |
+| 2026-12-05 | `fb41959` | stories shared / Instagram pause |
+| 2026-12-05 | `3361539` | stories shared / Instagram pause |
+| 2026-12-05 | `95c6042` | stories shared / Instagram pause |
+| 2026-12-05 | `8272569` | stories shared / Instagram pause |
+| 2026-12-05 | `0c58bc1` | stories shared / Instagram pause |
+| 2026-12-05 | `6759785` | stories shared / Instagram pause |
+| 2026-12-05 | `84c76a5` | stories shared / Instagram pause |
+| 2026-12-05 | `4892b55` | stories shared / Instagram pause |
+| 2026-12-05 | `1562d2d` | stories shared / Instagram pause |
+| 2026-12-05 | `1bfb745` | stories shared / Instagram pause |
+| 2026-12-05 | `6c052fc` | stories shared / Instagram pause |
+| 2026-12-05 | `f7fb447` | stories shared / Instagram pause |
+| 2026-12-05 | `20fd0d9` | stories shared / Instagram pause |
+| 2026-12-05 | `1fb471c` | stories shared / Instagram pause |
+| 2026-12-05 | `1b2d98e` | stories shared / Instagram pause |
+| 2026-12-05 | `6d73ed1` | stories shared / Instagram pause |
+| 2026-12-05 | `543d150` | stories shared / Instagram pause |
+| 2026-12-05 | `96528ee` | stories shared / Instagram pause |
+| 2026-12-05 | `2024e21` | stories shared / Instagram pause |
+| 2026-12-05 | `20745ff` | stories shared / Instagram pause |
+| 2026-12-05 | `df74e83` | stories shared / Instagram pause |
+| 2026-12-05 | `6f346c4` | stories shared / Instagram pause |
+| 2026-12-05 | `a220bd3` | stories shared / Instagram pause |
+| 2026-12-05 | `63252d2` | stories shared / Instagram pause |
+| 2026-12-05 | `bdf282e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
