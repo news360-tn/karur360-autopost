@@ -13,13 +13,14 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinakaran.com/district/karur-051226-2/amp",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "NOT filed (N) கரூர் கோட்டையண்ணன்கோயில் தெருவில் கம்பளி பூச்சிகளா: all free models failed: no usable answer from the models",
-  "NOT filed (N) வாங்கல் பாலத்தில் வழிப்பறி போலீசார் நியமிக்க எதிர்: all free models failed: no usable answer from the models",
   "NOT filed (N) மாநகராட்சி பள்ளியில் மேலாண்மை குழு கூட்டம்: all free models failed: no usable answer from the models",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min",
-  "filed: 0 Karur district stories (target 3), reels only",
+  "NOT filed (N) வாங்கல் பாலத்தில் வழிப்பறி போலீசார் நியமிக்க எதிர்: all free models failed: no usable answer from the models",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 79 min",
+  "filed: 1 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":3}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -28,22 +29,93 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok gemini/gemini-3-flash-preview (9s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கரூரில் கம்பளிப் புழுக்கள் தொல்லை: கோட்டையண்ணன் கோயில் தெருவில் மருந்து தெளிப்பு",
+   "english_headline": "Woolly caterpillar infestation in Karur: Corporation sprays pesticide in Kottaiyannan Kovil Street",
+   "category": "Civic Issues",
+   "location": "Kottaiyannan Kovil Street, Karur city, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சுகாதாரம்",
+    "loc": "கோட்டையண்ணன் கோயில் தெரு",
+    "hl1": "கரூரில் கம்பளிப் புழுக்கள் தொல்லை",
+    "hl2": "மாநகராட்சி மருந்து தெளிப்பு",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "கரூரில் <b>கம்பளிப் புழுக்கள்</b> தொல்லை அதிகரிப்பு",
+       "கோட்டையண்ணன் கோயில் தெருவில் மக்கள் அவதி",
+       "வீடுகளுக்குள் புகுந்த புழுக்களால் அரிப்பு"
+      ]
+     },
+     {
+      "title": "காரணம் என்ன?",
+      "lines": [
+       "வாய்க்கால் கரையில் வளர்ந்துள்ள <b>ஆமணக்கு செடிகள்</b>",
+       "பனிக் காலம் என்பதால் புழுக்கள் உற்பத்தி",
+       "உடலில் பட்டால் நீண்ட நேரம் அரிப்பு ஏற்படும்"
+      ]
+     },
+     {
+      "title": "நடவடிக்கை",
+      "lines": [
+       "மாநகராட்சி பணியாளர்கள் மருந்து தெளிப்பு",
+       "இயந்திரம் மூலம் புழுக்களை அழிக்கும் பணி",
+       "அனைத்து வார்டுகளிலும் தெளிக்க மக்கள் கோரிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் கம்பளிப் புழுக்கள் தொல்லையால் அவதிப்பட்ட மக்களுக்குத் தீர்வாக மாநகராட்சி மருந்து தெளிக்கும் பணியைத் தொடங்கியுள்ளது. கரூர் மாநகராட்சிக்கு உட்பட்ட கோட்டையண்ணன் கோயில் தெருவில் உள்ள வாய்க்கால் கரைகளில் ஆமணக்கு செடிகள் அதிகளவில் வளர்ந்துள்ளன. தற்போது பனிக் காலம் என்பதால் இந்தச் செடிகளில் கம்பளிப் புழுக்கள் அதிகளவில் உற்பத்தியாகி தெருக்களில் பரவி வருகின்றன. இந்த வகை புழுக்களின் உரோமங்கள் மனிதர்களின் உடலில் பட்டால் அந்த இடத்தில் நீண்ட நேரம் அரிப்பு ஏற்படும். இதனால் அந்தப் பகுதி பொதுமக்கள் பெரும் அவதிக்குள்ளாகினர். இது குறித்து மாநகராட்சிக்குத் தகவல் தெரிவிக்கப்பட்டது. இதையடுத்து நேற்று மாநகராட்சி பணியாளர்கள் இயந்திரம் மூலம் செடிகள் மீது பூச்சிக் கொல்லி மருந்து அடித்து புழுக்களை அழிக்கும் பணியை மேற்கொண்டனர். மாநகராட்சியின் மற்ற பகுதிகளிலும் இந்தப் பிரச்சனை இருப்பதால் அனைத்து இடங்களிலும் மருந்து தெளிக்க வேண்டும் என பொதுமக்கள் எதிர்பார்க்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🐛 கரூரில் கம்பளிப் புழுக்கள் தொல்லை: கோட்டையண்ணன் கோயில் தெருவில் மாநகராட்சி மருந்து தெளிப்பு\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சிக்கு உட்பட்ட கோட்டையண்ணன் கோயில் தெருவில் கம்பளிப் புழுக்களின் தாக்கம் அதிகரித்துள்ளது. அங்குள்ள வாய்க்கால் கரையில் வளர்ந்துள்ள ஆமணக்கு செடிகளில், பனிக் காலம் காரணமாக புழுக்கள் அதிகளவில் உற்பத்தியாகி தெருக்களில் பரவின. இந்தப் புழுக்களின் உரோமங்கள் உடலில் பட்டால் கடும் அரிப்பு ஏற்படுவதால் பொதுமக்கள் அவதிக்குள்ளாகினர்.\n\n👮 நடவடிக்கை:\nபொதுமக்கள் அளித்த புகாரைத் தொடர்ந்து, நேற்று (டிசம்பர் 4) மாநகராட்சி பணியாளர்கள் இயந்திரம் மூலம் பூச்சிக் கொல்லி மருந்து தெளித்து புழுக்களை அழிக்கும் பணியில் ஈடுபட்டனர். மாநகராட்சியின் மற்ற வார்டுகளிலும் இதே பிரச்சனை இருப்பதால், அங்கேயும் மருந்து தெளிக்க அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என மக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\nWoolly caterpillar infestation in Karur city | Karur news\n📍 கோட்டையண்ணன் கோயில் தெரு, கரூர் | 5 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurCity #CivicIssues #கரூர்",
+   "prompts": "A narrow residential street in Karur city with a small canal running alongside it, thick green castor plants growing on the canal banks, a Karur corporation worker in a uniform seen from behind using a motorized pesticide sprayer to treat the plants, early morning light with a slight mist, realistic Tamil Nadu urban setting, wide view. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nClose-up of green castor plant leaves with several woolly caterpillars crawling on them, the background shows the blurred canal and the compound wall of a house in Karur, natural morning daylight, sharp focus on the caterpillars and leaves, 50mm lens, no text, no faces. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
+   "source": "https://www.dinakaran.com/district/karur-051226-2/amp",
+   "published": "2026-12-05T05:55:33+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('கரூர் கோட்டையண்ணன்கோயில் தெருவில் கம்பளி பூச்சிகளால் பொதுமக்கள் அவதி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown; sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; not grounded: location 'கோயில்' is not in the article; hl1 (the first headline on screen) must name the place 'கோட்டையண்ணன் கோயில் தெரு', e.g. 'கோட்டையண்ணன் கோயில் தெரு: ...' or 'கோட்டையண்ணன் கோயில் தெரு-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 4 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261205/4921b53b17ea4e6d.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261205/4264db4910ffb5f7.jpg"
+   ]
+  }
+ ]
 }
