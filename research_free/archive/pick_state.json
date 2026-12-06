@@ -41,7 +41,8 @@
    "score": 3.02,
    "power_cut": false,
    "listed_at": "2026-12-06T04:28:11.522337+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-06T06:30:21.820707+05:30"
   }
  },
  "rounds": {
@@ -790,8 +791,16 @@
    ],
    "sent": false,
    "deadline": "2026-12-06T07:29:07.464125+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 1 by insights",
+    "ids": [
+     "Cf89fd66"
+    ],
+    "at": "2026-12-06T06:30:21.820691+05:30"
+   },
+   "written": [
+    "Cf89fd66"
+   ]
   }
  },
  "retry": {},
