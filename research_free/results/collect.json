@@ -3,15 +3,15 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://pukaarpetti.dailythanthi.com/amp/garbage/news-69168",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/06/கரூரில்-வெறிநாய்-கடித்து-பெண்-பலத்த-காயம்",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://pukaarpetti.dailythanthi.com/amp/garbage/news-69168",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -23,84 +23,91 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (9s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (10s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (10s)",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (20s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (5s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (9s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (7s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (7s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok groq/openai/gpt-oss-120b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "மொடக்குறிச்சி - கரூர் மெயின் ரோட்டில் மலைபோல் குவியும் குப்பைகள்: அகற்றக் கோரிக்கை",
-   "english_headline": "Garbage piles up like a mountain on Modakkurichi-Karur Main Road opposite RTO office; residents demand removal",
-   "category": "Civic Issues",
-   "location": "Modakkurichi - Karur Main Road, Karur district",
-   "importance": "Medium",
+   "tamil_headline": "கரூரில் வெறிநாய் கடித்து பெண் பலத்த காயம்",
+   "english_headline": "Woman seriously injured by mad dog bite in Karur",
+   "category": "Crime & Safety",
+   "location": "Thanthondramalai, Karur city, Karur district",
+   "importance": "High",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "குப்பைக் கழிவுகள்",
-    "loc": "மொடக்குறிச்சி - கரூர் மெயின் ரோடு",
-    "hl1": "கரூர் மெயின் ரோட்டில் குப்பைகள்",
-    "hl2": "மலைபோல் குவிந்து கிடக்கும்",
+    "cat": "வெறிநாய் தாக்குதல்",
+    "loc": "தாந்தோன்றிமலை, கரூர்",
+    "hl1": "கரூரில் வெறிநாய் கடித்து பெண் காயம்",
+    "hl2": "அரசு மருத்துவமனையில் அனுமதி",
     "slides": [
      {
-      "title": "எங்கே?",
+      "title": "தாக்குதல் விவரம்",
       "lines": [
-       "மொடக்குறிச்சி - கரூர் மெயின் ரோடு",
-       "வட்டாரப் போக்குவரத்து அலுவலகம் (RTO) எதிரே",
-       "திறந்தவெளியில் கொட்டப்படும் குப்பைகள்"
+       "ஞாயிற்றுக்கிழமை காலை வீட்டு முன்",
+       "வெறிநாய் கூட்டம் திடீரென வந்தது",
+       "பெண்ணை தாக்கி பலத்த காயம்"
       ]
      },
      {
-      "title": "என்ன பிரச்சனை?",
+      "title": "மருத்துவம்",
       "lines": [
-       "மலைபோல் குவிந்து கிடக்கும் கழிவுகள்",
-       "நடந்து செல்லவும் வாகனங்கள் செல்லவும் சிரமம்",
-       "போக்குவரத்துக்கும் இடையூறு ஏற்படுகிறது"
+       "வீட்டுக்குள் ஓடியதும் நாய் துரத்தியது",
+       "அக்கம்பக்கத்தினர் நாயை விரட்டினர்",
+       "கரூர் அரசு மருத்துவமனையில் அனுமதி"
       ]
      },
      {
       "title": "மக்கள் கோரிக்கை",
       "lines": [
-       "குப்பைகள் கொட்டுவதைத் தடுக்க வேண்டும்",
-       "தேங்கியுள்ள குப்பைகளை அகற்ற வேண்டும்",
-       "அதிகாரிகள் நடவடிக்கை எடுக்கக் கோரிக்கை"
+       "தாந்தோன்றிமலையில் நாய் தொல்லை அதிகம்",
+       "நாய்களை பிடித்து அகற்ற வேண்டும்",
+       "அப்பகுதி மக்கள் கோரிக்கை விடுத்தனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மொடக்குறிச்சி - கரூர் மெயின் ரோட்டில் மலைபோல் குவிந்து கிடக்கும் குப்பைகளால் பொதுமக்கள் சிரமப்படுகின்றனர். கரூர் மெயின் ரோட்டில் உள்ள வட்டாரப் போக்குவரத்து அலுவலகம் எதிரே திறந்தவெளியில் குப்பைகள் கொட்டப்பட்டு வருகின்றன. இதனால் அந்தப் பகுதியில் குப்பைகள் மலைபோல் குவிந்து கிடக்கின்றன. இதன் காரணமாக அந்த வழியாக நடந்து செல்லும் பொதுமக்களும் வாகனங்களில் செல்லும் ஓட்டிகளும் மிகுந்த சிரமத்திற்கு உள்ளாகி வருகின்றனர். குப்பைகள் சாலையை ஆக்கிரமித்துள்ளதால் போக்குவரத்துக்கும் இடையூறு ஏற்பட்டுள்ளது. எனவே இந்தப் பகுதியில் குப்பைகள் கொட்டுவதைத் தடுக்க அதிகாரிகள் உடனடியாக நடவடிக்கை எடுக்க வேண்டும். மேலும் அங்கு தேங்கியுள்ள குப்பைகளை முழுமையாக அகற்ற வேண்டும் என்று அப்பகுதி மக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🗑️ மொடக்குறிச்சி - கரூர் மெயின் ரோட்டில் மலைபோல் குவியும் குப்பைகள்\n\n📰 முழு விவரம்:\nமொடக்குறிச்சி - கரூர் மெயின் ரோட்டில் உள்ள வட்டாரப் போக்குவரத்து அலுவலகம் (RTO) எதிரே திறந்தவெளியில் குப்பைகள் கொட்டப்பட்டு வருகின்றன. இதனால் குப்பைகள் மலைபோல் குவிந்து கிடக்கின்றன. இதன் காரணமாக அந்த வழியாக நடந்து செல்லும் பொதுமக்களும் வாகனங்களில் செல்லும் ஓட்டிகளும் மிகுந்த சிரமத்தை சந்தித்து வருகின்றனர். குப்பைகள் கொட்டுவதைத் தடுக்கவும், தேங்கியுள்ள குப்பைகளை அகற்றவும் அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என மக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\n📍 இடம்: வட்டாரப் போக்குவரத்து அலுவலகம் எதிரே, மொடக்குறிச்சி - கரூர் மெயின் ரோடு.\nℹ️ மக்கள் கோரிக்கை: குப்பைகளை அகற்ற அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்.\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nModakkurichi Karur Main Road garbage issue | Karur news\n📍 Modakkurichi - Karur Main Road, Karur | 07 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Modakkurichi #குப்பைகள் #KarurNews",
-   "prompts": "A massive, mountain-like pile of household waste and plastic bags sits on the dusty shoulder of the Modakkurichi-Karur Main Road. In the background, across the two-lane asphalt road, the entrance gate of a government building is visible. A few pedestrians are seen from behind, walking carefully around the edge of the trash pile to avoid the debris. A passing yellow-and-red TNSTC bus is partially visible on the road. The scene is captured in the bright morning sun with a clear deep-blue sky. The colors of the discarded plastic are vivid against the grey road and green roadside shrubs. Professional DSLR, 35mm, eye level, with the garbage pile large and centered in the frame. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA detailed close-up shot of the garbage heap spilling onto the black asphalt of the Modakkurichi-Karur Main Road. The frame is filled with textures of crumpled plastic water bottles, colorful discarded bags, and organic waste. In the blurred background, the wheels of a passing silver autorickshaw can be seen. The harsh midday sun creates strong highlights and deep shadows within the pile, emphasizing the volume of the waste. The mood is one of civic neglect, captured with crisp detail and high dynamic range. Professional DSLR, low angle, focusing on the point where the trash meets the road surface. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot of the Modakkurichi-Karur Main Road showing the garbage pile in context with its surroundings. On the opposite side of the road, a white government compound wall features a clear blue board at the gate with the text RTO OFFICE KARUR in white English capitals. Several two-wheelers are seen from a distance, navigating the narrowed passage caused by the waste. The warm golden-hour light of the late afternoon casts long shadows across the road. The scene includes green neem trees along the roadside and the distant Pasupatheeswarar temple gopuram on the horizon. Professional DSLR, slightly high angle to show the stretch of the road and the scale of the problem. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://pukaarpetti.dailythanthi.com/amp/garbage/news-69168",
-   "published": "2026-12-06T22:41:58+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 3 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் தாந்தோன்றிமலையில் வெறிநாய் கடித்து ஒரு பெண் பலத்த காயமடைந்தார். ஞாயிற்றுக்கிழமை காலை வீட்டின் முன் நின்றுகொண்டிருந்தபோது நாய்கள் கூட்டமாக வந்தன. இதையடுத்து, அவற்றில் ஒரு வெறிநாய் திடீரென அந்தப் பெண்ணை தாக்கி கடித்தது. மேலும், வீட்டுக்குள் ஓடியதும் அந்த நாய் அவரை விடாமல் துரத்தி கடித்தது. இதனால், அக்கம்பக்கத்தினர் ஓடி வந்து அந்த வெறிநாயை அங்கிருந்து விரட்டினர். இந்நிலையில், பலத்த காயமடைந்த அந்தப் பெண் கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் அனுமதிக்கப்பட்டார். தாந்தோன்றிமலை பகுதியில் நாளுக்கு நாள் நாய்களின் தொல்லை அதிகரித்து வருகிறது. இதனால், நாய்களை பிடித்து அகற்ற வேண்டும் என அப்பகுதி மக்கள் கோரிக்கை விடுத்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🐕 கரூர் தாந்தோன்றிமலையில் வெறிநாய் கடித்து பெண் பலத்த காயம்\n\n📰 முழு விவரம்:\nகரூர் தாந்தோன்றிமலை சிவசக்தி நகர் 2-ஆவது தெருவில் ஞாயிற்றுக்கிழமை காலை நிகழ்ந்தது இந்த சம்பவம். வீட்டின் முன் நின்றுகொண்டிருந்தபோது நாய்கள் கூட்டமாக வந்தன. அவற்றில் ஒரு வெறிநாய் திடீரென அந்தப் பெண்ணை தாக்கி கடித்தது. வீட்டுக்குள் ஓடியதும் அந்த நாய் அவரை விடாமல் துரத்தி கடித்தது. அக்கம்பக்கத்தினர் ஓடி வந்து அந்த வெறிநாயை அங்கிருந்து விரட்டினர். பலத்த காயமடைந்த அந்தப் பெண் கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் அனுமதிக்கப்பட்டார். தாந்தோன்றிமலை பகுதியில் நாளுக்கு நாள் நாய்களின் தொல்லை அதிகரித்து வருவதால், அவற்றை பிடித்து அகற்ற வேண்டும் என அப்பகுதி மக்கள் கோரிக்கை விடுத்தனர்.\n\n📍 இடம்: தாந்தோன்றிமலை சிவசக்தி நகர், கரூர்\n🗓️ நாள்: ஞாயிற்றுக்கிழமை\n🕘 நேரம்: காலை\nℹ️ மக்கள் கவனத்திற்கு: நாய் தொல்லை அதிகரித்து வருவதால் அப்பகுதி மக்கள் நாய்களை அகற்ற கோரிக்கை விடுத்துள்ளனர்.\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nWoman injured by mad dog bite in Karur | Karur news\n📍 Thanthondramalai, Karur | 06 Dec 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #MadDogBite",
+   "prompts": "A mad dog lunges at a woman standing at the front of her house and bites her arm. The scene is set on Sivashakti Naga 2nd street in the residential quarter of Thanthondramalai, Karur – a narrow lane lined with modest painted houses, a low concrete fence and a small front yard. From behind, the woman in a bright‑coloured saree is frozen mid‑step, her husband in a white shirt and veshti stands a few steps behind, both turned slightly toward the sudden attack. A neighbour in casual khaki‑toned clothes rushes forward from the side, arms outstretched to drive the dog away. The bright Sunday morning sun casts sharp shadows, the sky clear, giving the scene vivid, natural colours. Shot with a DSLR, 35 mm lens at eye level, the dog and the woman dominate the centre of the frame, the house wall forming a clean foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up captures the chaotic detail of the bite: the dog’s snarling head turned sideways, teeth exposed, its brown‑spotted fur bristling. On the ground lies a torn strip of the woman’s saree, the bright red thread stark against the dusty concrete. The bite wound on the woman’s arm is hinted by a small smear of blood on the fabric, but the victim’s face is not visible. The background shows the same painted house wall and a glimpse of the neighbour’s outstretched hand, all under the same clear morning light. The image is vivid, with strong contrast between the dog’s dark fur and the bright fabric, captured with a DSLR 35 mm lens, eye‑level, focusing tightly on the dog and the torn saree as the central subject. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide‑angle view of the same street shows the full context after the incident. The modest house with its pastel‑coloured walls and a small front garden occupies the left side, while the narrow lane stretches into the background, flanked by similar homes. The woman, now turned away, walks slowly toward the house, her husband follows close behind, both seen from behind in muted tones. The neighbour, still near the doorway, gestures toward the retreating dog that is now disappearing down the lane. A police jeep with khaki markings is parked a short distance away, indicating the arrival of authorities. The scene is bathed in warm morning light, the sky clear, colours natural yet rich. Captured with a DSLR, 35 mm lens, slightly elevated eye level, the composition frames the street and its occupants, providing a comprehensive view of the incident’s setting. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/06/கரூரில்-வெறிநாய்-கடித்து-பெண்-பலத்த-காயம்",
+   "published": "2026-12-06T21:36:24.286Z",
+   "verification": "DRAFT (groq/qwen/qwen3.8-27b + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft groq/qwen/qwen3.8-27b + proofread groq/qwen/qwen3.8-27b, 1 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796583989/karur360/pc5z9knlkuktwc94bumv.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796583992/karur360/lrnbfxnqtlzevsys5ifx.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796583996/karur360/ltjxwnj8druwm8lmimaw.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796594625/karur360/avebndhbvh2yevg00wr5.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796594658/karur360/lk2btin1tlpozibjxbin.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796594672/karur360/hyg2gdah9c1syepixlmd.jpg"
    ]
   }
  ]
