@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `243602a` | Brighter, district-specific news picture prompt |
+| 2026-12-06 | `2ba7bbd` | pick: picked news saved |
+| 2026-12-06 | `cf394b6` | pick: picked news saved |
+| 2026-12-06 | `592a6ec` | pick: list sent |
+| 2026-12-06 | `02494d4` | stories shared / Instagram pause |
+| 2026-12-06 | `b799627` | stories shared / Instagram pause |
 | 2026-12-06 | `6109e49` | stories shared / Instagram pause |
 | 2026-12-06 | `32f0f45` | Use one hashtag rule on Instagram, Facebook and YouTube |
 | 2026-12-06 | `387dc87` | stories shared / Instagram pause |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `8ce8f9f` | pick: picked news saved |
 | 2026-12-06 | `a3717dc` | pick: list sent |
 | 2026-12-06 | `d594fb6` | stories shared / Instagram pause |
-| 2026-12-06 | `2f3db1d` | stories shared / Instagram pause |
-| 2026-12-06 | `e4c7732` | stories shared / Instagram pause |
-| 2026-12-06 | `b5e400b` | stories shared / Instagram pause |
-| 2026-12-06 | `00a62e0` | stories shared / Instagram pause |
-| 2026-12-06 | `9502171` | stories shared / Instagram pause |
-| 2026-12-06 | `5b425c6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
