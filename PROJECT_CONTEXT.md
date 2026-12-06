@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-05 | `c4ce777` | Improve image prompts with city look and named places |
-| 2026-12-05 | `941f940` | stories shared / Instagram pause |
-| 2026-12-05 | `08f7e1e` | stories shared / Instagram pause |
-| 2026-12-05 | `567587c` | stories shared / Instagram pause |
-| 2026-12-05 | `7a4637f` | stories shared / Instagram pause |
-| 2026-12-05 | `5c9fdab` | Sheet status Expired for news older than 24 h (Apps Script expire action) |
-| 2026-12-05 | `2681e9d` | stories shared / Instagram pause |
-| 2026-12-05 | `b363d99` | stories shared / Instagram pause |
-| 2026-12-05 | `3e20c70` | Power cut news is never dropped by age; e-mail alert when a power cut is not posted 1 hour after filing |
-| 2026-12-05 | `1a2d63e` | stories shared / Instagram pause |
-| 2026-12-05 | `eedd8e7` | stories shared / Instagram pause |
-| 2026-12-05 | `91f03f6` | stories shared / Instagram pause |
-| 2026-12-05 | `ce219b7` | stories shared / Instagram pause |
-| 2026-12-05 | `f6d04d1` | stories shared / Instagram pause |
-| 2026-12-05 | `57ef030` | stories shared / Instagram pause |
-| 2026-12-05 | `d38251b` | stories shared / Instagram pause |
-| 2026-12-05 | `f807691` | stories shared / Instagram pause |
-| 2026-12-05 | `04d843c` | stories shared / Instagram pause |
-| 2026-12-05 | `80c1740` | stories shared / Instagram pause |
-| 2026-12-05 | `0dc9d2d` | stories shared / Instagram pause |
-| 2026-12-05 | `ee11cab` | stories shared / Instagram pause |
-| 2026-12-05 | `d061049` | collect switch: start |
-| 2026-12-05 | `04a866c` | stories shared / Instagram pause |
-| 2026-12-05 | `c28a729` | stories shared / Instagram pause |
-| 2026-12-05 | `c7ff095` | stories shared / Instagram pause |
-| 2026-12-05 | `ebc958e` | Old news is never posted: filed more than 24 h ago is expired on Instagram, Facebook and YouTube |
-| 2026-12-05 | `e75a741` | stories shared / Instagram pause |
-| 2026-12-05 | `495858c` | stories shared / Instagram pause |
-| 2026-12-05 | `deb9c63` | stories shared / Instagram pause |
-| 2026-12-05 | `8f2ab21` | stories shared / Instagram pause |
+| 2026-12-06 | `6109e49` | stories shared / Instagram pause |
+| 2026-12-06 | `32f0f45` | Use one hashtag rule on Instagram, Facebook and YouTube |
+| 2026-12-06 | `387dc87` | stories shared / Instagram pause |
+| 2026-12-06 | `f6ff1b2` | stories shared / Instagram pause |
+| 2026-12-06 | `205e32d` | autofix: corrected held news |
+| 2026-12-06 | `6090c7c` | goldrate posted |
+| 2026-12-06 | `c8d8043` | stories shared / Instagram pause |
+| 2026-12-06 | `251f556` | stories shared / Instagram pause |
+| 2026-12-06 | `cd2a6ff` | stories shared / Instagram pause |
+| 2026-12-06 | `4b11dc3` | stories shared / Instagram pause |
+| 2026-12-06 | `1043b89` | stories shared / Instagram pause |
+| 2026-12-06 | `db176b9` | stories shared / Instagram pause |
+| 2026-12-06 | `6658236` | stories shared / Instagram pause |
+| 2026-12-06 | `d7c46a2` | pick: written and posted |
+| 2026-12-06 | `0bb714f` | pick: picked news saved |
+| 2026-12-06 | `25f509e` | pick: picked news saved |
+| 2026-12-06 | `45f791d` | pick: list sent |
+| 2026-12-06 | `216934c` | stories shared / Instagram pause |
+| 2026-12-06 | `4187093` | stories shared / Instagram pause |
+| 2026-12-06 | `bac3170` | pick: written and posted |
+| 2026-12-06 | `a2795e5` | pick: picked news saved |
+| 2026-12-06 | `8ce8f9f` | pick: picked news saved |
+| 2026-12-06 | `a3717dc` | pick: list sent |
+| 2026-12-06 | `d594fb6` | stories shared / Instagram pause |
+| 2026-12-06 | `2f3db1d` | stories shared / Instagram pause |
+| 2026-12-06 | `e4c7732` | stories shared / Instagram pause |
+| 2026-12-06 | `b5e400b` | stories shared / Instagram pause |
+| 2026-12-06 | `00a62e0` | stories shared / Instagram pause |
+| 2026-12-06 | `9502171` | stories shared / Instagram pause |
+| 2026-12-06 | `5b425c6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
