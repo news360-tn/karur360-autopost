@@ -3,107 +3,70 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/05/mla-office-overgrown-with-bushes-and-kept-locked-demand-to-relocate-government-offices-that-lack-their-own-premises",
-  "candidate filter: collected=1",
-  "to write: 1 Karur district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
-  "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
-  "filed: 1 Karur district stories (target 1), reels only",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/police-security-at-karur-railway-station/4395923",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/weed-removal-in-sugarcane-plants/4395941",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/poetry-essay-speech-competition-for-school-and-college-students-in-10th-11th/4395928",
+  "candidate filter: collected=3",
+  "to write: 3 Karur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "NOT filed (N) சர்க்கரைவள்ளி கிழங்கு செடிகளில் களை அகற்றம்: all free models failed: no usable answer from the models",
+  "NOT filed (N) கரூர் ரயில்வே ஸ்டேஷனில் போலீசார் பாதுகாப்பு பணி: all free models failed: no usable answer from the models",
+  "NOT filed (N) பள்ளி, கல்லூரிகளுக்கு 10, 11ல் கவிதை, கட்டுரை, பேச: not Karur district news (the story's first lines name another place and no Karur place)",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min",
+  "filed: 0 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (11s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (11s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/openai/gpt-oss-120b (6s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (4s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok groq/openai/gpt-oss-120b (2s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b"
  ],
- "stories": [
-  {
-   "tamil_headline": "காக்காவாடியில் 15 ஆண்டுகளாகப் பூட்டிக் கிடக்கும் எம்.எல்.ஏ அலுவலகம்: அரசு அலுவலகங்களை மாற்றக் கோரிக்கை",
-   "english_headline": "Locked MLA office in Kakkavadi covered in bushes; activists demand moving rent-based government offices there",
-   "category": "Government & Services",
-   "location": "Kakkavadi, Krishnarayapuram taluk, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "அரசு அலுவலகம்",
-    "loc": "காக்காவாடி, கிருஷ்ணராயபுரம்",
-    "hl1": "காக்காவாடியில் எம்.எல்.ஏ அலுவலகம்",
-    "hl2": "ரூ.42 லட்சத்தில் கட்டப்பட்ட",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "காக்காவாடியில் <b>15 ஆண்டுகளாக</b>ப் பூட்டிக் கிடக்கும்",
-       "தற்போது புதர் மண்டி சமூக விரோதிகளின் புகலிடமாக மாறியுள்ளது",
-       "ரூ.<b>42 லட்சம்</b> அரசு வரிப்பணத்தில் கட்டப்பட்ட கட்டிடம்"
-      ]
-     },
-     {
-      "title": "ஏன் பூட்டப்பட்டது?",
-      "lines": [
-       "<b>2011-16</b> அதிமுக ஆட்சியில் இந்த அலுவலகம் கட்டப்பட்டது",
-       "நகரில் இருந்து <b>10 கி.மீ</b> தொலைவில் இருப்பதால் யாரும்",
-       "எம்.எல்.ஏ-க்கள் காந்திகிராமத்திலேயே அலுவலகம் வைத்துள்ளனர்"
-      ]
-     },
-     {
-      "title": "கோரிக்கை என்ன?",
-      "lines": [
-       "வாடகை கட்டிடத்தில் இயங்கும் அரசு அலுவலகங்களை இங்கு மாற்றலாம்",
-       "தொல்லியல் துறை போன்ற அலுவலகங்களை மாற்ற சமூக ஆர்வலர்கள்",
-       "பயன்பாடற்ற கட்டிடத்தைப் பராமரிக்க மக்கள் வலியுறுத்தல்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "காக்காவாடியில் 15 ஆண்டுகளாகப் பூட்டிக் கிடக்கும் எம்.எல்.ஏ அலுவலகம். கரூர் மாவட்டம் காக்காவாடியில் 2011 முதல் 2016ஆம் ஆண்டு வரையிலான அதிமுக ஆட்சியில் கிருஷ்ணராயபுரம் தொகுதி சட்டமன்ற உறுப்பினர் அலுவலகம் கட்டப்பட்டது. சுமார் 42 லட்சம் ரூபாய் மதிப்பில் கட்டப்பட்ட இந்த அலுவலகம், நகரில் இருந்து 10 கிலோமீட்டர் தொலைவில் உள்ளது. இதனால் முன்னாள் சட்டமன்ற உறுப்பினர்கள் காமராஜ், கீதாமணிவண்ணன் மற்றும் சிவகாமசுந்தரி ஆகியோர் இந்த அலுவலகத்தைப் பயன்படுத்தவில்லை. மேலும், தற்போதைய திமுக சட்டமன்ற உறுப்பினர் சத்யாவும் காந்திகிராமத்திலேயே அலுவலகத்தைத் திறந்து மக்களைச் சந்தித்து வருகிறார். இதனால் பராமரிப்பு இல்லாததால் இந்தக் கட்டிடம் தற்போது புதர் மண்டி சமூக விரோதிகளின் புகலிடமாக மாறியுள்ளது. எனவே, சொந்தக் கட்டிடம் இல்லாமல் வாடகையில் இயங்கும் அரசு அலுவலகங்களை இங்கு மாற்ற வேண்டும் எனச் சமூக ஆர்வலர்கள் கோரிக்கை விடுத்துள்ளனர். குறிப்பாகத் தொல்லியல் துறை போன்ற அலுவலகங்களை இங்கு மாற்றலாம் என வலியுறுத்தப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏢 காக்காவாடியில் 15 ஆண்டுகளாகப் பூட்டிக் கிடக்கும் எம்.எல்.ஏ அலுவலகம்\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் காக்காவாடியில் 2011-16 அதிமுக ஆட்சியில் ரூ.42 லட்சம் மதிப்பில் கிருஷ்ணராயபுரம் தொகுதி எம்.எல்.ஏ அலுவலகம் கட்டப்பட்டது. இந்த அலுவலகம் நகரில் இருந்து 10 கி.மீ தொலைவில் இருப்பதால், கடந்த 15 ஆண்டுகளாக எந்த எம்.எல்.ஏ-வும் இதைப் பயன்படுத்தவில்லை. முன்னாள் எம்.எல்.ஏ-க்கள் மற்றும் தற்போதைய எம்.எல்.ஏ சத்யா ஆகியோர் காந்திகிராமத்திலேயே அலுவலகம் அமைத்து மக்களைச் சந்தித்து வருகின்றனர். இதனால் பராமரிப்பின்றி புதர் மண்டி கிடக்கும் இந்தக் கட்டிடம் சமூக விரோதிகளின் புகலிடமாக மாறியுள்ளது. எனவே, சொந்தக் கட்டிடம் இல்லாமல் வாடகையில் இயங்கும் தொல்லியல் துறை போன்ற அரசு அலுவலகங்களை இங்கு மாற்ற வேண்டும் எனச் சமூக ஆர்வலர்கள் கோரிக்கை விடுத்துள்ளனர்.\n\n📍 இடம்: காக்காவாடி, கிருஷ்ணராயபுரம் தாலுகா\n💰 கட்டிட மதிப்பு: ரூ.42 லட்சம்\nℹ️ மக்கள் கவனத்திற்கு: வாடகை கட்டிடங்களில் இயங்கும் அரசு அலுவலகங்களை இங்கு மாற்ற வலியுறுத்தல்.\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nKakkavadi MLA office locked for 15 years | Karur news\n📍 Kakkavadi, Karur | 06 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #Kakkavadi #KarurNews #கரூர்",
-   "prompts": "A locked MLA constituency office, its front door shut and its façade smothered in thick green bushes, stands as activists gather to demand the building be vacated and moved. The scene is set on a dusty lane in Kakkavadi, Karur district, where the modest government office – a single‑storey brick structure with a small porch – is half hidden by overgrown foliage. From behind, a small group of activists in plain khaki shirts and simple sarees form a loose semicircle, their backs to the camera, holding placards (faces unseen) while some point toward the building. No vehicles are visible; the only prominent objects are the tangled bushes and the rusted padlock on the wooden door. The light is bright midday sun, casting sharp shadows on the cracked ground, under a clear blue sky. Colours are vivid – deep green leaves, earthy red brick, white shirts and colourful sarees – giving a resolute yet hopeful mood. Shot with a DSLR, 35 mm lens, eye‑level, the office occupies the centre of the frame, the activists framing it on either side, suitable for both square and 9:16 crops. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA close‑up view of the office’s main entrance shows a heavy iron padlock hanging on a rusted hinge, its shackle tangled in dense, leafy bushes that have grown over the doorway. The shot focuses on the texture of the foliage – glossy leaves, thorny stems – and the metallic lock, with the brick wall blurred in the background. No people are in frame; the only objects are the lock and the overgrown vegetation. The lighting is soft, late‑morning sun filtering through the leaves, creating dappled highlights on the metal. Colours are natural – dark green, muted brown, and the dull silver of the lock – conveying a quiet, neglected atmosphere. Captured with a DSLR, 50 mm macro lens, slightly low angle, the lock and bushes fill the centre, ready for both square and vertical crops. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.\n---\nA wide‑angle perspective from the opposite side of the lane captures the entire MLA office building, now a silent, abandoned structure swallowed by a wall of bushes that climb up its walls and roof. The building’s modest rectangular shape, tiled roof, and small windows are barely visible through the foliage. In the foreground, a few activists stand at a distance, their backs to the camera, gesturing toward the office; they wear simple shirts and sarees, blending into the rural setting. No vehicles are present; the ground is a mix of dry earth and scattered stones. The scene is bathed in warm late‑afternoon light, with long shadows stretching across the lane and a few wispy clouds in the sky. Colours are earthy – ochre soil, faded red brick, deep green foliage – giving a somber yet determined mood. Shot with a DSLR, 24 mm wide lens, eye‑level, the office dominates the centre while the activists provide context on the left, suitable for both square and tall formats. Photorealistic high-end editorial news photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels). Square frame with the main subject large and in the centre, every important detail inside the middle vertical band (the picture is also shown as a tall 9:16 crop), clean simple foreground. Vivid, rich, colourful yet natural colours, bright clear light, high dynamic range, strong contrast, crisp sharp detail, professional DSLR 35 mm, slight depth of field on the subject. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces.",
-   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/05/mla-office-overgrown-with-bushes-and-kept-locked-demand-to-relocate-government-offices-that-lack-their-own-premises",
-   "published": "2026-12-05T22:20:00.000Z",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: caption needs 5 hashtags (Instagram max), has 6; numbers not found in the article: 2016",
-   "note": "free-model draft gemini/gemini-3-flash-preview + proofread groq/qwen/qwen3.8-27b, 2 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261206/a99995503bde8461.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261206/a64c8b028dfdcbbd.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261206/e22006012a73a161.jpg"
-   ]
-  }
- ]
+ "stories": []
 }
