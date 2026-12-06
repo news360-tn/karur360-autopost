@@ -42,7 +42,8 @@
    "power_cut": false,
    "listed_at": "2026-12-06T08:30:50.842016+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-06T08:54:07.519344+05:30"
+   "picked_at": "2026-12-06T08:54:07.519344+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "Cf5fd83e": {
    "id": "Cf5fd83e",
@@ -56,7 +57,8 @@
    "power_cut": false,
    "listed_at": "2026-12-06T08:30:50.842016+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-06T08:54:07.519346+05:30"
+   "picked_at": "2026-12-06T08:54:07.519346+05:30",
+   "refused": "not filed: bad draft: 'scenes'"
   },
   "C848c843": {
    "id": "C848c843",
@@ -119,7 +121,8 @@
    "score": 8.0,
    "power_cut": false,
    "listed_at": "2026-12-06T08:30:50.842016+05:30",
-   "picked_at": "2026-12-06T08:54:07.519348+05:30"
+   "picked_at": "2026-12-06T08:54:07.519348+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "Ca5e6018": {
    "id": "Ca5e6018",
@@ -998,7 +1001,12 @@
     "Cb5ed88c",
     "Cf5fd83e",
     "Cfc2a421"
-   ]
+   ],
+   "refused": {
+    "Cfc2a421": "not filed: all free models failed: no usable answer from the models",
+    "Cf5fd83e": "not filed: bad draft: 'scenes'",
+    "Cb5ed88c": "not filed: all free models failed: no usable answer from the models"
+   }
   }
  },
  "retry": {},
