@@ -1,6 +1,22 @@
-writing [N]: நெல் பயிர்களுக்கு இயற்கை உரம் தெளிப்பு
+writing [N]: காவிரி  கூட்டு குடிநீர் திட்ட குழாய் உடைந்து 50 அடி உயரத்தில
+writing [N]: பணம் வைத்து சூதாட்டம்: ஐந்து பேருக்கு காப்பு
+writing [N]: 12ல், டி.என்.பி.எஸ்.சி., குரூப்- - 4 மாதிரி தேர்வு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,122 +27,151 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: சாலையில் குவிந்துள்ள குப்பை அகற்ற நடவடிக்கை அவசியம்
-writing [N]: கரூர் ரயில்வே ஸ்டேஷனில் போலீசார் பாதுகாப்பு பணி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok groq/openai/gpt-oss-120b (6s)
+attempt 1 groq/openai/gpt-oss-120b: 4 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 55
+  not grounded: location 'unknown' is not a place: write the town or village the article names (never 'விவரம் இல்லை' / unknown)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('காவிரி  கூட்டு குடிநீர் திட்ட குழாய் உடைந்து 50 அடி உயரத்தில')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides_spec.loc 'ஈரோடு மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('விவசாயிகள் கூறியதாவது: காலிங்கராயன் வாய்க்கால் பாசனத்தில் ஆண'); 15 ('முதலாம் போகத்தையொட்டி, வயலில் தண்ணீர் தேக்கி, 15 நாட்களான நி')
 ok groq/qwen/qwen3.8-27b (3s)
 attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('சாலையில் குவிந்துள்ள குப்பை அகற்ற நடவடிக்கை அவசியம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'ஆர்.என்.புதூர்', e.g. 'ஆர்.என்.புதூர்: ...' or 'ஆர்.என்.புதூர்-இல் ...' - viewers share news of their own area
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5,000 ('மாமரத்துபாளையம், பி.பி.அக்ரஹாரம், வைராபாளையம்,கருங்கல்பாளையம')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2srr1e1bt7fg6rbnvkmqe` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1281. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article never says the speed breaker is 'not visible' because the white line faded in a way that is only 'speed breaker not seen' in the headline/slides; the claim 'வேகத்தடை தெரியவில்லை' (speed breaker not visible) is a stronger assertion than the article's 'வேகத்தடையை அடையாளம் காட்ட வெள்ளைக்கோடு' (line needed to mark the speed breaker)
-  The caption and reel_script state that the speed breaker is 'hidden'/'not seen' and that vehicle drivers face accidents due to it; the article only says the faded line creates a risk of accidents, not that the speed breaker itself is unseen
-  The caption says the demand was made to 'பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நிர்வாகத்திடம்' (to the panchayat or highways department), a detail the article states only as a general request without naming who it was addressed to in that exact sense
-  The slides_spec line 'பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நடவடிக்கை எடுக்க வேண்டும்' asserts a need for action by these bodies, which is a reasonable paraphrase, but the reel_script's 'இதுவரை நடவடிக்கை எடுத்ததாகச் செய்தியில் தெரிவிக்கப்படவில்லை' is accurate and not a problem
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article never says the speed breaker is 'not visible' because the white line faded in a way that is only 'speed breaker not seen' in the headline/slides; the claim 'வேகத்தடை தெரியவில்லை' (speed breaker not visible) is a stronger assertion than the article's 'வேகத்தடையை அடையாளம் காட்ட வெள்ளைக்கோடு' (line needed to mark the speed breaker)
-  fact-check: The caption and reel_script state that the speed breaker is 'hidden'/'not seen' and that vehicle drivers face accidents due to it; the article only says the faded line creates a risk of accidents, not that the speed breaker itself is unseen
-  fact-check: The caption says the demand was made to 'பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நிர்வாகத்திடம்' (to the panchayat or highways department), a detail the article states only as a general request without naming who it was addressed to in that exact sense
-  fact-check: The slides_spec line 'பஞ்சாயத்து அல்லது நெடுஞ்சாலைத்துறை நடவடிக்கை எடுக்க வேண்டும்' asserts a need for action by these bodies, which is a reasonable paraphrase, but the reel_script's 'இதுவரை நடவடிக்கை எடுத்ததாகச் செய்தியில் தெரிவிக்கப்படவில்லை' is accurate and not a problem
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says 'நாடாளுமன்ற உறுப்பினர்க்களின்' and 'நாடாளுமன்ற உறுப்பினர்க்கள்' — ungrammatical plural form (should be உறுப்பினர்களின் / உறுப்பினர்கள்), unclear meaning in Tamil
+  reel_script says 'லோக்சபா நாடாளுமன்ற உறுப்பினர்க்கள் தொகுப்பில்' — ungrammatical/unclear phrasing; article says 'லோக்சபா எம்.பி.,க்கள் தொகுப்பில்'
+  reel_script states the 800 existing residences and half being habitable as facts, but the article's sentence structure is ambiguous; the draft's sentence 'அவற்றில் பாதி மட்டுமே வசிக்கத் தகுதியானவை' is consistent with the article, so this is not an error, but the slides say 'எம்.பி.க்களுக்கு தற்போது 800 குடியிருப்புகள் உள்ளன' which is acceptable
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says 'நாடாளுமன்ற உறுப்பினர்க்களின்' and 'நாடாளுமன்ற உறுப்பினர்க்கள்' — ungrammatical plural form (should be உறுப்பினர்களின் / உறுப்பினர்கள்), unclear meaning in Tamil
+  fact-check: reel_script says 'லோக்சபா நாடாளுமன்ற உறுப்பினர்க்கள் தொகுப்பில்' — ungrammatical/unclear phrasing; article says 'லோக்சபா எம்.பி.,க்கள் தொகுப்பில்'
+  fact-check: reel_script states the 800 existing residences and half being habitable as facts, but the article's sentence structure is ambiguous; the draft's sentence 'அவற்றில் பாதி மட்டுமே வசிக்கத் தகுதியானவை' is consistent with the article, so this is not an error, but the slides say 'எம்.பி.க்களுக்கு தற்போது 800 குடியிருப்புகள் உள்ளன' which is acceptable
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the 54 acres are identified 'for MP residences' but the article says the 850-seat cap is a maximum and that the number of seats will rise after 2029 — minor, but the reel_script says 'அதிகபட்சமாக 850 தொகுதிகள் வரை உயரக்கூடும்' which is roughly consistent; however the slides_spec line 'கூடுதல் எம்.பி.க்களுக்கு வீடுகள் தேவை' is fine
+  slides_spec 'இடம் எங்கே?' slide lists 'காளி பாரி மார்க் அருகே' as a separate line duplicating the same place already named in the previous line, and states '<b>54 ஏக்கர்</b>' in the 'ஏன் இந்த நிலம்?' slide while the article says 54 acres were identified near Baba Kharak Singh Marg and Kali Bari Marg, which is accurate
+  reel_script states the 850 figure as a result ('இதனால் அதிகபட்சமாக 850 தொகுதிகள் வரை உயரக்கூடும்') implying the bill caused the rise to 850, mixing the bill's passage with the seat-count cap as one fact
+  reel_script 'நாடாளுமன்ற உறுப்பினர்க்களுக்கு' and 'நாடாளுமன்ற உறுப்பினர்க்கள்' use an ungrammatical plural form (உறுப்பினர்களுக்கு / உறுப்பினர்கள்)
+  caption and reel_script say the meeting was held in Delhi but do not say it was on the previous day (நேற்று முன்தினம்); the timing detail is omitted, which is minor
+  reel_script omits the meeting detail's date, while the article specifies the meeting was attended by Speaker Om Birla, Manohar Lal and senior officials; the reel_script lists only two attendees without mentioning senior officials
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: reel_script says the 54 acres are identified 'for MP residences' but the article says the 850-seat cap is a maximum and that the number of seats will rise after 2029 — minor, but the reel_script says 'அதிகபட்சமாக 850 தொகுதிகள் வரை உயரக்கூடும்' which is roughly consistent; however the slides_spec line 'கூடுதல் எம்.பி.க்களுக்கு வீடுகள் தேவை' is fine
+  fact-check: slides_spec 'இடம் எங்கே?' slide lists 'காளி பாரி மார்க் அருகே' as a separate line duplicating the same place already named in the previous line, and states '<b>54 ஏக்கர்</b>' in the 'ஏன் இந்த நிலம்?' slide while the article says 54 acres were identified near Baba Kharak Singh Marg and Kali Bari Marg, which is accurate
+  fact-check: reel_script states the 850 figure as a result ('இதனால் அதிகபட்சமாக 850 தொகுதிகள் வரை உயரக்கூடும்') implying the bill caused the rise to 850, mixing the bill's passage with the seat-count cap as one fact
+  fact-check: reel_script 'நாடாளுமன்ற உறுப்பினர்க்களுக்கு' and 'நாடாளுமன்ற உறுப்பினர்க்கள்' use an ungrammatical plural form (உறுப்பினர்களுக்கு / உறுப்பினர்கள்)
+  fact-check: caption and reel_script say the meeting was held in Delhi but do not say it was on the previous day (நேற்று முன்தினம்); the timing detail is omitted, which is minor
+  fact-check: reel_script omits the meeting detail's date, while the article specifies the meeting was attended by Speaker Om Birla, Manohar Lal and senior officials; the reel_script lists only two attendees without mentioning senior officials
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says 'நிலம் குறைவாக இருப்பதால்' (because land is scarce/limited), but the article says there is not enough space for separate bungalows, so high-rise flats were chosen to use the land fully; the stated cause is a slight misrepresentation.
+  The reel_script says the 850 figure is a possible upper limit ('உயர்த்தப்படலாம்'), while the article states the number of Lok Sabha seats will be raised to a maximum of 850 by the bill; this is a mild but notable wording shift.
+  The reel_script and slides say the 500 temporary hostel rooms are for MPs ('நாடாளுமன்ற உறுப்பினர்க்களுக்கு' is applied to both), but the article says 600 permanent flats are for MPs and the 500 temporary rooms are simply 'தற்காலிக விடுதி அறைகள்' without stating they are for MPs, so the attribution is an added detail.
+  The reel_script states the meeting was held 'நேற்று முன்தினம்' and the caption repeats this; the article says the meeting was held the day before yesterday ('நேற்று முன்தினம்'), which matches, so no problem here, but the reel_script's phrase 'நாடாளுமன்ற உறுப்பினர்க்களுக்கான' uses an ungrammatical plural form 'உறுப்பினர்க்களுக்கான' (double plural), which is not clear standard Tamil.
+  The reel_script and captions omit the article's point that the 800 existing residences include only half that are fit for living, and that the new housing is needed partly due to the 2029 timeline; the reel_script does mention the 800/half fact, so this is fine, but the slides and caption call 600 'குடியிருப்புகள்' for MPs without the 'permanent' qualifier in the headline, a minor loss.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says 'நிலம் குறைவாக இருப்பதால்' (because land is scarce/limited), but the article says there is not enough space for separate bungalows, so high-rise flats were chosen to use the land fully; the stated cause is a slight misrepresentation.
+  fact-check: The reel_script says the 850 figure is a possible upper limit ('உயர்த்தப்படலாம்'), while the article states the number of Lok Sabha seats will be raised to a maximum of 850 by the bill; this is a mild but notable wording shift.
+  fact-check: The reel_script and slides say the 500 temporary hostel rooms are for MPs ('நாடாளுமன்ற உறுப்பினர்க்களுக்கு' is applied to both), but the article says 600 permanent flats are for MPs and the 500 temporary rooms are simply 'தற்காலிக விடுதி அறைகள்' without stating they are for MPs, so the attribution is an added detail.
+  fact-check: The reel_script states the meeting was held 'நேற்று முன்தினம்' and the caption repeats this; the article says the meeting was held the day before yesterday ('நேற்று முன்தினம்'), which matches, so no problem here, but the reel_script's phrase 'நாடாளுமன்ற உறுப்பினர்க்களுக்கான' uses an ungrammatical plural form 'உறுப்பினர்க்களுக்கான' (double plural), which is not clear standard Tamil.
+  fact-check: The reel_script and captions omit the article's point that the 800 existing residences include only half that are fit for living, and that the new housing is needed partly due to the 2029 timeline; the reel_script does mention the 800/half fact, so this is fine, but the slides and caption call 600 'குடியிருப்புகள்' for MPs without the 'permanent' qualifier in the headline, a minor loss.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('5ம் வகுப்பு முதல், பிளஸ் 2, டிகிரி, டிப்ளமோ, ஐ.டி.ஐ., பட்டப்'); 2, ('5ம் வகுப்பு முதல், பிளஸ் 2, டிகிரி, டிப்ளமோ, ஐ.டி.ஐ., பட்டப்')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  not grounded: location 'ஈரோடு' is not in the article
-image match: False The image shows a closed shop front with buckets on a sidewalk, not a blocked passage at a bus stand affecting passenger
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Passage at Karur old bus stand blocked b'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1035","first":"RN-404"}
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
-posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  Slide 2 line 'இதனால் மக்கள் அச்சத்தில் உள்ளனர்' (people are in fear) is an invented detail not stated in the article.
-  The reel_script and slides say the speed breaker itself is not visible/known ('வேகத்தடை தெரியாததால்'), while the article only says the faded white line creates the risk; the headline and reel wording slightly misrepresent the cause, though this is close to the article.
-  The reel_script states the article as the speed breaker being set up 'இங்கு' at the Polavakkalipalayam junction, and the caption's road-side claim is consistent, but the 'வேகத்தடை உள்ளது' line in slide 1 asserts a present fact the article does not give as current status beyond the faded line.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Slide 2 line 'இதனால் மக்கள் அச்சத்தில் உள்ளனர்' (people are in fear) is an invented detail not stated in the article.
-  fact-check: The reel_script and slides say the speed breaker itself is not visible/known ('வேகத்தடை தெரியாததால்'), while the article only says the faded white line creates the risk; the headline and reel wording slightly misrepresent the cause, though this is close to the article.
-  fact-check: The reel_script states the article as the speed breaker being set up 'இங்கு' at the Polavakkalipalayam junction, and the caption's road-side claim is consistent, but the 'வேகத்தடை உள்ளது' line in slide 1 asserts a present fact the article does not give as current status beyond the faded line.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+images made: 2 for 'Delhi: 54 acres in central Delhi identif'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1230","first":"RN-405"}
+posting job started at once
 ok anthropic/claude-haiku-5-5
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/police-security-at-karur-railway-station/4395923
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/natural-fertilizer-spraying-for-paddy-crops/4395930
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/steps-need-to-be-taken-to-remove-garbage-piled-up-on-the-road/4395940
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cauvery-joint-drinking-water-project-pipe-breaks-water-gushed-50-feet-high/4395942
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/in-12-select-the--group-4-model/4395927
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/casino-with-money-five-peoples-safe/4395933
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -134,12 +179,12 @@ candidates waiting: 3 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-NOT filed (N) நெல் பயிர்களுக்கு இயற்கை உரம் தெளிப்பு: not Karur district news (the story's first lines name another place and no Karur place)
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+NOT filed (N) 12ல், டி.என்.பி.எஸ்.சி., குரூப்- - 4 மாதிரி தேர்வு: not Karur district news (the story's first lines name another place and no Karur place)
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-NOT filed (N) சாலையில் குவிந்துள்ள குப்பை அகற்ற நடவடிக்கை அவசியம: not Karur district news (the story's first lines name another place and no Karur place)
+NOT filed (N) பணம் வைத்து சூதாட்டம்: ஐந்து பேருக்கு காப்பு: not Karur district news (the story's first lines name another place and no Karur place)
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min
 filed: 1 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":2} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 1
