@@ -87,6 +87,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-07 | `1da9317` | stories shared / Instagram pause |
+| 2026-12-07 | `eca80d7` | YouTube: a page whose Google login is refused for good is switched off (no retries) until new keys; Tirupur off |
+| 2026-12-07 | `fd0a46a` | stories shared / Instagram pause |
+| 2026-12-07 | `3be2cce` | stories shared / Instagram pause |
+| 2026-12-07 | `35711d0` | stories shared / Instagram pause |
+| 2026-12-07 | `fadbca1` | pick: written and posted |
+| 2026-12-07 | `8d0c988` | pick: picked news saved |
+| 2026-12-07 | `7b698f1` | pick: list sent |
+| 2026-12-07 | `8a6eba4` | stories shared / Instagram pause |
 | 2026-12-07 | `b8a937c` | YouTube check: manual 'youtube_now' run uploads the top news now, also outside upload hours |
 | 2026-12-07 | `feabe91` | stories shared / Instagram pause |
 | 2026-12-07 | `a723d11` | stories shared / Instagram pause |
@@ -108,13 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-07 | `44979c8` | pick: picked news saved |
 | 2026-12-07 | `e082206` | pick: list sent |
 | 2026-12-07 | `9ce9ed5` | stories shared / Instagram pause |
-| 2026-12-07 | `f3fd4f0` | stories shared / Instagram pause |
-| 2026-12-07 | `da11f16` | stories shared / Instagram pause |
-| 2026-12-07 | `6bd6ebe` | stories shared / Instagram pause |
-| 2026-12-07 | `0bbba45` | stories shared / Instagram pause |
-| 2026-12-07 | `2be26cc` | stories shared / Instagram pause |
-| 2026-12-07 | `6e81f6b` | stories shared / Instagram pause |
-| 2026-12-07 | `5db6058` | stories shared / Instagram pause |
-| 2026-12-07 | `8bc1be5` | stories shared / Instagram pause |
-| 2026-12-07 | `9d4db53` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
