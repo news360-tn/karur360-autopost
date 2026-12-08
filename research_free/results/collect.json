@@ -3,21 +3,22 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.vikatan.com/government-and-politics/udhayanidhi-and-rajmohan-traded-criticisms-regarding-the-suspension-of-teacher",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/08/எச்ஐவி-யால்-பாதிக்கப்பட்ட-2885-பேருக்கு-தொடா்-மருத்துவச்-சிகிச்சை-கரூா்-ஆட்சியா்-தகவல்",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.vikatan.com/government-and-politics/udhayanidhi-",
-  "NOT filed (N) ஆசிரியை சஸ்பெண்ட் விவகாரம்: ``பழிவாங்கலிலும் - பழி: not Karur district news (the story's first lines name another place and no Karur place)",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 78 min",
-  "filed: 0 Karur district stories (target 1), reels only",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "auto images: 1 of 1 stories ({'pollinations': 3})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
+  "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -25,28 +26,89 @@
   "ok gemini/gemini-3-flash-preview (11s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (14s)",
+  "ok gemini/gemini-3-flash-preview (13s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "ok groq/qwen/qwen3.8-27b (1s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (4s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5"
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கரூரில் எச்ஐவி பாதிப்பு 2,885 பேருக்கு தொடர் சிகிச்சை: ஆட்சியர் தகவல்",
+   "english_headline": "2,885 HIV patients in Karur district receiving continuous treatment, Collector says",
+   "category": "Health",
+   "location": "Karur government medical college hospital, Karur district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சுகாதாரம்",
+    "loc": "கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனை",
+    "hl1": "கரூரில் 2,885 பேருக்கு தொடர் சிகிச்சை",
+    "hl2": "உலக எய்ட்ஸ் தின",
+    "slides": [
+     {
+      "title": "சிகிச்சை பெறுவோர்",
+      "lines": [
+       "கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் சிகிச்சை",
+       "<b>1,313</b> பெண்கள், <b>1,563</b> ஆண்கள், <b>9</b> திருநங்கைகள்",
+       "மொத்தம் <b>2,885</b> பேர் தொடர் மருத்துவச் சிகிச்சை பெறுகின்றனர்"
+      ]
+     },
+     {
+      "title": "பரிசோதனை விவரம்",
+      "lines": [
+       "2025-26 நிதியாண்டில் <b>61,025</b> பேருக்கு பரிசோதனை",
+       "<b>123</b> பேருக்கு தொற்று கண்டறியப்பட்டது",
+       "<b>120</b> பேருக்கு சிகிச்சை வழங்கப்பட்டுள்ளது"
+      ]
+     },
+     {
+      "title": "கர்ப்பிணிகள்",
+      "lines": [
+       "<b>13,322</b> கர்ப்பிணிகளுக்கு பரிசோதனை; <b>4</b> பேருக்கு தொற்று",
+       "தொற்றுடன் வாழும் <b>12</b> கர்ப்பிணிகளுக்கு பிரசவம்",
+       "<b>260</b> குழந்தைகளுக்கு மாதம் ரூ.1,000 உதவித்தொகை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூர் மாவட்டத்தில் எச்ஐவி பாதிப்புடன் 2,885 பேர் தொடர்ந்து மருத்துவச் சிகிச்சை பெற்று வருகின்றனர் என மாவட்ட ஆட்சியர் ச பிரசன்னா ராமசாமி தெரிவித்தார். கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் செயல்படும் ஏஆர்டி கூட்டு மருந்து சிகிச்சை மையத்தின் மூலம் இந்தச் சிகிச்சை வழங்கப்படுகிறது. இவர்களில் 1,313 பெண்கள், 1,563 ஆண்கள், 9 திருநங்கைகள் அடங்குவர். உலக எய்ட்ஸ் தினத்தை முன்னிட்டு ஆட்டோக்களில் விழிப்புணர்வு ஒட்டுவில்லைகள், 250 கல்லூரி மாணவர்கள் பங்கேற்ற மனிதச் சங்கிலி உள்ளிட்ட நிகழ்ச்சிகள் நடைபெற்றன. 2025-26 நிதியாண்டில் 61,025 பேருக்கு எச்ஐவி பரிசோதனை செய்யப்பட்டது. அதில் 123 பேருக்கு தொற்று கண்டறியப்பட்டு, 120 பேருக்கு சிகிச்சை வழங்கப்பட்டுள்ளது. 13,322 கர்ப்பிணிகளுக்கு பரிசோதனை செய்யப்பட்டதில் 4 பேருக்கு தொற்று கண்டறியப்பட்டது. தொற்றுடன் வாழும் 12 கர்ப்பிணிகளுக்கு பிரசவம் நடைபெற்று, பிறந்த 12 குழந்தைகளும் நலமுடன் உள்ளனர். 260 குழந்தைகளுக்கு மாதம் ரூ.1,000 ஊட்டச்சத்து மற்றும் கல்வி உதவித்தொகை வழங்கப்படுகிறது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🩺 கரூரில் 2,885 பேருக்கு எச்ஐவி தொடர் சிகிச்சை\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் எச்ஐவி பாதிப்புடன் 2,885 பேர் தொடர்ந்து மருத்துவச் சிகிச்சை பெற்று வருகின்றனர் என மாவட்ட ஆட்சியர் ச. பிரசன்னா ராமசாமி தெரிவித்தார்.\nகரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் செயல்படும் ஏஆர்டி கூட்டு மருந்து சிகிச்சை மையத்தின் மூலம் 1,313 பெண்கள், 1,563 ஆண்கள், 9 திருநங்கைகள் சிகிச்சை பெறுகின்றனர்.\nஉலக எய்ட்ஸ் தினத்தை முன்னிட்டு ஆட்டோக்களில் விழிப்புணர்வு ஒட்டுவில்லைகள் ஒட்டப்பட்டன; 250 கல்லூரி மாணவர்கள் பங்கேற்ற மனிதச் சங்கிலியும் கிராமியக் கலை நிகழ்ச்சிகளும் நடைபெற்றன.\n2025-26 நிதியாண்டில் 61,025 பேருக்கு பரிசோதனை செய்யப்பட்டதில் 123 பேருக்கு தொற்று கண்டறியப்பட்டு, 120 பேருக்கு ஏஆர்டி சிகிச்சை வழங்கப்பட்டது.\n13,322 கர்ப்பிணிகளுக்கு பரிசோதனை செய்யப்பட்டதில் 4 பேருக்கு தொற்று கண்டறியப்பட்டது. தொற்றுடன் வாழும் 12 கர்ப்பிணிகளுக்கு பிரசவம் நடைபெற்று, பிறந்த 12 குழந்தைகளும் நலமுடன் உள்ளனர்.\nஎச்ஐவி மற்றும் காசநோய் இணைத்தொற்று 50 பேருக்கு கண்டறியப்பட்டு சிகிச்சை அளிக்கப்பட்டுள்ளது.\n16,916 பேருக்கு பரிசோதனையில் 110 பேருக்கும், 20 கர்ப்பிணிகளுக்கும் சிபிலிஸ் தொற்று கண்டறியப்பட்டு சிகிச்சை வழங்கப்பட்டுள்ளது.\n260 குழந்தைகளுக்கு மாதம் ரூ.1,000 ஊட்டச்சத்து மற்றும் கல்வி உதவித்தொகை வழங்கப்படுகிறது.\nஎச்ஐவி தொற்றை ஆரம்ப நிலையிலேயே கண்டறிந்து சிகிச்சை பெறவும், பாகுபாடின்றி பாதிக்கப்பட்டோருக்கு சம உரிமை அளிக்கவும் வலியுறுத்தப்பட்டது.\n\nKarur HIV patients 2885 treatment continues | Karur news\n📍 கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனை, கரூர் மாவட்டம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A large human chain of 250 college students stands in a long line within the open courtyard of the Karur District Collector's Office complex. The students, wearing casual college attire, hold hands to form a continuous line that curves around the paved area. In the background, the two-storey government office building with its formal architecture is visible. Several auto-rickshaws are parked nearby, their roofs and sides decorated with awareness banners. The scene is bright with morning sunlight casting distinct shadows on the concrete ground. The mood is organized and civic-minded, with vibrant colors from the students' clothes and the banners contrasting against the neutral tones of the government building. The camera is positioned at eye level, capturing the scale of the human chain and the official setting, with the main subject centered in the frame. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the awareness banners attached to the side of an auto-rickshaw parked in the Collector's Office complex. The banner features bold, colorful graphics and text related to HIV awareness, though the specific text is not readable. The auto-rickshaw is yellow and black, typical of Tamil Nadu transport. In the blurred background, the legs of the 250 college students forming the human chain are visible, indicating the scale of the event. The lighting is bright and natural, highlighting the vivid colors of the banner and the vehicle. The focus is sharp on the banner, drawing attention to the message of the awareness campaign, while the background remains slightly out of focus to emphasize the object. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Karur District Collector's Office complex from a different angle, showing the full extent of the human chain of 250 college students. The students are seen from a distance, forming a long line that stretches across the courtyard. The government building stands prominently in the background, with its official facade and entrance visible. Several officials, including the District Collector and other health officers, are seen standing near the entrance, observing the event. The auto-rickshaws with banners are parked in a row along the side of the courtyard. The scene is bathed in bright daylight, with clear skies and strong shadows. The composition emphasizes the organized nature of the event and the participation of the community, with the main subject of the human chain centered in the frame. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/08/எச்ஐவி-யால்-பாதிக்கப்பட்ட-2885-பேருக்கு-தொடா்-மருத்துவச்-சிகிச்சை-கரூா்-ஆட்சியா்-தகவல்",
+   "published": "2026-12-08T18:34:00.000Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script writes ages as newspaper shorthand (பெண்கள், 1,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'; sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796756362/karur360/gnccotqjfzespygjwwnt.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796756372/karur360/sjooqcn22us07ip1oqk3.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796756381/karur360/qa02tj2bxnvonzhqvkdg.jpg"
+   ]
+  }
+ ]
 }
