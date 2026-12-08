@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-08 | `a02fc45` | Meta AI label: own switch (meta_ai_label, on); rasipalan / gold / top 5 posts labelled too; retry without the label only on a refused parameter |
+| 2026-12-08 | `a571b97` | stories shared / Instagram pause |
+| 2026-12-08 | `cfccff5` | stories shared / Instagram pause |
 | 2026-12-08 | `514dc49` | Instagram / Facebook posting: Meta AI info label (is_ai_generated) set at posting time; never stops a post |
 | 2026-12-08 | `46d04b1` | stories shared / Instagram pause |
 | 2026-12-08 | `8c4a961` | pick: written and posted |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-08 | `31157af` | rasipalan posted |
 | 2026-12-08 | `30ce8a0` | stories shared / Instagram pause |
 | 2026-12-08 | `1a30b0a` | pick: written and posted |
-| 2026-12-08 | `a762d1d` | facebook RN-435 |
-| 2026-12-08 | `5e2e40b` | posted RN-435 |
-| 2026-12-08 | `7660ee3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
