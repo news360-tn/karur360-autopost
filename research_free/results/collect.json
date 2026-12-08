@@ -3,13 +3,13 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/08/கரூா்-மாவட்டத்தின்-மூன்று-அரசுப்-பள்ளிகளுக்கு-கேடயம்-அமைச்சா்-வழங்கினாா்",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/08/வாக்காளா்-பட்டியல்-பாா்வையாளா்-இன்றுகரூா்-வருகை-புகாா்-தெரிவிக்க-அழைப்பு",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "auto images: 1 of 1 stories ({'pollinations': 2})",
   "posting job started at once",
   "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
   "filed: 1 Karur district stories (target 1), reels only",
@@ -25,75 +25,85 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/openai/gpt-oss-120b (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (5s)",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (2s)",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "தாந்தோணி, அரவக்குறிச்சி, க. பரமத்தி: கரூர் மாவட்டத்தின் 3 அரசுப் பள்ளிகளுக்கு சிறந்த பள்ளி கேடயம்",
-   "english_headline": "Three Karur district government schools in Thanthoni, K. Paramathi and Aravakurichi receive best school shields from minister",
-   "category": "Education",
-   "location": "Thanthoni, K. Paramathi and Aravakurichi, Karur district",
-   "importance": "Medium",
+   "tamil_headline": "கரூரில் வாக்காளர் பட்டியல் பார்வையாளர் நாளை வருகை: புகார் தெரிவிக்கலாம்",
+   "english_headline": "Voter list observer visits Karur tomorrow; public can submit complaints in person",
+   "category": "Government & Services",
+   "location": "Karur district collectorate, Karur district",
+   "importance": "High",
    "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கல்வி",
-    "loc": "தாந்தோணி, கரூர் மாவட்டம்",
-    "hl1": "தாந்தோணி: 3 பள்ளிகளுக்கு கேடயம்",
-    "hl2": "அமைச்சர் வழங்கினார்",
+    "cat": "வாக்காளர் பட்டியல்",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் வாக்காளர் பார்வையாளர் வருகை",
+    "hl2": "புகார் தெரிவிக்கலாம்",
     "slides": [
      {
-      "title": "எந்தப் பள்ளிகள்?",
+      "title": "யார் வருகை?",
       "lines": [
-       "ரெட்டிபாளையம் அரசு நடுநிலைப் பள்ளி (தாந்தோணி)",
-       "காசிபாளையம் அரசு நடுநிலைப் பள்ளி (க. பரமத்தி)",
-       "பால்வார்பட்டி அரசு தொடக்கப் பள்ளி (அரவக்குறிச்சி)"
+       "வாக்காளர் பட்டியல் பார்வையாளர் இ. சரவணவேல்ராஜ்",
+       "சென்னை எழுதுபொருள் மற்றும் அச்சுத்துறை ஆணையர்",
+       "இந்திய தேர்தல் ஆணையத்தால் நியமனம்"
       ]
      },
      {
-      "title": "எப்போது, எங்கே?",
+      "title": "எப்போது?",
       "lines": [
-       "திங்கள்கிழமை, சென்னை",
-       "சேத்துப்பட்டில் மதராஸ் கிறிஸ்தவக் கல்லூரி",
-       "தலைமை ஆசிரியர்களிடம் கேடயம் வழங்கப்பட்டது"
+       "நாள்: <b>புதன்கிழமை</b>",
+       "நேரம்: காலை <b>10.30 மணி</b>",
+       "இடம்: மாவட்ட ஆட்சியர் அலுவலக கூட்டரங்கு"
       ]
      },
      {
-      "title": "யார் வழங்கினார்?",
+      "title": "என்ன செய்யலாம்?",
       "lines": [
-       "பள்ளிக் கல்வித் துறை அமைச்சர் ஏ. ராஜ்மோகன்",
-       "தமிழ்நாடு தொடக்கக் கல்வி இயக்ககம் தேர்வு செய்தது",
-       "2025-26ஆம் ஆண்டுக்கான சிறந்த பள்ளிகள்"
+       "வாக்காளர் பட்டியலில் பெயர் சேர்த்தல், நீக்கம், திருத்தம்",
+       "புகார்களை பார்வையாளரிடம் நேரில் தெரிவிக்கலாம்",
+       "சிறப்பு சுருக்கமுறை திருத்தப் பணி நவ. 12 முதல் நடைபெறுகிறது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "தாந்தோணி, க பரமத்தி, அரவக்குறிச்சி ஆகிய வட்டாரங்களில் உள்ள மூன்று அரசுப் பள்ளிகளுக்குச் சிறந்த பள்ளிக்கான கேடயம் வழங்கப்பட்டுள்ளது. தாந்தோணி வட்டாரத்தைச் சேர்ந்த ரெட்டிபாளையம் ஊராட்சி ஒன்றிய நடுநிலைப் பள்ளி, க பரமத்தி வட்டாரத்தைச் சேர்ந்த காசிபாளையம் ஊராட்சி ஒன்றிய நடுநிலைப் பள்ளி, அரவக்குறிச்சி வட்டாரத்தைச் சேர்ந்த பால்வார்பட்டி ஊராட்சி ஒன்றிய தொடக்கப் பள்ளி ஆகியவை தேர்வு செய்யப்பட்டன. தமிழ்நாடு தொடக்கக் கல்வி இயக்ககம் சார்பில், 2025-26ஆம் ஆண்டுக்கான சிறந்த பள்ளிகள் அண்மையில் தேர்வு செய்யப்பட்டன. சென்னையில் திங்கள்கிழமை சேத்துப்பட்டில் உள்ள மதராஸ் கிறிஸ்தவக் கல்லூரி மேல்நிலைப் பள்ளியில் நடைபெற்ற விழாவில் கேடயங்கள் வழங்கப்பட்டன. பள்ளிக் கல்வித் துறை அமைச்சர் ஏ ராஜ்மோகன் அந்தந்தப் பள்ளித் தலைமை ஆசிரியர்களிடம் கேடயங்களை வழங்கிப் பாராட்டினார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏫 தாந்தோணி, க. பரமத்தி, அரவக்குறிச்சி: கரூர் மாவட்டத்தின் 3 அரசுப் பள்ளிகளுக்கு சிறந்த பள்ளி கேடயம்\n\n📰 முழு விவரம்:\nதமிழ்நாடு தொடக்கக் கல்வி இயக்ககம் சார்பில் 2025-26ஆம் ஆண்டுக்கான சிறந்த பள்ளிகள் அண்மையில் தேர்வு செய்யப்பட்டன. கரூர் மாவட்டத்தில் தாந்தோணி வட்டாரத்தின் ரெட்டிபாளையம் ஊராட்சி ஒன்றிய நடுநிலைப் பள்ளி, க. பரமத்தி வட்டாரத்தின் காசிபாளையம் ஊராட்சி ஒன்றிய நடுநிலைப் பள்ளி, அரவக்குறிச்சி வட்டாரத்தின் பால்வார்பட்டி ஊராட்சி ஒன்றிய தொடக்கப் பள்ளி ஆகியவை சிறந்த பள்ளிகளாகத் தேர்வு செய்யப்பட்டன.\n🕘 நாள்: திங்கள்கிழமை\n📍 இடம்: சென்னை, சேத்துப்பட்டில் உள்ள மதராஸ் கிறிஸ்தவக் கல்லூரி மேல்நிலைப் பள்ளி\n👏 நிகழ்வு: தேர்வு செய்யப்பட்ட பள்ளிகளுக்கான கேடயங்களை பள்ளிக் கல்வித் துறை அமைச்சர் ஏ. ராஜ்மோகன் அந்தந்தத் தலைமை ஆசிரியர்களிடம் வழங்கிப் பாராட்டினார்.\n\nKaruR three government schools receive best school shields | Karur news\n📍 தாந்தோணி, க. பரமத்தி, அரவக்குறிச்சி, கரூர் மாவட்டம் | 08 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கல்வி #கரூர்",
-   "prompts": "Cover scene: A minister in a formal white shirt extends a golden‑framed school shield to a headmaster in a dark suit, both seen from a side angle with their backs partially turned, emphasizing the handover. Place: Inside the historic Madras Christian College Higher Secondary School auditorium in Chennai, with high colonial arches, wooden paneling and rows of empty chairs visible. People: The minister (1) and a headmaster (1) are central, other two headmasters stand slightly behind, all facing the same direction, their faces not visible. Vehicles/Objects: The golden shield on a velvet cushion, a small wooden lectern, a banner with the school emblem (no text). Time+Light+Weather: Bright indoor lighting, clear daylight streaming through tall windows, no weather visible. Colour+Mood: Rich warm tones of mahogany wood, gold of the shield, crisp shadows, respectful and celebratory mood. Camera+Frame: DSLR, 35 mm, eye‑level, the minister‑headmaster interaction occupies the centre of the frame, foreground shows a polished floor, suitable for both square and 9:16 crops. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nDetail scene: Close‑up of a single best‑school shield resting on a dark wooden table, the shield’s brass edging and engraved emblem clearly visible, a small plaque beside it indicating “Best School 2025‑26”. Place: The same auditorium, but the focus is on the table near the stage, with the backdrop of the school’s heritage wall. People: Only the blurred silhouettes of the minister’s hand and the headmaster’s hand reaching for the shield, faces not shown. Vehicles/Objects: The shield, the plaque, a modest bouquet of white flowers beside it, a folded program booklet (no text). Time+Light+Weather: Soft diffused light from ceiling fixtures, creating gentle shadows, indoor ambience. Colour+Mood: Deep mahogany, bright gold, subtle white, conveying pride and formality. Camera+Frame: DSLR, 85 mm macro, shallow depth of field, shield centred, foreground slightly out of focus, suitable for square and vertical crops. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/08/கரூா்-மாவட்டத்தின்-மூன்று-அரசுப்-பள்ளிகளுக்கு-கேடயம்-அமைச்சா்-வழங்கினாா்",
-   "published": "2026-12-08T19:03:00.000Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "கரூர் மாவட்டத்தில் வாக்காளர் பட்டியல் பார்வையாளர் நாளை வருகிறார். இவர் சென்னை எழுதுபொருள் மற்றும் அச்சுத்துறை ஆணையர் இ. சரவணவேல்ராஜ் ஆவார். இந்திய தேர்தல் ஆணையம் இவரை நியமனம் செய்துள்ளது. புதன்கிழமை காலை 10.30 மணிக்கு மாவட்ட ஆட்சியர் அலுவலக கூட்டரங்கில் ஆலோசனை நடைபெறும். மக்களவை, சட்டப்பேரவை உறுப்பினர்கள் மற்றும் அரசியல் கட்சிப் பிரதிநிதிகள் கலந்துகொள்வார்கள். வாக்காளர் பட்டியலில் பெயர் சேர்த்தல், நீக்கம், திருத்தம் குறித்த கருத்துகளையும் புகார்களையும் பொதுமக்கள் நேரில் தெரிவிக்கலாம். சிறப்பு சுருக்கமுறைத் திருத்தப் பணிகள் நவம்பர் 12ஆம் தேதி முதல் நடைபெற்று வருகின்றன. 2027 ஜனவரி 1ஆம் தேதியை தகுதி நாளாகக் கொண்டு இந்தப் பணிகள் நடைபெறுகின்றன. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🗳️ கரூரில் நாளை வாக்காளர் பட்டியல் பார்வையாளர் ஆலோசனை\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்துக்கு வாக்காளர் பட்டியல் பார்வையாளராக சென்னை எழுதுபொருள் மற்றும் அச்சுத்துறை ஆணையர் இ. சரவணவேல்ராஜ் நியமிக்கப்பட்டுள்ளார். இந்திய தேர்தல் ஆணையத்தின் உத்தரவின்படி அவர் நியமிக்கப்பட்டுள்ளார்.\nசிறப்பு சுருக்கமுறைத் திருத்த வாக்காளர் பட்டியல் பணிகள் நவம்பர் 12 முதல் நடைபெற்று வருகின்றன. 2027 ஜனவரி 1ஆம் தேதியை தகுதி நாளாகக் கொண்டு இப்பணிகள் நடைபெறுகின்றன.\nபார்வையாளர் புதன்கிழமை கரூர் வந்து, மக்களவை, சட்டப்பேரவை உறுப்பினர்கள் மற்றும் அரசியல் கட்சிப் பிரதிநிதிகளுடன் ஆலோசனை நடத்துவார்.\n📍 இடம்: மாவட்ட ஆட்சியர் அலுவலக கூட்டரங்கு, கரூர்\n🕥 நேரம்: காலை 10.30 மணி\n📝 மக்கள் கவனத்திற்கு: பெயர் சேர்த்தல், நீக்கம், திருத்தம் குறித்த கருத்துகள், புகார்களை பார்வையாளரிடம் நேரில் தெரிவிக்கலாம்.\n\nKarur voter list observer meeting tomorrow | Karur news\n📍 கரூர் மாவட்டம் | 9 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A group of people stand in a orderly queue outside the front entrance of the Karur district collectorate, a government office building with a tiled roof, columns and a wide front steps, seen from behind at a distance. Men in shirts and veshti and women in cotton sarees in bright colours (yellow, magenta, green) wait patiently, some holding folders and rolled papers in their hands. A few steel water bottles and a small wooden table with a stack of forms sit near the entrance pillar. A clear board at the gate reads COLLECTORATE OFFICE, KARUR. It is bright morning sun with a clear deep-blue sky and a few clouds, strong light and shadow, vivid natural colours, calm and respectful mood. Shot as a professional DSLR 35 mm frame at eye level, main subject large and centred, clean simple foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an open ledger-style voter form and a blue ballpoint pen lying on a wooden table, with a stack of printed application forms beside a steel tumbler. Behind it, slightly blurred, a government officer in a white shirt and a woman in a green saree sit at the table in a government hall with cream walls and a framed notice. Warm golden-hour light from a window falls across the papers, rich natural colours, crisp detail, calm muted mood. Shot as a professional DSLR 35 mm frame, main subject large and centred, clean simple foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/08/வாக்காளா்-பட்டியல்-பாா்வையாளா்-இன்றுகரூா்-வருகை-புகாா்-தெரிவிக்க-அழைப்பு",
+   "published": "2026-12-08T18:34:00.000Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script has 79 words; need 80-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796763679/karur360/e3mro3cvcei9fprpofxl.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796763682/karur360/xm6w4tm5hvjtuldrzqfv.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796770933/karur360/ysczl7pmfsnjsykamzvx.jpg",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796770941/karur360/lntgoqmmiwfytedvgi1s.jpg"
    ]
   }
  ]
