@@ -54,7 +54,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-08T06:29:23.332663+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-08T08:30:09.266111+05:30"
   },
   "C68186ff": {
    "id": "C68186ff",
@@ -80,7 +81,8 @@
    "category": "குடிநீர்",
    "score": 8.67,
    "power_cut": false,
-   "listed_at": "2026-12-08T06:29:23.332663+05:30"
+   "listed_at": "2026-12-08T06:29:23.332663+05:30",
+   "picked_at": "2026-12-08T08:30:09.266114+05:30"
   },
   "Cd23ca65": {
    "id": "Cd23ca65",
@@ -104,7 +106,8 @@
    "category": "பொது",
    "score": 8.0,
    "power_cut": false,
-   "listed_at": "2026-12-08T06:29:23.332663+05:30"
+   "listed_at": "2026-12-08T06:29:23.332663+05:30",
+   "picked_at": "2026-12-08T08:30:09.266112+05:30"
   },
   "C5054d6b": {
    "id": "C5054d6b",
@@ -721,8 +724,20 @@
    ],
    "sent": false,
    "deadline": "2026-12-08T09:28:52.250523+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 13 by insights",
+    "ids": [
+     "C784e4cf",
+     "C4c76e79",
+     "Cae95d3e"
+    ],
+    "at": "2026-12-08T08:30:09.266102+05:30"
+   },
+   "written": [
+    "C4c76e79",
+    "C784e4cf",
+    "Cae95d3e"
+   ]
   }
  },
  "retry": {
