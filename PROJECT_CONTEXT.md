@@ -87,6 +87,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `cd592a8` | Stop Facebook for the daily rasipalan and gold rate |
+| 2026-12-09 | `1ac84ed` | stories shared / Instagram pause |
+| 2026-12-09 | `70a8a70` | stories shared / Instagram pause |
+| 2026-12-09 | `f30936f` | stories shared / Instagram pause |
+| 2026-12-09 | `3d7210b` | stories shared / Instagram pause |
+| 2026-12-09 | `2c2edcb` | stories shared / Instagram pause |
+| 2026-12-09 | `9988af1` | stories shared / Instagram pause |
+| 2026-12-09 | `8c3b38e` | stories shared / Instagram pause |
+| 2026-12-09 | `69b63ac` | stories shared / Instagram pause |
 | 2026-12-09 | `540fcac` | Rasipalan: one reel per group on Instagram (1 page + 3 collaborators) |
 | 2026-12-09 | `ffee361` | stories shared / Instagram pause |
 | 2026-12-09 | `4cab4e2` | stories shared / Instagram pause |
@@ -108,13 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `5752978` | Use AI pictures only: the source article's photo step is off |
 | 2026-12-09 | `ffdf314` | stories shared / Instagram pause |
 | 2026-12-09 | `2e065fc` | stories shared / Instagram pause |
-| 2026-12-09 | `5d7a7e5` | stories shared / Instagram pause |
-| 2026-12-09 | `a54a224` | stories shared / Instagram pause |
-| 2026-12-09 | `091b58d` | stories shared / Instagram pause |
-| 2026-12-09 | `c0ec512` | stories shared / Instagram pause |
-| 2026-12-09 | `7af595d` | pick: written and posted |
-| 2026-12-09 | `9351571` | pick: picked news saved |
-| 2026-12-09 | `35f28d4` | pick: picked news saved |
-| 2026-12-09 | `30c2409` | pick: list sent |
-| 2026-12-09 | `0811b07` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
