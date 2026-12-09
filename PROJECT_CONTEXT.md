@@ -87,6 +87,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `c11ed1a` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
+| 2026-12-09 | `e61fbb5` | stories shared / Instagram pause |
+| 2026-12-09 | `85f85d2` | stories shared / Instagram pause |
+| 2026-12-09 | `56f0f0e` | stories shared / Instagram pause |
+| 2026-12-09 | `4e265cc` | stories shared / Instagram pause |
+| 2026-12-09 | `ec92095` | stories shared / Instagram pause |
+| 2026-12-09 | `607b8c1` | stories shared / Instagram pause |
 | 2026-12-09 | `5752978` | Use AI pictures only: the source article's photo step is off |
 | 2026-12-09 | `ffdf314` | stories shared / Instagram pause |
 | 2026-12-09 | `2e065fc` | stories shared / Instagram pause |
@@ -110,11 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `8dd70f6` | stories shared / Instagram pause |
 | 2026-12-09 | `73e2f72` | stories shared / Instagram pause |
 | 2026-12-09 | `218917f` | stories shared / Instagram pause |
-| 2026-12-09 | `c4d4df6` | Re-send old news to the Sheet once (markers saved by a run that started before the Apps Script update) |
-| 2026-12-09 | `5c8fc55` | stories shared / Instagram pause |
-| 2026-12-09 | `a37765a` | Re-send old news to the Sheet once now that the Apps Script knows 'expire' |
-| 2026-12-09 | `3bd15c1` | stories shared / Instagram pause |
-| 2026-12-09 | `3a3902a` | Facebook limit: 6-hour pause; old news sent to the Sheet once |
-| 2026-12-09 | `09a9751` | stories shared / Instagram pause |
-| 2026-12-09 | `a017988` | pick: written and posted |
 <!-- recent-changes:end -->
