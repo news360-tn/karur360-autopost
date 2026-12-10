@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-09 | `cd592a8` | Stop Facebook for the daily rasipalan and gold rate |
-| 2026-12-09 | `1ac84ed` | stories shared / Instagram pause |
-| 2026-12-09 | `70a8a70` | stories shared / Instagram pause |
-| 2026-12-09 | `f30936f` | stories shared / Instagram pause |
-| 2026-12-09 | `3d7210b` | stories shared / Instagram pause |
-| 2026-12-09 | `2c2edcb` | stories shared / Instagram pause |
-| 2026-12-09 | `9988af1` | stories shared / Instagram pause |
-| 2026-12-09 | `8c3b38e` | stories shared / Instagram pause |
-| 2026-12-09 | `69b63ac` | stories shared / Instagram pause |
-| 2026-12-09 | `540fcac` | Rasipalan: one reel per group on Instagram (1 page + 3 collaborators) |
-| 2026-12-09 | `ffee361` | stories shared / Instagram pause |
-| 2026-12-09 | `4cab4e2` | stories shared / Instagram pause |
-| 2026-12-09 | `77e2f0e` | stories shared / Instagram pause |
-| 2026-12-09 | `e59eb19` | pick: written and posted |
-| 2026-12-09 | `5d84151` | pick: list sent |
-| 2026-12-09 | `0fe26bd` | stories shared / Instagram pause |
-| 2026-12-09 | `c59daa3` | Remove the temporary history-reel check job (owner: do not delete the old reels) |
-| 2026-12-09 | `8ef5092` | stories shared / Instagram pause |
-| 2026-12-09 | `7d08b64` | temporary: check the old history reels before deleting them (branch only, never merged) |
-| 2026-12-09 | `230f4d1` | stories shared / Instagram pause |
-| 2026-12-09 | `c11ed1a` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
-| 2026-12-09 | `e61fbb5` | stories shared / Instagram pause |
-| 2026-12-09 | `85f85d2` | stories shared / Instagram pause |
-| 2026-12-09 | `56f0f0e` | stories shared / Instagram pause |
-| 2026-12-09 | `4e265cc` | stories shared / Instagram pause |
-| 2026-12-09 | `ec92095` | stories shared / Instagram pause |
-| 2026-12-09 | `607b8c1` | stories shared / Instagram pause |
-| 2026-12-09 | `5752978` | Use AI pictures only: the source article's photo step is off |
-| 2026-12-09 | `ffdf314` | stories shared / Instagram pause |
-| 2026-12-09 | `2e065fc` | stories shared / Instagram pause |
+| 2026-12-10 | `76b98a2` | Rasipalan and gold reels: group themes, 360 logo, gold collab, news accept |
+| 2026-12-10 | `1d99496` | pick: picked news saved |
+| 2026-12-10 | `3ef477a` | pick: picked news saved |
+| 2026-12-10 | `8a5ea0c` | pick: list sent |
+| 2026-12-10 | `1b65b30` | powercut: notices written |
+| 2026-12-10 | `a58ad6e` | stories shared / Instagram pause |
+| 2026-12-10 | `106e644` | stories shared / Instagram pause |
+| 2026-12-10 | `47a2fcf` | stories shared / Instagram pause |
+| 2026-12-10 | `6d29cdb` | stories shared / Instagram pause |
+| 2026-12-10 | `9843619` | stories shared / Instagram pause |
+| 2026-12-10 | `1b3999c` | stories shared / Instagram pause |
+| 2026-12-10 | `bc8e962` | stories shared / Instagram pause |
+| 2026-12-10 | `8923331` | stories shared / Instagram pause |
+| 2026-12-10 | `3548676` | stories shared / Instagram pause |
+| 2026-12-10 | `dd6e15d` | rasipalan posted |
+| 2026-12-10 | `10e0db9` | pick: written and posted |
+| 2026-12-10 | `590b9ca` | stories shared / Instagram pause |
+| 2026-12-10 | `565f2d4` | facebook RN-474 |
+| 2026-12-10 | `071da36` | posted RN-474 |
+| 2026-12-10 | `ff1b12c` | autofix: corrected held news |
+| 2026-12-10 | `5a9b64d` | stories shared / Instagram pause |
+| 2026-12-10 | `7888770` | stories shared / Instagram pause |
+| 2026-12-10 | `d7b8fd5` | stories shared / Instagram pause |
+| 2026-12-10 | `93e8d0a` | facebook RN-473 |
+| 2026-12-10 | `f86dfb2` | posted RN-473 |
+| 2026-12-10 | `3f64c7f` | stories shared / Instagram pause |
+| 2026-12-10 | `44fbb3c` | pick: picked news saved |
+| 2026-12-10 | `f4c19df` | pick: picked news saved |
+| 2026-12-10 | `0c326fd` | pick: list sent |
+| 2026-12-10 | `c3e0810` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
