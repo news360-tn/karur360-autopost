@@ -87,6 +87,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-10 | `e936a22` | Rasipalan and gold rate: no page name, handle or page tag in the caption (one collab post for all pages) |
+| 2026-12-10 | `1b77f5a` | stories shared / Instagram pause |
+| 2026-12-10 | `7d428b8` | pick: written and posted |
+| 2026-12-10 | `18e46d1` | facebook RN-475 |
+| 2026-12-10 | `5aae336` | posted RN-475 |
+| 2026-12-10 | `1d956da` | stories shared / Instagram pause |
+| 2026-12-10 | `81681d0` | stories shared / Instagram pause |
+| 2026-12-10 | `a1afdbc` | stories shared / Instagram pause |
+| 2026-12-10 | `5f64dee` | facebook RN-476 |
+| 2026-12-10 | `53654b3` | posted RN-476 |
+| 2026-12-10 | `d058371` | stories shared / Instagram pause |
+| 2026-12-10 | `5e2b1c5` | powercut: notices written |
+| 2026-12-10 | `2e6a8e2` | stories shared / Instagram pause |
+| 2026-12-10 | `044a9fd` | stories shared / Instagram pause |
+| 2026-12-10 | `88e19db` | stories shared / Instagram pause |
+| 2026-12-10 | `af0e81b` | facebook RN-477 |
+| 2026-12-10 | `9576896` | posted RN-477 |
+| 2026-12-10 | `63047e7` | stories shared / Instagram pause |
 | 2026-12-10 | `76b98a2` | Rasipalan and gold reels: group themes, 360 logo, gold collab, news accept |
 | 2026-12-10 | `1d99496` | pick: picked news saved |
 | 2026-12-10 | `3ef477a` | pick: picked news saved |
@@ -99,22 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-10 | `9843619` | stories shared / Instagram pause |
 | 2026-12-10 | `1b3999c` | stories shared / Instagram pause |
 | 2026-12-10 | `bc8e962` | stories shared / Instagram pause |
-| 2026-12-10 | `8923331` | stories shared / Instagram pause |
-| 2026-12-10 | `3548676` | stories shared / Instagram pause |
-| 2026-12-10 | `dd6e15d` | rasipalan posted |
-| 2026-12-10 | `10e0db9` | pick: written and posted |
-| 2026-12-10 | `590b9ca` | stories shared / Instagram pause |
-| 2026-12-10 | `565f2d4` | facebook RN-474 |
-| 2026-12-10 | `071da36` | posted RN-474 |
-| 2026-12-10 | `ff1b12c` | autofix: corrected held news |
-| 2026-12-10 | `5a9b64d` | stories shared / Instagram pause |
-| 2026-12-10 | `7888770` | stories shared / Instagram pause |
-| 2026-12-10 | `d7b8fd5` | stories shared / Instagram pause |
-| 2026-12-10 | `93e8d0a` | facebook RN-473 |
-| 2026-12-10 | `f86dfb2` | posted RN-473 |
-| 2026-12-10 | `3f64c7f` | stories shared / Instagram pause |
-| 2026-12-10 | `44fbb3c` | pick: picked news saved |
-| 2026-12-10 | `f4c19df` | pick: picked news saved |
-| 2026-12-10 | `0c326fd` | pick: list sent |
-| 2026-12-10 | `c3e0810` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
