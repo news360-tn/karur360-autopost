@@ -87,6 +87,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-10 | `1394e2b` | Posting hours from the per-page time study: 12:00-14:00 urgent only, per-page best blocks |
+| 2026-12-10 | `a952519` | autofix: corrected held news |
+| 2026-12-10 | `bffb16f` | stories shared / Instagram pause |
+| 2026-12-10 | `35b1079` | stories shared / Instagram pause |
+| 2026-12-10 | `2e7b03f` | top5 posted |
+| 2026-12-10 | `650dfa4` | stories shared / Instagram pause |
+| 2026-12-10 | `c4dadc1` | stories shared / Instagram pause |
+| 2026-12-10 | `7466148` | stories shared / Instagram pause |
+| 2026-12-10 | `18c0eed` | stories shared / Instagram pause |
+| 2026-12-10 | `b80fac3` | stories shared / Instagram pause |
+| 2026-12-10 | `7a39956` | pick: written and posted |
+| 2026-12-10 | `8dfed24` | pick: picked news saved |
+| 2026-12-10 | `b8f0279` | pick: list sent |
 | 2026-12-10 | `e55e8ef` | Daily top 5: read each reel's cover from Instagram (it never posted on 6 pages) |
 | 2026-12-10 | `ba4ea20` | stories shared / Instagram pause |
 | 2026-12-10 | `6f8e962` | stories shared / Instagram pause |
@@ -104,17 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-10 | `7154ecb` | posted RN-489 |
 | 2026-12-10 | `30c5846` | stories shared / Instagram pause |
 | 2026-12-10 | `c1dbf40` | stories shared / Instagram pause |
-| 2026-12-10 | `296ae98` | stories shared / Instagram pause |
-| 2026-12-10 | `74308f6` | stories shared / Instagram pause |
-| 2026-12-10 | `0b82565` | facebook RN-490 |
-| 2026-12-10 | `56b75fc` | posted RN-490 |
-| 2026-12-10 | `bfad4c1` | stories shared / Instagram pause |
-| 2026-12-10 | `cf0acb7` | pick: picked news saved |
-| 2026-12-10 | `956deba` | pick: picked news saved |
-| 2026-12-10 | `0b39f0d` | pick: list sent |
-| 2026-12-10 | `385fe7d` | stories shared / Instagram pause |
-| 2026-12-10 | `ab7ad5c` | stories shared / Instagram pause |
-| 2026-12-10 | `f8a62ec` | stories shared / Instagram pause |
-| 2026-12-10 | `edeae41` | stories shared / Instagram pause |
-| 2026-12-10 | `fb9349f` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
