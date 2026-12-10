@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/campaign-against-drug-addiction/4399370",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/alcoholic-man-dies/4399361",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/groundnut-cultivation-awareness-camp/4399364",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sewage-flowing-into-river-motorists-suffer/4399366",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/amaravati-riverbed-turns-into-garbage-dump/4399368",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sewerage-workers-repair-water-pipe-cracks/4399371",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,203 +13,262 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "NOT filed (N) போதை பழக்கத்துக்கு எதிராக பிரசாரம்: bad draft: 'scenes'",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min",
-  "filed: 2 Karur district stories (target 3), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "ok groq/openai/gpt-oss-120b (7s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/openai/gpt-oss-120b (2s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok gemini/gemini-3.6-flash (18s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5"
+  "ok groq/qwen/qwen3.8-27b (2s)"
  ],
  "stories": [
   {
-   "tamil_headline": "பள்ளப்பட்டி அருகே மது போதையில் ஒருவர் உயிரிழப்பு",
-   "english_headline": "Man dies after drinking heavily near Pallapatti, Aravakurichi taluk",
-   "category": "Crime & Safety",
-   "location": "Pallapatti, Aravakurichi, Karur district",
+   "tamil_headline": "கரூர் சாலையில் கழிவுநீர் ஆறாக ஓட்டம்",
+   "english_headline": "Sewage flows like a river on Karur road",
+   "category": "Civic Issues",
+   "location": "Vanchiyamman Kovil Street, Karur city, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "உயிரிழப்பு",
-    "loc": "பள்ளப்பட்டி, அரவக்குறிச்சி",
-    "hl1": "பள்ளப்பட்டி அருகே ஒருவர் பலி",
-    "hl2": "மது போதையில் உயிரிழப்பு",
+    "cat": "நகரம்",
+    "loc": "வஞ்சியம்மன் கோவில் தெரு, கரூர்",
+    "hl1": "கரூர் சாலையில் கழிவுநீர் ஆறாக ஓட்டம்",
+    "hl2": "துர்நாற்றம், வாகன ஓட்டிகள்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "சம்பவம்",
       "lines": [
-       "மது போதையில் இருந்தவர் உயிரிழந்தார்",
-       "பள்ளப்பட்டி அருகே நடந்த சம்பவம்",
-       "இரவு <b>8:30 மணியளவில்</b> மயக்கம் அடைந்து விழுந்தார்"
+       "வஞ்சியம்மன் கோவில் தெருவில் கழிவுநீர் ஓடியது",
+       "பாதாள சாக்கடை மூடியில் இருந்து வெளியேறியது"
       ]
      },
      {
-      "title": "யார் இவர்?",
+      "title": "நேரம்",
       "lines": [
-       "செங்குந்தபுரம் எல்.ஜி.பி. நகரைச் சேர்ந்த <b>57 வயது</b> பாலாஜி",
-       "மதுப் பழக்கத்திற்காக <b>3 மாதம்</b> சிகிச்சை பெற்றவர்",
-       "சிகிச்சைக்குப் பிறகு பள்ளப்பட்டியில் மனைவியுடன் வசித்தார்"
+       "நேற்று முன்தினம் காலை நேரத்தில் நடந்தது",
+       "துர்நாற்றம் வீசி மக்களுக்கு சிரமம்"
       ]
      },
      {
-      "title": "அடுத்து என்ன?",
+      "title": "தீர்வு",
       "lines": [
-       "மீட்டு பள்ளப்பட்டி அரசு மருத்துவமனைக்கு கொண்டு சென்றனர்",
-       "மருத்துவர்கள் ஏற்கனவே இறந்துவிட்டதாக தெரிவித்தனர்",
-       "அரவக்குறிச்சி போலீசார் வழக்குப் பதிந்து விசாரிக்கின்றனர்"
+       "கரூர் மாநகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்",
+       "மேல்புற மூடிகள் மூலம் கழிவுநீர் தடுக்க வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "பள்ளப்பட்டி அருகே மது போதையில் இருந்த 57 வயது பாலாஜி உயிரிழந்தார். செங்குந்தபுரம் எல் ஜி பி நகரைச் சேர்ந்த பாலாஜி, மதுப் பழக்கத்திற்காக 3 மாதங்கள் திண்டுக்கல் மாவட்டம் பிருந்தாவன் மனநல காப்பகத்தில் சிகிச்சை பெற்றார். சிகிச்சை முடிந்து பள்ளப்பட்டியில் தனது மனைவியுடன் வசித்து வந்தார். கடந்த ஒரு வாரமாக ரங்கராஜ் நகர் பகுதியில் உள்ள பாத்திரக்கடையில் வேலை செய்து வந்தார். நேற்று முன்தினம் இரவு 8:30 மணியளவில் மது போதையில் இருந்த அவர் மயக்கம் அடைந்து கீழே விழுந்தார். அவரை மீட்டு பள்ளப்பட்டி அரசு மருத்துவமனைக்குக் கொண்டு சென்றனர். அங்கு பரிசோதித்த மருத்துவர்கள் ஏற்கனவே அவர் இறந்துவிட்டதாகத் தெரிவித்தனர். அரவக்குறிச்சி போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🍺 பள்ளப்பட்டி அருகே மது போதையில் இருந்தவர் உயிரிழப்பு\n\n📰 முழு விவரம்:\nபள்ளப்பட்டி அருகே மது போதையில் இருந்த 57 வயது பாலாஜி உயிரிழந்தார். செங்குந்தபுரம் எல்.ஜி.பி. நகரைச் சேர்ந்த இவர், மதுப் பழக்கத்திற்காக 3 மாதங்கள் திண்டுக்கல் மாவட்டம் பிருந்தாவன் மனநல காப்பகத்தில் சிகிச்சை பெற்றார். சிகிச்சை முடிந்து பள்ளப்பட்டியில் மனைவியுடன் வசித்து வந்தார். கடந்த ஒரு வாரமாக ரங்கராஜ் நகரில் உள்ள பாத்திரக்கடையில் வேலை செய்து வந்தார். நேற்று முன்தினம் இரவு 8:30 மணியளவில் மயக்கம் அடைந்து கீழே விழுந்தார். மீட்டு பள்ளப்பட்டி அரசு மருத்துவமனைக்குக் கொண்டு சென்றனர்; மருத்துவர்கள் ஏற்கனவே இறந்துவிட்டதாகத் தெரிவித்தனர். அரவக்குறிச்சி போலீசார் வழக்குப் பதிவு செய்து விசாரித்து வருகின்றனர்.\n\n📍 இடம்: பள்ளப்பட்டி, அரவக்குறிச்சி, கரூர் மாவட்டம்\n🗓️ நாள்: நேற்று முன்தினம் (டிசம்பர் 8, 2026)\n🕘 நேரம்: இரவு 8:30 மணியளவில்\n👮 நடவடிக்கை: அரவக்குறிச்சி போலீசார் வழக்குப் பதிவு செய்து விசாரணை\n\nPallapatti man dies after heavy drinking, Karur news\n📍 பள்ளப்பட்டி, அரவக்குறிச்சி, கரூர் மாவட்டம் | 10 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
-   "prompts": "Two Tamil Nadu police constables in khaki uniform stand beside a small utensil shop in Pallapatti town, Aravakurichi taluk, Karur district, during the evening, as a police vehicle is parked at the roadside. The shop front is filled with stacked steel vessels, pots and pans glinting under warm street lights, and a few shop workers in shirts and veshti stand at a distance, seen from behind. The scene is calm and respectful, with softer golden-hour light and muted tones, a clear dusky sky with a few clouds, and the surrounding buildings of a quiet Karur district town visible in the background. Shot on a professional DSLR, 35 mm, at eye level, with the police constables large and central in the frame and a clean, simple foreground of the road. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close view of stacked steel vessels, pots and pans arranged on wooden shelves inside a utensil shop in Pallapatti town, Karur district, lit by a single warm bulb in the evening. The metallic surfaces reflect soft highlights and deep shadows, creating rich detail and high dynamic range, while a tall steel water pot sits in the centre of the frame. In the blurred background, a shop worker in a plain shirt stands quietly, seen from behind, and the calm, muted atmosphere reflects a sombre mood. Shot on a professional DSLR, 35 mm, slightly high angle, with the main subject large and in the centre and a clean foreground of the shop counter. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/alcoholic-man-dies/4399361",
-   "published": "2026-12-10T06:56:00+05:30",
+   "reel_script": "கரூர் சாலையில் கழிவுநீர் ஆறாக ஓடியது. வஞ்சியம்மன் கோவில் தெருவில் இது நடந்தது. நேற்று முன்தினம் காலை நேரத்தில் சம்பவம் நடந்தது. பாதாள சாக்கடை மூடியில் இருந்து கழிவுநீர் வெளியேறியது. சாலையில் கழிவுநீர் ஓடியது. துர்நாற்றம் வீசியது. அப்பகுதியில் உள்ள பொதுமக்கள் சிரமப்பட்டனர். வாகன ஓட்டிகளும் அவதிக்குள்ளானனர். கரூர் மாநகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும். பாதாள சாக்கடை கால்வாயில் இருந்து கழிவுநீர் வெளியேறுவதை தடுக்க வேண்டும். மேல்புற மூடிகள் மூலம் கழிவுநீர் ஓடுவதை தடுக்க வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚠️ கரூர் வஞ்சியம்மன் கோவில் தெருவில் கழிவுநீர் ஆறாக ஓட்டம்\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சி வஞ்சியம்மன் கோவில் தெருவில் குடியிருப்புகள் அதிகளவில் உள்ளன. நேற்று முன்தினம் காலை அப்பகுதியில் உள்ள பாதாள சாக்கடை மூடியில் இருந்து கழிவுநீர் வெளியேறியது. சாலையில் கழிவுநீர் ஆறாக ஓடியது. துர்நாற்றம் வீசி அப்பகுதியில் உள்ள பொதுமக்கள் மற்றும் வாகன ஓட்டிகளுக்கு பெரும் சிரமம் ஏற்பட்டது. கரூர் மாநகராட்சி அதிகாரிகள் பாதாள சாக்கடை கால்வாயில் இருந்து மேல்புற மூடிகள் மூலம் கழிவுநீர் வெளியேறுவதை தடுக்க வேண்டும்.\n\n📍 இடம்: வஞ்சியம்மன் கோவில் தெரு, கரூர்\n🗓️ நாள்: நேற்று முன்தினம்\n🕘 நேரம்: காலை\nℹ️ மக்கள் கவனத்திற்கு: மாநகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும்\n\nSewage flow on Karur road | Karur news\n📍 Vanchiyamman Kovil Street, Karur | 10 Dec 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n#Karur360 #Karur #KarurCity #KarurNews #கரூர்",
+   "prompts": "A thick stream of brown sewage water flows like a small river across the asphalt road surface. The location is Vanchiyamman Kovil Street in Karur city, lined with two-storey residential buildings and narrow lanes. Several residents and vehicle drivers stand at a distance, looking at the mess, seen from behind or far away. The main object is the overflowing sewage coming from a broken or open manhole cover on the road. The time is bright morning with clear sunlight casting sharp shadows on the wet road. The colours are vivid: the brown water contrasts with the grey asphalt and the bright walls of the houses. The mood is one of civic distress but the image is sharp and clear. The camera is a professional DSLR at eye level, framing the flowing water large in the centre of the square and tall crops. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail shot of a circular concrete manhole cover on the road, partially lifted or cracked, with brown sewage water gushing out from the gap. The water spreads onto the asphalt, creating a reflective, murky pool. The surrounding road surface is stained dark with grime. In the blurred background, the lower parts of residential building walls and a parked two-wheeler are visible. The light is bright morning sun, highlighting the texture of the wet concrete and the murky water. The colours are rich and natural, focusing on the earthy browns of the sewage and the grey of the stone. The mood is serious and factual. The camera is a DSLR, slightly high angle, focusing tightly on the leaking cover as the central subject, ensuring the source of the problem is unmistakable. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of Vanchiyamman Kovil Street showing the extent of the sewage flow along the road. The street is lined with typical Karur residential houses with tiled roofs and painted walls. A few residents in sarees and shirts stand on the sidewalks, observing the situation from a safe distance. A few two-wheelers are parked on the side, avoiding the main flow. The sewage water runs down the centre of the road, reflecting the sky. The time is morning with clear blue sky and bright light. The colours are vibrant, showing the green of any street trees and the varied colours of the house walls. The mood is calm but depicts a significant civic issue. The camera is a DSLR, wide angle, capturing the full width of the street and the flow of water in the centre. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sewage-flowing-into-river-motorists-suffer/4399366",
+   "published": "2026-12-10T07:00:00+05:30",
+   "verification": "DRAFT (groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft groq/qwen/qwen3.8-27b, 1 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/16bdeac3f0068abc.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/88036554db44c98c.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/5ab55ca325330959.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கரூர்: அமராவதி ஆற்றங்கரை குப்பை கிடங்காக மாறும் அவலம்",
+   "english_headline": "Karur: Amaravathi river banks turning into garbage dumps, causing stench and health risk",
+   "category": "Civic Issues",
+   "location": "Pasupathipalayam and Thirumanilaiyur, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சுகாதாரச் சீர்கேடு",
+    "loc": "கரூர் பசுபதிபாளையம்",
+    "hl1": "கரூர்: அமராவதி ஆற்றங்கரை குப்பை கிடங்கு",
+    "hl2": "துர்நாற்றம், தொற்றுநோய்",
+    "slides": [
+     {
+      "title": "எங்கே?",
+      "lines": [
+       "கரூர் பசுபதிபாளையம், திருமாநிலையூர் உள்பட பல இடங்கள்",
+       "அமராவதி ஆற்றுக்குச் செல்லும் சாலைகள் குப்பை கொட்டும் இடமாக",
+       "வீட்டுக் குப்பை, உணவகக் கழிவுகள் கொட்டப்படுகின்றன"
+      ]
+     },
+     {
+      "title": "என்ன பாதிப்பு?",
+      "lines": [
+       "கடும் துர்நாற்றம் வீசுகிறது",
+       "சுகாதாரச் சீர்கேடு ஏற்பட்டுள்ளது",
+       "காற்று, மழையில் குப்பை ஆற்று நீரில் கலக்கிறது"
+      ]
+     },
+     {
+      "title": "ஏன் முக்கியம்?",
+      "lines": [
+       "அமராவதி ஆறு குடிநீர், பாசன ஆதாரம்",
+       "திருப்பூர் அமராவதி அணையிலிருந்து <b>282 கி.மீ.</b> பயணித்து",
+       "தொற்றுநோய் பரவும் அபாயம் உள்ளது"
+      ]
+     },
+     {
+      "title": "கோரிக்கை",
+      "lines": [
+       "மாநகராட்சி, மாவட்ட நிர்வாகம் உடனடியாகத் தலையிட வேண்டும்",
+       "கண்காணிப்பு கேமராக்கள் பொருத்த வேண்டும்",
+       "குப்பை கொட்டுவோர் மீது அபராதம் விதிக்க வேண்டும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் அமராவதி ஆற்றங்கரை குப்பை கிடங்காக மாறி வருகிறது. கரூர் பசுபதிபாளையம், திருமாநிலையூர் உள்பட பல இடங்களில் ஆற்றுக்குச் செல்லும் சாலைகளில் குப்பை கொட்டப்படுகிறது. அப்பகுதியில் உள்ள வீடுகளில் சேகரமாகும் குப்பையுடன், அருகிலுள்ள உணவகங்களின் கழிவுகளும் கொட்டப்படுகின்றன. இதனால் அப்பகுதி முழுவதும் கடும் துர்நாற்றம் வீசுகிறது. சுகாதாரச் சீர்கேடும் ஏற்பட்டுள்ளது. பலத்த காற்று வீசும்போதும், மழை பெய்யும்போதும் குப்பை மற்றும் பிளாஸ்டிக் கழிவுகள் அடித்துச் செல்லப்பட்டு நேரடியாக அமராவதி ஆற்று நீரில் கலக்கின்றன. இதனால் குடிநீர் ஆதாரம் மாசடைவதுடன், தொற்றுநோய் பரவும் அபாயமும் உள்ளது. அமராவதி ஆறு, திருப்பூர் மாவட்டம் அமராவதி அணையிலிருந்து 282 கிலோமீட்டர் தூரம் பயணித்து, கரூர் அருகே காவிரி ஆற்றுடன் கலக்கிறது. மக்களின் குடிநீர், ஆயிரக்கணக்கான ஏக்கர் விவசாய நிலங்களின் பாசனத்துக்கும் இந்த ஆறு ஆதாரமாக உள்ளது. மாநகராட்சி மற்றும் மாவட்ட நிர்வாகம் உடனடியாகத் தலையிட்டு, குப்பை கொட்டுவதைத் தடுக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். ஆற்றங்கரையோரங்களில் கண்காணிப்பு கேமராக்கள் பொருத்தி, குப்பை கொட்டுவோர் மீது அபராதம் விதிக்க வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🗑️ கரூரில் அமராவதி ஆற்றங்கரை குப்பை கிடங்காக மாறும் அவலம்\n\n📰 முழு விவரம்:\nகரூர் பசுபதிபாளையம், திருமாநிலையூர் உள்பட பல இடங்களில் அமராவதி ஆற்றுக்குச் செல்லும் சாலைகள் குப்பை கொட்டும் இடமாக மாறியுள்ளன. வீடுகளில் சேகரமாகும் குப்பையுடன், அருகிலுள்ள உணவகங்களின் கழிவுகளும் கொட்டப்படுகின்றன.\n👃 இதனால் கடும் துர்நாற்றம் வீசுவதுடன் சுகாதாரச் சீர்கேடும் ஏற்பட்டுள்ளது.\n🌧️ பலத்த காற்று, மழையின்போது குப்பை, பிளாஸ்டிக் கழிவுகள் ஆற்று நீரில் கலந்து குடிநீர் ஆதாரம் மாசடைகிறது; தொற்றுநோய் பரவும் அபாயமும் உள்ளது.\n🌊 திருப்பூர் மாவட்டம் அமராவதி அணையிலிருந்து 282 கி.மீ. தூரம் பயணித்து, கரூர் அருகே காவிரி ஆற்றுடன் கலக்கும் இந்த ஆறு, மக்களின் குடிநீர், ஆயிரக்கணக்கான ஏக்கர் பாசனம், மீன்கள், பறவைகளின் வாழ்வாதாரமாகவும் உள்ளது.\n📢 மாநகராட்சி, மாவட்ட நிர்வாகம் உடனடியாகத் தலையிட்டு குப்பை கொட்டுவதைத் தடுக்க வேண்டும்; ஆற்றங்கரையில் கண்காணிப்பு கேமராக்கள் பொருத்தி, குப்பை கொட்டுவோருக்கு அபராதம் விதிக்க வேண்டும் என பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\nKarur Amaravathi river banks turned into garbage dumps | Karur news\n📍 கரூர் பசுபதிபாளையம், திருமாநிலையூர், கரூர் மாவட்டம் | 10 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A large roadside heap of mixed household garbage and plastic waste spills down a dirt approach road toward the Amaravathi river bank in Pasupathipalayam, Karur, with a few plastic bags caught on the nearby bushes. In the background a low-rise concrete house and the corner of a small roadside eatery with a steel food-waste bin stand beside the road. The scene is set in the bright morning sun with a clear deep-blue sky and a few clouds, and the greenery along the riverbank is lush and vivid. Colours are rich: green shrubs, a yellow-painted wall, and the grey-brown garbage pile, rendered with crisp detail and strong light and shadow. A single local resident in a white shirt and veshti stands far off near the eatery, seen from behind. Shot on a professional DSLR, 35 mm, at eye level, with the garbage heap large and in the centre of the frame and a clean foreground of dirt road. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide view of the riverside road in Thirumanilaiyur, Karur, leading down to the Amaravathi river, where garbage is piled on both sides of the road near the water's edge. Plastic bags, food scraps and bottles lie scattered on the slope and in the shallow edge of the greenish river water, with a few trees and bushes behind. Two women in colourful cotton sarees walk far away along the roadside, seen from behind, and a two-wheeler is parked near a row of small shops. The light is warm golden-hour sunlight with a clear sky and a few clouds, bringing out vivid greens, blues and reds. Shot on a professional DSLR, 35 mm, slightly high angle from the far bank, with the road and garbage-strewn bank in the centre of the frame and clean open sky above. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/amaravati-riverbed-turns-into-garbage-dump/4399368",
+   "published": "2026-12-10T07:02:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/3e1ae2c129a4aa4d.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/f9b9c94f73e0bf90.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/b93e28735eeddf4c.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/cde21f500a9dcf6c.jpg"
    ]
   },
   {
-   "tamil_headline": "சென்னாசமுத்திரத்தில் நிலக்கடலை மகசூல் விழிப்புணர்வு முகாம்",
-   "english_headline": "Groundnut yield awareness camp held at Chennasamudram by Karur Government Agricultural College",
-   "category": "Weather & Agriculture",
-   "location": "Chennasamudram, Karur district",
-   "importance": "Low",
+   "tamil_headline": "கிருஷ்ணராயபுரத்தில் குடிநீர் குழாய் விரிசல் சீரமைப்பு",
+   "english_headline": "Water pipe crack near Sinthalavadi in Krishnarayapuram repaired by workers",
+   "category": "Civic Issues",
+   "location": "Sinthalavadi road near Yoga Narasimhar temple road, Krishnarayapuram, Karur district",
+   "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வேளாண்மை முகாம்",
-    "loc": "சென்னாசமுத்திரம்",
-    "hl1": "சென்னாசமுத்திரத்தில் நிலக்கடலை முகாம்",
-    "hl2": "மகசூல் அதிகரிக்கும் வழிகள்",
+    "cat": "குடிநீர் பிரச்சினை",
+    "loc": "கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரத்தில் குழாய் சீரமைப்பு",
+    "hl2": "காவிரி குடிநீர் சீராக",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "கரூர் அரசு வேளாண்மை கல்லூரி சார்பில் முகாம்",
-       "நிலக்கடலை சாகுபடியில் மகசூல் அதிகரிப்பு குறித்த",
-       "சென்னாசமுத்திரத்தில் நடைபெற்றது"
+       "சிந்தலவாடி சாலை அருகே காவிரி குடிநீர் குழாயில் விரிசல்",
+       "விரிசலால் தண்ணீர் வீணானது",
+       "பஞ்சாயத்து நிர்வாகம் சீரமைப்பு பணியைத் தொடங்கியது"
       ]
      },
      {
-      "title": "என்ன விளக்கம்?",
+      "title": "சீரமைப்பு பணி",
       "lines": [
-       "நுண்ணூட்ட சத்துக்கள், பேரூட்ட சத்துக்கள் குறித்து விளக்கம்",
-       "வளர்ச்சி ஹார்மோன்கள் குறித்தும் பேசப்பட்டது",
-       "கல்லூரி மாணவியர் விளக்கம் அளித்தனர்"
+       "நேற்று காலை தொழிலாளர்கள் பொக்லைன் இயந்திரம் மூலம் பணி",
+       "விரிசல் அடைந்த குழாய் மாற்றப்பட்டு புதிய குழாய்",
+       "குழாய் பணி முடிந்தது"
       ]
      },
      {
-      "title": "செயல்முறை விளக்கம்",
+      "title": "இப்போது நிலவரம்",
       "lines": [
-       "வரும் தை பட்டத்தில் செய்ய வேண்டிய பணிகள்",
-       "செயல்முறை விளக்கம் செய்து காண்பிக்கப்பட்டது",
-       "மாணவியர் மற்றும் விவசாயிகள் பங்கேற்றனர்"
+       "காவிரி குடிநீர் வினியோகம் தற்போது சீராக நடக்கிறது",
+       "நாளிதழ் செய்தியை தொடர்ந்து பணி நடந்தது",
+       "பிரச்சினை இருந்தால் பஞ்சாயத்து நிர்வாகத்தை அணுகுங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "சென்னாசமுத்திரத்தில் நிலக்கடலை மகசூல் அதிகரிக்க விழிப்புணர்வு முகாம் நடைபெற்றது. கரூர் அரசு வேளாண்மை கல்லூரி சார்பில் இந்த முகாம் நடத்தப்பட்டது. நிலக்கடலை சாகுபடியில் மகசூலை அதிகரிப்பது குறித்து இதில் விளக்கம் அளிக்கப்பட்டது. நிலக்கடலை பயிருக்குத் தேவையான நுண்ணூட்ட சத்துக்கள், பேரூட்ட சத்துக்கள் மற்றும் வளர்ச்சி ஹார்மோன்கள் குறித்து கல்லூரி மாணவியர் விளக்கம் அளித்தனர். வரும் தை பட்டத்தில் மகசூலை அதிகரிக்கச் செய்ய வேண்டிய பணிகள் குறித்துச் செயல்முறை விளக்கமும் செய்து காண்பிக்கப்பட்டது. முகாமில் கல்லூரி மாணவியரும் விவசாயிகளும் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌱 சென்னாசமுத்திரத்தில் நிலக்கடலை மகசூல் விழிப்புணர்வு முகாம்\n\n📰 முழு விவரம்:\nகரூர் அரசு வேளாண்மை கல்லூரி சார்பில், நிலக்கடலை சாகுபடியில் மகசூல் அதிகரிப்பது குறித்த விழிப்புணர்வு முகாம் சென்னாசமுத்திரத்தில் நடைபெற்றது.\nநிலக்கடலை பயிருக்குத் தேவையான நுண்ணூட்ட சத்துக்கள், பேரூட்ட சத்துக்கள் மற்றும் வளர்ச்சி ஹார்மோன்கள் குறித்து வேளாண்மை கல்லூரி மாணவியர் விளக்கம் அளித்தனர்.\nவரும் தை பட்டத்தில் மகசூலை அதிகரிக்கச் செய்ய வேண்டிய பணிகள் குறித்துச் செயல்முறை விளக்கமும் செய்து காண்பிக்கப்பட்டது.\nமுகாமில் கரூர் அரசு வேளாண்மை கல்லூரி மாணவியர் மற்றும் விவசாயிகள் பங்கேற்றனர்.\n\nGroundnut yield awareness camp Chennasamudram Karur | Karur news\n📍 சென்னாசமுத்திரம், கரூர் மாவட்டம் | 10 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A female agriculture college student in a saree demonstrates groundnut plant care to a group of farmers seated on mats under a shade canopy at Chennasamudram village ground in Karur district. She holds a groundnut plant with green leaves and pods while the farmers, men in shirts and veshti and some women in cotton sarees, listen attentively, seen from behind and slightly to the side. Behind them is a green groundnut field with lush plants and a few banana trees, and a village house with a painted wall in cream and red. Bright morning sun falls across the scene with warm golden light and a clear deep-blue sky with a few clouds. The colours are vivid but natural: the green leaves, the pink and red saree, the white shirts. The mood is calm, purposeful and hopeful. Shot on a professional DSLR, 35 mm lens, at eye level, with the student and the groundnut plant large and central in the frame and a clean simple foreground of the mats. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close detail of a demonstration table at the Chennasamudram camp holding freshly dug groundnut plants with their roots and pods, set beside small packets of fertiliser and a metal tray of soil samples. Two student hands in a cotton saree sleeve gently point to a pod, while the blurred shapes of farmers in veshti sit in the background. Warm natural daylight falls from one side, creating strong light and shadow, with rich colours of brown soil, green stems and golden-yellow groundnut pods. The shallow focus keeps the plants sharp and central, and the packets and tray are plain with no readable labels. The mood is calm and focused. Shot on a professional DSLR, 35 mm lens, slightly high angle. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/groundnut-cultivation-awareness-camp/4399364",
-   "published": "2026-12-10T06:59:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "reel_script": "கிருஷ்ணராயபுரம் அருகே சிந்தலவாடி சாலையில் காவிரி குடிநீர் குழாயில் விரிசல் ஏற்பட்டு தண்ணீர் வீணானது. இது குறித்து செய்தி வெளியான பின்னர், நேற்று காலை பஞ்சாயத்து நிர்வாகம் சார்பில் பணி தொடங்கியது. தொழிலாளர்கள் பொக்லைன் இயந்திரம் மூலம் விரிசல் அடைந்த குழாயை சரிசெய்தனர். பின்னர் பழைய குழாய் மாற்றப்பட்டு புதிய குழாய் அமைக்கப்பட்டது. தற்போது காவிரி குடிநீர் வினியோகம் சீராக நடைபெற்று வருகிறது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💧 கிருஷ்ணராயபுரத்தில் குடிநீர் குழாய் விரிசல் சீரமைப்பு: காவிரி குடிநீர் சீராக வினியோகம்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் அடுத்த கரூர் - திருச்சி நெடுஞ்சாலை சிந்தலவாடி யோக நரசிம்மர் கோவில் சாலை அருகே செல்லும் காவிரி குடிநீர் குழாயில் விரிசல் ஏற்பட்டு தண்ணீர் வீணானது.\nஇது குறித்து செய்தி வெளியானதை அடுத்து, நேற்று காலை பஞ்சாயத்து நிர்வாகம் சார்பில் தொழிலாளர்கள் பொக்லைன் இயந்திரம் மூலம் விரிசல் அடைந்த குழாயை சரிபார்க்கும் பணியில் ஈடுபட்டனர்.\nவிரிசல் ஏற்பட்ட குழாய் மாற்றப்பட்டு புதிய குழாய் அமைக்கப்பட்டது.\nதற்போது காவிரி குடிநீர் வினியோகம் சீராக நடைபெற்று வருகிறது.\n📍 இடம்: சிந்தலவாடி சாலை அருகே, கரூர் - திருச்சி நெடுஞ்சாலை, கிருஷ்ணராயபுரம்\n🗓️ நாள்: டிசம்பர் 10, 2026\n\nKrishnarayapuram water pipe crack repaired | Karur news\n📍 கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 10 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A backhoe excavator digs into the earth to repair a cracked drinking water pipe. The scene is on the Sinthalavadi road near the Yoga Narasimhar temple road in Krishnarayapuram, a stretch adjacent to the Karur-Tiruchirappalli highway. Panchayat workers in khaki uniforms stand nearby, supervising the excavation. The backhoe, painted in bright yellow and black, is actively digging a trench where water is seeping out. A large blue water pipe lies on the ground nearby, ready for replacement. The morning sun casts long shadows across the dusty road. The colors are vivid, with the green of nearby trees contrasting against the brown earth and the blue pipe. The mood is industrious and focused. The camera is a professional DSLR at 35mm, positioned at eye level, with the backhoe and the trench as the central subject, framed clearly against the road. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the cracked blue drinking water pipe lying on the dirt ground. Water is visibly leaking from the fracture point, pooling in the small trench dug by the backhoe. The pipe is a large diameter blue PVC or HDPE pipe, typical for Kaveri water supply lines. The surrounding soil is dark and wet from the leakage. In the background, slightly blurred, the yellow arm of the backhoe is visible. The light is bright morning sunlight, highlighting the wetness of the water and the texture of the pipe. The colors are rich, with the deep blue of the pipe standing out against the brown earth. The camera is a DSLR at 35mm, focused tightly on the damaged section to show the extent of the repair needed. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Sinthalavadi road near the Yoga Narasimhar temple road in Krishnarayapuram. The repaired section of the road is visible, with the new blue water pipe now buried and the earth backfilled. Panchayat workers are seen in the distance, cleaning up the site. The Karur-Tiruchirappalli highway runs parallel to this road, with occasional vehicles passing by. The Yoga Narasimhar temple gopuram is faintly visible in the background, indicating the specific location. The sky is clear and blue with a few clouds. The light is warm morning light, illuminating the scene. The colors are natural and vibrant, with the green of the vegetation and the grey of the road. The camera is a DSLR at 35mm, capturing the entire scene from a slightly elevated angle to show the context of the repair within the town. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sewerage-workers-repair-water-pipe-cracks/4399371",
+   "published": "2026-12-10T07:03:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/e2423a2c5e883efc.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/137899a423ff5eb7.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/2e212daf4652359a.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/66cd30d102b45c31.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261210/56fc7ce359692eba.jpg"
    ]
   }
  ]
