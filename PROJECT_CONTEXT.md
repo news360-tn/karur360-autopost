@@ -87,6 +87,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `a3ace87` | GitHub safety: an early gold run ends at once instead of sleeping for hours |
+| 2026-12-11 | `eb09821` | stories shared / Instagram pause |
+| 2026-12-11 | `5eb0a45` | facebook RN-496 |
+| 2026-12-11 | `a5c7688` | posted RN-496 |
 | 2026-12-11 | `c9f9ae6` | Realistic news pictures and two writer rules from Kovai Minnal |
 | 2026-12-11 | `807457e` | stories shared / Instagram pause |
 | 2026-12-11 | `ea6247c` | stories shared / Instagram pause |
@@ -113,8 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `9eb618e` | stories shared / Instagram pause |
 | 2026-12-11 | `4149628` | stories shared / Instagram pause |
 | 2026-12-11 | `24fc06b` | stories shared / Instagram pause |
-| 2026-12-11 | `816a9e6` | stories shared / Instagram pause |
-| 2026-12-11 | `8b885f2` | stories shared / Instagram pause |
-| 2026-12-11 | `5013e8f` | stories shared / Instagram pause |
-| 2026-12-11 | `31b9b7b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
