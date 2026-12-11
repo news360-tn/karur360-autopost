@@ -1,12 +1,9 @@
-writing [N]: திரளானோர் பங்கேற்பு கடவூர் அருகே தனியார் நிதி நிறுவனம் மோசடி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: வங்கி பாதுகாப்பு குறித்து விழிப்புணர்வு
-writing [N]: லாரி மோதி இரண்டாக உடைந்த மின் கம்பம்
+writing [N]: புதர் மண்டி கிடக்கும் தொட்டி நீர் பிடிக்க முடியாமல் தவிப்பு 
+writing [N]: கழிவுநீர் தேக்கத்தால் மக்கள் கடும் அவதி கிடப்பில் இரட்டை வாய
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,6 +14,7 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+writing [N]: கரூர் உழவர் சந்தையில் அமோக வியாபாரம் 30 நாளில் ரூ.2.34 கோடிக
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -27,9 +25,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (8s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption needs 5 hashtags (Instagram max), has 6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
@@ -37,321 +32,134 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3-flash-preview (14s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (6s)
-attempt 2 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 23493650, 421305
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 130, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 90, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 55, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 100, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 20, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 80, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok gemini/gemini-3.6-flash (26s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  numbers not found in the article: 455000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20'); 20 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20'); 21 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20'); 3 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20'); 21 ('கடந்த 21.8.2026ம் தேதி செல்வராசு கட்டிய பணம் மற்றும் முதிர்வ'); 8 ('கடந்த 21.8.2026ம் தேதி செல்வராசு கட்டிய பணம் மற்றும் முதிர்வ')
+ok groq/qwen/qwen3.8-27b (4s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  The draft specifies the date as 'December 10' (டிசம்பர் 10), but the article only states 'the night before yesterday' (நேற்று முன்தினம் இரவு) without providing a specific calendar date.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft specifies the date as 'December 10' (டிசம்பர் 10), but the article only states 'the night before yesterday' (நேற்று முன்தினம் இரவு) without providing a specific calendar date.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (4s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  reel_script claims Gopalakrishnan is from Manapakkai taluk, but the article states he is from Thavalaiveeranpatti Pattaiyatharum (which is in a different area, though the article mentions Manapakkai in the context of the taluk for the location of the finance firm or the complainant's context, specifically stating the firm was in Tharakampatti near Kadavur, and Gopalakrishnan is from Thavalaiveeranpatti. The draft conflates the location of the firm/taluk with the owner's residence incorrectly or imprecisely, but more critically, the article says the firm was in Tharakampatti near Kadavur, and Gopalakrishnan is from Thavalaiveeranpatti. The draft says 'He is from Thiruchirappalli district Manapakkai taluk'. While Thavalaiveeranpatti might be in that taluk, the article explicitly links Manapakkai taluk to the location of the firm's operation area or the complainant's area. However, the most distinct error is in the reel_script: 'He is from Thiruchirappalli district Manapakkai taluk.' The article says the firm was in Tharakampatti (near Kadavur) and Gopalakrishnan is from Thavalaiveeranpatti. It does not explicitly state Gopalakrishnan is from Manapakkai taluk, it states the firm was in Tharakampatti which is near Kadavur. Wait, looking closely: Article says 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti... belonging Gopalakrishnan'. So he IS from Manapakkai taluk. This is correct. Let's re-read carefully. Article: 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti Pattaiyatharum area belonging Gopalakrishnan'. So he is from Manapakkai taluk. The draft says 'He is from Thiruchirappalli district Manapakkai taluk'. This is correct. 
-
-Let's look for other errors.
-Article: 'Selvarasu (38). Tailor. ... paid 20 month chit... from 21.3.2025'.
-Draft: 'Tailor Selvarasu (38 years old). He paid 20 month chit of Rs 25,000 per month from 21.3.2025.' Correct.
-Article: 'Continuously paid for 18 months... total Rs 4.55 lakhs'.
-Draft: 'Paid continuously for 18 months and paid total Rs 4.55 lakhs.' Correct.
-Article: 'On 21.8.2026 Selvarasu asked... to return'.
-Draft: 'On 21.8.2026 Selvarasu asked for return...'. Correct.
-Article: 'Complaint filed at Chindamani Patti police station'.
-Draft: 'Filed complaint at Chindamani Patti police station'. Correct.
-
-Is there any missing fact? 'Many people participated' (Thralanoor pangelpu) is in the headline of the article but not necessarily in the body text provided? The body text says 'depositors are filing complaints'. The draft mentions 'others who paid money are also filing complaints'. This covers it.
-
-Let's check the location of the firm. Article: 'Private finance firm operating in Tharakampatti near Kadavur'. Draft: 'Private finance firm fraud in Tharakampatti near Kadavur'. Correct.
-
-Let's check the name of the police station. Article: 'Chindamani Patti police station'. Draft: 'Chindamani Patti police station'. Correct.
-
-Let's check the date of the article. 'Dec 11'. The draft uses the posting date as today's date, which is allowed.
-
-Wait, look at the reel_script sentence: 'He is from Thiruchirappalli district Manapakkai taluk.' The article says 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti... belonging Gopalakrishnan'. This implies he belongs to Thavalaiveeranpatti, which is in Manapakkai taluk. This is factually consistent.
-
-However, there is a subtle issue. The article says the firm was in **Tharakampatti** near **Kadavur**. The draft says the firm was in **Tharakampatti** near **Kadavur**. This is correct.
-
-Let's look at the slides_spec. 'loc': 'Tharakampatti, Kadavur'. Correct.
-
-Is there any ungrammatical sentence? '18 months paid continuously and paid total Rs 4.55 lakhs.' (18 maadhangalkkuth thodarunthu katti motham Ru.4 lakshathu 55 aayiram seluththinar). This is grammatically acceptable in news Tamil.
-
-Let's re-read the article carefully for any discrepancy.
-Article: 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti Pattaiyatharum area belonging Gopalakrishnan (35). He was running a finance firm.'
-Draft: 'Finance firm owner Gopalakrishnan 35 years old. He is from Thiruchirappalli district Manapakkai taluk.'
-This is accurate.
-
-Article: 'Selvarasu (38). Tailor. ... paid 20 month chit... from 21.3.2025'.
-Draft: 'Tailor Selvarasu 38 years old. He paid 20 month chit... from 21.3.2025'.
-
-Article: 'Continuously paid for 18 months... total Rs 4.55 lakhs'.
-Draft: 'Paid continuously for 18 months and paid total Rs 4.55 lakhs'.
-
-Article: 'On 21.8.2026 Selvarasu asked... to return'.
-Draft: 'On 21.8.2026 Selvarasu asked for return'.
-
-Article: 'Complaint filed at Chindamani Patti police station'.
-Draft: 'Filed complaint at Chindamani Patti police station'.
-
-Article: 'Police are actively searching for Gopalakrishnan who is on the run'.
-Draft: 'Police are actively searching for Gopalakrishnan who is on the run'.
-
-Article: 'Other depositors are also filing complaints at Chindamani Patti police station'.
-Draft: 'Other depositors are also filing complaints at Chindamani Patti police station'.
-
-Article: 'The firm has been locked for the past few months'.
-Draft: 'The firm has been locked for the past few months'.
-
-Everything seems correct. Why would I flag it? Let me check the 'Manapakkai' vs 'Kadavur' location again.
-The article says the firm was in **Tharakampatti** near **Kadavur**.
-The article says Gopalakrishnan is from **Thavalaiveeranpatti** (in Manapakkai taluk).
-The draft says Gopalakrishnan is from **Manapakkai taluk**.
-This is correct.
-
-Wait, look at the reel_script: 'He is from Thiruchirappalli district Manapakkai taluk.'
-The article says: 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti... belonging Gopalakrishnan'.
-This is correct.
-
-Is there a missing fact? 'Thralanoor pangelpu' (Many people participated) is in the article headline. The body text mentions 'depositors are filing complaints'. The draft mentions 'others... are filing complaints'. This is sufficient.
-
-Let's check the date '21.8.2026'. The article says '21.8.2026'. The draft says '21.8.2026'. Correct.
-
-Let's check the amount '4 lakhs 55 thousand'. Article: '4 lakshathu 55 aayiram'. Draft: '4 lakshathu 55 aayiram'. Correct.
-
-Let's check the monthly amount '25 thousand'. Article: '25 aayiram'. Draft: '25 aayiram'. Correct.
-
-Let's check the duration '20 months'. Article: '20 maadha seethai'. Draft: '20 maadha seethai'. Correct.
-
-Let's check the paid duration '18 months'. Article: '18 maadhangal'. Draft: '18 maadhangal'. Correct.
-
-There seems to be no error. I will return ok: true.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: reel_script claims Gopalakrishnan is from Manapakkai taluk, but the article states he is from Thavalaiveeranpatti Pattaiyatharum (which is in a different area, though the article mentions Manapakkai in the context of the taluk for the location of the finance firm or the complainant's context, specifically stating the firm was in Tharakampatti near Kadavur, and Gopalakrishnan is from Thavalaiveeranpatti. The draft conflates the location of the firm/taluk with the owner's residence incorrectly or imprecisely, but more critically, the article says the firm was in Tharakampatti near Kadavur, and Gopalakrishnan is from Thavalaiveeranpatti. The draft says 'He is from Thiruchirappalli district Manapakkai taluk'. While Thavalaiveeranpatti might be in that taluk, the article explicitly links Manapakkai taluk to the location of the firm's operation area or the complainant's area. However, the most distinct error is in the reel_script: 'He is from Thiruchirappalli district Manapakkai taluk.' The article says the firm was in Tharakampatti (near Kadavur) and Gopalakrishnan is from Thavalaiveeranpatti. It does not explicitly state Gopalakrishnan is from Manapakkai taluk, it states the firm was in Tharakampatti which is near Kadavur. Wait, looking closely: Article says 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti... belonging Gopalakrishnan'. So he IS from Manapakkai taluk. This is correct. Let's re-read carefully. Article: 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti Pattaiyatharum area belonging Gopalakrishnan'. So he is from Manapakkai taluk. The draft says 'He is from Thiruchirappalli district Manapakkai taluk'. This is correct. 
-
-Let's look for other errors.
-Article: 'Selvarasu (38). Tailor. ... paid 20 month chit... from 21.3.2025'.
-Draft: 'Tailor Selvarasu (38 years old). He paid 20 month chit of Rs 25,000 per month from 21.3.2025.' Correct.
-Article: 'Continuously paid for 18 months... total Rs 4.55 lakhs'.
-Draft: 'Paid continuously for 18 months and paid total Rs 4.55 lakhs.' Correct.
-Article: 'On 21.8.2026 Selvarasu asked... to return'.
-Draft: 'On 21.8.2026 Selvarasu asked for return...'. Correct.
-Article: 'Complaint filed at Chindamani Patti police station'.
-Draft: 'Filed complaint at Chindamani Patti police station'. Correct.
-
-Is there any missing fact? 'Many people participated' (Thralanoor pangelpu) is in the headline of the article but not necessarily in the body text provided? The body text says 'depositors are filing complaints'. The draft mentions 'others who paid money are also filing complaints'. This covers it.
-
-Let's check the location of the firm. Article: 'Private finance firm operating in Tharakampatti near Kadavur'. Draft: 'Private finance firm fraud in Tharakampatti near Kadavur'. Correct.
-
-Let's check the name of the police station. Article: 'Chindamani Patti police station'. Draft: 'Chindamani Patti police station'. Correct.
-
-Let's check the date of the article. 'Dec 11'. The draft uses the posting date as today's date, which is allowed.
-
-Wait, look at the reel_script sentence: 'He is from Thiruchirappalli district Manapakkai taluk.' The article says 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti... belonging Gopalakrishnan'. This implies he belongs to Thavalaiveeranpatti, which is in Manapakkai taluk. This is factually consistent.
-
-However, there is a subtle issue. The article says the firm was in **Tharakampatti** near **Kadavur**. The draft says the firm was in **Tharakampatti** near **Kadavur**. This is correct.
-
-Let's look at the slides_spec. 'loc': 'Tharakampatti, Kadavur'. Correct.
-
-Is there any ungrammatical sentence? '18 months paid continuously and paid total Rs 4.55 lakhs.' (18 maadhangalkkuth thodarunthu katti motham Ru.4 lakshathu 55 aayiram seluththinar). This is grammatically acceptable in news Tamil.
-
-Let's re-read the article carefully for any discrepancy.
-Article: 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti Pattaiyatharum area belonging Gopalakrishnan (35). He was running a finance firm.'
-Draft: 'Finance firm owner Gopalakrishnan 35 years old. He is from Thiruchirappalli district Manapakkai taluk.'
-This is accurate.
-
-Article: 'Selvarasu (38). Tailor. ... paid 20 month chit... from 21.3.2025'.
-Draft: 'Tailor Selvarasu 38 years old. He paid 20 month chit... from 21.3.2025'.
-
-Article: 'Continuously paid for 18 months... total Rs 4.55 lakhs'.
-Draft: 'Paid continuously for 18 months and paid total Rs 4.55 lakhs'.
-
-Article: 'On 21.8.2026 Selvarasu asked... to return'.
-Draft: 'On 21.8.2026 Selvarasu asked for return'.
-
-Article: 'Complaint filed at Chindamani Patti police station'.
-Draft: 'Filed complaint at Chindamani Patti police station'.
-
-Article: 'Police are actively searching for Gopalakrishnan who is on the run'.
-Draft: 'Police are actively searching for Gopalakrishnan who is on the run'.
-
-Article: 'Other depositors are also filing complaints at Chindamani Patti police station'.
-Draft: 'Other depositors are also filing complaints at Chindamani Patti police station'.
-
-Article: 'The firm has been locked for the past few months'.
-Draft: 'The firm has been locked for the past few months'.
-
-Everything seems correct. Why would I flag it? Let me check the 'Manapakkai' vs 'Kadavur' location again.
-The article says the firm was in **Tharakampatti** near **Kadavur**.
-The article says Gopalakrishnan is from **Thavalaiveeranpatti** (in Manapakkai taluk).
-The draft says Gopalakrishnan is from **Manapakkai taluk**.
-This is correct.
-
-Wait, look at the reel_script: 'He is from Thiruchirappalli district Manapakkai taluk.'
-The article says: 'Thiruchirappalli district Manapakkai taluk to the Thavalaiveeranpatti... belonging Gopalakrishnan'.
-This is correct.
-
-Is there a missing fact? 'Thralanoor pangelpu' (Many people participated) is in the article headline. The body text mentions 'depositors are filing complaints'. The draft mentions 'others... are filing complaints'. This is sufficient.
-
-Let's check the date '21.8.2026'. The article says '21.8.2026'. The draft says '21.8.2026'. Correct.
-
-Let's check the amount '4 lakhs 55 thousand'. Article: '4 lakshathu 55 aayiram'. Draft: '4 lakshathu 55 aayiram'. Correct.
-
-Let's check the monthly amount '25 thousand'. Article: '25 aayiram'. Draft: '25 aayiram'. Correct.
-
-Let's check the duration '20 months'. Article: '20 maadha seethai'. Draft: '20 maadha seethai'. Correct.
-
-Let's check the paid duration '18 months'. Article: '18 maadhangal'. Draft: '18 maadhangal'. Correct.
-
-There seems to be no error. I will return ok: true.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'குளித்தலையில் வங்கி பாதுகாப்பு விழிப்புணர்வு' -> 'குளித்தலையில் பாதுகாப்பு விழிப்புணர்வு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 455000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20')
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (5s)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  slide 1 line 2 longer than 60 characters
-  numbers not found in the article: 455000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20'); 3 ('மாதத்தவணையாக ரூ.25 ஆயிரம் வீதம் 20 மாத சீட்டை, கடந்த 21.3.20'); 8 ('கடந்த 21.8.2026ம் தேதி செல்வராசு கட்டிய பணம் மற்றும் முதிர்வ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2srr1e1bt7fg6rbnvkmqe` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1616. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Slide 3 second line ends abruptly ('உடனடி நடவடிக்கை எடுக்க வேண்டும் என்பதே மக்களின்') – incomplete/ungrammatical Tamil sentence
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  fact-check: Slide 3 second line ends abruptly ('உடனடி நடவடிக்கை எடுக்க வேண்டும் என்பதே மக்களின்') – incomplete/ungrammatical Tamil sentence
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-proofread by groq/qwen/qwen3.8-27b: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says 'இதையடுத்து' (therefore/after this) and 'இதனால்' (as a result), implying causal links not present in the article
-  reel_script says 'வங்கிகளில் சிசிடிவி கேமராக்கள் அமைத்து முறையாக பராமரிக்க வேண்டும்' and the article says the banks' security measures include CCTV, which is a minor reframing but the article describes these as measures explained, not a directive; 'வலியுறுத்தப்பட்டது' (stressed) is a slight overstatement of 'எடுத்துரைக்கப்பட்டது' (explained)
-  slides_spec describes the event as held by 'வங்கி அதிகாரிகள், போலீசார்' but the article says Inspectors Latha, Kalaiyarasi, Rajaservai and police attended, with bank managers and officers attending; the slide line is a partial, not clearly wrong, but the caption/reel attribute the DSP's presiding role inconsistently with article title wording only if considered
-  reel_script's 'போலீசார்' and 'இன்ஸ்பெக்டர்கள்' are fine, but the article names the inspectors' sub-division (குளித்தலை காவல் உட்கோட்டம்), which is omitted; this is a missing detail rather than an error
-  reel_script states the 'பண பரிவர்த்தனை மோசடி' and 'இணையவழி மோசடி' but the caption calls the event 'சைபர் மோசடி தடுப்பு' and the slide says 'சைபர் மோசடி தடுப்பு குறித்து', mixing 'cyber crime' and 'cyber fraud' as the same concept (article uses சைபர் குற்றங்கள்)
-  caption says 'வங்கி மேலாளர்கள், அதிகாரிகள் கலந்து கொண்டனர்' in the same sentence as police attendance is fine, but slides_spec line 'வங்கி அதிகாரிகள், போலீசார் கலந்து கொண்டனர்' omits bank managers, a minor inaccuracy
-proofread rejected (6 problems)
-  fact-check: reel_script says 'இதையடுத்து' (therefore/after this) and 'இதனால்' (as a result), implying causal links not present in the article
-  fact-check: reel_script says 'வங்கிகளில் சிசிடிவி கேமராக்கள் அமைத்து முறையாக பராமரிக்க வேண்டும்' and the article says the banks' security measures include CCTV, which is a minor reframing but the article describes these as measures explained, not a directive; 'வலியுறுத்தப்பட்டது' (stressed) is a slight overstatement of 'எடுத்துரைக்கப்பட்டது' (explained)
-  fact-check: slides_spec describes the event as held by 'வங்கி அதிகாரிகள், போலீசார்' but the article says Inspectors Latha, Kalaiyarasi, Rajaservai and police attended, with bank managers and officers attending; the slide line is a partial, not clearly wrong, but the caption/reel attribute the DSP's presiding role inconsistently with article title wording only if considered
-  fact-check: reel_script's 'போலீசார்' and 'இன்ஸ்பெக்டர்கள்' are fine, but the article names the inspectors' sub-division (குளித்தலை காவல் உட்கோட்டம்), which is omitted; this is a missing detail rather than an error
-  fact-check: reel_script states the 'பண பரிவர்த்தனை மோசடி' and 'இணையவழி மோசடி' but the caption calls the event 'சைபர் மோசடி தடுப்பு' and the slide says 'சைபர் மோசடி தடுப்பு குறித்து', mixing 'cyber crime' and 'cyber fraud' as the same concept (article uses சைபர் குற்றங்கள்)
-  fact-check: caption says 'வங்கி மேலாளர்கள், அதிகாரிகள் கலந்து கொண்டனர்' in the same sentence as police attendance is fine, but slides_spec line 'வங்கி அதிகாரிகள், போலீசார் கலந்து கொண்டனர்' omits bank managers, a minor inaccuracy
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 421305
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('இதில், உழவர் சந்தைக்கு, 2,873 விவசாயிகள், 4 லட்சத்து 21 ஆயிர'); 21 ('இதில், உழவர் சந்தைக்கு, 2,873 விவசாயிகள், 4 லட்சத்து 21 ஆயிர'); 305 ('இதில், உழவர் சந்தைக்கு, 2,873 விவசாயிகள், 4 லட்சத்து 21 ஆயிர'); 93 ('இதன் மூலம், 2 கோடியே, 34 லட்சத்து 93 ஆயிரத்து, 650 ரூபாய்க்க'); 650 ('இதன் மூலம், 2 கோடியே, 34 லட்சத்து 93 ஆயிரத்து, 650 ரூபாய்க்க'); 218 ('மொத்தம், 70 ஆயிரத்து, 218 வாடிக்கையாளர்கள் உழவர் சந்தைக்கு வ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 130, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 90, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 55, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 100, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 20, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள')
 ok anthropic/claude-haiku-5-5
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: False The photo shows a worker on a ladder maintaining an upright electric pole beside a highway with a bus; no container lorr
-image match: False The image shows an intact utility pole with a worker standing on a stepladder, with no container lorry or broken pole vi
-image match: False The image is an AI-generated illustration showing a damaged pole and hardhat by a road, rather than a real news photo fe
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the work started in 2020 was a concrete cover on the canal sides, but the reel and slides say it was 'சிமென்ட் கான்கிரீட் அமைக்கும் பணி' — close, but the caption and slides state the work was 'சீரமைப்பு' (renovation), which mislabels the project's nature; the article calls it a cover work to prevent garbage dumping.
+  The article states that the work in Kottaiyannan Kovil street was stalled with only iron rods planted in the middle of the canal, but the slides say 'கம்பிகள் மட்டுமே நடப்பட்டுள்ளன' under 'ஏன் பணி' slide, which mixes the cause/reason of the work with the stalled status, making the sentence meaning unclear.
+  The reel_script says 'சின்ன ஆண்டாங்கோவில் முதல் மக்கள் பாதை வரை வாய்க்காலை முழுமையாக தூர்வாரி' and the caption says the same, but the slide headline 'இரட்டை வாய்க்கால் பணி' and the reel claim that work 'தொடங்கியது' in 2020 conflict with the article's statement that the work was stopped midway, so the reel's 'சீரமைப்பு தொடங்கியது' does not clearly match the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the work started in 2020 was a concrete cover on the canal sides, but the reel and slides say it was 'சிமென்ட் கான்கிரீட் அமைக்கும் பணி' — close, but the caption and slides state the work was 'சீரமைப்பு' (renovation), which mislabels the project's nature; the article calls it a cover work to prevent garbage dumping.
+  fact-check: The article states that the work in Kottaiyannan Kovil street was stalled with only iron rods planted in the middle of the canal, but the slides say 'கம்பிகள் மட்டுமே நடப்பட்டுள்ளன' under 'ஏன் பணி' slide, which mixes the cause/reason of the work with the stalled status, making the sentence meaning unclear.
+  fact-check: The reel_script says 'சின்ன ஆண்டாங்கோவில் முதல் மக்கள் பாதை வரை வாய்க்காலை முழுமையாக தூர்வாரி' and the caption says the same, but the slide headline 'இரட்டை வாய்க்கால் பணி' and the reel claim that work 'தொடங்கியது' in 2020 conflict with the article's statement that the work was stopped midway, so the reel's 'சீரமைப்பு தொடங்கியது' does not clearly match the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Container lorry snaps electric pole in t'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0643","first":"RN-497"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 421305
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('இதில், உழவர் சந்தைக்கு, 2,873 விவசாயிகள், 4 லட்சத்து 21 ஆயிர'); 21 ('இதில், உழவர் சந்தைக்கு, 2,873 விவசாயிகள், 4 லட்சத்து 21 ஆயிர'); 305 ('இதில், உழவர் சந்தைக்கு, 2,873 விவசாயிகள், 4 லட்சத்து 21 ஆயிர'); 218 ('மொத்தம், 70 ஆயிரத்து, 218 வாடிக்கையாளர்கள் உழவர் சந்தைக்கு வ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Overgrown bushes and a damaged sintex ta'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0841","first":"RN-500"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Karur double canal repair stalled, sewag'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0841","first":"RN-501"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 3 for 'Private finance firm fraud near Kadavur:'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0643","first":"RN-498"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match: True The photo shows an awareness session with security and police personnel seated in a meeting setting, while demonstrating
-images made: 2 for 'Kulithalai holds bank security and cyber'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0643","first":"RN-499"}
+images made: 2 for 'Karur Uzhavar Santhai sees Rs 2.34 crore'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0841","first":"RN-502"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/district/karur/karur-111226-2
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/electric-pole-collapses-after-lorry-hits-it/4400334
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/awareness-on-bank-security/4400332
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/double-channel-repair-work-underway-as-people-suffer-due-to-stagnant-sewage-water/4400322
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/bushy-tank-fails-to-hold-water-karur-dec-11/4400323
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/vegetable-sales-at-karur-farmers-market-touch-rs-234-crore-in-30-days/4400328
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinakaran.com/district/karur/karur-111226-2
-auto images: 1 of 1 stories ({'pollinations': 4})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'pollinations': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'pollinations': 7})
-auto images: 1 of 1 stories ({'pollinations': 9})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
+auto images: 1 of 1 stories ({'pollinations': 4})
+auto images: 1 of 1 stories ({'pollinations': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
 filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
