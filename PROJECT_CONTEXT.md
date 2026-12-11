@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `87efd0b` | Timer test: read post.yml as text (the GitHub test machine has no yaml module) |
+| 2026-12-11 | `87b3921` | stories shared / Instagram pause |
 | 2026-12-11 | `3e36af6` | Watchdog starts the 09:00 / 18:00 news carousel (GitHub started neither schedule today) |
 | 2026-12-11 | `fe44980` | stories shared / Instagram pause |
 | 2026-12-11 | `5d47b54` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `8399f61` | stories shared / Instagram pause |
 | 2026-12-11 | `3712919` | stories shared / Instagram pause |
 | 2026-12-11 | `cdda192` | stories shared / Instagram pause |
-| 2026-12-11 | `1a8f96c` | stories shared / Instagram pause |
-| 2026-12-11 | `cfc30de` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
