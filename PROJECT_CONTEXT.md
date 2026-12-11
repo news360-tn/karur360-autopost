@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `99e3aac` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
+| 2026-12-11 | `d3d8e32` | stories shared / Instagram pause |
+| 2026-12-11 | `207c9fc` | stories shared / Instagram pause |
+| 2026-12-11 | `b7e6a36` | autofix: corrected held news |
+| 2026-12-11 | `cf703c5` | stories shared / Instagram pause |
+| 2026-12-11 | `7ace8f7` | stories shared / Instagram pause |
+| 2026-12-11 | `970e61c` | stories shared / Instagram pause |
+| 2026-12-11 | `d5468be` | stories shared / Instagram pause |
+| 2026-12-11 | `c62f0a2` | stories shared / Instagram pause |
+| 2026-12-11 | `9b21099` | stories shared / Instagram pause |
 | 2026-12-11 | `3ae0543` | Power-cut reels: animated advertise-with-us banner on every page |
 | 2026-12-11 | `0612694` | stories shared / Instagram pause |
 | 2026-12-11 | `72cd82d` | stories shared / Instagram pause |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `f4a1096` | stories shared / Instagram pause |
 | 2026-12-11 | `fbb5dc9` | pick: picked news saved |
 | 2026-12-11 | `9e60f34` | pick: list sent |
-| 2026-12-11 | `4dbbb20` | stories shared / Instagram pause |
-| 2026-12-11 | `22d4cac` | pick: written and posted |
-| 2026-12-11 | `cd86531` | facebook RN-507 |
-| 2026-12-11 | `eb1f855` | posted RN-507 |
-| 2026-12-11 | `3855648` | stories shared / Instagram pause |
-| 2026-12-11 | `9f67734` | stories shared / Instagram pause |
-| 2026-12-11 | `bf29e3a` | stories shared / Instagram pause |
-| 2026-12-11 | `a5a68da` | stories shared / Instagram pause |
-| 2026-12-11 | `827437b` | stories shared / Instagram pause |
-| 2026-12-11 | `5d31369` | pick: picked news saved |
 <!-- recent-changes:end -->
