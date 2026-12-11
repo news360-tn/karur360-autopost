@@ -87,6 +87,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `db10720` | Tests check: install numpy |
 | 2026-12-11 | `42c73e1` | News carousel: political accusation news stays a reel |
 | 2026-12-11 | `866de4a` | stories shared / Instagram pause |
 | 2026-12-11 | `dc7ee8c` | stories shared / Instagram pause |
@@ -116,5 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `14d5a52` | stories shared / Instagram pause |
 | 2026-12-11 | `82c773c` | stories shared / Instagram pause |
 | 2026-12-11 | `a7e9305` | facebook RN-497 |
-| 2026-12-11 | `0da3394` | posted RN-497 |
 <!-- recent-changes:end -->
