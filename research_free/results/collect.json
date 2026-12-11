@@ -1,17 +1,17 @@
 {
  "log": [
-  "earlier stories still waiting for images: ['RN-510']",
+  "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/medical-camp-for-differently-abled-students-on-school-campus/4400319",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/two-shops-selling-gutkha-sealed/4401138",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/two-shops-sel",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 75 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -19,119 +19,91 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (15s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (17s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (22s)",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "ok gemini/gemini-3.5-flash (31s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3.6-flash (8s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3.6-flash (16s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (16s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "ok gemini/gemini-3.5-flash (19s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (11s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (9s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3-flash-preview (13s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (12s)",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
   "switching away from gemini/gemini-3-flash-preview for 10 min",
-  "ok groq/openai/gpt-oss-120b (6s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (5s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (3s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok groq/qwen/qwen3.8-27b (1s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "அரவக்குறிச்சியில் மாற்றுத்திறன் மாணவர்களுக்கு மருத்துவ முகாம்: 53 மாணவர்கள் பங்கேற்பு",
-   "english_headline": "Medical camp for differently-abled students held at Aravakurichi government higher secondary school campus; 53 students took part",
-   "category": "Health",
-   "location": "Aravakurichi government higher secondary school campus, Aravakurichi, Karur district",
+   "tamil_headline": "பண்ருட்டியில் குட்கா விற்ற இரு கடைகளுக்கு சீல்",
+   "english_headline": "Two shops selling gutka sealed in Panruti",
+   "category": "Crime & Safety",
+   "location": "Semmedu, Panruti, Cuddalore district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மருத்துவ முகாம்",
-    "loc": "அரவக்குறிச்சி",
-    "hl1": "அரவக்குறிச்சியில் மருத்துவ முகாம்",
-    "hl2": "53 மாணவர்கள் பங்கேற்பு",
+    "cat": "குற்றம்",
+    "loc": "பண்ருட்டி",
+    "hl1": "பண்ருட்டியில் குட்கா கடைகளுக்கு சீல்",
+    "hl2": "இரு கடைகளுக்கு சீல்",
     "slides": [
      {
-      "title": "எங்கே, எப்போது?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "அரவக்குறிச்சி அரசு மேல்நிலைப்பள்ளி வளாகத்தில் நடந்தது",
-       "ஒருங்கிணைந்த பள்ளிக் கல்வித்துறை சார்பில் நடத்தப்பட்டது",
-       "முகாம் நடந்த நாள்: நேற்று"
+       "குட்கா விற்றதாக இரு கடைகளுக்கு சீல்",
+       "காடாம்புலியூர் போலீசார் சீல் வைத்தனர்",
+       "உணவு பாதுகாப்பு அலுவலர் முன்னிலையில் நடந்தது"
       ]
      },
      {
-      "title": "எத்தனை பேர்?",
+      "title": "எந்தக் கடைகள்?",
       "lines": [
-       "மொத்தம் <b>53 மாணவர்கள்</b> கலந்துகொண்டனர்",
-       "மனநல பரிசோதனை: <b>27 மாணவர்கள்</b>",
-       "உடல் இயக்கக் குறைபாடு: <b>14 மாணவர்கள்</b>"
+       "செம்மேடு, ரைஸ் மில் தெரு, புதுகாலனியில் ஒரு கடை",
+       "மாரியம்மன் கோவில் தெருவில் ஒரு கடை",
+       "இரண்டும் பண்ருட்டி அருகே உள்ளன"
       ]
      },
      {
-      "title": "பரிசோதனைகள்",
+      "title": "வழக்கு விவரம்",
       "lines": [
-       "கண் பரிசோதனை: <b>5 மாணவர்கள்</b>",
-       "காது பரிசோதனை: <b>4 மாணவர்கள்</b>",
-       "வளர்ச்சிக் குறைபாடு: <b>1 மாணவர்</b>, பொது: <b>2 மாணவர்கள்</b>"
-      ]
-     },
-     {
-      "title": "அரசு உதவிகள்",
-      "lines": [
-       "புதிய அடையாள அட்டை: <b>2 மாணவர்கள்</b>",
-       "அடையாள அட்டை புதுப்பிப்பு: <b>4 மாணவர்கள்</b>",
-       "பயண அட்டை: <b>19 பேர்</b>, முதல்வர் காப்பீடு: <b>10 பேர்</b>"
+       "சக்திவேல், 46 வயது கடைமீது ஜூன் 20 வழக்கு",
+       "கலியபெருமாள், 52 வயது கடைமீது ஜூன் 24 வழக்கு",
+       "இருவர் மீதும் போலீசார் விசாரணை நடத்தினர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அரவக்குறிச்சியில் மாற்றுத்திறன் மாணவர்களுக்கு மருத்துவ முகாம் நடைபெற்றது. நேற்று அரவக்குறிச்சி அரசு மேல்நிலைப்பள்ளி வளாகத்தில் இந்த முகாம் நடைபெற்றது. ஒருங்கிணைந்த பள்ளிக் கல்வித்துறை சார்பில் இது நடத்தப்பட்டது. தலைமை ஆசிரியர் செந்தில்குமார் முகாமைத் தொடங்கி வைத்தார். மொத்தம் 53 மாணவர்கள் கலந்துகொண்டனர். மனநல பரிசோதனைக்கு 27 மாணவர்களும், உடல் இயக்கக் குறைபாடு பரிசோதனைக்கு 14 மாணவர்களும் வந்தனர். கண் பரிசோதனைக்கு 5 மாணவர்களும், காது பரிசோதனைக்கு 4 மாணவர்களும் கலந்துகொண்டனர். வளர்ச்சிக் குறைபாடு பரிசோதனைக்கு ஒரு மாணவரும், பொது பரிசோதனைக்கு 2 மாணவர்களும் கலந்துகொண்டனர். 2 மாணவர்களுக்குப் புதிய அடையாள அட்டையும், 4 மாணவர்களுக்கு அடையாள அட்டை புதுப்பித்தலும் வழங்கப்பட்டது. 7 மாணவர்களுக்கு உதவி உபகரணம் வழங்க தேர்வு செய்யப்பட்டது. 19 பேருக்குப் போக்குவரத்துப் பயண அட்டையும், 10 பேருக்கு முதலமைச்சர் காப்பீடும் பரிந்துரை செய்யப்பட்டது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🩺 அரவக்குறிச்சியில் மாற்றுத்திறன் மாணவர்களுக்கு மருத்துவ முகாம்: 53 பேர் பங்கேற்பு\n\n📰 முழு விவரம்:\nஅரவக்குறிச்சி அரசு மேல்நிலைப்பள்ளி வளாகத்தில் நேற்று மாற்றுத்திறன் கொண்ட மாணவர்களுக்கான மருத்துவ முகாம் நடைபெற்றது. ஒருங்கிணைந்த பள்ளிக் கல்வித்துறை சார்பில் நடத்தப்பட்ட இந்த முகாமை தலைமை ஆசிரியர் செந்தில்குமார் தொடங்கி வைத்தார்.\nமுகாமில் மொத்தம் 53 மாணவர்கள் கலந்துகொண்டனர். மனநல பரிசோதனைக்கு 27 மாணவர்களும், உடல் இயக்கக் குறைபாடு பரிசோதனைக்கு 14 மாணவர்களும் வந்தனர். கண் பரிசோதனைக்கு 5 மாணவர்களும், காது பரிசோதனைக்கு 4 மாணவர்களும், வளர்ச்சிக் குறைபாடு பரிசோதனைக்கு ஒரு மாணவரும், பொது பரிசோதனைக்கு 2 மாணவர்களும் கலந்துகொண்டனர்.\n🪪 முகாமில் 2 மாணவர்களுக்குப் புதிய அடையாள அட்டையும், 4 மாணவர்களுக்கு அடையாள அட்டை புதுப்பித்தலும் வழங்கப்பட்டது.\n🦽 உதவி உபகரணம் வழங்க 7 மாணவர்கள் தேர்வு செய்யப்பட்டனர்.\n🚌 போக்குவரத்துப் பயண அட்டை 19 பேருக்கும், மாற்றுத்திறனாளிகளுக்கான தனித்துவ அடையாள அட்டை 7 பேருக்கும் பரிந்துரை செய்யப்பட்டது.\n🏥 முதலமைச்சர் காப்பீடு 10 பேருக்கும், மருத்துவக் கல்லூரி மருத்துவமனையில் பரிசோதனைக்கு 5 பேருக்கும் பரிந்துரை செய்யப்பட்டது.\n\nDifferently-abled students medical camp Aravakurichi | Karur news\n📍 அரவக்குறிச்சி, கரூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
-   "prompts": "A group of officials and teachers oversee a medical camp where differently‑abled students receive health check‑ups. The scene is set in the open courtyard of Aravakurichi government higher secondary school, a typical Tamil Nadu school with red‑brick walls, a tiled roof and a shaded area under a white canopy. From behind, the headmaster in a white shirt stands beside the area education officer in khaki, while two coordinators in light shirts watch; teachers in shirts and sarees line the side, and a line of 53 students—some in wheelchairs, some using crutches—move slowly toward examination tables. No vehicles are visible. The bright morning sun casts crisp shadows under a clear blue sky. Colours are vivid: green trees, red‑brick walls, white uniforms, and colourful sarees, giving a hopeful, lively mood. Shot with a professional DSLR, 35 mm lens at eye level; the central table of medical equipment occupies the centre of the frame, framed both square and tall 9:16. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up view of a low wooden table under the same canopy, displaying freshly printed ID cards and a set of assistive devices ready for distribution. Hands of a teacher in a white shirt arrange the cards—bright red and blue edges—while a metallic walking aid and a small hearing‑aid device lie beside them. In the blurred background the faint outlines of officials and a few students can be seen, but no readable text is visible. No vehicles are present. The same bright morning light creates soft highlights on the glossy cards and a gentle shadow on the table. Colours are rich and natural: the reds of the cards, the silver of the equipment, and the muted green of nearby foliage, conveying a respectful, caring atmosphere. Captured with a DSLR using a 50 mm lens, close‑up focus on the cards and equipment, foreground sharp, background smoothly defocused. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/medical-camp-for-differently-abled-students-on-school-campus/4400319",
-   "published": "2026-12-11T04:55:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('இதில் கண் பரிசோதனைக்கு, 5 மாணவர்களும், காது பரிசோதனைக்கு, 4 '); 6 ('முகாமில் 2 மாணவர்களுக்கு புதிய அடையாள அட்டை, 4 மாணவர்களுக்கு')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "பண்ருட்டி அருகே குட்கா விற்ற இரு கடைகளுக்கு போலீசார் சீல் வைத்தனர். காடாம்புலியூர் போலீசார் நேற்று இந்த நடவடிக்கையை எடுத்தனர். உணவு பாதுகாப்பு அலுவலர் முத்துகிருஷ்ணன் முன்னிலையில் சீல் வைக்கப்பட்டது. செம்மேடு, ரைஸ் மில் தெரு, புதுகாலனியைச் சேர்ந்த சக்திவேல், 46 வயது, கடையில் குட்கா விற்றது குறித்து ஜூன் 20ஆம் தேதி வழக்குப்பதிவு செய்யப்பட்டது. மாரியம்மன் கோவில் தெருவில் உள்ள கலியபெருமாள், 52 வயது, கடையில் குட்கா விற்றது குறித்து ஜூன் 24ஆம் தேதி வழக்குப்பதிவு செய்யப்பட்டது. இருவரின் கடைகளுக்கும் சீல் வைக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚭 பண்ருட்டியில் குட்கா விற்ற இரு கடைகளுக்கு சீல்\n\n📰 முழு விவரம்:\nபண்ருட்டி அருகே குட்கா விற்றதாக இரு கடைகளுக்கு காடாம்புலியூர் போலீசார் நேற்று சீல் வைத்தனர். உணவு பாதுகாப்பு அலுவலர் முத்துகிருஷ்ணன் முன்னிலையில் இந்த நடவடிக்கை நடைபெற்றது.\n📍 இடம்: செம்மேடு, ரைஸ் மில் தெரு, புதுகாலனி மற்றும் மாரியம்மன் கோவில் தெரு, பண்ருட்டி\n🗓️ வழக்குப்பதிவு: ஜூன் 20 மற்றும் ஜூன் 24\n👮 நடவடிக்கை: குட்கா விற்பனை தொடர்பாக சக்திவேல், 46 வயது, கலியபெருமாள், 52 வயது ஆகியோரின் கடைகளுக்கு சீல்\n\nPanruti two shops gutka sealed | Cuddalore news\n📍 பண்ருட்டி, கடலூர் மாவட்டம்\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #KarurNews #கரூர்",
+   "prompts": "Two police officers in khaki uniforms stand before the closed shutter of a small shop on Rice Mill Street in Semmedu, Panruti. They are in the process of sealing the entrance with a red wax seal and a strip of tape, a standard procedure for shutting down illegal businesses. The shop front is simple, with a metal roller shutter that is fully down. A Food Safety Officer in a white shirt and trousers stands slightly behind them, observing the process. The street is a typical narrow lane in a Tamil Nadu town, with other shops visible in the background. The scene is lit by bright morning sun, casting sharp shadows on the pavement. The colors are vivid, with the khakis of the police contrasting against the muted tones of the building. The focus is on the act of sealing, with the officers' backs partially to the viewer to maintain anonymity. The atmosphere is official and stern, reflecting the seriousness of the crackdown on gutka sales. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the shop shutter on Mariamman KovilStreet, Semmedu, where a red wax seal and a strip of tape have been freshly applied across the center. The metal shutter is grey and shows slight rust, indicating age. The red seal is prominent and vivid against the grey background, symbolizing the official closure. In the blurred background, a police jeep is parked on the side of the narrow road, and a few onlooking locals stand at a respectful distance. The light is warm, suggesting late afternoons, highlighting the textures of the tape and the wax. The composition emphasizes the finality of the sealing action, with the seal as the dominant subject in the frame. The mood is calm but authoritative, capturing the result of the police action without any human interaction in the foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/two-shops-selling-gutkha-sealed/4401138",
+   "published": "2026-12-11T22:54:19+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/b6d66ee52ec2dfba.jpg",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1796979932/karur360/bpzhu1efhsoces0fegao.jpg"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797016179/karur360/hyl4ijtknxjbu9jax54u.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797016185/karur360/u2xeczet861tzn3kpb1q.jpg#ai"
    ]
   }
  ]
