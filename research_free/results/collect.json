@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/double-channel-repair-work-underway-as-people-suffer-due-to-stagnant-sewage-water/4400322",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/bushy-tank-fails-to-hold-water-karur-dec-11/4400323",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/vegetable-sales-at-karur-farmers-market-touch-rs-234-crore-in-30-days/4400328",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/low-interest-loan-to-minorities-special-camp-at-7-places-in-karur-today/4400330",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sesame-auction-today-at-irumbudhipatti-agricultural-market/4400337",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/turmeric-cultivation-in-mayanur-on-the-occasion-of-thai-month/4400324",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,20 +13,22 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "auto images: 1 of 1 stories ({'pollinations': 2})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'pollinations': 4})",
-  "auto images: 1 of 1 stories ({'pollinations': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -35,242 +37,253 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok gemini/gemini-3-flash-preview (10s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok gemini/gemini-3.6-flash (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "ok groq/openai/gpt-oss-120b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/qwen/qwen3.8-27b (4s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/openai/gpt-oss-120b (3s)",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/qwen/qwen3.8-27b (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் பசுபதிபாளையம் செல்வ நகரில் புதர் மண்டிய சின்டெக்ஸ் தொட்டி: மக்கள் தண்ணீர் பிடிக்க முடியாமல் தவிப்பு",
-   "english_headline": "Overgrown bushes and a damaged sintex tank in Pasupathipalayam, Karur leave residents unable to collect water",
-   "category": "Civic Issues",
-   "location": "Pasupathipalayam Industrial Estate, Selva Nagar, Karur Corporation, Karur district",
+   "tamil_headline": "மாயனூரில் தை மாதத்தை முன்னிட்டு மஞ்சள் சாகுபடி",
+   "english_headline": "Farmers in Mayanur grow turmeric for Thai month Pongal festival",
+   "category": "Weather & Agriculture",
+   "location": "Mayanur, Krishnarayapuram, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "குடிநீர் பிரச்சனை",
-    "loc": "பசுபதிபாளையம், கரூர்",
-    "hl1": "பசுபதிபாளையத்தில் புதர் மண்டிய தொட்டி",
-    "hl2": "தண்ணீர் பிடிக்க முடியாமல்",
+    "cat": "விவசாயம்",
+    "loc": "மாயனூர், கிருஷ்ணராயபுரம்",
+    "hl1": "மாயனூரில் மஞ்சள் சாகுபடி பணி",
+    "hl2": "தை மாத பொங்கலுக்காக",
     "slides": [
      {
-      "title": "என்ன பிரச்சனை?",
+      "title": "இடம்",
       "lines": [
-       "செல்வ நகரில் சின்டெக்ஸ் தொட்டி சேதமடைந்துள்ளது",
-       "போதிய பராமரிப்பின்மையே காரணம்",
-       "தொட்டியை சுற்றிலும் செடி, கொடிகள் அடர்ந்து வளர்ந்துள்ளன"
+       "மாயனூர், காட்டூர், செக்கணம், எழுதியாம்பட்டி பகுதிகள்",
+       "கிருஷ்ணராயபுரம் அருகே உள்ள இந்த பகுதிகள்"
       ]
      },
      {
-      "title": "மக்கள் பாதிப்பு",
+      "title": "சாகுபடி விவரம்",
       "lines": [
-       "புதர்களால் விஷ ஜந்துக்களின் நடமாட்டம் அதிகரித்துள்ளது",
-       "அப்பகுதி மக்கள் தண்ணீர் பிடிக்க முடியாமல் அவதிப்படுகின்றனர்",
-       "குடியிருப்புகள், சிறு தொழிற்சாலைகள் உள்ள பகுதி இது"
+       "கிணற்று நீர் பாசன முறையில் தண்ணீர் பாய்ச்சப்படுகிறது",
+       "களை எடுத்தல், இயற்கை முறை பாரமரிப்பு பணிகள் நடக்கின்றன"
       ]
      },
      {
-      "title": "மக்கள்",
+      "title": "நோக்கம்",
       "lines": [
-       "புதர்களை உடனடியாக அகற்ற வேண்டும்",
-       "போர்வெல் குழாயை சீரமைக்க வேண்டும்",
-       "உடனடி நடவடிக்கை எடுக்க வேண்டும் என மக்கள்"
+       "தை மாத பொங்கல் பண்டிகைக்கு மஞ்சள் கொத்து விற்பனை",
+       "விவசாயிகளுக்கு ஓரளவு வருமானம் கிடைக்கிறது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் பசுபதிபாளையம் செல்வ நகரில் குடிநீர் தொட்டி புதர்களால் மூடிக்கிடக்கிறது. அப்பகுதியில் ஏராளமான குடியிருப்புகளும் சிறு தொழிற்சாலைகளும் இயங்கி வருகின்றன. மக்களின் அன்றாட குடிநீர் தேவைக்காக போர்வெல் அமைக்கப்பட்டு, சின்டெக்ஸ் தொட்டி வைக்கப்பட்டுள்ளது. போதிய பராமரிப்பின்மையால் அந்தத் தொட்டி தற்போது சேதமடைந்துள்ளது. தொட்டியைச் சுற்றிலும் செடி, கொடிகள் அடர்ந்து வளர்ந்து புதர் மண்டிக் கிடக்கிறது. இதனால் விஷ ஜந்துக்களின் நடமாட்டம் அதிகரித்துள்ளது. இதன் காரணமாக அப்பகுதி மக்கள் தண்ணீர் பிடிக்க முடியாமல் அவதிப்படுகின்றனர். புதர்களை உடனடியாக அகற்றி, போர்வெல் குழாயை சீரமைத்து நடவடிக்கை எடுக்க வேண்டும் என்பதே மக்களின் எதிர்பார்ப்பாக உள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚰 கரூர் பசுபதிபாளையத்தில் புதர் மண்டிய தொட்டி: மக்கள் தண்ணீர் பிடிக்க முடியாமல் தவிப்பு\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சிக்கு உட்பட்ட பசுபதிபாளையம் தொழிற்பேட்டை செல்வ நகர் பகுதியில் ஏராளமான குடியிருப்புகளும் சிறு தொழிற்சாலைகளும் இயங்கி வருகின்றன.\nஇப்பகுதி மக்களின் குடிநீர் தேவைக்காக போர்வெல் அமைக்கப்பட்டு, சின்டெக்ஸ் தொட்டி வைக்கப்பட்டுள்ளது.\nபோதிய பராமரிப்பின்மையால் அந்தத் தொட்டி சேதமடைந்துள்ளது.\nதொட்டியைச் சுற்றிலும் செடி, கொடிகள் அடர்ந்து வளர்ந்து புதர் மண்டிக் கிடப்பதால் விஷ ஜந்துக்களின் நடமாட்டம் அதிகரித்துள்ளது.\nஇதனால் அப்பகுதி மக்கள் தண்ணீர் பிடிக்க முடியாமல் அவதிப்படுகின்றனர்.\n📍 இடம்: செல்வ நகர், பசுபதிபாளையம் தொழிற்பேட்டை, கரூர் மாநகராட்சி\nℹ️ மக்கள் கோரிக்கை: புதர்களை உடனடியாக அகற்றி, போர்வெல் குழாயை சீரமைக்க வேண்டும்.\n\nKarur Pasupathipalayam water tank bushes | Karur news\n📍 பசுபதிபாளையம், கரூர் | 11 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A large blue sintex water tank, cracked and dented on one side, stands on a concrete platform in a small residential lane of Selva Nagar, Pasupathipalayam Industrial Estate in Karur. Tall overgrown bushes, creepers and wild grass have grown thickly all around it, swallowing the base and climbing the platform. A borewell pipe rises from the ground beside the tank, rusted and partly hidden by weeds. The low modest single-storey houses with tiled roofs and painted walls of a Tamil Nadu neighbourhood line the back of the lane, with a few small factory sheds nearby. Two women in cotton sarees and a man in a half-sleeve shirt stand at a distance, seen from behind, looking at the tank with empty steel water pots at their feet. Bright morning sun falls warmly across the scene, with a clear deep-blue sky and a few soft clouds. The colours are rich and natural: the vivid green of the overgrown bushes, the bright blue of the damaged tank, pink and yellow sarees. The camera is a professional DSLR with a 35 mm lens at eye level, the tank large and centred in the frame, with a clean grassy foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide view of the open plot at the edge of Selva Nagar, Pasupathipalayam Industrial Estate, Karur, where a damaged sintex water tank stands on a concrete platform almost hidden by thick bushes and creepers. A narrow mud-and-concrete lane runs past the plot, with a two-wheeler parked at the side and a small roadside tea shop with a blue tin roof in the distance. Along the lane, a row of low houses with tiled roofs and painted walls, plus a few factory sheds with corrugated roofs, make up the neighbourhood. A corporation worker in khaki shirt and trousers holds a long-handled machete near the bushes, looking at the overgrowth, seen from behind. Warm golden-hour light slants across the lane, casting long shadows, under a clear sky with a few clouds. The palette is lively: deep green foliage, the blue tank, red and yellow painted walls. The camera is a professional DSLR with a 35 mm lens at a slightly high angle, the tank and bushes placed in the centre of the frame with clean foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/bushy-tank-fails-to-hold-water-karur-dec-11/4400323",
+   "reel_script": "கிருஷ்ணராயபுரம் அருகே மாயனூரில் மஞ்சள் சாகுபடி பணி நடைபெறுகிறது. தை மாத பொங்கல் பண்டிகையை முன்னிட்டு விவசாயிகள் இந்த பணியில் ஈடுபட்டுள்ளனர். மாயனூர், காட்டூர், செக்கணம், எழுதியாம்பட்டி ஆகிய 4 பகுதிகளில் இந்த சாகுபடி நடக்கிறது. கிணற்று நீர் பாசன முறையில் தண்ணீர் பாய்ச்சப்படுகிறது. களை எடுத்தல் மற்றும் இயற்கை முறை பாரமரிப்பு பணிகள் செய்யப்படுகின்றன. தற்போது மஞ்சள் செடிகள் பசுமையாக வளர்ந்து வருகிறது. பொங்கல் பண்டிகைக்கு மஞ்சள் கொத்து விற்பனை செய்ய விவசாயிகள் கவனம் செலுத்துகின்றனர். இந்த சாகுபடி மூலம் விவசாயிகளுக்கு ஓரளவு வருமானம் கிடைக்கிறது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌿 மாயனூரில் தை மாத பொங்கலுக்காக மஞ்சள் சாகுபடி பணி\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் அருகே உள்ள மாயனூர் பகுதியில் மஞ்சள் சாகுபடி பணி நடைபெறுகிறது. தை மாத பொங்கல் பண்டிகையை முன்னிட்டு விவசாயிகள் இந்த பணியில் ஈடுபட்டுள்ளனர். மாயனூர், காட்டூர், செக்கணம், எழுதியாம்பட்டி ஆகிய பகுதிகளில் இந்த சாகுபடி நடக்கிறது. கிணற்று நீர் பாசன முறையில் தண்ணீர் பாய்ச்சப்படுகிறது. களை எடுத்தல் மற்றும் இயற்கை முறை பாரமரிப்பு பணிகள் செய்யப்படுகின்றன. தற்போது மஞ்சள் செடிகள் பசுமையாக வளர்ந்து வருகிறது. பொங்கல் பண்டிகைக்கு மஞ்சள் கொத்து விற்பனை செய்ய விவசாயிகள் கவனம் செலுத்துகின்றனர். இந்த சாகுபடி மூலம் விவசாயிகளுக்கு ஓரளவு வருமானம் கிடைக்கிறது.\n\n📍 இடம்: மாயனூர், காட்டூர், செக்கணம், எழுதியாம்பட்டி, கிருஷ்ணராயபுரம்\n🗓️ நேரம்: தை மாதம்\nℹ️ விவரம்: மஞ்சள் கொத்து விற்பனைக்காக சாகுபடி\n\nவிவசாயிகளுக்கு பயனுள்ளதாக இருக்க Share செய்யுங்கள்\n\nMayanur turmeric farming for Pongal | Karur news\n📍 Mayanur, Krishnarayapuram, Karur | 11 Dec 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "Several farmers in simple cotton shirts and veshti, seen from behind, bend over rows of lush green turmeric plants in a flat field near Mayanur village in Karur district, Tamil Nadu. Their work is weeding and tending the crop as the leaves grow dense and bright. In the background stands a low concrete well with a pump and a line of green banana trees, and the distant Cauvery river area flat and fertile. Bright morning sun from the side gives warm golden light with crisp shadows across the soil ridges, and a clear deep-blue sky with a few white clouds above. The colours are rich and vivid: deep emerald leaves, dark brown earth, and red and white cloth of the farmers. Camera: professional DSLR, 35 mm, eye level, the farmers large in the centre of the frame with a clean foreground of plants, shot with a shallow but sharp focus. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of freshly harvested turmeric rhizomes, bright orange-yellow and clustered in a bunch, lying on dark moist soil in a Karur farm field beside a bamboo basket. Behind the bunch, out of focus, a row of healthy green turmeric plants catches warm morning sunlight. The surface of the rhizomes shows fine natural texture and light and shadow, the colours vivid and natural. A clear deep-blue sky and soft golden light give a joyful festive mood ahead of Thai Pongal. Camera: professional DSLR, 35 mm macro-like close-up, the turmeric bunch large in the centre of the frame, eye level, clean simple foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/turmeric-cultivation-in-mayanur-on-the-occasion-of-thai-month/4400324",
    "published": "2026-12-11T04:58:00+05:30",
+   "verification": "DRAFT (groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft groq/qwen/qwen3.8-27b, 1 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/8cea860f4042cc7d.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/0b78498b8c9e6b97.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கரூரில் சிறுபான்மையினருக்கு குறைந்த வட்டிக் கடன்: இன்று 7 இடங்களில் முகாம்",
+   "english_headline": "Low-interest loans for minorities: special camps at 7 places in Karur district today",
+   "category": "Government & Services",
+   "location": "அரவக்குறிச்சி, Karur district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசு திட்டம்",
+    "loc": "கரூர் மாவட்டம்",
+    "hl1": "அரவக்குறிச்சி உட்பட 7 இடங்களில் முகாம்",
+    "hl2": "இன்று காலை 10 - மாலை 4 வரை",
+    "slides": [
+     {
+      "title": "எப்போது, எங்கே?",
+      "lines": [
+       "இன்று <b>11 டிசம்பர்</b>, காலை <b>10 மணி</b> முதல் மாலை <b>4 மணி</b> வரை",
+       "அரவக்குறிச்சி, கடவூர், சின்னதாராபுரம், குளித்தலை உள்ளிட்ட 7",
+       "தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கங்களில் முகாம்"
+      ]
+     },
+     {
+      "title": "யார்",
+      "lines": [
+       "18 முதல் <b>60 வயது</b> வரையுள்ள சிறுபான்மையினர்",
+       "திட்டம் 1: குடும்ப ஆண்டு வருமானம் <b>3 லட்சம்</b> ரூபாய்க்குள்",
+       "திட்டம் 2: குடும்ப ஆண்டு வருமானம் <b>8 லட்சம்</b> ரூபாய் வரை"
+      ]
+     },
+     {
+      "title": "கடன் விவரம்",
+      "lines": [
+       "திட்டம் 1: <b>6%</b> வட்டியில் <b>20 லட்சம்</b> ரூபாய் வரை",
+       "திட்டம் 2: ஆண்களுக்கு <b>8%</b>, பெண்களுக்கு <b>6%</b> வட்டி",
+       "திட்டம் 2-ல் <b>30 லட்சம்</b> ரூபாய் வரை கடன்"
+      ]
+     },
+     {
+      "title": "தேவையான சான்றுகள்",
+      "lines": [
+       "மதச் சான்றிதழ், ஆதார் அட்டை",
+       "வருமானம், இருப்பிடச் சான்று",
+       "தொழில் திட்ட அறிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் சிறுபான்மையினருக்கு குறைந்த வட்டியில் கடன் வழங்கும் சிறப்பு முகாம் இன்று நடைபெறுகிறது. அரவக்குறிச்சி, கடவூர், சின்னதாராபுரம், குளித்தலை உள்ளிட்ட 7 இடங்களில் முகாம்கள் நடக்கின்றன. டிசம்பர் 11ஆம் தேதி காலை 10 மணி முதல் மாலை 4 மணி வரை முகாம் நடைபெறும். தமிழ்நாடு சிறுபான்மையினர் பொருளாதார மேம்பாட்டு கழகம் மூலம் இந்தக் கடன்கள் வழங்கப்படுகின்றன. முகாம்கள் தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கங்களில் நடக்கின்றன. 18 முதல் 60 வயதுக்குட்பட்ட சிறுபான்மையினர் விண்ணப்பிக்கலாம். திட்டம் 1-ல் குடும்ப ஆண்டு வருமானம் 3 லட்சம் ரூபாய்க்கு மிகாமல் இருக்க வேண்டும். திட்டம் 2-ல் 8 லட்சம் ரூபாய் வரை வருமானம் உள்ளவர்கள் விண்ணப்பிக்கலாம். திட்டம் 1-ல் 6 சதவீத வட்டியில் 20 லட்சம் ரூபாய் வரை கடன் வழங்கப்படும். திட்டம் 2-ல் ஆண்களுக்கு 8 சதவீத வட்டியிலும், பெண்களுக்கு 6 சதவீத வட்டியிலும் 30 லட்சம் ரூபாய் வரை கடன் கிடைக்கும். விண்ணப்பதாரர்கள் மதச் சான்றிதழ், ஆதார், வருமானம், இருப்பிடச் சான்று மற்றும் தொழில் திட்ட அறிக்கையுடன் வர வேண்டும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏦 அரவக்குறிச்சி உட்பட 7 இடங்களில் சிறுபான்மையினருக்கு குறைந்த வட்டிக் கடன் முகாம் இன்று\n\n📰 முழு விவரம்:\nசிறுபான்மையினருக்கு குறைந்த வட்டியில் கடன் வழங்கும் சிறப்பு முகாம் இன்று (டிசம்பர் 11) காலை 10 மணி முதல் மாலை 4 மணி வரை கரூர் மாவட்டத்தில் 7 இடங்களில் நடைபெறுகிறது. தமிழ்நாடு சிறுபான்மையினர் பொருளாதார மேம்பாட்டு கழகம் (டாம்கோ) மூலம் இந்தக் கடன்கள் வழங்கப்படுகின்றன. அரவக்குறிச்சி, கடவூர், சுண்டுகுழிப்பட்டி, சின்னதாராபுரம், கரூர் பஞ்சமாதேவி, தான்தோன்றிமலை பொன் நகர், குளித்தலை வைகைநல்லூர், கீழவெளியூர் ஆகிய பகுதிகளில் உள்ள தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கங்களில் முகாம் நடைபெறுகிறது.\n👥 18 முதல் 60 வயதுக்குட்பட்ட சிறுபான்மையினர் விண்ணப்பிக்கலாம்.\n📋 திட்டம் 1: குடும்ப ஆண்டு வருமானம் 3 லட்சம் ரூபாய்க்கு மிகாமல் இருக்க வேண்டும். தனிநபர் கடன் 6 சதவீத வட்டியில் 20 லட்சம் ரூபாய் வரை.\n📋 திட்டம் 2: குடும்ப ஆண்டு வருமானம் 8 லட்சம் ரூபாய் வரை. ஆண்களுக்கு 8 சதவீத வட்டி, பெண்களுக்கு 6 சதவீத வட்டியில் 30 லட்சம் ரூபாய் வரை.\n📄 மதச் சான்றிதழ், ஆதார், வருமானம், இருப்பிடச் சான்று, தொழில் திட்ட அறிக்கையுடன் வர வேண்டும்.\n\nLow interest minority loans camp Karur today | Karur news\n📍 கரூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
+   "prompts": "A row of people queue with folders and papers outside the entrance of a primary agricultural cooperative credit society office in Karur district, as applicants wait for a special loan camp for minorities. The single-storey government-style building has a white facade, a red-tiled awning and a green painted door, with a simple wooden bench under the verandah. Seen from behind and at a distance, men in white shirts and veshti and women in bright cotton sarees hold plastic document files and envelopes. A two-wheeler is parked neatly at the side, and a few cooperative staff in shirts stand at the door. The morning sun is bright and warm with a clear deep-blue sky and a few soft clouds. The colours are vivid: saree reds and yellows, green potted plants, crisp white walls. Shot with a professional DSLR at 35 mm, eye level, the main building large and centred, with a clean simple foreground of swept concrete. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a neat stack of application forms, Aadhaar card copies, a religion certificate and a project report file laid on a wooden counter at a cooperative credit society office in Karur district. A pen rests on the top form and a green steel tumbler stands beside the papers. Behind the counter, softly blurred, a cooperative staff member in a white shirt sorts files. Bright morning light from a window falls across the papers, creating strong light and shadow with rich detail. Colours are natural and vivid: white paper, blue ink, a red file cover and warm wood tones. Professional DSLR, 35 mm, slightly high angle, the document stack large and centred in the frame with a clean foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/low-interest-loan-to-minorities-special-camp-at-7-places-in-karur-today/4400330",
+   "published": "2026-12-11T05:01:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/aedf7c4690fd1013.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/cdf70a300fd7c9e4.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "இரும்பூதிப்பட்டி வேளாண் சந்தையில் இன்று எள் ஏலம்",
+   "english_headline": "Sesame auction today at Irumbuthipatti regulated market, Krishnarayapuram, Karur district",
+   "category": "Weather & Agriculture",
+   "location": "Irumbuthipatti, Krishnarayapuram, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வேளாண் சந்தை",
+    "loc": "இரும்பூதிப்பட்டி, கிருஷ்ணராயபுரம்",
+    "hl1": "இரும்பூதிப்பட்டியில் இன்று எள் ஏலம்",
+    "hl2": "விவசாயிகளுக்கு அதிக விலை",
+    "slides": [
+     {
+      "title": "எங்கே, எப்போது?",
+      "lines": [
+       "இரும்பூதிப்பட்டி ஒழுங்குமுறை விற்பனை கூடத்தில் இன்று ஏலம்",
+       "வாரந்தோறும் வெள்ளிக்கிழமை எள் மறைமுக ஏலம் நடைபெறும்",
+       "கிருஷ்ணராயபுரம் அருகே உள்ளது"
+      ]
+     },
+     {
+      "title": "விவசாயிகளுக்கு",
+      "lines": [
+       "தேசிய மின்னணு வேளாண் சந்தை மூலம் ஏலம்",
+       "அதிகபட்ச விலை கிடைக்க வழி செய்யப்பட்டுள்ளது",
+       "தொகை எவ்வித பிடித்தமும் இன்றி வங்கிக் கணக்கில் வரவு"
+      ]
+     },
+     {
+      "title": "கட்டணம் இல்லை",
+      "lines": [
+       "இந்த சேவைக்கு விவசாயிகளிடம் கட்டணம் வசூலிக்கப்படாது",
+       "சுற்றுவட்டார எள் விவசாயிகள் பயன்படுத்திக்கொள்ளலாம்",
+       "விவரங்களுக்கு கூட பொறுப்பாளரை தொடர்புகொள்ளலாம்"
+      ]
+     },
+     {
+      "title": "தொடர்பு எண்",
+      "lines": [
+       "கைபேசி: <b>83005 02781</b>",
+       "ஒழுங்குமுறை விற்பனை கூட பொறுப்பாளர்கள்",
+       "கூடுதல் விவரங்களுக்கு அழையுங்கள்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "இரும்பூதிப்பட்டி ஒழுங்குமுறை விற்பனை கூடத்தில் இன்று எள் மறைமுக ஏலம் நடைபெறுகிறது. கலெக்டர் பிரசன்னா ராமசாமி இதைத் தெரிவித்துள்ளார். இந்த ஏலம் கிருஷ்ணராயபுரம் அருகே நடைபெறுகிறது. வாரந்தோறும் வெள்ளிக்கிழமை இங்கு எள் ஏலம் நடைபெறுகிறது. தேசிய மின்னணு வேளாண் சந்தை மூலம் நடைபெறும் இந்த ஏலத்தில் விவசாயிகளின் விளைபொருட்களுக்கு அதிகபட்ச விலை கிடைக்க வழி செய்யப்பட்டுள்ளது. விற்பனை செய்யப்படும் எள்ளுக்கான தொகை எவ்வித பிடித்தமும் இன்றி விவசாயிகளின் வங்கிக் கணக்கில் உடனடியாக நேரடியாக வரவு வைக்கப்படும். இந்தச் சேவைக்கு விவசாயிகளிடம் எவ்வித கட்டணமும் வசூலிக்கப்படாது. சுற்றுவட்டாரப் பகுதிகளைச் சேர்ந்த எள் விவசாயிகள் இந்த வாய்ப்பைப் பயன்படுத்திக்கொள்ளலாம். கூடுதல் விவரங்களுக்கு ஒழுங்குமுறை விற்பனை கூடப் பொறுப்பாளர்களை 83005 02781 என்ற கைபேசி எண்ணில் தொடர்புகொள்ளலாம். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 இரும்பூதிப்பட்டியில் இன்று எள் மறைமுக ஏலம் - விவசாயிகளுக்கு அதிக விலை\n\n📰 முழு விவரம்:\nஇரும்பூதிப்பட்டி ஒழுங்குமுறை விற்பனை கூடத்தில் இன்று எள் மறைமுக ஏலம் நடைபெறுகிறது என கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார். வாரந்தோறும் வெள்ளிக்கிழமை இங்கு எள் மறைமுக ஏலம் நடைபெறும்.\nதேசிய மின்னணு வேளாண் சந்தை மூலம் நடைபெறும் இந்த ஏலத்தில் விவசாயிகளின் விளைபொருட்களுக்கு அதிகபட்ச விலை கிடைக்க வழி செய்யப்பட்டுள்ளது. விற்பனை செய்யப்படும் எள்ளுக்கான தொகை எவ்வித பிடித்தமும் இன்றி விவசாயிகளின் வங்கிக் கணக்கில் உடனடியாக நேரடியாக வரவு வைக்கப்படும்.\n📍 இடம்: இரும்பூதிப்பட்டி ஒழுங்குமுறை விற்பனை கூடம், கிருஷ்ணராயபுரம் அருகே\n📞 தொடர்புக்கு: 83005 02781 (ஒழுங்குமுறை விற்பனை கூடப் பொறுப்பாளர்கள்)\nℹ️ மக்கள் கவனத்திற்கு: இந்தச் சேவைக்கு விவசாயிகளிடம் எவ்வித கட்டணமும் வசூலிக்கப்படாது. சுற்றுவட்டாரப் பகுதி எள் விவசாயிகள் இந்த வாய்ப்பைப் பயன்படுத்திக்கொள்ளலாம்.\n\nSesame auction Irumbuthipatti today | Karur news\n📍 இரும்பூதிப்பட்டி, கரூர் மாவட்டம்\n\nதேவைப்படும் விவசாயிகளுக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "Farmers in cotton shirts and veshti stand around heaps of golden-brown sesame seeds piled in gunny sacks on the open concrete floor of the Irumbuthipatti regulated sales market near Krishnarayapuram, Karur. Seen from slightly behind and to the side, a few traders in white shirts and dhotis bend over the heaps with their hands, appearing to examine the seeds during the Friday auction. The market is a wide open shed with a tin roof supported by pillars, and bullock carts and a few pickup trucks stand parked at the edge. Bright morning sun in a clear deep-blue sky with a few clouds, strong light and shadow across the floor. Rich natural colours: the warm gold and brown of the sesame, the deep green of the coconut palms beyond, the red and white of the farmers' towels. Calm, focused, hardworking mood. Shot on a professional DSLR, 35 mm, eye level, the heap of sesame large in the centre of the frame with a clean foreground of sacks. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a heap of freshly harvested sesame seeds spilling out of open gunny sacks on the concrete floor of the Irumbuthipatti regulated sales market in Karur district. The seeds are glossy, cream, golden-brown and black, scattered in a rich textured pile with a few loose seeds on the ground, lit by warm morning sunlight with crisp shadows. In the soft blurred background, a farmer's bare feet and the edge of a white veshti are visible beside a weighing scale. The tin shed roof and green fields are faintly visible beyond. Vivid, natural colours and high dynamic range, calm and productive mood. Shot on a professional DSLR, 35 mm, slightly high angle, the sesame heap large and centred with a clean foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sesame-auction-today-at-irumbudhipatti-agricultural-market/4400337",
+   "published": "2026-12-11T05:04:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/901f80d1e5bf3c15.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/98502ecac78b780e.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் இரட்டை வாய்க்கால் சீரமைப்பு பணி கிடப்பில்: கழிவுநீரால் மக்கள் அவதி",
-   "english_headline": "Karur double canal repair stalled, sewage stagnation causes residents' suffering in Andankovil",
-   "category": "Civic Issues",
-   "location": "Andankovil area, Karur city, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சுகாதாரம்",
-    "loc": "ஆண்டாங்கோவில், கரூர்",
-    "hl1": "ஆண்டாங்கோவிலில் கழிவுநீர் தேக்கம்",
-    "hl2": "இரட்டை வாய்க்கால் பணி",
-    "slides": [
-     {
-      "title": "வாய்க்கால் நிலை",
-      "lines": [
-       "கரூர் ஆண்டாங்கோவில் இரட்டை வாய்க்கால் 5 கி.மீ. தூரம் கொண்டது",
-       "வீடுகளின் கழிவுநீர், குப்பை கலந்து சாக்கடையாக மாறியுள்ளது",
-       "வாய்க்கால் முழுவதும் முட்புதர்கள் அடர்ந்து வளர்ந்துள்ளன"
-      ]
-     },
-     {
-      "title": "பணி நிலுவை",
-      "lines": [
-       "2020ம் ஆண்டு <b>3.62 கோடி ரூபாய்</b> மதிப்பீட்டில் மூடும்",
-       "கோட்டையண்ணன் கோவில் தெருவில் பணிகள் பாதியில் நிறுத்தப்பட்டன",
-       "கம்பிகள் மட்டும் நடப்பட்டுள்ளன"
-      ]
-     },
-     {
-      "title": "மக்களின் அவதி",
-      "lines": [
-       "கழிவுநீர் தேங்கி கடும் துர்நாற்றம் வீசுகிறது",
-       "மாலை முதல் அதிகாலை வரை கொசுத்தொல்லை அதிகரிப்பு",
-       "தொற்று பரவும் அபாயம் உள்ளது"
-      ]
-     },
-     {
-      "title": "கோரிக்கை",
-      "lines": [
-       "சின்ன ஆண்டாங்கோவில் முதல் மக்கள் பாதை வரை முழுமையாக தூர்வார",
-       "நிரந்தர நடவடிக்கை எடுக்க மாநகராட்சி நிர்வாகத்திடம் கோரிக்கை",
-       "மக்கள் பணிகளை விரைந்து நிறைவு செய்ய எதிர்பார்க்கின்றனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "ஆண்டாங்கோவிலில் கழிவுநீர் தேக்கத்தால் மக்கள் கடும் அவதிப்படுகின்றனர். கரூர் ஆண்டாங்கோவில் பகுதியில் உள்ள இரட்டை வாய்க்கால் 5 கிலோமீட்டர் தூரம் கொண்டது. வீடுகளில் இருந்து வெளியேறும் கழிவுநீரும், குப்பையும் வாய்க்காலில் கலப்பதால் அது சாக்கடை ஓடையாக மாறியுள்ளது. 2020ம் ஆண்டு 3.62 கோடி ரூபாய் மதிப்பீட்டில் வாய்க்காலை மூடும் பணி தொடங்கப்பட்டது. ஆனால் கோட்டையண்ணன் கோவில் தெருவில் பணிகள் பாதியிலேயே நிறுத்தப்பட்டுள்ளன. தற்போது வாய்க்கால் முழுவதும் முட்புதர்கள் வளர்ந்துள்ளன. கழிவுநீர் தேங்கி கடும் துர்நாற்றம் வீசுகிறது. மாலை முதல் அதிகாலை வரை கொசுத்தொல்லையும் அதிகரித்துள்ளது. இதனால் தொற்று பரவும் அபாயம் உள்ளதாக மக்கள் கவலை தெரிவிக்கின்றனர். சின்ன ஆண்டாங்கோவில் முதல் மக்கள் பாதை வரை வாய்க்காலை முழுமையாக தூர்வாரி நிரந்தர நடவடிக்கை எடுக்க வேண்டும் என மாநகராட்சி நிர்வாகத்திடம் மக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚰 ஆண்டாங்கோவிலில் கழிவுநீர் தேக்கம்: இரட்டை வாய்க்கால் பணி கிடப்பில்\n\n📰 முழு விவரம்:\nகரூர் ஆண்டாங்கோவில் பகுதியில் ராஜவாய்க்காலில் இருந்து பிரியும் இரட்டை வாய்க்கால் 5 கி.மீ. தூரம் கொண்டது. 35 ஆண்டுகளுக்கு முன் தெளிந்த நீரோடையாக இருந்த இந்த வாய்க்கால், மக்கள் தொகை பெருக்கம் மற்றும் ஆக்கிரமிப்புகளால் சாக்கடை ஓடையாக மாறியுள்ளது.\n2020ம் ஆண்டு 3.62 கோடி ரூபாய் மதிப்பீட்டில் வாய்க்காலை மூடும் பணி தொடங்கப்பட்டது. ஆனால் கோட்டையண்ணன் கோவில் தெருவில் பணிகள் பாதியில் நிறுத்தப்பட்டுள்ளன. தற்போது வாய்க்கால் முழுவதும் முட்புதர்கள் வளர்ந்து குப்பை மேடாகக் காட்சியளிக்கிறது.\n👃 கழிவுநீர் தேங்கி கடும் துர்நாற்றம் வீசுகிறது. மாலை முதல் அதிகாலை வரை கொசுத்தொல்லை அதிகரித்துள்ளது.\n🦠 பல்வேறு தொற்று பரவும் அபாயம் உள்ளது.\n📣 சின்ன ஆண்டாங்கோவில் முதல் மக்கள் பாதை வரையிலான வாய்க்காலை முழுமையாக தூர்வாரி, நிரந்தர நடவடிக்கை எடுக்க மாநகராட்சி நிர்வாகத்திடம் அப்பகுதி மக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\nKarur Andankovil canal sewage stagnation, repair stalled | Karur news\n📍 ஆண்டாங்கோவில், கரூர் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Andankovil #KarurNews #கரூர்",
-   "prompts": "A row of residents stands on a narrow concrete canal edge in Andankovil, Karur city, looking down at a stagnant, dark sewage-filled double canal choked with thorny bushes and a heap of garbage. Seen from behind at a distance, three or four men in shirts and veshti and two women in colourful cotton sarees stand near the rusted iron rods that stick up from the half-finished concrete cover. The canal bank is lined by old tiled-roof houses and painted walls in cream and blue, with green coconut palms in the background. Bright morning sun casts strong shadows and the sky is clear deep blue with a few clouds. Vivid natural colours: the sarees in magenta and yellow, the green bushes, the brown-grey water. Mood is a sober, concerned tone, softer detail but still sharp. Shot on a professional DSLR, 35 mm, eye level, the group large and in the centre, clean simple foreground of concrete slabs. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of the half-built concrete section of a double canal in Andankovil, Karur city: rusted iron reinforcement rods standing upright out of an unfinished concrete slab, beside a dark, stagnant sewage channel with thick thorny bushes and heaped garbage bags on the bank. Scattered plastic bottles and rubbish lie among the dry weeds. Bright morning sun creates crisp shadows on the wet concrete and the murky green-brown water, with a faint sheen on the stagnant surface. The colours are rich and natural: rust orange on the iron rods, deep green of the bushes, grey concrete. Mood is calm and serious. Shot on a professional DSLR, 35 mm, slightly high angle, the rods and garbage large and in the centre, clean simple foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/double-channel-repair-work-underway-as-people-suffer-due-to-stagnant-sewage-water/4400322",
-   "published": "2026-12-11T04:57:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/333029cf52fe6665.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/8289d62ac6e94cba.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் உழவர் சந்தையில் 30 நாளில் ரூ.2.34 கோடிக்கு காய்கறி விற்பனை",
-   "english_headline": "Karur Uzhavar Santhai sees Rs 2.34 crore vegetable sales in 30 days",
-   "category": "Business & Prices",
-   "location": "Light House Corner, Karur city, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வியாபாரம்",
-    "loc": "கரூர் நகரம்",
-    "hl1": "கரூர் உழவர் சந்தையில் அமோக வியாபாரம்",
-    "hl2": "ரூ.2.34 கோடி காய்கறி விற்பனை",
-    "slides": [
-     {
-      "title": "கடந்த மாத விற்பனை",
-      "lines": [
-       "கரூர் உழவர் சந்தையில் கடந்த மாதம் <b>ரூ.2.34 கோடி</b>",
-       "தீபாவளி, கோவில் கும்பாபிஷேகம், முகூர்த்த நாட்களால் விற்பனை",
-       "கார்த்திகை விரத நாட்களிலும் விற்பனை நடந்தது"
-      ]
-     },
-     {
-      "title": "விவசாயிகள்",
-      "lines": [
-       "<b>2,873</b> விவசாயிகள் காய்கறி, பழங்கள் கொண்டு வந்தனர்",
-       "மொத்தம் <b>4 லட்சத்து 21 ஆயிரத்து 305 கிலோ</b> விற்பனை",
-       "<b>70,218</b> வாடிக்கையாளர்கள் பொருட்கள் வாங்கினர்"
-      ]
-     },
-     {
-      "title": "சந்தை நேரம்",
-      "lines": [
-       "லைட் ஹவுஸ் கார்னர் அருகில் உழவர் சந்தை செயல்படுகிறது",
-       "தினமும் காலை <b>5 மணி</b> முதல் <b>10 மணி</b> வரை விற்பனை",
-       "சனி, ஞாயிறு வார விடுமுறை நாட்களில் கூட்டம் அதிகம்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூர் உழவர் சந்தையில் கடந்த மாதம் ரூ.2.34 கோடிக்கு காய்கறி விற்பனை நடந்துள்ளது. லைட் ஹவுஸ் கார்னர் அருகில் உழவர் சந்தை செயல்பட்டு வருகிறது. தினமும் காலை 5 மணி முதல் 10 மணி வரை கரூர் சுற்றுவட்டார விவசாயிகள் தங்கள் தோட்டங்களில் விளைந்த காய்கறி, பழங்களை நேரடியாக விற்பனை செய்கின்றனர். கடந்த நவம்பர் மாதத்தில் தீபாவளி, கோவில் கும்பாபிஷேகம், முகூர்த்த நாட்கள், கார்த்திகை விரத நாட்கள் இருந்ததால் விற்பனை விறுவிறுப்பாக நடந்தது. இதில் 2,873 விவசாயிகள் 4 லட்சத்து 21 ஆயிரத்து 305 கிலோ காய்கறி, பழங்களை விற்பனை செய்தனர். மொத்தம் 2 கோடியே 34 லட்சத்து 93 ஆயிரத்து 650 ரூபாய்க்கு வர்த்தகம் நடந்தது. 70 ஆயிரத்து 218 வாடிக்கையாளர்கள் பொருட்களை வாங்கிச் சென்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🥕 கரூர் உழவர் சந்தையில் கடந்த மாதம் ரூ.2.34 கோடி காய்கறி விற்பனை\n\n📰 முழு விவரம்:\nகரூர் லைட் ஹவுஸ் கார்னர் அருகில் உழவர் சந்தை செயல்பட்டு வருகிறது. தினமும் காலை 5 மணி முதல் 10 மணி வரை கரூர் சுற்றுவட்டார விவசாயிகள் தோட்டத்தில் விளைந்த காய்கறி, பழங்களை நேரடியாக விற்பனை செய்கின்றனர்.\nகடந்த நவம்பர் மாதத்தில் தீபாவளி, கோவில் கும்பாபிஷேகம், முகூர்த்த நாட்கள், கார்த்திகை விரத நாட்கள் இருந்ததால் விற்பனை விறுவிறுப்பாக நடந்தது.\n👨‍🌾 2,873 விவசாயிகள் 4 லட்சத்து 21 ஆயிரத்து 305 கிலோ காய்கறி, பழங்களை கொண்டு வந்து விற்பனை செய்தனர்.\n💰 மொத்த வர்த்தகம்: 2 கோடியே 34 லட்சத்து 93 ஆயிரத்து 650 ரூபாய்.\n👥 மொத்தம் 70 ஆயிரத்து 218 வாடிக்கையாளர்கள் பொருட்களை வாங்கிச் சென்றனர்.\nவார விடுமுறை நாட்களான சனி, ஞாயிற்றுக்கிழமைகளில் கூட்டம் அலைமோதும்.\n🏷️ தக்காளி கிலோ ரூ.28, பச்சை மிளகாய் ரூ.80, சின்ன வெங்காயம் ரூ.140, முருங்கைக்காய் ரூ.120 (நேற்றைய விலை).\n\nKarur Uzhavar Santhai vegetable sales Rs 2.34 crore | Karur news\n📍 கரூர் நகரம், கரூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A line of Tamil farmers in shirts and veshti stand behind wide wicker baskets and heaped piles of fresh tomatoes, brinjal, drumsticks, green beans and onions at the Karur Uzhavar Santhai near Light House Corner in Karur city, as customers in sarees and shirts walk between the stalls in the early morning. The setting is an open-air farmers' market with rows of simple tin-roofed sheds, concrete floors and a few hand-drawn price boards hanging on poles, with the bustle of the busy November market visible in the background. Several women in colourful cotton sarees - magenta, yellow and green - and men in checked shirts carry cloth bags and steel vessels, seen from behind or from a distance, while two farmers weigh vegetables on a hanging scale. Bright early-morning sun pours in from the side, casting crisp shadows across the heaps; the sky is clear deep blue with a few soft clouds. The colours are vivid and natural: the red of tomatoes, deep purple brinjal, bright green drumsticks and golden onions. Camera: professional DSLR, 35 mm, eye level, with the stacked vegetables large and central in the frame and a clean foreground of baskets. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wide wicker basket overflowing with fresh red tomatoes, glossy purple brinjal, green drumsticks and golden-yellow lemons on a farmers' stall at the Karur Uzhavar Santhai, with a hand-painted price board showing vegetable rates per kilogram tucked behind the heap. The vegetables are arranged in neat piles on a rough wooden table and a cloth sheet, with a farmer's hand in a plain shirt sleeve partly visible at the edge and a steel weighing scale resting nearby. Behind the stall, blurred customers in cotton sarees and shirts move along the lane of the open-air market under the soft morning light of the Light House Corner area in Karur city. Bright, warm sunlight falls from the side, creating rich highlights on the tomato skins and deep shadows between the baskets; the colours are fresh, vivid and natural. Camera: professional DSLR, 35 mm, slightly high angle, with the vegetable heap large and in the centre and a clean, uncluttered foreground. Vivid, colourful, eye-catching Tamil Nadu news photograph from Karur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/vegetable-sales-at-karur-farmers-market-touch-rs-234-crore-in-30-days/4400328",
-   "published": "2026-12-11T05:00:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 40, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 130, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 90, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 55, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 100, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள'); 20, ('நேற்றைய நிலவரப்படி உழவர் சந்தையில் காய்கறிகள் மற்றும் பழங்கள')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/39f581fe5e7c521d.jpg",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/f1491ed35bc1f039.jpg"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/3645ba9ab1425cda.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261211/993cd2d236c03ad7.jpg"
    ]
   }
  ]
