@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `ad76d30` | News reel voice 40-60 s (owner 13 Dec): 66-103 words (Anbu +5% 14.6 letters/s, our scripts 7.96 letters/word, ~4 s cards), about 40 s by default, longer only for key points; never incomplete - a script that never says the place or leaves out a headline number is rewritten (follow line + ending already required); power cuts keep up to 160 words |
+| 2026-12-12 | `6b33da2` | stories shared / Instagram pause |
+| 2026-12-12 | `cadadab` | stories shared / Instagram pause |
 | 2026-12-12 | `8293170` | Top 5 removed (owner 12 Dec: not needed): top5.yml, poster/top5.py, top5 state, Top 5 mail (news360), the watchdog's Top 5 start and the Top 5 tests |
 | 2026-12-12 | `dc0f348` | facebook RN-531 |
 | 2026-12-12 | `1df813e` | posted RN-531 |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `7a79721` | stories shared / Instagram pause |
 | 2026-12-12 | `143fb48` | stories shared / Instagram pause |
 | 2026-12-12 | `4bd80df` | stories shared / Instagram pause |
-| 2026-12-12 | `9b1c9b8` | stories shared / Instagram pause |
-| 2026-12-12 | `51cb3bb` | stories shared / Instagram pause |
-| 2026-12-12 | `56f8da2` | pick: written and posted |
 <!-- recent-changes:end -->
