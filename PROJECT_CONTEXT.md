@@ -87,6 +87,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `4d9d549` | Reel length (owner 12 Dec, ~5,200 reels: 35-45 s best, 55 s+ worst): news voice script 55-75 words (about 35-45 s with Anbu +5%), power cuts keep up to 160 words; sentence 1 of 6-9 words (1-5 words had the fewest views) |
 | 2026-12-12 | `ce2e409` | Topic ranking (owner 12 Dec): no topic weight below 0 when news is picked or scored - Coimbatore's education -0.50 kept school news at rank 20-55 (13k-23k views on Kovai Minnal) |
 | 2026-12-12 | `88c0535` | stories shared / Instagram pause |
 | 2026-12-12 | `611d63b` | Writing (from Kovai Minnal, 12 Dec): a draft that keeps the paper's நாளை when that day is already today is sent back (freshness.tomorrow_is_late + run.day_problems in the free and Claude loops); OWN WORDS rule in rules.md |
@@ -116,5 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `b868e10` | pick: picked news saved |
 | 2026-12-12 | `5811c59` | stories shared / Instagram pause |
 | 2026-12-12 | `afab959` | pick: picked news saved |
-| 2026-12-12 | `52aa57c` | pick: list sent |
 <!-- recent-changes:end -->
