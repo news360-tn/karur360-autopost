@@ -23,7 +23,8 @@
    "category": "சாலை",
    "score": 5.71,
    "power_cut": false,
-   "listed_at": "2026-12-12T08:28:58.603448+05:30"
+   "listed_at": "2026-12-12T08:28:58.603448+05:30",
+   "picked_at": "2026-12-12T22:30:00.109467+05:30"
   },
   "C214eb7e": {
    "id": "C214eb7e",
@@ -35,7 +36,8 @@
    "category": "பொது",
    "score": 4.0,
    "power_cut": false,
-   "listed_at": "2026-12-12T08:28:58.603448+05:30"
+   "listed_at": "2026-12-12T08:28:58.603448+05:30",
+   "picked_at": "2026-12-12T22:30:00.109472+05:30"
   },
   "Ca625c25": {
    "id": "Ca625c25",
@@ -627,8 +629,18 @@
    ],
    "sent": false,
    "deadline": "2026-12-12T23:28:41.646963+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 6 by insights",
+    "ids": [
+     "C9bae4f6",
+     "C214eb7e"
+    ],
+    "at": "2026-12-12T22:30:00.109453+05:30"
+   },
+   "written": [
+    "C214eb7e",
+    "C9bae4f6"
+   ]
   }
  },
  "retry": {
