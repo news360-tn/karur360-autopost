@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `8293170` | Top 5 removed (owner 12 Dec: not needed): top5.yml, poster/top5.py, top5 state, Top 5 mail (news360), the watchdog's Top 5 start and the Top 5 tests |
+| 2026-12-12 | `dc0f348` | facebook RN-531 |
+| 2026-12-12 | `1df813e` | posted RN-531 |
 | 2026-12-12 | `4d9d549` | Reel length (owner 12 Dec, ~5,200 reels: 35-45 s best, 55 s+ worst): news voice script 55-75 words (about 35-45 s with Anbu +5%), power cuts keep up to 160 words; sentence 1 of 6-9 words (1-5 words had the fewest views) |
 | 2026-12-12 | `ce2e409` | Topic ranking (owner 12 Dec): no topic weight below 0 when news is picked or scored - Coimbatore's education -0.50 kept school news at rank 20-55 (13k-23k views on Kovai Minnal) |
 | 2026-12-12 | `88c0535` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `9b1c9b8` | stories shared / Instagram pause |
 | 2026-12-12 | `51cb3bb` | stories shared / Instagram pause |
 | 2026-12-12 | `56f8da2` | pick: written and posted |
-| 2026-12-12 | `b868e10` | pick: picked news saved |
-| 2026-12-12 | `5811c59` | stories shared / Instagram pause |
-| 2026-12-12 | `afab959` | pick: picked news saved |
 <!-- recent-changes:end -->
