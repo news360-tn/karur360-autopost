@@ -1,12 +1,19 @@
-12:37:36 EXPIRE RN-510 still 'Awaiting images' 24 h after filing - the Sheet row is set to Expired
-12:37:38 SKIP RN-28 stale: published 14 Nov, older than yesterday
-12:37:38 SKIP RN-70 stale: published 16 Nov, older than yesterday
-12:37:38 SKIP RN-513 not this district's news (the headline names another district / town)
-12:37:38 story catch-up off (test run or post_stories false)
-12:37:38 Facebook catch-up karur: RN-447 still waits (Facebook limited this page - paused until 2026-12-12T13:57 UTC)
-12:37:38   youtube upload: karur: waits (switched off - the channel's Google login was refused (disabled_client); set new YouTube keys to turn it back on)
-12:37:38 3 stories in the queue, ready to post: 0
-12:37:38   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'karur_link', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
-12:37:38    RN-28 review= 'Auto' images= 98 spec= 709 pages= ['karur'] links= '' '' age_h= 667.1 ready= False set_started= True
-12:37:38    RN-70 review= 'Auto' images= 195 spec= 716 pages= ['karur'] links= '' '' age_h= 618.0 ready= False set_started= True
-12:37:38    RN-513 review= 'Auto' images= 201 spec= 630 pages= ['karur'] links= '' '' age_h= 12.0 ready= False set_started= True
+12:43:31 bridge get 'queue' failed (try 1): HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=120)
+12:43:55 SKIP RN-28 stale: published 14 Nov, older than yesterday
+12:43:55 SKIP RN-70 stale: published 16 Nov, older than yesterday
+12:43:55 SKIP RN-513 not this district's news (the headline names another district / town)
+12:43:56 story catch-up off (test run or post_stories false)
+12:43:56 Facebook catch-up karur: RN-447 still waits (Facebook limited this page - paused until 2026-12-12T13:57 UTC)
+12:43:56   youtube upload: karur: waits (switched off - the channel's Google login was refused (disabled_client); set new YouTube keys to turn it back on)
+12:43:56 6 stories in the queue, ready to post: 2
+12:43:56 waiting for the news carousel (low-interest news): ['RN-520']
+12:43:56   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'karur_link', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
+12:43:56    RN-28 review= 'Auto' images= 98 spec= 709 pages= ['karur'] links= '' '' age_h= 667.2 ready= False set_started= True
+12:43:56    RN-70 review= 'Auto' images= 195 spec= 716 pages= ['karur'] links= '' '' age_h= 618.1 ready= False set_started= True
+12:43:56    RN-513 review= 'Auto' images= 201 spec= 630 pages= ['karur'] links= '' '' age_h= 12.1 ready= False set_started= True
+12:43:56    RN-520 review= 'Auto' images= 97 spec= 752 pages= ['karur'] links= '' '' age_h= 0.0 ready= True set_started= True
+12:43:56    RN-521 review= 'Auto' images= 193 spec= 648 pages= ['karur'] links= '' '' age_h= 0.0 ready= True set_started= True
+12:43:56    RN-522 review= 'Auto' images= 193 spec= 716 pages= ['karur'] links= '' '' age_h= 0.0 ready= True set_started= True
+12:43:57 publishing quota karur: 13/50
+12:43:59 instagram duplicate check karur: 50 recent posts read
+12:43:59    RN-522 pause: these are the weakest hours - only urgent news posts outside 06:00-12:00 / 14:00-22:00 IST (owner 28 Nov); it is made ready and posts when the pause ends
