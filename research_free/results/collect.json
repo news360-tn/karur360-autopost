@@ -3,17 +3,17 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cctv-cameras-to-be-monitored-once-a-month/4401333",
-  "manual link added: https://tamil.oneindia.com/news/chennai/former-tvk-astrologer-ricky-rathan-pandit-claims-everyone-around-vijay-hid-after-karur-stampede-852849.html",
+  "manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/12/rs-100-crore-land-grab-high-court-refuses-to-quash-case-against-mr-vijayabhaskars-associate",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/karur--survey-on-coimbatore-road/4401344",
   "candidate filter: collected=2",
   "to write: 2 Karur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
   "candidates waiting: 2 Karur; time left 79 min",
-  "try (N) manual=True: https://tamil.oneindia.com/news/chennai/former-tvk-astrologe",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/12/rs-100-crore-",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
   "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min",
   "filed: 2 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
@@ -21,166 +21,181 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (4s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "சிசிடிவி கேமராக்களை மாதம் ஒரு முறை கண்காணிக்க வலியுறுத்தல்",
-   "english_headline": "Demand to monitor CCTV cameras once a month in Kulithalai area",
-   "category": "Crime & Safety",
-   "location": "Kulithalai, Nangavaram, Thogaimalai, Lalapettai, Sindhamanipatti, Palavidudhi, Mayanur, Karur district",
+   "tamil_headline": "கரூர் - கோவை சாலையில் எஸ்.பி. ரகுபதி ஆய்வு: போக்குவரத்து நெரிசலைத் தவிர்க்க நடவடிக்கை",
+   "english_headline": "Karur SP Raghupathi inspects Karur-Coimbatore road to ease traffic congestion and reduce accidents",
+   "category": "Roads & Transport",
+   "location": "Karur city, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பாதுகாப்பு",
-    "loc": "குளித்தலை",
-    "hl1": "குளித்தலை பகுதி கேமராக்கள் உடைப்பு",
-    "hl2": "மாதம் ஒரு முறை ஆய்வு",
+    "cat": "போக்குவரத்து ஆய்வு",
+    "loc": "கரூர்",
+    "hl1": "கரூர் - கோவை சாலையில் எஸ்.பி. ஆய்வு",
+    "hl2": "நெரிசலைத் தவிர்க்க நடவடிக்கை",
     "slides": [
      {
-      "title": "எங்கே கேமராக்கள்?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "குளித்தலை, நங்கவரம், தோகைமலை பகுதிகளில்",
-       "லாலாப்பேட்டை, சிந்தாமணிப்பட்டி, பாலவிடுதி, மாயனூர்",
-       "சாலைகளில் அரசு நிதியில் சிசிடிவி பொருத்தம்"
+       "கரூரில் போக்குவரத்து நெரிசலைத் தவிர்க்க எஸ்.பி. ரகுபதி ஆய்வு",
+       "நேற்று மாலை பாதுகாப்பு ஏற்பாடுகள் குறித்து ஆய்வு நடந்தது",
+       "கரூர் - கோவை சாலையில் நேரடி பார்வையிடல்"
       ]
      },
      {
-      "title": "என்ன பிரச்சினை?",
+      "title": "எந்தப் பகுதிகள்?",
       "lines": [
-       "சமூக விரோதிகள் கேமராக்களை உடைத்து சேதப்படுத்துகின்றனர்",
-       "சில இடங்களில் கேமராக்கள் செயல்படவில்லை",
-       "சேதம் செய்தவர்கள் மீது போலீசார் நடவடிக்கை இல்லை"
+       "பழைய பஸ் ஸ்டாண்ட் பிரிவு",
+       "செங்குந்தபுரம் பிரிவு",
+       "80 அடி சாலை பிரிவு"
       ]
      },
      {
-      "title": "கோரிக்கை",
+      "title": "என்ன மாற்றம்?",
       "lines": [
-       "கேமராக்கள் பயன்பாட்டில் உள்ளதா என்று போலீசார் ஆய்வு செய்ய",
-       "ஒரு மாதத்துக்கு <b>ஒரு முறை</b> ஆய்வு செய்து உறுதிப்படுத்த வேண்டும்"
+       "நெரிசலைக் குறைக்க சில மாதங்களுக்கு முன் தடுப்பு",
+       "வியாபாரிகள் கோரிக்கையால் சில நாட்களுக்கு முன் தடுப்பு",
+       "இப்போது டூவீலர்கள் செல்ல அனுமதி"
+      ]
+     },
+     {
+      "title": "அடுத்து என்ன?",
+      "lines": [
+       "கரூர் - ஈரோடு சாலை ஆத்தூர் பிரிவிலும் ஆய்வு",
+       "நெரிசல், விபத்துகளைக் குறைக்க பாதுகாப்பு ஏற்பாடுகள்",
+       "பொதுமக்கள் சாலை விதிகளைப் பின்பற்றுங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை பகுதிகளில் அரசு நிதியில் பொருத்தப்பட்ட சிசிடிவி கேமராக்கள் சேதப்படுத்தப்படுகின்றன. குளித்தலை, நங்கவரம், தோகைமலை, லாலாப்பேட்டை, சிந்தாமணிப்பட்டி, பாலவிடுதி, மாயனூர் ஆகிய இடங்களில் நகராட்சி, டவுன் பஞ்சாயத்து மற்றும் ஊராட்சி சார்பில் கேமராக்கள் பொருத்தப்பட்டுள்ளன. மாவட்ட நிர்வாகத்தின் வேண்டுகோளின்படி நெடுஞ்சாலை, கிராம சாலை, மூன்று வழி மற்றும் நான்கு வழிச் சாலைகளில் இவை அமைக்கப்பட்டன. குற்றங்களைத் தடுக்கவும், குற்றவாளிகள் மீது நடவடிக்கை எடுக்கவும் இந்த ஏற்பாடு செய்யப்பட்டது. ஆனால் சமூக விரோதிகள் பொதுமக்கள் நடமாட்டம் இல்லாத இடங்களில் உள்ள கேமராக்களை உடைத்து சேதப்படுத்தி வருகின்றனர். சேதப்படுத்திய நபர்கள் மீது போலீசார் எந்த நடவடிக்கையும் எடுப்பதில்லை என்று குறிப்பிடப்பட்டுள்ளது. சில இடங்களில் கேமராக்கள் செயல்படாமல் உள்ளன. எனவே அரசு நிதியில் அமைக்கப்பட்ட கேமராக்கள் பயன்பாட்டில் உள்ளதா என்பதை ஒரு மாதத்துக்கு ஒரு முறை போலீசார் ஆய்வு செய்து உறுதிப்படுத்த வேண்டும் என்று வலியுறுத்தப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "📹 குளித்தலை பகுதி சிசிடிவி கேமராக்கள் உடைப்பு: மாதம் ஒரு முறை ஆய்வு கோரிக்கை\n\n📰 முழு விவரம்:\nகுளித்தலை, நங்கவரம், தோகைமலை, லாலாப்பேட்டை, சிந்தாமணிப்பட்டி, பாலவிடுதி, மாயனூர் ஆகிய இடங்களில் அரசு நிதியில் சிசிடிவி கேமராக்கள் பொருத்தப்பட்டுள்ளன. குற்றங்களைத் தடுக்கவும், குற்றவாளிகள் மீது நடவடிக்கை எடுக்கவும் இந்த ஏற்பாடு செய்யப்பட்டது.\nஆனால் பொதுமக்கள் நடமாட்டம் இல்லாத இடங்களில் உள்ள கேமராக்களை சமூக விரோதிகள் உடைத்து சேதப்படுத்துகின்றனர். சேதப்படுத்தியவர்கள் மீது போலீசார் நடவடிக்கை எடுப்பதில்லை. சில இடங்களில் கேமராக்கள் செயல்படாமல் உள்ளன.\n📍 இடம்: குளித்தலை மற்றும் சுற்றியுள்ள பகுதிகள்\n👮 கோரிக்கை: கேமராக்கள் பயன்பாட்டில் உள்ளதா என்று போலீசார் ஒரு மாதத்துக்கு ஒரு முறை ஆய்வு செய்து உறுதிப்படுத்த வேண்டும்.\nஉங்கள் பகுதியின் கேமராக்கள் பாதுகாப்பாக உள்ளதா? Share செய்யுங்கள்.\n\nKulithalai CCTV cameras damaged, monthly check demand | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A CCTV camera mounted on a tall steel pole stands at a busy road junction in Kulithalai town, Karur district, Tamil Nadu, with a town bus and two-wheelers passing below on a clean tarmac road. Lining the road are small Tamil Nadu shops with painted walls and a green tree providing shade. Under a bright morning sun and clear deep-blue sky with a few clouds, the camera casing is crisp and sharp against the blue. Two men in shirts and veshti stand far away at the roadside, seen from behind, and a policeman in khaki walks slowly by. Shot in a professional DSLR style with a 35 mm lens at eye level, the camera is large and centred in the frame with a clean simple foreground of road edge, vivid natural colours, strong light and shadow, and a calm, serious mood. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close detail of a government CCTV camera on a grey steel pole at a village road junction near Kulithalai, its casing dusty and one side visibly cracked, with loose wires hanging from the mount. Behind it, a blurred roadside with a green paddy field and a few palm trees under bright daylight and warm sunlight. A small patch of rural road edge in the foreground, rich natural colours, crisp detail on the camera, soft background blur, shot with a professional DSLR and 35 mm lens at slightly high angle, the main camera large and central, calm, sober mood of civic concern. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cctv-cameras-to-be-monitored-once-a-month/4401333",
-   "published": "2026-12-12T07:05:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் - கோவை சாலையில் போக்குவரத்து நெரிசலைக் குறைக்க காவல் கண்காணிப்பாளர் ரகுபதி நேற்று மாலை ஆய்வு செய்தார். பழைய பஸ் ஸ்டாண்ட் பிரிவு, செங்குந்தபுரம் பிரிவு, 80 அடி சாலை பிரிவுகளில் ஆய்வு நடைபெற்றது. சில மாதங்களுக்கு முன் நெரிசலைக் குறைக்க இங்கு தடுப்பு வைக்கப்பட்டு போக்குவரத்து தடை செய்யப்பட்டது. வியாபாரிகளின் கோரிக்கையின்படி, சில நாட்களுக்கு முன் பழைய பஸ் ஸ்டாண்ட் மற்றும் செங்குந்தபுரம் பிரிவுகளில் தடுப்பு அகற்றப்பட்டு, டூவீலர்கள் செல்ல அனுமதிக்கப்பட்டது. போக்குவரத்து நெரிசலும் விபத்துகளும் குறையும் வகையில் காவல் கண்காணிப்பாளர் ரகுபதி பார்வையிட்டார். தொடர்ந்து கரூர் - ஈரோடு சாலை ஆத்தூர் பிரிவிலும் போக்குவரத்து பாதுகாப்பு ஏற்பாடுகள் குறித்து ஆய்வு செய்தார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚦 கரூர் - கோவை சாலையில் எஸ்.பி. ரகுபதி ஆய்வு\n\n📰 முழு விவரம்:\nகரூரில் போக்குவரத்து நெரிசலைத் தவிர்க்க, பாதுகாப்பு ஏற்பாடுகள் குறித்து எஸ்.பி. ரகுபதி நேற்று மாலை ஆய்வு செய்தார். கரூர் - கோவை சாலையில் பழைய பஸ் ஸ்டாண்ட் பிரிவு, செங்குந்தபுரம் பிரிவு, 80 அடி சாலை பிரிவுகளில் சில மாதங்களுக்கு முன் தடுப்பு வைக்கப்பட்டு போக்குவரத்து தடை செய்யப்பட்டது. வியாபாரிகளின் கோரிக்கையின்படி பழைய பஸ் ஸ்டாண்ட் மற்றும் செங்குந்தபுரம் பிரிவுகளில் தடுப்பு அகற்றப்பட்டு, டூவீலர்கள் செல்ல அனுமதிக்கப்பட்டன. அங்கு ஆய்வு செய்த பின், கரூர் - ஈரோடு சாலை ஆத்தூர் பிரிவிலும் போக்குவரத்து பாதுகாப்பு ஏற்பாடுகள் குறித்து எஸ்.பி. ஆய்வு செய்தார்.\n📍 இடம்: கரூர் - கோவை சாலை (பழைய பஸ் ஸ்டாண்ட், செங்குந்தபுரம், 80 அடி சாலை பிரிவுகள்); கரூர் - ஈரோடு சாலை ஆத்தூர் பிரிவு\n🗓️ நாள்: டிசம்பர் 11 (நேற்று)\n🕘 நேரம்: மாலை\nℹ️ மக்கள் கவனத்திற்கு: சாலைகளில் கவனமாகப் பயணம் செய்யுங்கள்.\n\nKarur SP inspects Karur-Coimbatore road traffic | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu police Superintendent in khaki uniform stands on a busy Karur city road junction in the late evening, inspecting traffic arrangements as the Karur-Coimbatore road fills with two-wheelers, autorickshaws and a red-and-white town bus. The place is a wide urban road in Karur town with shop fronts of Jawahar Bazaar in the background, painted walls in warm yellow and cream, and a few green roadside trees. Two police constables in khaki stand near the SP, seen from behind or at a distance, while traders in white shirts and veshti walk along the pavement and a woman in a bright magenta saree crosses carrying a cloth bag. Traffic moves in both directions, with a silver car and a blue two-wheeler in the mid-distance. The time is golden hour, with warm low sun casting long soft shadows across the tarmac, a clear deep-blue sky with a few clouds, and vivid natural colours in the clothes and vehicles. Camera: professional DSLR, 35 mm, eye level, the SP large and central in the frame with a clean simple foreground of road markings. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a removed road barricade and white-and-red road divider lying at the edge of the Karur city road junction, with a traffic police constable in khaki standing beside the freshly cleared lane in the background. The place is a busy Karur town road with a bus stop shelter, painted kerb stones and a yellow-and-green autorickshaw parked nearby. Two-wheelers pass through the newly opened lane, their riders seen from behind, and a red town bus waits at the junction. Golden-hour evening light falls warm and bright on the tarmac, creating strong shadows from the barricade, with a clear blue sky above. Colours are rich and natural: the orange-and-white barricade, grey road surface, green trees and a woman's bright green saree at a distance. Camera: professional DSLR, 35 mm, slightly high angle, the barricade large in the centre of the frame and the constable softly out of focus behind it. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/karur--survey-on-coimbatore-road/4401344",
+   "published": "2026-12-12T07:10:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797087724/karur360/jx5ufqvidkbv65xdnoct.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797087762/karur360/kgurl70eyp6bazhqijqq.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797088036/karur360/bwymnr7qjrlhzw9gt0y1.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797088049/karur360/hlqlm3yrhlzc1paxvnyj.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "கரூர் சம்பவத்துக்குப் பின் விஜய்யுடன் நான் மட்டுமே இருந்தேன்: ஜோதிடர் ராதன் பண்டிட்",
-   "english_headline": "Astrologer Radhan Pandit says he alone stood with Vijay after the Karur stampede incident; others fled",
-   "category": "Government & Services",
-   "location": "Chennai, Tamil Nadu (statement on the Karur crowd incident)",
-   "importance": "Medium",
+   "tamil_headline": "கரூர்: ரூ.100 கோடி நில அபகரிப்பு வழக்கை ரத்து செய்ய உயர்நீதிமன்றம் மறுப்பு",
+   "english_headline": "Madras High Court refuses to quash case against associate of ex-minister M.R. Vijayabhaskar in Rs 100 crore land grab",
+   "category": "Crime & Safety",
+   "location": "Vangal, Karur district",
+   "importance": "High",
    "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசியல் செய்தி",
-    "loc": "சென்னை",
-    "hl1": "கரூர் சம்பவத்தில் நான் மட்டுமே இருந்தேன்",
-    "hl2": "ராதன் பண்டிட் பேட்டி",
+    "cat": "நில மோசடி",
+    "loc": "வாங்கல், கரூர்",
+    "hl1": "வாங்கல்: ரூ.100 கோடி நில மோசடி வழக்கு",
+    "hl2": "வழக்கை ரத்து செய்ய மறுப்பு",
     "slides": [
      {
-      "title": "என்ன சொன்னார்?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "கரூர் கூட்ட நெரிசல் சம்பவத்துக்குப் பின் அனைவரும் ஓடி",
-       "நான் மட்டுமே விஜய்யுடன் இருந்து யூடியூப்பில்",
-       "அதன் பின்னரே தவெக செய்தித் தொடர்பாளராக நியமிக்கப்பட்டேன்"
+       "வாங்கல் பகுதியில் 22 ஏக்கர் நிலம் போலி ஆவணங்களால் அபகரிப்பு",
+       "நிலத்தின் மதிப்பு ரூ.100 கோடி",
+       "தொழிலதிபர் பிரகாஷ் நிலம் அவருக்குச் சொந்தமானது"
       ]
      },
      {
-      "title": "ஆலோசகர் பதவி",
+      "title": "யார் மீது வழக்கு?",
       "lines": [
-       "ஆட்சி அமைந்ததும் விஜய் ஆலோசகராக நியமித்தார்",
-       "அரசாணை கசிந்து சர்ச்சையானது என்று குற்றச்சாட்டு",
-       "எதிர்ப்பால் அந்த அரசாணை ரத்து செய்யப்பட்டது"
+       "முன்னாள் அமைச்சர் எம்.ஆர். விஜயபாஸ்கர் உட்பட 17 பேர்",
+       "சிபிசிஐடி போலீசார் வழக்குப் பதிவு செய்தனர்",
+       "குடும்பத்தினரை மிரட்டியதாகவும் குற்றச்சாட்டு"
       ]
      },
      {
-      "title": "தேர்தல் நாள்",
+      "title": "நீதிமன்ற உத்தரவு",
       "lines": [
-       "வாக்கு எண்ணிக்கை நாளில் காலை 7 மணிக்கு பூங்கொத்து கொடுத்தேன்",
-       "தவெக வெற்றி பெறத் தொடங்கிய பின் அனைவரும் ஓடி வந்தனர்",
-       "தற்போது ராதன் பண்டிட் துபாயில் இருப்பதாகத் தெரிகிறது"
+       "விஜயபாஸ்கரின் கூட்டாளி பிரவீன் வழக்கை ரத்து செய்யக் கோரினார்",
+       "சென்னை உயர்நீதிமன்றம் ரத்து செய்ய மறுத்தது",
+       "கரூர் மாவட்ட நீதிமன்றத்தில் வழக்கு விசாரணையில் உள்ளது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் கூட்ட நெரிசல் சம்பவத்தின்போது அனைவரும் ஓடி ஒளிந்ததாக ஜோதிடர் ராதன் பண்டிட் கூறியுள்ளார். அப்போது தாம் மட்டுமே விஜய்யுடன் இருந்ததாக அவர் தெரிவித்தார். மேலும், விஜய்க்கும் தவெகவுக்கும் ஆதரவாக யூடியூப்பில் பேசியதாகவும் கூறினார். இதையடுத்து, அதன் பின்னரே தவெகவின் செய்தித் தொடர்பாளராக தம்மை விஜய் நியமித்ததாக ராதன் பண்டிட் சொன்னார். ஆட்சி அமைந்ததும் ஆலோசகராக நியமிக்கப்பட்டதாகவும் கூறினார். ஆனால், அந்த அரசாணை கசிந்து சர்ச்சையானதாக அவர் குற்றம்சாட்டினார். இதனால், எதிர்ப்பால் அந்த அரசாணை பின்னர் ரத்து செய்யப்பட்டது. வாக்கு எண்ணிக்கை நாளில் காலை 7 மணிக்கு நீங்கள்தான் அடுத்த முதல்வர் என்று விஜய்க்கு பூங்கொத்து கொடுத்ததாகவும் அவர் தெரிவித்தார். தவெக வெற்றி பெறத் தொடங்கிய பின்னரே அனைவரும் ஓடி வந்ததாகவும் கூறினார். தற்போது ராதன் பண்டிட் துபாயில் இருப்பதாகத் தகவல் உள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🗣️ கரூர் சம்பவத்தில் நான் மட்டுமே விஜய்யுடன் இருந்தேன்: ராதன் பண்டிட்\n\n📰 முழு விவரம்:\nகரூர் கூட்ட நெரிசல் சம்பவத்துக்குப் பின் விஜய்யுடன் இருந்த அனைவரும் ஓடி ஒளிந்ததாகவும், தாம் மட்டுமே விஜய்க்கும் தவெகவுக்கும் ஆதரவாக நின்று யூடியூப்பில் பேசியதாகவும் ஜோதிடர் ரிக்கி ராதன் பண்டிட் தெரிவித்துள்ளார்.\nஅதன் பின்னரே தவெகவின் செய்தித் தொடர்பாளராக விஜய் தம்மை நியமித்ததாகக் கூறிய ராதன் பண்டிட், ஆலோசகர் பொறுப்பேற்பதற்கும் அரசாணையைக் கசியவிட்டு விமர்சனத்தை கிளப்பிவிட்டனர் என்று குற்றம்சாட்டியுள்ளார்.\nதவெக ஆட்சி அமைந்த பின் அவருக்கு ஆலோசகர் பதவி அளிக்கப்பட்டது; எதிர்ப்பால் அந்த அரசாணை உடனடியாக ரத்து செய்யப்பட்டது.\nவாக்கு எண்ணிக்கை நாளில் யாரும் தவெக ஆட்சியைப் பிடிக்கும் என்று கருதவில்லை. நான் மட்டும்தான் காலை 7 மணிக்கு \"நீங்கள்தான் அடுத்த முதல்வர்\" என்று விஜய்க்கு பூங்கொத்து கொடுத்தேன் என்றார்.\nதவெக வெற்றி பெறத் தொடங்கிய பின்தான் அனைவரும் ஓடி வந்தார்கள்; இன்று அவரைச் சுற்றி இருப்பவர்கள் அவர்கள்தான் என்றார்.\nதற்போது ராதன் பண்டிட் துபாயில் இருக்கிறார். விஜய்யின் புதிய ஜோதிடராக விஜயகுமார் என்பவர் வந்ததாகக் கூறப்படுகிறது.\n\nAstrologer Radhan Pandit Karur stampede remarks | Karur news\n📍 சென்னை | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A solitary middle-aged man in a crisp white shirt and veshti sits in a modest Chennai studio with a plain pale-blue wall behind him, speaking into a microphone while a single small camera on a tripod faces him; a ring light and a potted green plant stand beside him. He is seen from the side and slightly behind, his face turned toward the lens so he is recognisable only as a silhouette, not identifiable. The room is clean and simple: a wooden table with a glass of water, a notepad, and a framed Tamil Nadu map on a wall, all in soft natural tones. Warm golden-hour light falls through a window on the left, creating strong light and shadow across the wall and table, with vivid but natural colours: the green plant, the blue wall, the white shirt, and the brown wooden table. The mood is calm, serious and respectful, with muted but clear daylight and sharp detail. Shot on a professional DSLR, 35 mm, eye level, with the man large and centred in the frame and a clean foreground of the table and microphone. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an empty plastic chair and a scattered row of abandoned sandals and a crumpled cloth bag on the concrete floor of an open courtyard in Karur town, with a tall metal gate and a freshly swept pathway behind them. Only a faint shadow of a lone figure is visible at the far end, seen from behind and too distant to identify. The scene is lit by bright morning sun with a clear deep-blue sky and a few clouds, casting crisp shadows across the stone floor. The colours are rich and natural: the red of the cloth bag, the grey concrete, the green leaves of a tree at the edge, and the white painted gate. The mood is calm and sombre, with muted tones and softer daylight but sharp detail. Shot on a professional DSLR, 35 mm, slightly high angle, the chairs and sandals as the main subject in the centre of the frame with a clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://tamil.oneindia.com/news/chennai/former-tvk-astrologer-ricky-rathan-pandit-claims-everyone-around-vijay-hid-after-karur-stampede-852849.html",
-   "published": "2026-12-12T18:52:22+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); hl1 (the first headline on screen) must name the place 'சென்னை', e.g. 'சென்னை: ...' or 'சென்னை-இல் ...' - viewers share news of their own area",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 2 validator problem(s)",
+   "reel_script": "வாங்கல் பகுதியில் ரூ.100 கோடி மதிப்புள்ள 22 ஏக்கர் நிலத்தை போலி ஆவணங்கள் மூலம் அபகரித்த வழக்கை ரத்து செய்ய உயர்நீதிமன்றம் மறுப்பு. தொழிலதிபர் பிரகாஷுக்குச் சொந்தமான அந்த நிலம் மற்றவர்கள் பெயரில் பத்திரப்பதிவு செய்யப்பட்டதாகவும், குடும்பத்தினரை மிரட்டியதாகவும் குற்றச்சாட்டு உள்ளது. இதையடுத்து, முன்னாள் அமைச்சர் எம்.ஆர். விஜயபாஸ்கர், எம்.ஆர். சேகர், யுவராஜ், வி.பி. பிரவீன் உள்ளிட்ட 17 பேர் மீது சிபிசிஐடி போலீசார் வழக்குப் பதிவு செய்துள்ளனர். இந்த வழக்கு தற்போது கரூர் மாவட்ட நீதிமன்றத்தில் விசாரணையில் உள்ளது. இந்நிலையில், விஜயபாஸ்கரின் நெருங்கிய கூட்டாளி பிரவீன் வழக்கை ரத்து செய்யக் கோரி சென்னை உயர்நீதிமன்றத்தில் மனு தாக்கல் செய்தார். போலீசார் தரப்பில் அவர் முக்கியக் குற்றவாளி என வாதிடப்பட்டது. இதனால், நீதிபதி வி.லட்சுமி நாராயணன் வழக்கை ரத்து செய்ய மறுத்து, விசாரணை நீதிமன்றத்தை நாடுமாறு அறிவுறுத்தினார். இதையடுத்து, மனுதாரர் மனுவைத் திரும்பப் பெற்றார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ ரூ.100 கோடி நில அபகரிப்பு வழக்கை ரத்து செய்ய உயர்நீதிமன்றம் மறுப்பு\n\n📰 முழு விவரம்:\nவாங்கல் பகுதியைச் சேர்ந்த தொழிலதிபர் பிரகாஷுக்குச் சொந்தமான ரூ.100 கோடி மதிப்புள்ள 22 ஏக்கர் நிலத்தை போலி ஆவணங்கள் தயாரித்து மற்றவர்கள் பெயரில் பத்திரப்பதிவு செய்ததாகப் புகார் உள்ளது. குடும்பத்தினரை மிரட்டியதாகவும் குற்றச்சாட்டு. முன்னாள் அமைச்சர் எம்.ஆர். விஜயபாஸ்கர், எம்.ஆர். சேகர், யுவராஜ், வி.பி. பிரவீன் உள்ளிட்ட 17 பேர் மீது சிபிசிஐடி போலீசார் வழக்குப் பதிவு செய்துள்ளனர். வழக்கு கரூர் மாவட்ட நீதிமன்றத்தில் விசாரணையில் உள்ளது.\n📍 இடம்: வாங்கல், கரூர் மாவட்டம்\n👮 நடவடிக்கை: சிபிசிஐடி போலீசார் வழக்குப் பதிவு செய்தனர்\n⚖️ விஜயபாஸ்கரின் கூட்டாளி பிரவீன் தாக்கல் செய்த, வழக்கை ரத்து செய்யக் கோரும் மனுவை சென்னை உயர்நீதிமன்றம் ரத்து செய்ய மறுத்தது. விசாரணை நீதிமன்றத்தை நாடி நிவாரணம் பெறுமாறு நீதிபதி கூறினார். பின்னர் மனுதாரர் மனுவைத் திரும்பப் பெற்றார்; மனு தள்ளுபடி செய்யப்பட்டது.\n\nKarur Rs 100 crore land grab case, High Court refuses to quash | Karur news\n📍 கரூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்",
+   "prompts": "A Karur district court official in a white shirt walks past a stack of case files and property deed bundles tied with red tape on a wooden table in a courtroom corridor, while a police officer in khaki stands at a distance near the door. Setting: the Karur district court building, its plain government-style hall with tall windows, cream walls, a wooden bench and ceiling fans. Other people are seen from behind or far away: a few lawyers in black coats and a woman in a cotton saree waiting on the bench. Objects: rolled land documents, bundles of registration papers, a closed brown file folder, all sharp and clear on the table. Time is mid-morning with soft natural daylight from the windows, warm and clean with a clear deep-blue sky visible through the glass. Colours are rich but natural: cream walls, a red-brown wooden table, the black of the lawyers' coats and the khaki of the police. The mood is serious and respectful, calm and muted but still sharp. Camera: professional DSLR, 35 mm, eye level, the stack of documents large and in the centre of the frame, a clean simple foreground of the table edge. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a neatly stacked pile of old land registration documents and a bundle of papers tied with red thread resting on a wooden table, with a pair of reading spectacles and a brown court file beside them. Behind it, slightly out of focus, a police officer in khaki uniform stands far off in a government office hall in Karur with cream walls and a tube light. The lighting is soft daylight from a window, with crisp detail on the paper edges and the grain of the wood. Colours are natural and rich: warm tan paper, red thread, brown wood, khaki green-brown uniform. The mood is calm and sober. Camera: professional DSLR, 35 mm, slightly high angle, the document bundle large and in the centre, a clean foreground of the wooden table. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/tamilnadu/2026/Dec/12/rs-100-crore-land-grab-high-court-refuses-to-quash-case-against-mr-vijayabhaskars-associate",
+   "published": "2026-12-12T16:44:04+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261212/7a85921ee7fc037b.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797087780/karur360/zlrywfqex3ptsdwgljwq.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797088059/karur360/ld9vwo3hxepc70ecql9e.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797088065/karur360/ffpskecs9crb8cx0klta.jpg#ai"
    ]
   }
  ]
