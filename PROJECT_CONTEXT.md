@@ -87,6 +87,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `6cca1ba` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
+| 2026-12-13 | `0bee52d` | stories shared / Instagram pause |
+| 2026-12-13 | `39e714b` | stories shared / Instagram pause |
+| 2026-12-13 | `971f404` | stories shared / Instagram pause |
+| 2026-12-13 | `70172e6` | powercut: notices written |
+| 2026-12-13 | `50b091d` | autofix: corrected held news |
+| 2026-12-13 | `6f80551` | stories shared / Instagram pause |
 | 2026-12-13 | `57626b5` | Review 13 Dec: watchdog starts autofix every 40 min (GitHub ran it 1-2x a day); every due Facebook views check judged together; a news carousel no longer counts toward the 25-reel cap |
 | 2026-12-13 | `3188ab4` | stories shared / Instagram pause |
 | 2026-12-13 | `e956969` | Carousels: up to 2 a day (5-7 news each, 2nd 2-3 h later only with 5+), fresh leftovers roll over; sources in caption with first comment off; a clean duplicate draft replaces its held earlier version (one posts) |
@@ -110,11 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `c4bcf06` | facebook RN-550 |
 | 2026-12-13 | `5fb74a0` | posted RN-550 |
 | 2026-12-13 | `0e48443` | stories shared / Instagram pause |
-| 2026-12-13 | `99188d2` | stories shared / Instagram pause |
-| 2026-12-13 | `6c7cce7` | powercut: notices written |
-| 2026-12-13 | `4df20cd` | facebook RN-551 |
-| 2026-12-13 | `b67f59d` | posted RN-551 |
-| 2026-12-13 | `72a6ea8` | stories shared / Instagram pause |
-| 2026-12-13 | `973d6d8` | stories shared / Instagram pause |
-| 2026-12-13 | `3b9d402` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
