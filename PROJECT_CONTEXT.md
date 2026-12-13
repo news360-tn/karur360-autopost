@@ -87,6 +87,26 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `b34cfe6` | Deep check 13 Dec: one news once per posting run (two outlets' copies went out together: Erode RN-695/696, Coimbatore 11 Dec power cut x2); numbers in words / ranges no longer hold correct news (RN-1162 100, RN-456 10000, RN-767 7-9) |
+| 2026-12-13 | `3b58591` | stories shared / Instagram pause |
+| 2026-12-13 | `bba549c` | stories shared / Instagram pause |
+| 2026-12-13 | `f083ca1` | powercut: notices written |
+| 2026-12-13 | `4389d63` | facebook RN-554 |
+| 2026-12-13 | `0d00667` | posted RN-554 |
+| 2026-12-13 | `ff33bdd` | stories shared / Instagram pause |
+| 2026-12-13 | `474428c` | stories shared / Instagram pause |
+| 2026-12-13 | `f40cae5` | stories shared / Instagram pause |
+| 2026-12-13 | `6bbe25c` | facebook RN-552 |
+| 2026-12-13 | `31bf2f2` | posted RN-552 |
+| 2026-12-13 | `a29a4bb` | goldrate posted |
+| 2026-12-13 | `07888cf` | pick: written and posted |
+| 2026-12-13 | `5b326eb` | pick: picked news saved |
+| 2026-12-13 | `58798be` | stories shared / Instagram pause |
+| 2026-12-13 | `ff7ac93` | stories shared / Instagram pause |
+| 2026-12-13 | `2dca673` | pick: picked news saved |
+| 2026-12-13 | `9aab2ba` | pick: list sent |
+| 2026-12-13 | `b24d11e` | autofix: corrected held news |
+| 2026-12-13 | `a52d63d` | stories shared / Instagram pause |
 | 2026-12-13 | `9ca9a9d` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
 | 2026-12-13 | `c7442ac` | stories shared / Instagram pause |
 | 2026-12-13 | `eb7a11d` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
@@ -97,24 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `ae8cb06` | stories shared / Instagram pause |
 | 2026-12-13 | `99235a8` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
 | 2026-12-13 | `ea02d8f` | stories shared / Instagram pause |
-| 2026-12-13 | `02affa1` | stories shared / Instagram pause |
-| 2026-12-13 | `1740416` | powercut: notices written |
-| 2026-12-13 | `ab86ec9` | stories shared / Instagram pause |
-| 2026-12-13 | `514e10a` | autofix: corrected held news |
-| 2026-12-13 | `9a8a0e8` | stories shared / Instagram pause |
-| 2026-12-13 | `d1737d0` | stories shared / Instagram pause |
-| 2026-12-13 | `c785e1a` | stories shared / Instagram pause |
-| 2026-12-13 | `31fadfc` | stories shared / Instagram pause |
-| 2026-12-13 | `7a67525` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
-| 2026-12-13 | `6cca1ba` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
-| 2026-12-13 | `0bee52d` | stories shared / Instagram pause |
-| 2026-12-13 | `39e714b` | stories shared / Instagram pause |
-| 2026-12-13 | `971f404` | stories shared / Instagram pause |
-| 2026-12-13 | `70172e6` | powercut: notices written |
-| 2026-12-13 | `50b091d` | autofix: corrected held news |
-| 2026-12-13 | `6f80551` | stories shared / Instagram pause |
-| 2026-12-13 | `57626b5` | Review 13 Dec: watchdog starts autofix every 40 min (GitHub ran it 1-2x a day); every due Facebook views check judged together; a news carousel no longer counts toward the 25-reel cap |
-| 2026-12-13 | `3188ab4` | stories shared / Instagram pause |
-| 2026-12-13 | `e956969` | Carousels: up to 2 a day (5-7 news each, 2nd 2-3 h later only with 5+), fresh leftovers roll over; sources in caption with first comment off; a clean duplicate draft replaces its held earlier version (one posts) |
-| 2026-12-13 | `9f333d6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
