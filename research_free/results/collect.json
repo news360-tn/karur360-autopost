@@ -3,27 +3,40 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/12/proactive-measures-are-needed-to-tackle-future-droughts-se-nallasamy",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/snake-enters-house/4401343",
-  "candidate filter: collected=2",
-  "to write: 2 Karur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Karur; time left 79 min",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/taylor-falls-to-death-while-boarding-train/4402168",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/daughter-in-law-goes-missing-father-in-law-files-complaint/4402182",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/heavy-rains-lead-to-good-yield/4402169",
+  "candidate filter: collected=3",
+  "to write: 3 Karur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "auto images: 1 of 1 stories ({'pollinations': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'pollinations': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
-  "filed: 2 Karur district stories (target 2), reels only",
+  "auto images: 1 of 1 stories ({'pollinations': 7})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
@@ -32,27 +45,41 @@
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "ok anthropic/claude-haiku-5-5",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "ok gemini/gemini-3-flash-preview (16s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org",
-  "switching away from groq/openai/gpt-oss-20b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
@@ -60,122 +87,179 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "தமிழகத்தில் 70% நீர்நிலைகள் வறண்ட நிலையில்: முன்னெச்சரிக்கை தேவை",
-   "english_headline": "70% of Tamil Nadu's water bodies in drought state; Nallasamy urges state to act early against 2027 drought",
-   "category": "Weather & Agriculture",
-   "location": "Karur, Karur district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வறட்சி எச்சரிக்கை",
-    "loc": "கரூர்",
-    "hl1": "தமிழகத்தில் வறட்சி: முன்னெச்சரிக்கை தேவை",
-    "hl2": "நீர்நிலைகளில் 30% நீர்",
-    "slides": [
-     {
-      "title": "நீர் நிலவரம்",
-      "lines": [
-       "தமிழக நீர்நிலைகளில் தற்போது <b>30%</b> தண்ணீர் மட்டுமே உள்ளது",
-       "<b>70%</b> நீர்நிலைகள் வறண்ட நிலையில் உள்ளன",
-       "குறுவை சாகுபடியில் சிக்கல் ஏற்பட்டுள்ளது"
-      ]
-     },
-     {
-      "title": "எச்சரிக்கை",
-      "lines": [
-       "சூப்பர் எல் நினோ தாக்கம் <b>2027</b> ஆம் ஆண்டு உச்சத்தை அடையலாம்",
-       "கடுமையான வறட்சி பாதிப்பு ஏற்படக்கூடும்",
-       "தண்ணீர் தட்டுப்பாடு வரக்கூடும்"
-      ]
-     },
-     {
-      "title": "அரசுக்கு கோரிக்கை",
-      "lines": [
-       "வறட்சியைச் சமாளிக்க இப்போதே முன்னெச்சரிக்கை நடவடிக்கை தேவை",
-       "கள் மீதான தடையை உடனடியாக நீக்க வேண்டும்",
-       "தடை நியாயமானது என்பதை அரசு நிரூபிக்க வேண்டும்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "தமிழகத்தின் நீர்நிலைகளில் தற்போது 30 சதவீதம் மட்டுமே தண்ணீர் உள்ளது. 70 சதவீத நீர்நிலைகள் வறண்ட நிலையில் உள்ளன. கரூரில் சனிக்கிழமை செய்தியாளர்களிடம் பேசிய தமிழ்நாடு கள் இயக்கத் தலைவர் செ நல்லசாமி இதைத் தெரிவித்தார். 2027ஆம் ஆண்டு சூப்பர் எல் நினோ தாக்கம் உச்சத்தை அடையக்கூடும் என்று அவர் கூறினார். இது கடுமையான வறட்சி பாதிப்பை ஏற்படுத்தக்கூடும். காவிரி நதிநீர் பங்கீட்டில் தமிழகத்தின் உரிமைகள் தொடர்ந்து மறுக்கப்படுவதாகவும் அவர் குற்றம்சாட்டினார். கர்நாடகாவில் குறுவை சாகுபடி சாத்தியமான நிலையில், தமிழகத்தில் அது சிக்கலாகியுள்ளது. எதிர்கால தண்ணீர் தட்டுப்பாடு மற்றும் வறட்சியைச் சமாளிக்க அரசு இப்போதே முன்னெச்சரிக்கை நடவடிக்கை எடுக்க வேண்டும் என்றும் அவர் வலியுறுத்தினார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 தமிழகத்தில் 70% நீர்நிலைகள் வறண்ட நிலையில்: முன்னெச்சரிக்கை தேவை\n\n📰 முழு விவரம்:\nகரூரில் சனிக்கிழமை செய்தியாளர்களிடம் பேசிய தமிழ்நாடு கள் இயக்கத் தலைவர் செ.நல்லசாமி, தமிழக நீர்நிலைகளில் தற்போது சுமார் 30 சதவீதம் மட்டுமே தண்ணீர் இருப்பதாகத் தெரிவித்தார். 70 சதவீத நீர்நிலைகள் வறண்ட நிலையில் உள்ளன.\n🌡️ 2027ஆம் ஆண்டு சூப்பர் எல் நினோ தாக்கம் உச்சத்தை அடையக்கூடும் என்றும், இதனால் கடுமையான வறட்சி பாதிப்பு ஏற்படக்கூடும் என்றும் அவர் எச்சரித்தார்.\n🌾 கர்நாடகாவில் குறுவை சாகுபடி சாத்தியமான நிலையில், தமிழகத்தில் குறுவை சாகுபடியில் சிக்கல் ஏற்பட்டுள்ளது.\n💧 காவிரி நதிநீர் பங்கீட்டில் தமிழகத்தின் உரிமைகள் தொடர்ந்து மறுக்கப்படுவதாகவும் அவர் குற்றம்சாட்டினார்.\n🚫 கள் மீதான தடையை அரசு உடனடியாக நீக்க வேண்டும். முடியாவிட்டால், கள் இயக்கத்தினருடன் நேரடியாக விவாதித்து தடை நியாயமானது என்பதை அரசு நிரூபிக்க வேண்டும் என்றும் கோரினார்.\n⚠️ எதிர்கால தண்ணீர் தட்டுப்பாடு, வறட்சியைச் சமாளிக்க தமிழக அரசு இப்போதே முன்னெச்சரிக்கை நடவடிக்கை எடுக்க வேண்டும்.\n\nTamil Nadu water bodies 70% dry, drought warning | Karur news\n📍 கரூர் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #தமிழ்நாடு #கரூர்",
-   "prompts": "A dried-out village water tank in Karur district with cracked, nearly empty bed and only a thin puddle left at the bottom, low water line on the stone steps, dry brown earth around the edge, a few palm trees on the far bank. Bright late-morning sun and a clear deep-blue sky with a few clouds. The main tank and its steps fill the centre of a wide frame, shot from eye level with the stepped banks and cracked mud as clean foreground. Vivid but natural colours: golden-brown earth, green palm fronds, pale blue sky, strong light and shadow with crisp detail. Shown in a professional DSLR, 35 mm style, no people in focus, no text or boards, a sense of quiet concern about drought. Around 120 words. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of parched Cauvery riverbed sand in Karur, cracked dry mud with a trickle of water in a shallow channel, a few dry reeds and a dusty footprint in the sand. Warm golden-hour light raking across the ridged sand creates strong texture and shadow, with a soft blurred green paddy field and a line of distant palms at the edge of the frame. Colours rich but natural: warm ochre sand, green reeds, deep blue sky above. Camera 35 mm, eye level, the cracked ground large and central in the frame, clean simple foreground. No people, no text, no signboards. Calm, serious mood fitting a drought warning. Around 110 words. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/12/proactive-measures-are-needed-to-tackle-future-droughts-se-nallasamy",
-   "published": "2026-12-13T04:01:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'கரூர்', e.g. 'கரூர்: ...' or 'கரூர்-இல் ...' - viewers share news of their own area",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797116817/karur360/y7tqcrlktvzv1phqcpr5.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797116826/karur360/yqh8udbyodexrc9jhvh4.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "வேலாயுதம்பாளையம் அருகே வீட்டுக்குள் புகுந்த கட்டுவிரியன் பாம்பு மீட்பு",
-   "english_headline": "Kattuviriyan snake that entered a house near Velayuthampalayam rescued by fire personnel",
+   "tamil_headline": "குளித்தலையில் ரயிலில் ஏற முயன்ற டெய்லர் உயிரிழப்பு",
+   "english_headline": "Tailor dies after falling under train while boarding at Kulithalai",
    "category": "Crime & Safety",
-   "location": "Velayuthampalayam, Karur district",
+   "location": "Kulithalai town, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பாம்பு மீட்பு",
-    "loc": "வேலாயுதம்பாளையம்",
-    "hl1": "வேலாயுதம்பாளையம்: வீட்டுக்குள் பாம்பு",
-    "hl2": "தீயணைப்பு வீரர்கள் மீட்டனர்",
+    "cat": "விபத்து",
+    "loc": "குளித்தலை",
+    "hl1": "குளித்தலையில் ரயில் டெய்லர் பலி",
+    "hl2": "ரயிலில் ஏறும் போது தவறி",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "வேலாயுதம்பாளையம் அருகே வீட்டுக்குள் <b>கட்டுவிரியன்</b>",
-       "தீயணைப்பு வீரர்கள் பாம்பை மீட்டனர்",
-       "கட்டிப்பாளையம் பகுதியில் நடந்தது"
+       "ரயிலில் ஏறும் போது தவறி கீழே விழுந்தார்",
+       "ரயில் சக்கரம் இரு கால்களிலும் ஏறியது",
+       "குளித்தலை அரசு மருத்துவமனையில் உயிரிழந்தார்"
       ]
      },
      {
-      "title": "எப்படி நடந்தது?",
+      "title": "யார் இவர்?",
       "lines": [
-       "ஐந்தடி நீளமுள்ள கொடிய விஷ பாம்பு வீட்டுக்குள் புகுந்தது",
-       "குடும்பத்தினர் பாம்பை விரட்ட முயன்றனர்",
-       "பாம்பு பாய்ந்ததால் புகழூர் தீயணைப்பு நிலையத்துக்குத் தகவல்"
+       "குளித்தலை மீன்கார தெருவைச் சேர்ந்த சுகுமார்",
+       "கரூரில் உள்ள டெக்ஸ்டைல் கடையில் டெய்லராகப் பணி",
+       "நேற்று காலை வேலைக்குச் சென்றபோது விபத்து"
       ]
      },
      {
-      "title": "மீட்பு பணி",
+      "title": "அடுத்து என்ன?",
       "lines": [
-       "அலுவலர் சரவணன் தலைமையிலான வீரர்கள் பாம்பைப் பிடித்தனர்",
-       "பாம்பு வனப்பகுதிக்குள் விடப்பட்டது",
-       "சிறிது நேரம் பரபரப்பு நிலவியது"
+       "உடல் பிரேத பரிசோதனைக்காக மருத்துவமனையில் உள்ளது",
+       "கரூர் ரயில்வே போலீசார் விசாரணை நடத்துகின்றனர",
+       "மனைவி, ஒரு மகன், ஒரு மகள் உள்ளனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "வேலாயுதம்பாளையம் அருகே வீட்டுக்குள் கொடிய விஷமுள்ள கட்டுவிரியன் பாம்பு புகுந்தது. கட்டிப்பாளையம் பகுதியைச் சேர்ந்த கார்த்திக்கின் வீட்டில், ஐந்தடி நீளமுள்ள அந்தப் பாம்பு நேற்று புகுந்தது. வீட்டில் இருந்தவர்கள் பாம்பை வெளியே விரட்ட முயன்றனர். பாம்பு பாய்ந்ததால் பயந்த குடும்பத்தினர், புகழூர் தீயணைப்பு நிலையத்துக்குத் தகவல் கொடுத்தனர். தீயணைப்பு நிலைய அலுவலர் சரவணன் தலைமையிலான வீரர்கள் பாம்பைப் பிடித்தனர். பின்னர் அந்தப் பாம்பு வனப்பகுதிக்குள் கொண்டு விடப்பட்டது. இதனால் கட்டிப்பாளையம் பகுதியில் சிறிது நேரம் பரபரப்பு ஏற்பட்டது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🐍 வேலாயுதம்பாளையம் அருகே வீட்டுக்குள் புகுந்த கட்டுவிரியன் பாம்பு மீட்பு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம், கட்டிப்பாளையம் பகுதியைச் சேர்ந்த கார்த்திக், 45 என்பவரது வீட்டில் நேற்று ஐந்தடி நீளமுள்ள, கொடிய விஷம் கொண்ட கட்டுவிரியன் பாம்பு புகுந்தது.\nவீட்டில் இருந்தவர்கள் பாம்பை வெளியே விரட்ட முயன்றனர். பாம்பு பாய்ந்ததால் பயந்த குடும்பத்தினர் புகழூர் தீயணைப்பு நிலையத்துக்குத் தகவல் கொடுத்தனர்.\nதீயணைப்பு நிலைய அலுவலர் சரவணன் தலைமையிலான வீரர்கள் பாம்பைப் பிடித்து வனப்பகுதிக்குள் கொண்டு விட்டனர். இதனால் கட்டிப்பாளையம் பகுதியில் சிறிது நேரம் பரபரப்பு ஏற்பட்டது.\n\nKattuviriyan snake rescued from house near Velayuthampalayam | Karur news\n📍 வேலாயுதம்பாளையம், கரூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Velayuthampalayam #KarurNews #கரூர்",
-   "prompts": "A Tamil Nadu fire and rescue officer in uniform, seen from behind, carefully lifts a five-foot kattuviriyan snake with a long steel snake-catching hook at the doorway of a modest house in Kattippalayam near Velayuthampalayam, Karur. The snake is the clear central subject, held just off the ground and gently guided toward a cloth rescue sack. The house has a plain cement front wall, a wooden door frame and a few potted plants along the veranda. Two fire personnel in khaki-green uniforms stand on either side, one holding a torch and the other a rescue box. Behind them, a few family members stand at a respectful distance near the gate. Bright morning sunlight falls across the yard, with a clear deep-blue sky and a few soft clouds above. Colours are rich and natural: the snake's pale grey-brown bands, the green of the potted plants, the white cement wall and the red of the fire vehicle parked by the road. Shot with a professional DSLR, 35 mm lens, eye level, the main subject large and centred with a clean simple foreground of swept ground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the residential lane in Kattippalayam, Velayuthampalayam, Karur, where the rescue took place. Plain cement-plastered houses with tiled roofs line a quiet street, with an electric pole and a few trees. In the centre, a red fire and rescue vehicle is parked at the roadside, and two fire personnel in khaki-green uniforms walk toward the house carrying a rescue sack and a long snake-catching tool. Several neighbours in casual clothes, a man in a shirt and a woman in a cotton saree, stand at a distance by a low compound wall, watching quietly. Golden-hour light warms the walls, with a clear sky and a few clouds overhead. Colours are vivid but natural: the red fire vehicle, green tree canopy, pastel-painted house walls and the saree's bright print. Shot from a slightly high angle with a professional DSLR, 35 mm lens, the rescue scene in the centre of the frame and a clean road foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/snake-enters-house/4401343",
-   "published": "2026-12-12T07:10:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 62 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); caption misses facts of the article (put every one in 📰 முழு விவரம்): 280, ('{'title': 'இதையும் படிங்க', 'maincat': 'ஈரோடு', 'maincatid':')",
+   "reel_script": "குளித்தலையில் ரயிலில் ஏற முயன்ற டெய்லர் சக்கரத்தில் சிக்கி உயிரிழந்தார். குளித்தலை மீன்கார தெருவைச் சேர்ந்த சுகுமார். கரூரில் உள்ள டெக்ஸ்டைல் கடையில் டெய்லராகப் பணி செய்து வந்தார். நேற்று காலை வேலைக்குச் செல்வதற்காக ரயில் நிலையத்துக்கு வந்தார். ரயில் புறப்பட்டபோது ஓடிச்சென்று ஏற முயன்றார். அப்போது தவறி கீழே விழுந்தார். ரயில் சக்கரம் அவரது இரு கால்களிலும் ஏறியது. அருகில் இருந்தவர்கள் அவரை மீட்டு 108 ஆம்புலன்ஸ் மூலம் குளித்தலை அரசு மாவட்ட தலைமை மருத்துவமனையில் சேர்த்தனர். சிகிச்சையின்போது அவர் உயிரிழந்தார். உடல் பிரேத பரிசோதனைக்காக மருத்துவமனை பிரேத கிடங்கில் வைக்கப்பட்டுள்ளது. கரூர் ரயில்வே போலீசார் விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 குளித்தலையில் ரயிலில் ஏற முயன்ற டெய்லர் உயிரிழப்பு\n\n📰 முழு விவரம்:\nகுளித்தலை மீன்கார தெருவைச் சேர்ந்த சுகுமார், கரூரில் உள்ள டெக்ஸ்டைல் கடையில் டெய்லராகப் பணி செய்து வந்தார். நேற்று காலை வேலைக்குச் செல்வதற்காக ரயில் நிலையத்துக்கு வந்தார். ரயில் புறப்படவே ஓடிச்சென்று ஏற முயன்றபோது தவறி கீழே விழுந்தார். ரயில் சக்கரம் அவரது இரு கால்களிலும் ஏறியது.\nஅருகில் இருந்தவர்கள் அவரை மீட்டு 108 ஆம்புலன்ஸ் மூலம் குளித்தலை அரசு மாவட்ட தலைமை மருத்துவமனையில் அனுமதித்தனர். சிகிச்சையின்போது அவர் உயிரிழந்தார்.\n📍 இடம்: குளித்தலை ரயில் நிலையம், குளித்தலை\n👮 நடவடிக்கை: கரூர் ரயில்வே போலீசார் விசாரணை நடத்தி வருகின்றனர்\n🏥 உடல்: பிரேத பரிசோதனைக்காக குளித்தலை அரசு மருத்துவமனை பிரேத கிடங்கில் உள்ளது\n👨‍👩‍👧‍👦 குடும்பம்: மனைவி, ஒரு மகன், ஒரு மகள்\n\nKulithalai train accident tailor dies | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu railway police officer in khaki stands beside the track at Kulithalai railway station, looking down the rails while a passenger train waits at the platform in the morning sun. Seen from behind at a distance, the platform is clean and quiet with a few people in shirts, sarees and salwars standing back at a respectful distance. The train is a long row of red and white carriages with its doors closed, and the rails gleam in the bright morning light. Colours are vivid but natural: the carriages' red paint, green trees beyond the platform, a clear deep-blue sky with a few clouds. The mood is calm and respectful, with softer daylight and muted tones, sharp detail. Shot with a professional DSLR, 35 mm, eye level, the main train and officer large and centred, a clean foreground of yellow platform edge. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the platform edge and the gap between the train and the platform at Kulithalai railway station, where a rail track runs beside worn concrete and a yellow safety line painted on the platform. Empty platform surface, a few footprints in the dust, and the steel wheels of a stationary passenger train visible at the edge of the frame. Morning light falls across the concrete, with strong shadows and warm tones on the rails. No people are prominent, the mood is sombre and quiet, colours muted but still clear. Shot with a professional DSLR, 35 mm, slightly high angle, the platform edge and rail large and centred. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/taylor-falls-to-death-while-boarding-train/4402168",
+   "published": "2026-12-13T07:01:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 42 ('குளித்தலை மீன்கார தெருவை சேர்ந்தவர் சுகுமார், 42.')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/ac6b4145097cea04.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/eaa6da40f8b06744.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "தொடர் மழையால் வெங்கமேட்டில் செங்கரும்பு விற்பனை குவிந்தது",
+   "english_headline": "Continuous rain brings good yield; red sugarcane piles up for sale at Vengamedu near Karur ahead of Pongal",
+   "category": "Weather & Agriculture",
+   "location": "Vengamedu, near Karur, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விவசாயம்",
+    "loc": "வெங்கமேடு, கரூர்",
+    "hl1": "வெங்கமேட்டில் செங்கரும்பு குவிப்பு",
+    "hl2": "ஒரு ஜோடி ரூ.60 முதல் ரூ.80",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "கரூர் அருகே வெங்கமேட்டில் செங்கரும்பு விற்பனைக்கு",
+       "தொடர் மழையால் நல்ல விளைச்சல் கிடைத்துள்ளது",
+       "பொங்கல் பண்டிகைக்காக விவசாயிகள் சாகுபடி செய்தனர்"
+      ]
+     },
+     {
+      "title": "விலை நிலவரம்",
+      "lines": [
+       "ஒரு ஜோடி கரும்பு <b>ரூ.60 முதல் ரூ.80</b> வரை விற்பனை",
+       "கடந்த ஜனவரியில் <b>ரூ.100 முதல் ரூ.150</b> வரை விற்றது",
+       "ஒரு மாதம் முன்பே விற்பனைக்கு வந்துள்ளது"
+      ]
+     },
+     {
+      "title": "ஏன் முன்கூட்டியே?",
+      "lines": [
+       "வழக்கமாக பொங்கலுக்கு ஒரு வாரம் முன்புதான் அறுவடை",
+       "ஆகஸ்ட் முதல் மழை பெய்ததால் விளைச்சல் அதிகம்",
+       "கொல்லிமலை, திருச்சி, ஈரோடு பகுதிகளிலும் விளைச்சல் நன்று"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "வெங்கமேட்டில் செங்கரும்பு விற்பனைக்கு குவிந்துள்ளது. ஒரு ஜோடி கரும்பு ரூ.60 முதல் ரூ.80 வரை விற்கப்படுகிறது. கடந்த ஜனவரி பொங்கலின்போது இதே கரும்பு ரூ.100 முதல் ரூ.150 வரை விற்றது. பொங்கல் பண்டிகை ஜனவரி 14ஆம் தேதி கொண்டாடப்படுகிறது. வழக்கமாக அறுவடை பொங்கலுக்கு ஒரு வாரம் முன்புதான் நடைபெறும். இந்த ஆண்டு ஆகஸ்ட் முதல் பெய்த தொடர் மழையால் விளைச்சல் நன்றாக இருந்தது. இதனால் விவசாயிகள் முன்கூட்டியே அறுவடை செய்து விற்பனைக்கு அனுப்பியுள்ளனர். நாமக்கல் மாவட்டம் கொல்லிமலை, திருச்சி, ஈரோடு பகுதிகளிலும் நல்ல விளைச்சல் கிடைத்துள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🎋 வெங்கமேட்டில் செங்கரும்பு குவிப்பு: ஒரு ஜோடி ரூ.60 முதல் ரூ.80\n\n📰 முழு விவரம்:\nபொங்கல் பண்டிகை நெருங்கும் நிலையில், கரூர் அருகே வெங்கமேட்டில் செங்கரும்பு விற்பனைக்கு குவிக்கப்பட்டுள்ளது. தொடர் மழையால் நல்ல விளைச்சல் கிடைத்ததால் விவசாயிகள் அறுவடை செய்து விற்பனைக்கு அனுப்பியுள்ளனர்.\nவழக்கமாக பொங்கலுக்கு ஒரு வாரம் முன்புதான் அறுவடை நடைபெறும். ஆகஸ்ட் முதல் பெய்த மழையால், கொல்லிமலை, திருச்சி, ஈரோடு பகுதிகளிலும் விளைச்சல் எதிர்பார்த்ததை விட நன்றாக உள்ளது.\n💰 விலை: ஒரு ஜோடி கரும்பு ரூ.60 முதல் ரூ.80 வரை\n💰 கடந்த ஜனவரி பொங்கலின்போது: ஒரு ஜோடி ரூ.100 முதல் ரூ.150 வரை\n🗓️ பொங்கல்: ஜனவரி 14\n\nSugarcane piled up for sale at Vengamedu Karur | Karur news\n📍 வெங்கமேடு, கரூர் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A heap of freshly harvested red sugarcane stalks piled high at the Vengamedu trading yard near Karur, with traders in shirts and veshtis tying bundles of canes in pairs ahead of Pongal. The place is an open-air roadside market yard on the outskirts of Karur town, with a few tall palm trees and green paddy fields behind a low compound wall. Several farmers and traders, seen from behind and far away, lift canes onto a lorry and stack them in tall red-and-green heaps; a few bunches of yellow turmeric with leaves sit at the edge of the pile. It is bright morning light after a rain, with a clear deep-blue sky and a few white clouds, and the wet canes glisten with vivid colour. Shot with a professional DSLR, 35 mm, eye level, the main heap large and centred with a clean simple foreground of wet earth. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of bundles of red sugarcane tied in pairs with straw rope, resting on a wet concrete platform at the Vengamedu market yard near Karur. Each cane has deep red and green skin with visible rings and leaf tufts, and a few drops of rain water glisten on the stalks. Behind them, a trader's hand in a white shirt sorts a pair, slightly blurred, and a small heap of yellow turmeric bunches sits at the edge of the frame. The light is warm golden-hour sunlight with a clear sky, strong highlights and rich shadows, giving vivid natural colours of red, green and yellow. Shot with a professional DSLR, 35 mm, slightly high angle, the canes large and centred on a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/heavy-rains-lead-to-good-yield/4402169",
+   "published": "2026-12-13T07:01:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/e635dac0f85622ec.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/6f5801aa7afec22e.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "குளித்தலை அருகே மனைவி மாயம்: மாமனார் புகார்",
+   "english_headline": "Wife missing near Kulithalai after night shift; father-in-law files complaint with Balavidudhi police",
+   "category": "Crime & Safety",
+   "location": "Kulithalai taluk (Kunnudaiyan Goundampatti, Keeranur panchayat), Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மாயம் புகார்",
+    "loc": "கீரனூர் பஞ்., குளித்தலை",
+    "hl1": "குளித்தலை அருகே பெண் மாயம்",
+    "hl2": "மாமனார் புகார்; போலீசார்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "குளித்தலை அடுத்த கீரனூர் பஞ்சாயத்தில் பெண் காணாமல் போனார்",
+       "குன்னுடையான் கவுண்டம்பட்டியைச் சேர்ந்த சரண்யா, 30",
+       "கூடலூரில் உள்ள தனியார் மில்லில் வேலை பார்த்தவர்"
+      ]
+     },
+     {
+      "title": "எப்போது?",
+      "lines": [
+       "டிசம்பர் 9ஆம் தேதி காலை 10 மணிக்கு வீட்டுக்கு வந்தார்",
+       "சிறிது நேரம் தூங்கிய பின் தோட்டத்துக்கு வருமாறு மாமனார்",
+       "மாலை 4:30 மணிக்கு வீட்டில் பார்த்தபோது காணவில்லை"
+      ]
+     },
+     {
+      "title": "போலீஸ் விசாரணை",
+      "lines": [
+       "பல இடங்களில் தேடியும் எந்தத் தகவலும் கிடைக்கவில்லை",
+       "மாமனார் மாணிக்கம் அளித்த புகாரின்படி விசாரணை நடக்கிறது",
+       "விசாரணை பாலவிடுதி போலீசார் வசம் உள்ளது"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குளித்தலை அருகே ஒரு பெண் காணாமல் போனார். கீரனூர் பஞ்சாயத்து, குன்னுடையான் கவுண்டம்பட்டியைச் சேர்ந்த சரண்யா, என்பவர் மாயமானார். அவர் கூடலூரில் உள்ள தனியார் மில்லில் இரவு நேர வேலைக்குச் சென்று வருபவர். டிசம்பர் 9ஆம் தேதி காலை 10 மணிக்கு வீட்டுக்கு வந்த அவரிடம், கொஞ்ச நேரம் தூங்கிவிட்டு தோட்டத்துக்கு வருமாறு மாமனார் கூறிவிட்டுச் சென்றார். மாலை 4:30 மணிக்கு வீட்டுக்குத் திரும்பியபோது சரண்யா இல்லை. பல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை. இது குறித்து மாமனார் மாணிக்கம் அளித்த புகாரின்படி, பாலவிடுதி போலீசார் விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "👩 குளித்தலை அருகே இரவு வேலைக்குச் சென்ற பெண் மாயம்: மாமனார் புகார்\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த கீரனூர் பஞ்சாயத்து, குன்னுடையான் கவுண்டம்பட்டியைச் சேர்ந்தவர் மாணிக்கம், 61. விவசாயக் கூலித் தொழிலாளி. இவரது மகன் சுப்பிரமணி உடல்நிலை சரியில்லாததால் வீட்டில் இருந்து வருகிறார். சுப்பிரமணியின் மனைவி சரண்யா, கூடலூரில் உள்ள தனியார் மில்லுக்கு வேலைக்குச் சென்று வருகிறார். இவர்களுக்கு மூன்று குழந்தைகள் உள்ளனர்.\nவழக்கம்போல் இரவு நேர வேலைக்குச் சென்று விட்டு, டிசம்பர் 9ஆம் தேதி காலை 10 மணிக்கு வீட்டுக்கு வந்த சரண்யாவிடம், கொஞ்ச நேரம் தூங்கிவிட்டு தோட்டத்துக்கு வருமாறு மாமனார் கூறிவிட்டுச் சென்றார். மாலை 4:30 மணிக்கு வீட்டில் பார்த்தபோது சரண்யா காணவில்லை. பல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை.\nஇது குறித்து மாமனார் மாணிக்கம் அளித்த புகாரின்படி பாலவிடுதி போலீசார் விசாரித்து வருகின்றனர்.\n\nKulithalai woman missing after night shift, father-in-law complaint | Karur news\n📍 கீரனூர் பஞ்., குளித்தலை, கரூர் மாவட்டம் | 13 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu police constable in khaki uniform stands at the gate of a village house in Kunnudaiyan Goundampatti, Kulithalai taluk, Karur district, while an elderly farm labourer in a white shirt and veshti, seen from behind, speaks with him near a rural compound wall. Behind them is a simple brick house with a tiled roof and a cement doorstep, and a few coconut palms and paddy fields stretch across the background under bright morning sun. The people are seen from behind and at a distance, and the scene is framed with the house and the officer large and central. Colours are rich and natural: the green of the palms and fields, the warm terracotta roof, the khaki uniform and white veshti. Calm, respectful mood with softer daylight and muted tones, still sharp and clear. Shot on a professional DSLR with a 35 mm lens at eye level, the main subject large and in the centre, with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a folded cotton saree left on a cement doorstep of a village house in Kulithalai taluk, Karur district, with a pair of plain rubber slippers placed beside it and a small brass water pot nearby. Soft, warm morning light falls across the textured saree in muted but vivid tones, with a faint shadow of the doorframe behind. The surrounding area shows the edge of a green banana plant and dry earth at the threshold of a rural house. The mood is quiet and sombre, with calm, muted colours and gentle daylight, still crisp and detailed. Shot on a professional DSLR with a 35 mm lens at a slightly high angle, the saree and slippers large and central in the frame with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide view of a quiet village lane in Keeranur panchayat, Karur district, with a few low houses, a concrete electric pole and a row of coconut trees along the side. In the distance, two people in plain clothes walk away from the camera toward a small paddy field, seen from behind and far off. Clear deep-blue sky with a few clouds, bright morning sun casting soft shadows on the dusty lane. Colours are vivid but natural: the green fields, the whitewashed walls and the earthy brown path. The mood is calm and respectful, with softer daylight and muted tones, still sharp and clear. Shot on a professional DSLR with a 35 mm lens from a slightly high eye-level angle, the lane leading toward the centre of the frame, with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/daughter-in-law-goes-missing-father-in-law-files-complaint/4402182",
+   "published": "2026-12-13T07:06:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('மருமகள் மாயம்; மாமனார் புகார்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown; caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402156 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 8 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797116840/karur360/pdpk4uesmqgmuexj2nnk.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797116849/karur360/uk6jchwfhazsj1gejfug.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/6ab219c134f951df.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/4efb027103f982e3.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261213/9e41c0117da8decc.jpg#ai"
    ]
   }
  ]
