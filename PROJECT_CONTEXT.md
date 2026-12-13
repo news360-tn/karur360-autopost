@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `58ad2a2` | AI Illustration label (owner 13 Dec 09:34/09:36): back to its original size and look on every reel with an AI picture (the night's small style undone, same place); the carousel's slides and cover now carry it too when their picture is AI-made |
+| 2026-12-13 | `048c771` | stories shared / Instagram pause |
 | 2026-12-13 | `38d61b2` | Reels 40-60 s enforced (owner 13 Dec: Erode RN-723/724, Karur RN-542, Trichy RN-465 posted at 58-64 words): a voice script short of the 40-60 s rule is held and autofix rewrites it; the 66-word minimum asks only what the article has (a short notice is never padded) |
 | 2026-12-13 | `3005b51` | powercut: notices written |
 | 2026-12-13 | `b53bed3` | facebook RN-527 |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `fd1a358` | powercut: notices written |
 | 2026-12-13 | `66b6f09` | stories shared / Instagram pause |
 | 2026-12-13 | `be784af` | stories shared / Instagram pause |
-| 2026-12-13 | `bd32327` | stories shared / Instagram pause |
-| 2026-12-13 | `a3dc501` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
