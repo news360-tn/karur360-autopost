@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `121c09e` | Viral news pattern (owner 13 Dec): specific headline (soft check), targeted send line in voice + caption, caption key lines first, save / follow-up lines, 5 tags page-city-topic-area-Tamil, sends per reach in the learning engine |
+| 2026-12-13 | `7f8001a` | powercut: notices written |
+| 2026-12-13 | `8f53a13` | stories shared / Instagram pause |
 | 2026-12-13 | `e9c62e5` | autofix: corrected held news |
 | 2026-12-13 | `bb1b9c0` | Evening reserve (before 17:00 at most 20 - reserve normal reels; the rest posts 17:00-23:30, reserve from this page's views) + power-cut check at :15 / :45 IST (owner 13 Dec) |
 | 2026-12-13 | `594dfe3` | facebook RN-553 |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `9ca9a9d` | Power-cut share headline keeps a big-town lead (most-shared cuts of 14 days opened with a big town) |
 | 2026-12-13 | `c7442ac` | stories shared / Instagram pause |
 | 2026-12-13 | `eb7a11d` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
-| 2026-12-13 | `be2dd74` | powercut: notices written |
-| 2026-12-13 | `d12be46` | stories shared / Instagram pause |
-| 2026-12-13 | `af0eac0` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
