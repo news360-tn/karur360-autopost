@@ -87,6 +87,21 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `1446e7e` | rasipalan / கிளி ஜோசியம்: starts 5:00 AM IST (owner 14 Dec) - same content, format and sources |
+| 2026-12-13 | `c5164a7` | stories shared / Instagram pause |
+| 2026-12-13 | `409e867` | stories shared / Instagram pause |
+| 2026-12-13 | `42588bc` | stories shared / Instagram pause |
+| 2026-12-13 | `d5be73f` | stories shared / Instagram pause |
+| 2026-12-13 | `4ab78fa` | stories shared / Instagram pause |
+| 2026-12-13 | `5a7859e` | stories shared / Instagram pause |
+| 2026-12-13 | `b209601` | stories shared / Instagram pause |
+| 2026-12-13 | `3b6a5dc` | stories shared / Instagram pause |
+| 2026-12-13 | `b8c9025` | stories shared / Instagram pause |
+| 2026-12-13 | `a363da3` | stories shared / Instagram pause |
+| 2026-12-13 | `3ce8154` | stories shared / Instagram pause |
+| 2026-12-13 | `c34e76d` | stories shared / Instagram pause |
+| 2026-12-13 | `0a93a01` | stories shared / Instagram pause |
+| 2026-12-13 | `e1b0784` | stories shared / Instagram pause |
 | 2026-12-13 | `10e4ca3` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
 | 2026-12-13 | `24f8325` | stories shared / Instagram pause |
 | 2026-12-13 | `a1a44dc` | stories shared / Instagram pause |
@@ -102,19 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `09f2e8a` | Power cuts (owner 13 Dec, Coimbatore RN-1181): one story per cut day and per district (a notice read substation by substation, built from the notice, no AI text); opening '<district> <main area> பகுதியில் நாளை மின்தடை'; area count, not substations; owner pictures always; cut-day date chip; both days named; never an officer's name; 5 tags; RN-1181 notice as a test fixture |
 | 2026-12-13 | `b2b9e3b` | stories shared / Instagram pause |
 | 2026-12-13 | `57aaa2d` | stories shared / Instagram pause |
-| 2026-12-13 | `3defdf6` | stories shared / Instagram pause |
-| 2026-12-13 | `d6a5b81` | stories shared / Instagram pause |
-| 2026-12-13 | `74cfab6` | powercut: notices written |
-| 2026-12-13 | `79d0293` | stories shared / Instagram pause |
-| 2026-12-13 | `d1f5096` | autofix: corrected held news |
-| 2026-12-13 | `aad33b0` | stories shared / Instagram pause |
-| 2026-12-13 | `f3c1b83` | stories shared / Instagram pause |
-| 2026-12-13 | `90cef77` | stories shared / Instagram pause |
-| 2026-12-13 | `d1b163a` | stories shared / Instagram pause |
-| 2026-12-13 | `289cfc6` | stories shared / Instagram pause |
-| 2026-12-13 | `adab919` | powercut: notices written |
-| 2026-12-13 | `76e7b50` | stories shared / Instagram pause |
-| 2026-12-13 | `e41ca50` | stories shared / Instagram pause |
-| 2026-12-13 | `01fcb8c` | powercut: daily report |
-| 2026-12-13 | `fe84b92` | powercut: notices written |
 <!-- recent-changes:end -->
