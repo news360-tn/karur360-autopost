@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `b415c64` | Bridge timeout/500 retried once, never crashes the run; English words in the voice written in Tamil letters (english_in_voice) |
+| 2026-12-13 | `baa2f5a` | stories shared / Instagram pause |
 | 2026-12-13 | `a8bb275` | அருகே rule: bigger place first (rules.md + validator), owner 13 Dec viewer comment |
 | 2026-12-13 | `15bab00` | stories shared / Instagram pause |
 | 2026-12-13 | `1d81bb9` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `cf073d6` | stories shared / Instagram pause |
 | 2026-12-13 | `4b84153` | facebook RN-545 |
 | 2026-12-13 | `533f223` | posted RN-545 |
-| 2026-12-13 | `3a8ff8f` | stories shared / Instagram pause |
-| 2026-12-13 | `4a8449b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
