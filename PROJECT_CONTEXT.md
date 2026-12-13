@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `e402b4f` | Party names (owner 13 Dec 10:05): said as ONE word in the voice (திமுக, அதிமுக, தவெக, பாஜக ... - was 'தி மு க'); English-letter ones stay letter by letter (இ பி எஸ், சி பி எம்); one undotted form on screen, headline and caption (தி.மு.க. / அ.இ.அ.தி.மு.க. -> திமுக / அதிமுக, cut பா.ஜ. -> பாஜக); மா.கம்யூ. / இ.கம்யூ. -> மார்க்சிஸ்ட் / இந்திய கம்யூனிஸ்ட் (screen: சிபிஎம் / சிபிஐ); rules.md, writer autofix and stories written earlier |
+| 2026-12-13 | `ffe32c5` | stories shared / Instagram pause |
+| 2026-12-13 | `e60f9e2` | powercut: notices written |
 | 2026-12-13 | `97f067b` | Voice numbers (owner 13 Dec, Tirupur RN-717 'same words heard again and again'): phone / landline / toll-free / 6+ digit codes read digit by digit; clock minutes 'இரண்டு மணி இரண்டு நிமிடம்' (was 'இரண்டு இரண்டு'); two-digit decimals as a number (7.44 -> ஏழு புள்ளி நாற்பத்து நான்கு); a failed voice try never leaves an old line; contact numbers stay in the caption (rules.md + validator) |
 | 2026-12-13 | `c283a7c` | stories shared / Instagram pause |
 | 2026-12-13 | `b3e25da` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `a5d9c0b` | posted RN-544 |
 | 2026-12-13 | `d52ddbb` | stories shared / Instagram pause |
 | 2026-12-13 | `18fee73` | stories shared / Instagram pause |
-| 2026-12-13 | `2c154b0` | facebook RN-543 |
-| 2026-12-13 | `82f9438` | posted RN-543 |
-| 2026-12-13 | `735998f` | pick: written and posted |
 <!-- recent-changes:end -->
