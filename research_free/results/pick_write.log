@@ -1,18 +1,23 @@
-writing [N]: வேகத்தடைக்கு வண்ணம் பூசப்படுமா?
+writing [N]: நகரத்தார் சங்கம் சார்பில் பிள்ளையார் நோன்பு விழா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: அரவக்குறிச்சியில் பருத்தி கொள்முதல் நிலையம் அமைக்க வேண்டுகோள
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: மார்கழி தொடங்கவுள்ள நிலையில் கோலப்பொடி விற்பனை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: கள் மீதான தடையை நீக்க கள் இயக்கம் வலியுறுத்தல்
-writing [N]: ரூ.16 லட்சத்திற்கு பருத்தி வர்த்தகம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok gemini/gemini-3.6-flash (17s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (18s)
+fail gemini/gemini-3.6-flash: Expecting ',' delimiter: line 1 column 1029 (char 1028)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3.6-flash (20s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4402155 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440215520261213065806 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
@@ -20,25 +25,41 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (5s)
+ok gemini/gemini-3.6-flash (17s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (14s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4402155 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440215520261213065806 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (4s)
 factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
+attempt 2 gemini/gemini-3.6-flash: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.5-flash (24s)
-attempt 1 gemini/gemini-3.5-flash: 5 problems
-  place opening: tamil_headline starts with the small place 'மூலனூர்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே மூலனூர்', 'CITY மூலனூர்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: hl1 starts with the small place 'மூலனூர்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே மூலனூர்', 'CITY மூலனூர்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  numbers not found in the article: 1617676
-  hl1 (the first headline on screen) must name the place 'அரவக்குறிச்சி', e.g. 'அரவக்குறிச்சி: ...' or 'அரவக்குறிச்சி-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17,676 ('181.10 குவிண்டால் பருத்தி, 16 லட்சத்து, 17,676 ரூபாய்க்கு ஏல')
+fail gemini/gemini-3.5-flash: Expecting ',' delimiter: line 1 column 1026 (char 1025)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (9s)
+proofread rejected (4 problems)
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 longer than 28 characters
+  slide 3 title longer than 18 characters
+  caption needs 5 hashtags (Instagram max), has 7
+viral: caption - அரவக்குறிச்சியில் பருத்தி கொள்முதல் நிலையம் அமைக்க விவசாயிகள் கோரிக்கை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (13s)
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4402155 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440215520261213065806 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
@@ -46,110 +67,114 @@ too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok gemini/gemini-3-flash-preview (9s)
-proofread rejected (3 problems)
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-viral: voice send line, caption - கரூரில் வேகத்தடைக்கு வண்ணம் பூசப்படாததால் விபத்து அபாயம்: மஞ்சள் வண்ணம் பூச கோரி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (4s)
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok gemini/gemini-3.6-flash (35s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  numbers not found in the article: 6
-  hl1 (the first headline on screen) must name the place 'கரூர்', e.g. 'கரூர்: ...' or 'கரூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4402155 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440215520261213065806 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  headline specifics: the headline uses the vague word 'பொருட்கள்' but the article names the specifics (கார்) - put the most striking one or two in tamil_headline (e.g. '250 கிராம் கஞ்சா, அரிவாள் பறிமுதல்', '26 யானைகள்', 'பொள்ளாச்சி பெண்கள் உட்பட 8 பேர் கைது'); for a scheme / civic work lead with what people gain ('குடிநீர் தட்டுப்பாடு தீரும்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft says the festival is held 'நாளை' (tomorrow) and gives the date as December 15, 2026 (Tuesday), but the article only says the festival is on the 15th of the month; the article's own dateline is 11-12-2026, so 'நாளை' (tomorrow) is an invented timing, and the year and weekday are not stated in the article.
+  The reel_script and captions say the 21-day fast ends on the festival day, which matches the article, but the article says the fast starts on Karthigai Deepam and ends on the 21st day; the draft's 'Karthigai Deepam' timing is consistent, however the phrase 'சஷ்டி திதியும் சதய நட்சத்திரமும்' in the caption is stated as a general rule, not as a fact about the 15th, so this is acceptable.
+  The reel_script omits the article's named organisers (Nagarathar Sangam president Senthilnathan and treasurer Kumarappan) and the secretary Melai Palaniappan's statement context; it only says 'நகரத்தார் சங்கத் தலைவர், செயலாளர் மற்றும் நிர்வாகிகள்' which is a vague substitution for the named people and is not an error but drops the key actor names.
+  The slides_spec claims the event is organised by 'கரூர் நகரத்தார் சங்கம்' and says 'ஐதீகம்' for the belief, which is a wording change rather than a new fact, but the slide line 'பக்தர்கள் திரளாகப் பங்கேற்க அழைப்பு' (call for devotees to attend in large numbers) is an invented call to action not present in the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4402155 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440215520261213065806 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('கார்த்திகை தீபத் திருநாளில் பிள்ளையார் விரதம் தொடங்கி, 21ம் ')
+image match: True The photo shows a group of Indian farmers standing together in a cotton field, which visually aligns with a story about 
 Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  known issue meta_article: cards talks about the article instead of the news ('செய்தியில் இல்லை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  place opening: reel_script starts with the small place 'மூலனூர்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே மூலனூர்', 'CITY மூலனூர்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  place opening: hl1 starts with the small place 'மூலனூரில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே மூலனூரில்', 'CITY மூலனூரில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-  numbers not found in the article: 1617
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): அரவக்குறிச்சி ('அரவக்குறிச்சி:மூலனூர் ஒழுங்குமுறை விற்பனை கூடத்தில், 16 லட்ச'); 17,676 ('181.10 குவிண்டால் பருத்தி, 16 லட்சத்து, 17,676 ரூபாய்க்கு ஏல')
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Unpainted speed bump on Karur highway br'
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 (the first headline on screen) must name the place 'கரூர்', e.g. 'கரூர்: ...' or 'கரூர்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4402598 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 27 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0038","first":"RN-557"}
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'அரவக்குறிச்சி அருகே மூலனூரில் பருத்தி ஏலம்' -> 'அரவக்குறிச்சி அருகே பருத்தி ஏலம்'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4402155 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 440215520261213065806 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கரூரில் மார்கழி தொடக்கம்: வண்ணக் கோலப்பொடி விற்பனை சூடு பிடிப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+images made: 3 for 'Farmers in Aravakurichi demand cotton pr'
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The article says the festival is on the 15th (in the Tamil month, without naming December), but the draft states 'டிசம்பர் 15' (December 15) in the reel_script, slides_spec hl2 and caption date line; the month is not stated in the article and this is an invented detail.
+  The article does not state that the festival is held on the 21st day of the fast; the draft's reel_script says 'விரதம் தொடங்கி, 21ஆம் நாளில் நோன்பு நிறைவு பெறுவது' which is consistent, but the 'Karthigai Deepam' line in slides_spec is presented as the reason for the event date, a causal link not made in the article.
+  The reel_script states the festival 'தொடங்கும்' at 6 PM, which is accurate, but the caption says 'அதன்படி கரூர் அழகம்மை மஹாலில் மாலை 6 மணிக்கு விழா நடக்கிறது' merging the fasting-cycle explanation with the venue and time into one sentence, mixing two facts (the tradition and the specific event) together.
+  The reel_script's statement that the sacred items are 'ஏலம் எடுத்தால் அடுத்த நோன்புக்குள் வேண்டுதல் நிறைவேறும் என்பது பக்தர்களின் நம்பிக்கை' is accurate, but the slides_spec line 'கரூர் நகரத்தார் சங்கம் சார்பில் நடக்கிறது' under 'எங்கே?' mixes the venue question with the organiser fact.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The article says the festival is on the 15th (in the Tamil month, without naming December), but the draft states 'டிசம்பர் 15' (December 15) in the reel_script, slides_spec hl2 and caption date line; the month is not stated in the article and this is an invented detail.
+  fact-check: The article does not state that the festival is held on the 21st day of the fast; the draft's reel_script says 'விரதம் தொடங்கி, 21ஆம் நாளில் நோன்பு நிறைவு பெறுவது' which is consistent, but the 'Karthigai Deepam' line in slides_spec is presented as the reason for the event date, a causal link not made in the article.
+  fact-check: The reel_script states the festival 'தொடங்கும்' at 6 PM, which is accurate, but the caption says 'அதன்படி கரூர் அழகம்மை மஹாலில் மாலை 6 மணிக்கு விழா நடக்கிறது' merging the fasting-cycle explanation with the venue and time into one sentence, mixing two facts (the tradition and the specific event) together.
+  fact-check: The reel_script's statement that the sacred items are 'ஏலம் எடுத்தால் அடுத்த நோன்புக்குள் வேண்டுதல் நிறைவேறும் என்பது பக்தர்களின் நம்பிக்கை' is accurate, but the slides_spec line 'கரூர் நகரத்தார் சங்கம் சார்பில் நடக்கிறது' under 'எங்கே?' mixes the venue question with the organiser fact.
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0438","first":"RN-560"}
 posting job started at once
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
-viral: caption - கரூர் மாவட்டம் அரவக்குறிச்சி அருகே மூலனூரில் ரூ.16 லட்சத்துக்கு பருத்தி வர்த்தகம
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  slides must have 3 or 4 items
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4402598 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 27 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
-viral: caption - கரூர்: கள் மீதான தடையை நீக்க கள் இயக்கம் வலியுறுத்தல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Cotton trade worth Rs.16 lakh held at Mo'
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0039","first":"RN-558"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The headline adds the month 'டிசம்பர்' (December), which is not stated in the article; the article only gives the day 15 and time 6 PM.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The headline adds the month 'டிசம்பர்' (December), which is not stated in the article; the article only gives the day 15 and time 6 PM.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கரூர் அழகம்மை மஹாலில் பிள்ளையார் நோன்பு விழா: டிசம்பர் 15 மாலை 6 மணி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+image match: True The image shows a street vendor selling colorful powder packets on a cart near a temple gopuram with women in traditiona
 Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Colour kolam powder sales pick up in Kar'
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0438","first":"RN-561"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 29 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 3 for 'Karur: Kal Iyakkam demands lifting the b'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0039","first":"RN-559"}
+carousel news: one wide picture made for 'Pillaiyar Nombu festival at Azhagammai M'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0438","first":"RN-562"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://pukaarpetti.dailythanthi.com/transportation/news-69334
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cotton-trade-for-rs-16-lakh/4402149
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-movement-calls-for-the-lifting-of-the-ban-on/4402192
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cola-powder-sale-to-begin-in-margazhi/4402172
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/pillaiyar-fasting-festival-on-behalf-of-nagarathar-association/4402167
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/request-for-setting-up-of-cotton-procurement-station-at-aravakurichi/4402196
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://pukaarpetti.dailythanthi.com/transportation/news-693
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+carousel news (low-interest): wide picture for 'Pillaiyar Nombu festival at Azhagammai M'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
