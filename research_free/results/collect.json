@@ -3,8 +3,8 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/thirukalyanam-kolakalam/4403022",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/union-office-bearers-meet/4403018",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/relative-of-executive-officer-charged-with-sexual-harassment-at-town-punj-office/4403730",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cold-wave-grips-aravakurichi-region/4403043",
   "candidate filter: collected=2",
   "to write: 2 Karur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
@@ -14,7 +14,7 @@
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
   "filed: 2 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
@@ -24,171 +24,168 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (15s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~19442 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21470 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3266 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3300 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4056 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok gemini/gemini-3-flash-preview (57s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~20186 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2650 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 503: {\"error\":{\"message\":\"Service unavailable. Visit https://groqstatus.com/ to see if there is an activ",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3047 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2627 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/allam-2-7b: groq allam-2-7b 503: {\"error\":{\"message\":\"Service unavailable. Visit https://groqstatus.com/ to see if there is an activ",
-  "switching away from groq/allam-2-7b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_genera",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூரில் உடலுழைப்பு தொழிலாளர் சங்க ஆலோசனைக் கூட்டம்: டிசம்பர் 19 வரை பிரசாரம்",
-   "english_headline": "Karur AITUC manual workers union meeting plans campaign across 10 places till 19 Dec, closing event at Velayuthampalayam on 20 Dec",
-   "category": "Civic Issues",
-   "location": "Karur town, Karur district",
-   "importance": "Low",
+   "tamil_headline": "அரவக்குறிச்சியில் கடும் குளிர்: விவசாயிகள் வெளியே செல்ல முடியாமல் தவிப்பு",
+   "english_headline": "Severe cold in Aravakurichi: farmers struggle to go out early morning, daily income hit",
+   "category": "Weather & Agriculture",
+   "location": "Aravakurichi and surrounding areas, Karur district (Thokkupatti Pudur near Chinnadharapuram)",
+   "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "தொழிலாளர் சங்கம்",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் தொழிலாளர் சங்க ஆலோசனைக் கூட்டம்",
-    "hl2": "டிசம்பர் 19 வரை பிரசாரம்",
+    "cat": "கடும் குளிர்",
+    "loc": "அரவக்குறிச்சி",
+    "hl1": "அரவக்குறிச்சியில் கடும் குளிர்",
+    "hl2": "விவசாயிகள் தவிப்பு",
     "slides": [
      {
-      "title": "கூட்டம் எங்கே?",
+      "title": "நிலவரம்",
       "lines": [
-       "கரூர் மாவட்ட உடல் உழைப்பு தொழிலாளர் சங்கம் (ஏ.ஐ.டி.யு.சி.)",
-       "கவுரவ தலைவர் நாட்ராயன் தலைமையில் சங்க அலுவலகத்தில் நடந்தது"
+       "அரவக்குறிச்சி, சுற்றுவட்டாரத்தில் கடும் குளிர்",
+       "கடந்த சில நாட்களாக குளிர் அதிகரிப்பு",
+       "அதிகாலையில் இயல்பு வாழ்க்கை பாதிப்பு"
       ]
      },
-     {
-      "title": "பிரசாரம் எங்கே?",
-      "lines": [
-       "இன்று முதல் <b>19</b> வரை 10 இடங்களில் தொழிலாளர்களை",
-       "சின்னதாராபுரம், எல்லமேடு, பரமத்தி, கரூர், அரவக்குறிச்சி"
-      ]
-     },
-     {
-      "title": "நிறைவு விழா",
-      "lines": [
-       "<b>20</b> அன்று வேலாயுதம்பாளையத்தில் நிறைவு நாள் விழா",
-       "நிர்வாகிகள், தொண்டர்கள் பங்கேற்பது குறித்து முடிவு"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூரில் உடல் உழைப்பு தொழிலாளர் சங்கத்தின் ஆலோசனைக் கூட்டம் நடைபெற்றது. கரூர் மாவட்ட ஏ ஐ டி யு சி சங்கம் கூட்டத்தை நடத்தியது. கவுரவ தலைவர் நாட்ராயன் தலைமையில் சங்க அலுவலகத்தில் இந்தக் கூட்டம் நடந்தது. இன்று முதல் டிசம்பர் 19ஆம் தேதி வரை, 10 இடங்களில் தொழிலாளர்களைச் சந்தித்துக் கோரிக்கைகள் குறித்துப் பிரசாரம் செய்ய முடிவு செய்யப்பட்டது. சின்னதாராபுரம், எல்லமேடு, பரமத்தி, கரூர், அரவக்குறிச்சி, வெங்கமேடு உள்ளிட்ட இடங்களில் பிரசாரம் நடைபெறும். டிசம்பர் 20ஆம் தேதி வேலாயுதம்பாளையத்தில் நடைபெறும் நிறைவு நாள் விழாவில் நிர்வாகிகளும் தொண்டர்களும் பங்கேற்பர். கூட்டத்தில் மாவட்ட இந்திய கம்யூனிஸ்ட் செயலாளர் கலாராணி, ஏ ஐ டி யு சி மாவட்ட செயலாளர் வடிவேலன், நிர்வாகிகள் குப்புசாமி, சக்திவேல் உள்ளிட்டோர் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "📢 கரூரில் தொழிலாளர் சங்கம் 10 இடங்களில் பிரசாரம் தொடங்குகிறது\n\n📰 முழு விவரம்:\nகரூர் மாவட்ட உடல் உழைப்பு தொழிலாளர் சங்கம் (ஏ.ஐ.டி.யு.சி.) ஆலோசனைக் கூட்டம், கவுரவ தலைவர் நாட்ராயன் தலைமையில் சங்க அலுவலகத்தில் நடைபெற்றது.\nஇன்று முதல் டிசம்பர் 19ஆம் தேதி வரை சின்னதாராபுரம், எல்லமேடு, பரமத்தி, கரூர், அரவக்குறிச்சி, வெங்கமேடு உள்ளிட்ட 10 இடங்களில் தொழிலாளர்களைச் சந்தித்து கோரிக்கைகள் குறித்துப் பிரசாரம் செய்ய முடிவு செய்யப்பட்டது.\nடிசம்பர் 20ஆம் தேதி வேலாயுதம்பாளையத்தில் நடைபெறும் நிறைவு நாள் விழாவில் நிர்வாகிகளும் தொண்டர்களும் பங்கேற்பது குறித்தும் முடிவு செய்யப்பட்டது.\nகூட்டத்தில் மாவட்ட இந்திய கம்யூனிஸ்ட் செயலாளர் கலாராணி, ஏ.ஐ.டி.யு.சி. மாவட்ட செயலாளர் வடிவேலன், நிர்வாகிகள் குப்புசாமி, சக்திவேல் உள்ளிட்டோர் பங்கேற்றனர்.\n\nKarur AITUC workers union meeting, campaign till 19 Dec | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A group of union office bearers sits around a long wooden table in a plain whitish-walled union office in Karur town, discussing a printed campaign schedule laid out in front of them. Several men in white shirts and veshti sit on plastic chairs, some with red and green party flags leaning in the corner, and a framed portrait wall is kept soft and out of focus. Bright morning sunlight comes through a window and falls across the table, paper files and a few steel tumblers of water. The people are seen from behind or in profile, far enough to keep them unrecognisable, the scene rich with warm tones, a sharp clean frame, shot on a professional DSLR, 35 mm, eye level, the table and the papers in the centre of the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an open campaign schedule sheet on a wooden table in the union office, with pens, a steel tumbler and a red union flag folded beside it, blurred hands of men in white shirts resting on the table at the edge of the frame. Morning light from a window makes the paper bright and the wooden surface glow with warm tones, deep shadow in the background, crisp detail on the paper creases and the edges of the flag. Professional DSLR, 35 mm, slightly high angle, the sheet of paper large and centred, no readable text on it. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/union-office-bearers-meet/4403018",
-   "published": "2026-12-14T06:28:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402158 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/308496c20c31e61d.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/b85f1b4e87939672.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "குளித்தலை அருகே மருதூரில் வெங்கடாஜலபதி, பத்மாவதி திருக்கல்யாணம் கோலாகலம்",
-   "english_headline": "Venkatajalapathy and Padmavathi divine wedding celebrated with grandeur at Marudur near Kulithalai",
-   "category": "Temples & Events",
-   "location": "Melmarudur, Kulithalai taluk, Karur district",
-   "importance": "Low",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "கோவில் விழா",
-    "loc": "மேட்டுமருதூர், குளித்தலை",
-    "hl1": "மருதூரில் திருக்கல்யாண விழா கோலாகலம்",
-    "hl2": "நேற்று காலை நடைபெற்றது",
-    "slides": [
      {
       "title": "எங்கே?",
       "lines": [
-       "குளித்தலை அடுத்த மருதூர் டவுன் பஞ்சாயத்து",
-       "மேட்டுமருதூர் தெற்கு வீதி",
-       "வெங்கடாஜலபதி சுவாமி, பத்மாவதி தாயார் கோவில்"
+       "சின்னதாராபுரம் அருகே தொக்குப்பட்டிபுதூர் பகுதி",
+       "மக்கள் சாலையோரம் தீ மூட்டி குளிர் காய்கின்றனர்",
+       "அதிகாலை பனிப்பொழிவால் வெளியே செல்ல முடியவில்லை"
       ]
      },
      {
-      "title": "நிகழ்ச்சிகள்",
+      "title": "விவசாயிகள் நிலை",
       "lines": [
-       "நேற்று காலை யாக வேள்வி பூஜை நடைபெற்றது",
-       "சிறப்பு பூஜைக்குப் பின் திருக்கல்யாணம் நடைபெற்றது",
-       "சுற்றுப்பகுதி கிராம மக்கள் பங்கேற்றனர்"
-      ]
-     },
-     {
-      "title": "அன்னதானம்",
-      "lines": [
-       "விழாக்குழு சார்பில் பக்தர்களுக்கு அன்னதானம்",
-       "கோவில் குடிப்பாட்டுக்காரர்களும் கலந்துகொண்டனர்"
+       "பெரும்பாலானோர் விவசாயத்தை நம்பியுள்ளனர்",
+       "அதிகாலை விவசாய பணிகளுக்கு செல்ல முடியவில்லை",
+       "விவசாயப் பணிகள், அன்றாட வருமானம் பாதிப்பு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை அருகே மருதூரில் வெங்கடாஜலபதி சுவாமி, பத்மாவதி தாயார் திருக்கல்யாணம் கோலாகலமாக நடைபெற்றது. மேட்டுமருதூர் தெற்கு வீதியில் அமைந்துள்ள இக்கோவிலில் நேற்று காலை யாக வேள்வி பூஜை நடைபெற்றது. தொடர்ந்து சிறப்பு பூஜைக்குப் பின் திருக்கல்யாண நிகழ்ச்சி நடைபெற்றது. சுற்றுப்பகுதி கிராம மக்கள் மற்றும் கோவில் குடிப்பாட்டுக்காரர்கள் கலந்துகொண்டனர். விழாக்குழு சார்பில் பக்தர்களுக்கு அன்னதானம் வழங்கப்பட்டது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🙏 குளித்தலை அருகே மருதூரில் திருக்கல்யாண விழா கோலாகலம்\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த மருதூர் டவுன் பஞ்சாயத்து, மேட்டுமருதூர் தெற்கு வீதியில் உள்ள வெங்கடாஜலபதி சுவாமி மற்றும் பத்மாவதி தாயார் கோவிலில் திருக்கல்யாண நிகழ்ச்சி நடைபெற்றது.\nநேற்று காலை யாக வேள்வி பூஜை நடைபெற்றது. சிறப்பு பூஜைக்குப் பின் சுவாமிக்கும் தாயாருக்கும் திருக்கல்யாணம் நடைபெற்றது.\nசுற்றுப்பகுதி கிராம மக்கள் மற்றும் கோவில் குடிப்பாட்டுக்காரர்கள் கலந்துகொண்டனர். விழாக்குழு சார்பில் பக்தர்களுக்கு அன்னதானம் வழங்கப்பட்டது.\n\nMarudur Thirukalyanam festival Kulithalai | Karur news\n📍 மேட்டுமருதூர், குளித்தலை, கரூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A temple priest in a white veshti pours ghee into a sacred yaga fire during the thirukalyanam festival at the Venkatajalapathi Swamy and Padmavathi Thayar temple in Melmarudur, Kulithalai, Karur. The main subject sits large and central: a glowing brass fire pit with rising flames and smoke, surrounded by a row of sacred brass lamps and marigold garlands. Behind it, the temple's ornate pillars are painted in deep red and gold, and devotees sit cross-legged on a mat in bright silk sarees in magenta, green and yellow and cream-coloured dhotis, seen from behind and far away. The scene is set in the inner mandapam of a South Indian temple with a tall gopuram visible through the open doorway. Bright morning sunlight streams through the arches, creating warm golden highlights and rich shadows, with a clear deep-blue sky beyond. Colours are vivid and natural, the mood is devout and celebratory, shot on a professional DSLR, 35 mm, eye level, with a clean foreground of flower petals. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a decorated silver and brass ritual plate with fresh marigold and jasmine garlands, turmeric-smeared kumkum, coconuts and a sacred thali-style ornament laid out before the wedding altar at the Venkatajalapathi Swamy temple in Melmarudur, Kulithalai, Karur. The main subject fills the centre of the frame: a large ornate brass tray with a small pile of golden-yellow flowers and red kumkum powder in a silver bowl, next to a coconut and a bunch of green banana leaves. In the soft background, the carved wooden pillars of the temple mandapam are painted in red and gold, and a few devotees in colourful sarees are blurred and seen from behind. Warm morning sunlight falls across the tray from the left, making the metal shine and the flower colours glow against the deep shadows. The mood is festive and devotional, colours are rich and vibrant, shot on a professional DSLR, 35 mm, slightly high angle, with a clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/thirukalyanam-kolakalam/4403022",
-   "published": "2026-12-14T06:30:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'மேட்டுமருதூர்', e.g. 'மேட்டுமருதூர்: ...' or 'மேட்டுமருதூர்-இல் ...' - viewers share news of their own area",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "அரவக்குறிச்சியில் கடும் குளிரால் மக்களின் இயல்பு வாழ்க்கை பாதிக்கப்பட்டுள்ளது. கடந்த சில நாட்களாக அரவக்குறிச்சி மற்றும் சுற்றுவட்டாரப் பகுதிகளில் கடும் குளிர் நிலவி வருகிறது. குறிப்பாக அதிகாலையில் குளிரின் தாக்கம் அதிகரித்துள்ளது. சின்னதாராபுரம் அருகே உள்ள தொக்குப்பட்டிபுதூர் பகுதி மக்கள் சாலையோரங்களில் தீ மூட்டி குளிர் காய்கின்றனர். அதிகாலை நேரத்தில் நிலவும் கடும் பனிப்பொழிவால் வெளியே செல்ல முடியாத நிலை உருவாகியுள்ளதாக அப்பகுதி மக்கள் தெரிவிக்கின்றனர். இப்பகுதியில் பெரும்பாலானோர் விவசாயத்தையே முதன்மைத் தொழிலாகக் கொண்டுள்ளனர். அதிகாலையில் விவசாய பணிகளுக்குச் செல்லும் விவசாயிகள் குளிர் காரணமாக வெளியே செல்ல முடியாமல் தவிக்கின்றனர். இதனால் விவசாயப் பணிகள் பாதிக்கப்படுவதோடு, அன்றாட வருமானமும் பாதிப்பதாக விவசாயிகள் வேதனை தெரிவிக்கின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🥶 அரவக்குறிச்சியில் கடும் குளிர்: விவசாயிகள் அதிகாலையில் வெளியே செல்ல முடியாமல் தவிப்பு\n📌 பனிப்பொழிவால் விவசாயப் பணிகளும் அன்றாட வருமானமும் பாதிப்பு\n📍 இடம்: சின்னதாராபுரம் அருகே தொக்குப்பட்டிபுதூர் உட்பட அரவக்குறிச்சி சுற்றுவட்டாரப் பகுதிகள்\n\n📰 முழு விவரம்:\nஅரவக்குறிச்சி மற்றும் சுற்றுவட்டாரப் பகுதிகளில் கடந்த சில நாட்களாக கடும் குளிர் நிலவி வருகிறது. குறிப்பாக அதிகாலையில் குளிரின் தாக்கம் அதிகரித்துள்ளதால் பொதுமக்களின் இயல்பு வாழ்க்கை கடுமையாக பாதிக்கப்பட்டுள்ளது.\n\n🔥 சாலையோரங்களில் தீ மூட்டி குளிர் காய்கின்றனர். அதிகாலை கடும் பனிப்பொழிவால் வெளியே செல்ல முடியவில்லை என மக்கள் தெரிவிக்கின்றனர்.\n🌾 பெரும்பாலானோர் விவசாயத்தை முதன்மைத் தொழிலாகக் கொண்டுள்ளனர். அதிகாலை விவசாய பணிகளுக்குச் செல்ல முடியாமல் தவிக்கும் விவசாயிகள், விவசாயப் பணிகள் பாதிப்பதோடு அன்றாட வருமானமும் பாதிப்பதாக வேதனை தெரிவிக்கின்றனர்.\nSevere cold in Aravakurichi, farmers struggle | Karur news\n📍 அரவக்குறிச்சி, கரூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
+   "prompts": "Early-morning dawn in a village on the outskirts of Aravakurichi, Karur district: a small roadside fire burns on the edge of a rural road, and three villagers in shawls, woollen caps and warm sweaters stand close to the flames with their backs to the camera, hands held out to the heat. Thin white smoke rises through a soft layer of morning mist. Behind them a dirt road runs between green paddy fields and a row of banana plants, with a few dry palm trees on the horizon. A farmer's cycle leans against a low wall at the side, and a bundle of dry straw lies beside the fire. The sky is pale blue-grey turning to peach and gold at the horizon as the sun begins to rise, with soft cold light and gentle shadows. Colours are rich but natural: the warm orange of the flames, the green fields, the bright red and yellow of a woman's shawl. The mood is calm and sincere, showing hardship with dignity. Professional DSLR, 35 mm, eye level, the fire and villagers large and in the centre of the frame, a clean simple foreground of dew-covered grass. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a dew-covered field edge at dawn in rural Aravakurichi: frost-like white dew and thick morning fog cover a row of young paddy crop and banana leaves, with a small heap of dry paddy straw and a farmer's hoe resting against a bund wall in the foreground. Droplets of water glisten on the leaves in soft low light. Beyond, a farmer in a grey woollen shawl and cap, seen from behind and far away, walks slowly into the mist. The light is cold and gentle, a pale blue-grey dawn with faint golden warmth on the horizon. Colours are vivid but natural: deep green leaves, golden straw, brown earth. Calm, respectful mood. Professional DSLR, 35 mm, slightly low angle, the hoe and dew-covered leaves sharp in the foreground, the foggy field and figure in the centre of the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cold-wave-grips-aravakurichi-region/4403043",
+   "published": "2026-12-14T07:35:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/652a6f540ce44c0e.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/fc1be5d76ff28ac0.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/f9e7512f58f8596e.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/c8037dc6ddad7401.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "புலியூர் டவுன் பஞ்சாயத்தில் பாலியல் தொல்லை புகார்: உறவினர் மீது குற்றச்சாட்டு",
+   "english_headline": "Sexual harassment complaint at Puliyur town panchayat office; accusation against the executive officer's relative",
+   "category": "Crime & Safety",
+   "location": "Puliyur town panchayat, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பாலியல் தொல்லை புகார்",
+    "loc": "புலியூர் டவுன் பஞ்சாயத்து",
+    "hl1": "புலியூர் அலுவலகத்தில் தொல்லை புகார்",
+    "hl2": "செயல் அலுவலர் உறவினர் மீது",
+    "slides": [
+     {
+      "title": "புகார் என்ன?",
+      "lines": [
+       "புலியூர் டவுன் பஞ்சாயத்து பெண் ஊழியர் புகார்",
+       "அலுவலகத்தில் பாலியல் தொல்லை நடப்பதாகக் குற்றச்சாட்டு",
+       "கரூர் கலெக்டர் அலுவலக குறைதீர் கூட்டத்தில் மனு"
+      ]
+     },
+     {
+      "title": "யார் மீது?",
+      "lines": [
+       "ஓய்வுபெற்ற பதிவறை எழுத்தர் பாஸ்கரன் மீது குற்றச்சாட்டு",
+       "செயல் அலுவலர் கிருஷ்ணவேணியின் உறவினர் என மனுவில் குறிப்பு",
+       "<b>அக்டோபர் 30</b> முதல் மீண்டும் அலுவலகம் வருவதாகப் புகார்"
+      ]
+     },
+     {
+      "title": "போலீஸ் விசாரணை",
+      "lines": [
+       "பசுபதிபாளையம் போலீசில் புகார் அளிக்கப்பட்டுள்ளது",
+       "போலீசார் விசாரித்தனர்; பெண் ஊழியர்கள்",
+       "பாஸ்கரன் பாலியல் குற்றச்சாட்டுகளை மறுத்துள்ளார்"
+      ]
+     },
+     {
+      "title": "செயல் அலுவலர்",
+      "lines": [
+       "உறவினர் என்பதால் மீண்டும் பணியில் சேர்க்கவில்லை என விளக்கம்",
+       "தற்போது பாஸ்கரன் அலுவலகம் வருவதில்லை என தகவல்",
+       "புகார் மீது உரிய விசாரணைக்கு மனுதாரர் கோரிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "புலியூர் டவுன் பஞ்சாயத்து அலுவலகத்தில் பாலியல் தொல்லை நடப்பதாக பெண் ஊழியர் புகார் அளித்துள்ளார். கரூர் கலெக்டர் அலுவலக மக்கள் குறைதீர் கூட்டத்தில் கம்ப்யூட்டர் ஆப்பரேட்டர் மனு அளித்தார். ஓய்வுபெற்ற பதிவறை எழுத்தர் பாஸ்கரன் மீது குற்றச்சாட்டு கூறப்பட்டுள்ளது. அவர் செயல் அலுவலரின் உறவினர் என மனுவில் குறிப்பிடப்பட்டுள்ளது. அக்டோபர் 30ஆம் தேதி முதல் அவர் மீண்டும் அலுவலகத்துக்கு வருவதாகப் புகாரில் தெரிவிக்கப்பட்டுள்ளது. பசுபதிபாளையம் போலீசில் புகார் அளிக்கப்பட்டு விசாரணை நடந்தது. பெண் ஊழியர்கள் பாலியல் தொல்லை கொடுக்கவில்லை என எழுத்துபூர்வமாக அளித்துள்ளனர். பாஸ்கரன் குற்றச்சாட்டுகள் முற்றிலும் உண்மைக்கு புறம்பானவை என மறுத்துள்ளார். செயல் அலுவலர் கிருஷ்ணவேணி, உறவினர் என்பதால் பாஸ்கரனை மீண்டும் பணியில் சேர்க்கவில்லை என விளக்கம் அளித்துள்ளார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 புலியூர் டவுன் பஞ்சாயத்து அலுவலகத்தில் பாலியல் தொல்லை புகார்\n\n📰 முழு விவரம்:\nபுலியூர் டவுன் பஞ்சாயத்து அலுவலகத்தில் கம்ப்யூட்டர் ஆப்பரேட்டராகப் பணிபுரியும் பெண் ஊழியர், அலுவலகத்தில் பாலியல் தொல்லை நடப்பதாகக் கரூர் கலெக்டர் அலுவலக மக்கள் குறைதீர் கூட்டத்தில் மனு அளித்தார்.\nமனுவில், செயல் அலுவலர் கிருஷ்ணவேணி மற்ற ஊழியர்களின் பணிகளையும் தன்னையே செய்யச் சொல்லி, தரக்குறைவாகப் பேசி மன உளைச்சல் தருவதாகக் குறிப்பிடப்பட்டுள்ளது.\nஓய்வுபெற்ற பதிவறை எழுத்தர் பாஸ்கரன், செயல் அலுவலரின் உறவினர் என்பதால் அக்டோபர் 30ஆம் தேதி முதல் மீண்டும் அலுவலகத்துக்கு வருவதாகவும், பெண்களுக்குப் பாலியல் தொல்லை தருவதாகவும் மனுவில் கூறப்பட்டுள்ளது. இதுகுறித்து செயல் அலுவலரிடம் புகார் தெரிவித்தபோது வேலைக்கு வர வேண்டாம் என மிரட்டப்பட்டதாகவும் புகாரில் கூறப்பட்டுள்ளது.\nபசுபதிபாளையம் போலீசில் புகார் அளிக்கப்பட்டதாகவும் உரிய விசாரணை கோரப்பட்டதாகவும் மனுதாரர் தெரிவித்துள்ளார்.\nபாஸ்கரனிடம் பசுபதிபாளையம் போலீசார் விசாரணை நடத்தியதாகவும், பெண் ஊழியர்கள் பாலியல் தொல்லை கொடுக்கவில்லை என எழுத்துபூர்வமாக அளித்ததாகவும் செயல் அலுவலர் தெரிவித்தார். உதவி தேவைப்பட்டதால் அழைத்ததாகவும், தற்போது அவர் அலுவலகம் வருவதில்லை என்றும் கூறினார்.\nபாஸ்கரன் கூறுகையில், ஊழியர்கள் அளித்த புகாரால் பணிக்கு வர முடியாத நிலை ஏற்பட்டுள்ளதாகவும், தன் மீது தேவையில்லாமல் பாலியல் புகார் கூறப்படுவதாகவும், அது முற்றிலும் உண்மைக்கு புறம்பானது என்றும் மறுத்துள்ளார். உடல்நிலை காரணமாகத் தொடர்ந்து அலுவலகப் பணியில் ஈடுபட முடியாது என்றும் தெரிவித்துள்ளார்.\n\nPuliyur town panchayat sexual harassment complaint | Karur news\n📍 புலியூர், கரூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Puliyur #KarurNews #கரூர்",
+   "prompts": "A row of female office staff in sarees sit at a government office desk with computers and paper files, seen from behind at a distance, in a Tamil Nadu town panchayat office with a concrete two-storey building, a wooden door and a tiled corridor. Warm bright morning daylight comes through the windows, lighting the pale green walls and the blue-and-white sarees. Clear deep-blue sky visible through a window with a few clouds. Calm, respectful, slightly muted tones yet crisp and sharp. Shot on a professional DSLR, 35 mm, eye level, main subject large and in the centre, clean simple foreground of a wooden desk edge, no readable text, no signboards, faces not visible. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of official petition papers and a handwritten complaint letter resting on a government office desk beside an old computer keyboard and a bundle of office files, with a steel almirah in soft focus behind. The paper is clean and crisp, the desk is a worn wooden surface, warm natural window light casts gentle shadows. Muted, respectful tones, sharp detail, no readable text or letters, no names or logos. Shot on a professional DSLR, 35 mm, slightly high angle, the main object large and in the centre, clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/relative-of-executive-officer-charged-with-sexual-harassment-at-town-punj-office/4403730",
+   "published": "2026-12-14T21:17:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/2e340a827ee3aa12.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261214/2b453cf39af4f151.jpg#ai"
    ]
   }
  ]
