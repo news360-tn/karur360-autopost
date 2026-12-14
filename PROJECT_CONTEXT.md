@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-14 | `e5f9b15` | rasipalan: sources online before 5 AM (Daily Thanthi 00:59, Maalaimalar one-rasi pages ~02:10); own-calculation content removed; second early timers (owner 14 Dec) |
-| 2026-12-14 | `05759d8` | stories shared / Instagram pause |
-| 2026-12-14 | `8340669` | stories shared / Instagram pause |
-| 2026-12-14 | `2c45844` | facebook RN-564 |
-| 2026-12-14 | `d6f99f2` | posted RN-564 |
-| 2026-12-14 | `ac7a8f6` | stories shared / Instagram pause |
-| 2026-12-14 | `9b1ede3` | autofix: corrected held news |
-| 2026-12-14 | `c7c9e35` | facebook RN-567 |
-| 2026-12-14 | `8e5258c` | posted RN-567 |
-| 2026-12-14 | `247fba0` | stories shared / Instagram pause |
-| 2026-12-14 | `32d9eae` | stories shared / Instagram pause |
-| 2026-12-14 | `8b3487f` | powercut: notices written |
-| 2026-12-14 | `8b5becd` | stories shared / Instagram pause |
-| 2026-12-14 | `5019669` | facebook RN-563 |
-| 2026-12-14 | `3a70a62` | posted RN-563 |
-| 2026-12-14 | `1cf75d7` | pick: written and posted |
-| 2026-12-14 | `ad021cf` | pick: picked news saved |
-| 2026-12-14 | `c742b4a` | stories shared / Instagram pause |
-| 2026-12-14 | `d75c819` | pick: picked news saved |
-| 2026-12-14 | `485324a` | pick: list sent |
-| 2026-12-14 | `4931e27` | stories shared / Instagram pause |
-| 2026-12-14 | `0cb1844` | stories shared / Instagram pause |
-| 2026-12-14 | `31b90ff` | stories shared / Instagram pause |
-| 2026-12-14 | `4e5a4b9` | powercut: notices written |
-| 2026-12-14 | `b9323fc` | autofix: corrected held news |
-| 2026-12-14 | `30a3b66` | stories shared / Instagram pause |
-| 2026-12-14 | `82a5c34` | facebook RN-560 |
-| 2026-12-14 | `daff6ea` | posted RN-560 |
-| 2026-12-14 | `0a14066` | stories shared / Instagram pause |
-| 2026-12-14 | `f18d0d0` | rasipalan posted |
+| 2026-12-14 | `774a43a` | Google News RSS circuit breaker: after 3 failures (5xx/429/timeout) in a row it is skipped for 10 min (power-cut run lasted 33 min when Google answered 503 to all 48 searches, owner check 14 Dec) |
+| 2026-12-14 | `3d66753` | stories shared / Instagram pause |
+| 2026-12-14 | `1f53ab9` | stories shared / Instagram pause |
+| 2026-12-14 | `7263589` | stories shared / Instagram pause |
+| 2026-12-14 | `d92f1bf` | goldrate posted |
+| 2026-12-14 | `ce5f7ad` | stories shared / Instagram pause |
+| 2026-12-14 | `b11576f` | stories shared / Instagram pause |
+| 2026-12-14 | `bd82ed0` | stories shared / Instagram pause |
+| 2026-12-14 | `6168957` | stories shared / Instagram pause |
+| 2026-12-14 | `8dd9d95` | powercut: notices written |
+| 2026-12-14 | `d1fc14d` | autofix: corrected held news |
+| 2026-12-14 | `dce2ada` | stories shared / Instagram pause |
+| 2026-12-14 | `14dca4f` | stories shared / Instagram pause |
+| 2026-12-14 | `9788656` | stories shared / Instagram pause |
+| 2026-12-14 | `18363a0` | stories shared / Instagram pause |
+| 2026-12-14 | `dab8392` | stories shared / Instagram pause |
+| 2026-12-14 | `b6a9faa` | powercut: notices written |
+| 2026-12-14 | `f7255e2` | goldrate posted |
+| 2026-12-14 | `f815f62` | stories shared / Instagram pause |
+| 2026-12-14 | `e684885` | stories shared / Instagram pause |
+| 2026-12-14 | `39a6ae6` | stories shared / Instagram pause |
+| 2026-12-14 | `b592f8c` | autofix: corrected held news |
+| 2026-12-14 | `524d72e` | stories shared / Instagram pause |
+| 2026-12-14 | `eee5fb7` | stories shared / Instagram pause |
+| 2026-12-14 | `e05bfd4` | stories shared / Instagram pause |
+| 2026-12-14 | `64ca3b8` | powercut: notices written |
+| 2026-12-14 | `119fb89` | stories shared / Instagram pause |
+| 2026-12-14 | `a0df519` | stories shared / Instagram pause |
+| 2026-12-14 | `ffda223` | stories shared / Instagram pause |
+| 2026-12-14 | `5c8c428` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
