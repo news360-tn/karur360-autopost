@@ -1,5 +1,5 @@
 {
- "last_end": "2026-12-14T08:34:45.749815+05:30",
+ "last_end": "2026-12-14T12:34:06.415474+05:30",
  "pool": {
   "C910c91c": {
    "id": "C910c91c",
@@ -12,8 +12,7 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:43:43.696550+05:30",
-   "picked_at": "2026-12-14T08:36:28.997044+05:30",
-   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   "writer_retries": 1
   },
   "C202da98": {
    "id": "C202da98",
@@ -26,8 +25,7 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:43:43.696550+05:30",
-   "picked_at": "2026-12-14T08:36:28.997047+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
+   "writer_retries": 1
   },
   "Cc6b5bed": {
    "id": "Cc6b5bed",
@@ -40,8 +38,7 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:43:43.696550+05:30",
-   "picked_at": "2026-12-14T08:36:28.997049+05:30",
-   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce "
+   "writer_retries": 1
   },
   "C4be8f64": {
    "id": "C4be8f64",
@@ -154,17 +151,6 @@
   }
  },
  "rounds": {
-  "2026-12-12_06": {
-   "window": [
-    "2026-12-12T05:20:03.778335+05:30",
-    "2026-12-12T06:28:44.143492+05:30"
-   ],
-   "ids": [],
-   "sent": false,
-   "deadline": "2026-12-12T07:28:44.143492+05:30",
-   "decided": null,
-   "written": []
-  },
   "2026-12-12_08": {
    "window": [
     "2026-12-12T06:28:44.143492+05:30",
@@ -856,51 +842,34 @@
     "C202da98": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":",
     "C910c91c": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
    }
+  },
+  "2026-12-14_12": {
+   "window": [
+    "2026-12-14T08:34:45.749815+05:30",
+    "2026-12-14T12:34:06.415474+05:30"
+   ],
+   "ids": [
+    "C910c91c",
+    "C202da98",
+    "Cc6b5bed",
+    "C4be8f64",
+    "C84c800d",
+    "Cfae068f",
+    "C77a49e2",
+    "Cb077f55",
+    "C53da9be",
+    "C7a3eb96",
+    "Cf9f0b04",
+    "Ccbe690a"
+   ],
+   "sent": false,
+   "deadline": "2026-12-14T13:34:06.415474+05:30",
+   "decided": null,
+   "written": []
   }
  },
  "retry": {},
  "seen": {
-  "G4870cf5694": "2026-12-11T22:28 D",
-  "G8482a83e20": "2026-12-11T22:28 D",
-  "G6f08ed1efa": "2026-12-11T22:28 D",
-  "G01005a40c8": "2026-12-11T22:28 D",
-  "G08f326f068": "2026-12-11T22:28 D",
-  "G6ba5408cb2": "2026-12-11T22:28 D",
-  "Gefbc1b02c8": "2026-12-11T22:28 D",
-  "Gd220c5fc60": "2026-12-11T22:28 D",
-  "Gd132487892": "2026-12-11T22:28 D",
-  "C4673934": "2026-12-11T22:28 already posted",
-  "C55e44d8": "2026-12-11T22:28 not Karur district",
-  "C6cda6f9": "2026-12-11T22:28 not Karur district",
-  "C7773172": "2026-12-11T22:28 not Karur district",
-  "Caaf58ce": "2026-12-11T22:28 not Karur district",
-  "C401ccbc": "2026-12-11T22:28 not Karur district",
-  "C09b5341": "2026-12-11T22:28 not Karur district",
-  "Cabc5f20": "2026-12-11T22:28 not Karur district",
-  "C30cfe3f": "2026-12-11T22:28 not Karur district",
-  "C21c5243": "2026-12-11T22:28 not Karur district",
-  "G376bce040d": "2026-12-12T00:34 D",
-  "Gbfe7465f49": "2026-12-12T00:34 D",
-  "G8af35cafd7": "2026-12-12T00:34 D",
-  "G6ad4dfe3fb": "2026-12-12T00:34 D",
-  "G8c22d8a351": "2026-12-12T00:34 D",
-  "G9f5198d48d": "2026-12-12T00:34 D",
-  "G64d9b4d729": "2026-12-12T00:34 D",
-  "Gea87d4d96a": "2026-12-12T00:34 D",
-  "G20d2127a3f": "2026-12-12T00:34 D",
-  "G19aa0cd860": "2026-12-12T00:34 D",
-  "G5e98aa3a2d": "2026-12-12T00:34 D",
-  "G6688fc9699": "2026-12-12T00:34 D",
-  "Ge86f246b68": "2026-12-12T00:34 D",
-  "G82365a4cef": "2026-12-12T00:34 D",
-  "Cc2cc3c3": "2026-12-12T00:34 published before this window",
-  "Ca669323": "2026-12-12T00:34 not Karur district",
-  "C751a1a8": "2026-12-12T00:34 not Karur district",
-  "C0731436": "2026-12-12T00:34 not Karur district",
-  "Cec11a53": "2026-12-12T00:34 not Karur district",
-  "C3df8656": "2026-12-12T00:34 not Karur district",
-  "C58e3602": "2026-12-12T00:34 not Karur district",
-  "Cfa08b36": "2026-12-12T00:34 not Karur district",
   "G765c974538": "2026-12-12T02:33 D",
   "G90f4bb4d06": "2026-12-12T02:33 D",
   "G7e863159b5": "2026-12-12T02:33 D",
@@ -1725,6 +1694,62 @@
   "Ca0cc428": "2026-12-14T08:34 not Karur district",
   "Cf523c13": "2026-12-14T08:34 not Karur district",
   "Ccde3520": "2026-12-14T08:34 not Karur district",
-  "C4714cbd": "2026-12-14T08:34 not Karur district"
+  "C4714cbd": "2026-12-14T08:34 not Karur district",
+  "G4d49025dba": "2026-12-14T12:34 D",
+  "Gbe1a742fcd": "2026-12-14T12:34 D",
+  "Gd463b9c21f": "2026-12-14T12:34 D",
+  "G0c3a4fdd3f": "2026-12-14T12:34 D",
+  "Ga80e4da54b": "2026-12-14T12:34 D",
+  "G70b828d69e": "2026-12-14T12:34 D",
+  "G797b9b1c77": "2026-12-14T12:34 D",
+  "G6604c7b860": "2026-12-14T12:34 D",
+  "Ge712a801de": "2026-12-14T12:34 D",
+  "G060c1d7691": "2026-12-14T12:34 D",
+  "G47d9e2d493": "2026-12-14T12:34 D",
+  "G726fd2af2d": "2026-12-14T12:34 D",
+  "Gda4766ab59": "2026-12-14T12:34 D",
+  "G109f545fb3": "2026-12-14T12:34 D",
+  "Gb5f20d2bb1": "2026-12-14T12:34 D",
+  "Gd3a4a718ab": "2026-12-14T12:34 D",
+  "Gdd79ed3515": "2026-12-14T12:34 D",
+  "G545b69988b": "2026-12-14T12:34 D",
+  "Ga7974203d1": "2026-12-14T12:34 D",
+  "G673e538eca": "2026-12-14T12:34 D",
+  "G8b79f51bba": "2026-12-14T12:34 D",
+  "G2391570ea8": "2026-12-14T12:34 D",
+  "Gffa27f4f8e": "2026-12-14T12:34 D",
+  "Gb197db73c9": "2026-12-14T12:34 D",
+  "G6cf8bdf662": "2026-12-14T12:34 D",
+  "Gb674630098": "2026-12-14T12:34 D",
+  "G45e5cdff41": "2026-12-14T12:34 D",
+  "Gbe73c36824": "2026-12-14T12:34 D",
+  "G68ef405ffd": "2026-12-14T12:34 D",
+  "G7aaf806ce1": "2026-12-14T12:34 D",
+  "G370f01ccdd": "2026-12-14T12:34 D",
+  "G9ec02b8966": "2026-12-14T12:34 D",
+  "Ga3f5827d93": "2026-12-14T12:34 D",
+  "G657f02753f": "2026-12-14T12:34 D",
+  "Gd50275421e": "2026-12-14T12:34 D",
+  "C027999c": "2026-12-14T12:34 already posted",
+  "Ccdb34bf": "2026-12-14T12:34 already posted",
+  "C1944992": "2026-12-14T12:34 already posted",
+  "Cf47e0a6": "2026-12-14T12:34 already posted",
+  "C2a62bc9": "2026-12-14T12:34 already posted",
+  "Cc2cc3c3": "2026-12-14T12:34 published before this window",
+  "C884915e": "2026-12-14T12:34 only a headline",
+  "C7c4ef05": "2026-12-14T12:34 not Karur district",
+  "C84197dd": "2026-12-14T12:34 only a headline",
+  "C4d0985b": "2026-12-14T12:34 only a headline",
+  "C7c6cecb": "2026-12-14T12:34 not Karur district",
+  "C82c2f68": "2026-12-14T12:34 not Karur district",
+  "Ceeffd29": "2026-12-14T12:34 not Karur district",
+  "C33a446f": "2026-12-14T12:34 not Karur district",
+  "C4d9e10d": "2026-12-14T12:34 not Karur district",
+  "C2a75f89": "2026-12-14T12:34 not Karur district",
+  "C83953bf": "2026-12-14T12:34 not Karur district",
+  "C2e41e16": "2026-12-14T12:34 not Karur district",
+  "C4ad683a": "2026-12-14T12:34 not Karur district",
+  "Cf58bff7": "2026-12-14T12:34 not Karur district",
+  "Cfb28b3f": "2026-12-14T12:34 not Karur district"
  }
 }
