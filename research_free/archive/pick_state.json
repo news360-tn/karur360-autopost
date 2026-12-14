@@ -12,7 +12,8 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:43:43.696550+05:30",
-   "picked_at": "2026-12-14T08:36:28.997044+05:30"
+   "picked_at": "2026-12-14T08:36:28.997044+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C202da98": {
    "id": "C202da98",
@@ -25,7 +26,8 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:43:43.696550+05:30",
-   "picked_at": "2026-12-14T08:36:28.997047+05:30"
+   "picked_at": "2026-12-14T08:36:28.997047+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
   },
   "Cc6b5bed": {
    "id": "Cc6b5bed",
@@ -38,7 +40,8 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-14T07:43:43.696550+05:30",
-   "picked_at": "2026-12-14T08:36:28.997049+05:30"
+   "picked_at": "2026-12-14T08:36:28.997049+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce "
   },
   "C4be8f64": {
    "id": "C4be8f64",
@@ -847,7 +850,12 @@
     "C202da98",
     "C910c91c",
     "Cc6b5bed"
-   ]
+   ],
+   "refused": {
+    "Cc6b5bed": "not filed: all free models failed: no free model answered: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce ",
+    "C202da98": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":",
+    "C910c91c": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   }
   }
  },
  "retry": {},
