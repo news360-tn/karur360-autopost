@@ -1,10 +1,13 @@
-writing [N]: பிரிவு சாலை சந்திப்பில் பள்ளம் வாகன ஓட்டிகள் தடுமாற்றம்
+writing [N]: உடலுழைப்பு தொழிலாளர் சங்க நிர்வாகிகள் கூட்டம்
+writing [N]: திருக்கல்யாணம் கோலாகலம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: அரசு வேளாண்மை கல்லூரி சார்பில் விழிப்புணர்வு முகாம்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: குழாய் உடைந்து காவிரி நீர் வீண்
+ok gemini/gemini-3.6-flash (15s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402158 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -12,33 +15,13 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -48,115 +31,104 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~19442 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~19442 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok gemini/gemini-3-flash-preview (57s)
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
   caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 9
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4402576 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 04 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402158 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 269, ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 4402276 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 440227620261213153907 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc')
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption describes the Karur news source as 'Karur news' in English, but this is outside the article; however the main issue is that the reel_script and caption say 'மருதூர் பகுதி மக்கள் அனைவரும் பங்கேற்ற விழா' (the festival was attended by all people of the Marudur area), which is an exaggeration beyond the article's 'சுற்றுப்பகுதி கிராம மக்கள்' (surrounding village people)
+  The caption's first line '📌 மருதூர் பகுதி மக்கள் அனைவரும் பங்கேற்ற விழா' claims 'all' residents attended, an invented detail not in the article
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 9
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4402576 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 04 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+  fact-check: The caption describes the Karur news source as 'Karur news' in English, but this is outside the article; however the main issue is that the reel_script and caption say 'மருதூர் பகுதி மக்கள் அனைவரும் பங்கேற்ற விழா' (the festival was attended by all people of the Marudur area), which is an exaggeration beyond the article's 'சுற்றுப்பகுதி கிராம மக்கள்' (surrounding village people)
+  fact-check: The caption's first line '📌 மருதூர் பகுதி மக்கள் அனைவரும் பங்கேற்ற விழா' claims 'all' residents attended, an invented detail not in the article
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20186 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20186 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'மேட்டுமருதூர்', e.g. 'மேட்டுமருதூர்: ...' or 'மேட்டுமருதூர்-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 269, ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 4402276 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 440227620261213153907 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc')
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402158 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 9
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4402576 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 04 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'மகாதானபுரம் அருகே குழாய் உடைந்து நீர் வீண்' -> 'மகாதானபுரம் அருகே குழாய் நீர் வீண்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - கரூர் கிருஷ்ணராயபுரம் அருகே குழாய் உடைந்து காவிரி நீர் வீண்
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402158 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  slides_spec 'அன்னதானம்' slide line 'கோவில் குடிப்பாட்டுக்காரர்களும் பங்கேற்றனர' is ungrammatical/misspelled (ends with 'றனர' instead of 'றனர்') and mixes in a fact (temple devotees participating) that is placed under the annadhanam slide; the article's statement about kudipattukkarargal attending is in the context of the thirukalyanam, not the annadhanam distribution
+  slides_spec 'hl2' and 'என்ன நடந்தது?' slide: the article says the Thirukalyanam was performed for Venkatajalapathy and Padmavathi thayar, and the draft's 'loc' field adds 'கரூர் மாவட்டம்' (Karur district), which is not stated in the article
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: slides_spec 'அன்னதானம்' slide line 'கோவில் குடிப்பாட்டுக்காரர்களும் பங்கேற்றனர' is ungrammatical/misspelled (ends with 'றனர' instead of 'றனர்') and mixes in a fact (temple devotees participating) that is placed under the annadhanam slide; the article's statement about kudipattukkarargal attending is in the context of the thirukalyanam, not the annadhanam distribution
+  fact-check: slides_spec 'hl2' and 'என்ன நடந்தது?' slide: the article says the Thirukalyanam was performed for Venkatajalapathy and Padmavathi thayar, and the draft's 'loc' field adds 'கரூர் மாவட்டம்' (Karur district), which is not stated in the article
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2650 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2650 tokens, model takes 4096 - not sent
+viral: caption - குளித்தலை அருகே மருதூரில் வெங்கடாஜலபதி, பத்மாவதி திருக்கல்யாணம் கோலாகலம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 503: {"error":{"message":"Service unavailable. Visit https://groqstatus.com/ to see if there is an activ
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 9
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4402576 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 04 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - கரூர் துளுவம்பாளையத்தில் ஊறுகாய் புல் விழிப்புணர்வு முகாம்
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 285, ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 4402158 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 06 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':'); 58 ('{'title': 'இதையும் படிங்க', 'maincat': 'கரூர்', 'maincatid':')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 413: {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7f
-too large for groq/allam-2-7b - skipped for 30 min
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 269, ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 4402276 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 440227620261213153907 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'காஞ்சிபுரம்', 'mainc')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - கரூர் ஆண்டாங்கோவில் அக்ரஹாரம் பிரிவு சாலையில் பள்ளம்: வாகன ஓட்டிகள் தடுமாற்றம்
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3047 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3047 tokens, model takes 4096 - not sent
+viral: caption - கரூரில் உடலுழைப்பு தொழிலாளர் சங்க ஆலோசனைக் கூட்டம்: டிசம்பர் 19 வரை பிரசாரம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2627 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+fail groq/allam-2-7b: groq allam-2-7b 503: {"error":{"message":"Service unavailable. Visit https://groqstatus.com/ to see if there is an activ
+switching away from groq/allam-2-7b for 10 min
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 3 for 'Cauvery drinking water pipe bursts near '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1636","first":"RN-571"}
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_genera
+image match: True The photo shows a group of union/political members gathered around a long wooden table in a meeting room with documents,
+ok anthropic/claude-haiku-5-5
+image match: True The image depicts men seated around a meeting table with planning documents and a red trade union flag, matching a union
+images made: 2 for 'Karur AITUC manual workers union meeting'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2040","first":"RN-574"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Pothole at Agraharam junction on Andanko'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1636","first":"RN-572"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-carousel news: one wide picture made for 'Awareness camp on pickled grass preparat'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-1637","first":"RN-573"}
+images made: 2 for 'Venkatajalapathy and Padmavathi divine w'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-2040","first":"RN-575"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-pipe-broke-and-cauvery-water-was-wasted/4403036
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/awareness-camp-by-government-agricultural-college/4403025
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/motorists-hit-by-bumps-at-road-junction/4403040
-candidate filter: collected=3
-to write: 3 Karur district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Karur; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/thirukalyanam-kolakalam/4403022
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/union-office-bearers-meet/4403018
+candidate filter: collected=2
+to write: 2 Karur district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-carousel news (low-interest): wide picture for 'Awareness camp on pickled grass preparat'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Karur district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min
+filed: 2 Karur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":2,"updated":0} 
+stories: 2
