@@ -87,6 +87,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-15 | `2869d3a` | First comment back on, short: config switch, shorter comment text and test |
 | 2026-12-15 | `004d407` | First comment back on, short: source + link, news date, one short line for sensitive news, DM line |
 | 2026-12-14 | `7bccf4e` | Workflows: state merge driver, always-saved posting records, red runs on lost saves, env-passed inputs, verify job, Actions for Node 24 |
 | 2026-12-14 | `39522a7` | stories shared / Instagram pause |
@@ -116,5 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `9d98ef5` | stories shared / Instagram pause |
 | 2026-12-14 | `9ba3158` | Power cuts: a new substation on the same cut day is not an Instagram duplicate |
 | 2026-12-14 | `4cd0d2f` | stories shared / Instagram pause |
-| 2026-12-14 | `caf7b5f` | facebook RN-562 |
 <!-- recent-changes:end -->
