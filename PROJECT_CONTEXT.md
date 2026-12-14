@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-14 | `d7d9b58` | Hold a reel when the Instagram feed cannot be read; re-check after a short lag (14 Dec duplicate race) |
+| 2026-12-14 | `5af1c33` | stories shared / Instagram pause |
 | 2026-12-14 | `abd03f3` | district guard: a story the paper filed under our district but whose own place is another district's (Coimbatore RN-1188 Meemisal / Pudukkottai) is held |
 | 2026-12-14 | `c9a9aa7` | powercut: notices written |
 | 2026-12-14 | `774a43a` | Google News RSS circuit breaker: after 3 failures (5xx/429/timeout) in a row it is skipped for 10 min (power-cut run lasted 33 min when Google answered 503 to all 48 searches, owner check 14 Dec) |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `eee5fb7` | stories shared / Instagram pause |
 | 2026-12-14 | `e05bfd4` | stories shared / Instagram pause |
 | 2026-12-14 | `64ca3b8` | powercut: notices written |
-| 2026-12-14 | `119fb89` | stories shared / Instagram pause |
-| 2026-12-14 | `a0df519` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
