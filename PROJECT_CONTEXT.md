@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-14 | `807334a` | collect_only: read-only today's news list (workflow_dispatch only, posts nothing) |
+| 2026-12-14 | `23bd118` | stories shared / Instagram pause |
 | 2026-12-14 | `dbc2da3` | pick: written and posted |
 | 2026-12-14 | `2d01d52` | pick: picked news saved |
 | 2026-12-14 | `72b8b56` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `1f4183b` | autofix: corrected held news |
 | 2026-12-14 | `aa92bc0` | stories shared / Instagram pause |
 | 2026-12-14 | `bb4ea22` | stories shared / Instagram pause |
-| 2026-12-14 | `9b9a1d9` | stories shared / Instagram pause |
-| 2026-12-14 | `8c6f506` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
