@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-15 | `955cbb2` | tests: power-cut split test no longer depends on today's date; CI installs pyyaml (both tests failed every run since 14 Dec) |
-| 2026-12-15 | `6926405` | stories shared / Instagram pause |
-| 2026-12-15 | `c8397c3` | autofix: corrected held news |
-| 2026-12-15 | `fe75450` | stories shared / Instagram pause |
-| 2026-12-15 | `9e8ff7d` | stories shared / Instagram pause |
-| 2026-12-15 | `86b973d` | stories shared / Instagram pause |
-| 2026-12-15 | `b9d683f` | powercut: notices written |
-| 2026-12-15 | `78a5e1c` | stories shared / Instagram pause |
-| 2026-12-15 | `0d0ca40` | goldrate posted |
-| 2026-12-15 | `620493e` | stories shared / Instagram pause |
-| 2026-12-15 | `4215f2c` | stories shared / Instagram pause |
-| 2026-12-15 | `41a743b` | stories shared / Instagram pause |
-| 2026-12-15 | `8c22c85` | stories shared / Instagram pause |
-| 2026-12-15 | `8ebe33c` | stories shared / Instagram pause |
-| 2026-12-15 | `8c64ce0` | autofix: corrected held news |
-| 2026-12-15 | `ea2741e` | powercut: notices written |
-| 2026-12-15 | `6490595` | stories shared / Instagram pause |
-| 2026-12-15 | `055785b` | stories shared / Instagram pause |
-| 2026-12-15 | `ed2cc8f` | powercut: notices written |
-| 2026-12-15 | `7ea55d7` | stories shared / Instagram pause |
-| 2026-12-15 | `ccb7672` | stories shared / Instagram pause |
-| 2026-12-15 | `85ab9b9` | stories shared / Instagram pause |
-| 2026-12-15 | `5ea690a` | stories shared / Instagram pause |
-| 2026-12-15 | `7dd4484` | stories shared / Instagram pause |
-| 2026-12-15 | `ff743d0` | stories shared / Instagram pause |
-| 2026-12-15 | `37553b1` | stories shared / Instagram pause |
-| 2026-12-15 | `1830c2e` | autofix: corrected held news |
-| 2026-12-15 | `30ddb2b` | stories shared / Instagram pause |
-| 2026-12-15 | `9ca924b` | stories shared / Instagram pause |
-| 2026-12-15 | `b89c704` | stories shared / Instagram pause |
+| 2026-12-15 | `befd8c9` | power-cut: headline names the main area (<district> <area> பகுதியில் <date> மின்தடை); all areas stay in the reel and caption |
+| 2026-12-15 | `777a9e4` | stories shared / Instagram pause |
+| 2026-12-15 | `4d7718c` | stories shared / Instagram pause |
+| 2026-12-15 | `d44d142` | stories shared / Instagram pause |
+| 2026-12-15 | `366804f` | power-cut: karur district area candidates (data only) |
+| 2026-12-15 | `38d6741` | facebook RN-587 |
+| 2026-12-15 | `27500ab` | posted RN-587 |
+| 2026-12-15 | `02fb8a0` | powercut: notices written |
+| 2026-12-15 | `f1bb5b8` | autofix: corrected held news |
+| 2026-12-15 | `6f93bf1` | stories shared / Instagram pause |
+| 2026-12-15 | `584f11b` | stories shared / Instagram pause |
+| 2026-12-15 | `fb57640` | stories shared / Instagram pause |
+| 2026-12-15 | `df7ceb2` | autofix: corrected held news |
+| 2026-12-15 | `7da5e23` | stories shared / Instagram pause |
+| 2026-12-15 | `ea1a44c` | stories shared / Instagram pause |
+| 2026-12-15 | `a68eee6` | stories shared / Instagram pause |
+| 2026-12-15 | `4389402` | stories shared / Instagram pause |
+| 2026-12-15 | `109aea7` | stories shared / Instagram pause |
+| 2026-12-15 | `d8b2142` | powercut: notices written |
+| 2026-12-15 | `da7d372` | stories shared / Instagram pause |
+| 2026-12-15 | `093dae8` | stories shared / Instagram pause |
+| 2026-12-15 | `75831c7` | stories shared / Instagram pause |
+| 2026-12-15 | `1f05e26` | stories shared / Instagram pause |
+| 2026-12-15 | `c830f59` | autofix: corrected held news |
+| 2026-12-15 | `d1ff1b0` | stories shared / Instagram pause |
+| 2026-12-15 | `33e2260` | stories shared / Instagram pause |
+| 2026-12-15 | `fd5e0fb` | powercut: notices written |
+| 2026-12-15 | `c70902e` | stories shared / Instagram pause |
+| 2026-12-15 | `39ca018` | stories shared / Instagram pause |
+| 2026-12-15 | `7832c51` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
