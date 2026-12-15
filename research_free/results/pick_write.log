@@ -1,24 +1,11 @@
-writing [N]: அமராவதி அணையிலிருந்து தண்ணீர் திறக்க வலியுறுத்தி விவசாயிகள் 
-writing [N]: போக்குவரத்து அதிகாரிகள் திடீர் வாகன சோதனை
+writing [N]: கரூர்-திருச்சி பைபாஸ் சாலையோரத்தில் பகல், இரவு நேரங்களில் அண
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -31,209 +18,147 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-writing [N]: காவிரி குடிநீரில் உப்புத்தன்மை அதிகரிப்பு கலெக்டரிடம் கவுன்ச
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~20889 tokens, model takes 8000 - not sent
-free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~20889 tokens, model takes 8000 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 1 longer than 60 characters
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  month 'நவம்பர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  hl1 (the first headline on screen) must name the place 'சின்னதாராபுரம்', e.g. 'சின்னதாராபுரம்: ...' or 'சின்னதாராபுரம்-இல் ...' - viewers share news of their own area
+writing [N]: காளியம்மன் கோவில் குளிர்ச்சி விழாவில் பக்தர்கள் வழிபாடு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  month 'நவம்பர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20537 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20537 tokens, model takes 4096 - not sent
+writing [N]: ரத்தினகிரிஸ்வரர் கோவில் மலை படிக்கட்டுகளில் உருண்டு தரிசனம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~20706 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~20706 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the farmers submitted the petition at the Karur collector's grievance meeting, which the article supports, but the article says the petition was for the Chinnathaarapuram Raja canal irrigation farmers; the draft's tamil_headline and slides_spec are consistent, so no issue there. However, the caption states the water flows 'through the old and new ayacut irrigation areas into Karur district', which is in the article, so no problem there.
-  The reel_script omits the article's key fact that the Amaravathi dam water enters Karur district via the old and new ayacut irrigation areas from Udumalaipettai in Tiruppur district, a relevant cause/context detail missing from the reel_script.
-  The caption's '📍 place | posting-date' footer is excluded, but the slides_spec 'loc' value 'சின்னதாராபுரம், அரவக்குறிச்சி' is accurate to the article; no problem there.
-  The caption includes the English line 'Chinnathaarapuram farmers seek Amaravathi dam water release | Karur news', which is a translation not contained in the article's Tamil text; it is an English summary rather than a new fact, so it is not a factual error.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the farmers submitted the petition at the Karur collector's grievance meeting, which the article supports, but the article says the petition was for the Chinnathaarapuram Raja canal irrigation farmers; the draft's tamil_headline and slides_spec are consistent, so no issue there. However, the caption states the water flows 'through the old and new ayacut irrigation areas into Karur district', which is in the article, so no problem there.
-  fact-check: The reel_script omits the article's key fact that the Amaravathi dam water enters Karur district via the old and new ayacut irrigation areas from Udumalaipettai in Tiruppur district, a relevant cause/context detail missing from the reel_script.
-  fact-check: The caption's '📍 place | posting-date' footer is excluded, but the slides_spec 'loc' value 'சின்னதாராபுரம், அரவக்குறிச்சி' is accurate to the article; no problem there.
-  fact-check: The caption includes the English line 'Chinnathaarapuram farmers seek Amaravathi dam water release | Karur news', which is a translation not contained in the article's Tamil text; it is an English summary rather than a new fact, so it is not a factual error.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'கரூரில் பதிவெண் இல்லா வாகனங்களுக்கு சோதனை' -> 'கரூரில் பதிவெண் வாகனங்களுக்கு சோதனை'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - கரூரில் பதிவெண் இல்லாத டூவீலர்களுக்கு வாகன சோதனை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'புலியூரில் குடிநீரில் உப்புத்தன்மை அதிகரிப்பு' -> 'புலியூரில் உப்புத்தன்மை அதிகரிப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - புலியூர் பேரூராட்சியில் காவிரி குடிநீரில் உப்புத்தன்மை: கவுன்சிலர்கள் கலெக்டரிடம
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'சின்னதாராபுரம்', e.g. 'சின்னதாராபுரம்: ...' or 'சின்னதாராபுரம்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Karur RTO officials conduct surprise veh'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0436","first":"RN-581"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-posting job started at once
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the crops are 'கருகும் நிலையில்' (withering/scorched), while the article says they are 'வாடி வருகின்றன' (wilting); this is a changed condition, not a supported detail.
-  The reel_script and slides_spec say the farmers' area is affected by 'ஆயிரக்கணக்கான ஏக்கர்' losses, but the article says thousands of acres of fields in the wider Chinnadharapuram, Aravakurichi, Palladam area would benefit from the water, not that they are already affected in the same way.
-  The slides_spec 'பகுதிகள்' slide says 'ஆயிரக்கணக்கான ஏக்கர் நிலங்கள் பாதிப்பு' which misstates the article's point about irrigation coverage.
-  The caption's 'கரையோர கிராமங்களின் நிலத்தடி நீர்மட்டம்' and the reel_script's claim that the water flows into Karur district via the old and new ayacut areas is only partly reflected; the reel_script omits the key fact that the water enters Karur district through the old and new ayacut irrigation areas.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script says the crops are 'கருகும் நிலையில்' (withering/scorched), while the article says they are 'வாடி வருகின்றன' (wilting); this is a changed condition, not a supported detail.
-  fact-check: The reel_script and slides_spec say the farmers' area is affected by 'ஆயிரக்கணக்கான ஏக்கர்' losses, but the article says thousands of acres of fields in the wider Chinnadharapuram, Aravakurichi, Palladam area would benefit from the water, not that they are already affected in the same way.
-  fact-check: The slides_spec 'பகுதிகள்' slide says 'ஆயிரக்கணக்கான ஏக்கர் நிலங்கள் பாதிப்பு' which misstates the article's point about irrigation coverage.
-  fact-check: The caption's 'கரையோர கிராமங்களின் நிலத்தடி நீர்மட்டம்' and the reel_script's claim that the water flows into Karur district via the old and new ayacut areas is only partly reflected; the reel_script omits the key fact that the water enters Karur district through the old and new ayacut irrigation areas.
-hl1 shortened at a natural break: 'அமராவதி அணையில் இருந்து தண்ணீர் கேட்டு மனு' -> 'அமராவதி அணையில் இருந்து கேட்டு மனு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: இன்ஸ்பெக்டரை கண்டித்து வக்கீல்கள் ஆர்ப்பாட்டம்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - அமராவதி அணையில் இருந்து தண்ணீர் திறக்க சின்னதாராபுரம் விவசாயிகள் மனு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20711 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20711 tokens, model takes 4096 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2975 tokens, model takes 4096 - not sent
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Salinity rises in Cauvery drinking water'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0437","first":"RN-582"}
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The article says the festival was held 'நேற்று முன்தினம்' (the day before yesterday) relative to the article date, but the draft states 'டிசம்பர் 13' as the date, which is not stated in the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The article says the festival was held 'நேற்று முன்தினம்' (the day before yesterday) relative to the article date, but the draft states 'டிசம்பர் 13' as the date, which is not stated in the article.
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-writing [N]: பைக்கிலிருந்து தவறி விழுந்து விவசாயி பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20350 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20350 tokens, model takes 4096 - not sent
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Chinnathaarapuram farmers petition Karur'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0437","first":"RN-583"}
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('ஆர்ப்பாட்டத்தில், வக்கீல் தங்கத்துரை என்பவர் கடந்த, 1ல் கட்ச')
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2800 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2800 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3414 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3414 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and slides_spec give the date as டிசம்பர் 13 (December 13), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) with no specific date; the date is invented.
-  The caption also states டிசம்பர் 13ஆம் தேதி, repeating the unsupported date.
-  The slide 'எப்போது, எங்கே?' says he went to the shop 'பஞ்சப்பட்டிக்கு', which matches the article, but the slide line 'வீடு திரும்பும் வழியில் விபத்து' is fine; however the slide line 'அழகாபுரி அண்ணாவி பண்ணை வீட்டுக்கு அருகே' omits that it is in Keeranur, which is a minor location detail, not an error.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and slides_spec give the date as டிசம்பர் 13 (December 13), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) with no specific date; the date is invented.
-  fact-check: The caption also states டிசம்பர் 13ஆம் தேதி, repeating the unsupported date.
-  fact-check: The slide 'எப்போது, எங்கே?' says he went to the shop 'பஞ்சப்பட்டிக்கு', which matches the article, but the slide line 'வீடு திரும்பும் வழியில் விபத்து' is fine; however the slide line 'அழகாபுரி அண்ணாவி பண்ணை வீட்டுக்கு அருகே' omits that it is in Keeranur, which is a minor location detail, not an error.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The article says the festival was held 'நேற்று முன்தினம்' (the day before yesterday) relative to the article's publication, but the draft states the date as 13 December; the specific date is not stated in the article, so this is an invented date.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The article says the festival was held 'நேற்று முன்தினம்' (the day before yesterday) relative to the article's publication, but the draft states the date as 13 December; the specific date is not stated in the article, so this is an invented date.
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3431 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3431 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script and slides say the devotee 'rolled down' the steps and 'rolled up' to the temple inconsistently with the article's 'உருண்டு சென்று' (rolled while going); the article says he rolled from the foot of the hill up to the temple, and the draft's 'படிகளில் உருண்டு' is acceptable, but slide 1 line 'உருண்டார்' with 'மலை அடிவாரத்தில் இருந்து' is fine — however the caption's 'பசி பஞ்சமின்றி' wording is ungrammatical/unclear in Tamil
+  The reel_script and caption say the pilgrim was the grandson 'ஜீவானந்தம்' in some places and the headline/slide 'யார் இவர்?' mixes two people: the grandson performed the act while the grandfather Nagarajan's details are mixed into the same sentence 'நங்கவரத்தை சேர்ந்த விவசாயி நாகராஜனின் பேரன் ஜீவானந்தம்', combining two facts into one sentence
+  The reel_script says Nagarajan 'காலமானார்' 'வயது முதிர்வால்' — correct per article, but the reel_script's first sentence says 'ஒரு பக்தர்' performed the act without naming him, and the reel_script omits that the grandson is the one who performed it this year, which is an important fact of who did what
+  The caption's 'Devotee rolls down 1,017 steps at Ayyarmalai temple | Karur news' English line is an extra English line not present in the article, an invented detail not in the source
+  The caption states 'கார்த்திகை மாத நான்காம் சோமவாரத்தை முன்னிட்டு நடந்த சிறப்பு வழிபாட்டில்' while the article says 'நேற்று' (yesterday) — the draft omits the date reference, which is acceptable, but the slide 'கார்த்திகை மாத நான்காம் சோமவார சிறப்பு வழிபாட்டில் நடந்தது' under 'ஏன்?' mixes the festival date with the reason for the act, combining two facts into one sentence
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script and slides say the devotee 'rolled down' the steps and 'rolled up' to the temple inconsistently with the article's 'உருண்டு சென்று' (rolled while going); the article says he rolled from the foot of the hill up to the temple, and the draft's 'படிகளில் உருண்டு' is acceptable, but slide 1 line 'உருண்டார்' with 'மலை அடிவாரத்தில் இருந்து' is fine — however the caption's 'பசி பஞ்சமின்றி' wording is ungrammatical/unclear in Tamil
+  fact-check: The reel_script and caption say the pilgrim was the grandson 'ஜீவானந்தம்' in some places and the headline/slide 'யார் இவர்?' mixes two people: the grandson performed the act while the grandfather Nagarajan's details are mixed into the same sentence 'நங்கவரத்தை சேர்ந்த விவசாயி நாகராஜனின் பேரன் ஜீவானந்தம்', combining two facts into one sentence
+  fact-check: The reel_script says Nagarajan 'காலமானார்' 'வயது முதிர்வால்' — correct per article, but the reel_script's first sentence says 'ஒரு பக்தர்' performed the act without naming him, and the reel_script omits that the grandson is the one who performed it this year, which is an important fact of who did what
+  fact-check: The caption's 'Devotee rolls down 1,017 steps at Ayyarmalai temple | Karur news' English line is an extra English line not present in the article, an invented detail not in the source
+  fact-check: The caption states 'கார்த்திகை மாத நான்காம் சோமவாரத்தை முன்னிட்டு நடந்த சிறப்பு வழிபாட்டில்' while the article says 'நேற்று' (yesterday) — the draft omits the date reference, which is acceptable, but the slide 'கார்த்திகை மாத நான்காம் சோமவார சிறப்பு வழிபாட்டில் நடந்தது' under 'ஏன்?' mixes the festival date with the reason for the act, combining two facts into one sentence
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'இன்ஸ்பெக்டரை கண்டித்து வக்கீல்கள் போராட்டம்' -> 'இன்ஸ்பெக்டரை வக்கீல்கள் போராட்டம்'
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'குளித்தலை அருகே காளியம்மன் குளிர்ச்சி திருவிழா' -> 'குளித்தலை அருகே குளிர்ச்சி திருவிழா'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3534 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3534 tokens, model takes 4096 - not sent
-viral: caption - குளித்தலையில் இன்ஸ்பெக்டரை கண்டித்து வக்கீல்கள் ஆர்ப்பாட்டம்
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3100 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3100 tokens, model takes 4096 - not sent
+viral: caption - குளித்தலை அருகே காளியம்மன் கோவிலில் குளிர்ச்சி திருவிழா: பக்தர்கள் வழிபாடு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4249 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4249 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script omits the article's note that the roads were described as narrowed/widened in a way that matches, but more importantly the caption and reel_script say 'சாலையோர ஹோட்டல்கள் அருகில் வாகனங்கள் நிறுத்தப்படுகின்றன' (slides_spec) which is not directly stated; the article only says hotels operate along the roadside and drivers stop vehicles there to rest, so this is a mild paraphrase rather than an invented fact.
+  The caption's English line 'Karur-Trichy bypass lorries parked at night cause accidents' and the Tamil claim that the roads are 'இரண்டு வழிகளில் போக்குவரத்து' are accurate, but the reel_script's statement that accidents occur 'நிற்கும் லாரிகள் மீது மோதி அவ்வப்போது வாகன விபத்துகள் நடைபெற்று வருகின்றன' is grammatically awkward and repeats the same fact twice within the first lines, mixing the cause and the occurrence of accidents into one unclear sentence.
+  The slides_spec 'லாரிகள் நிறுத்தம்' and hl2 'இரவில் விபத்து அபாயம்' are consistent with the article, but slide 'ஏன்?' line 'நீண்ட தூரம் செல்லும் ஓட்டுநர்கள் ஓய்வெடுக்க நிறுத்துகின்றனர்' combines two separate causes (rest and hotels) into one line, which is a mixing of facts.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script omits the article's note that the roads were described as narrowed/widened in a way that matches, but more importantly the caption and reel_script say 'சாலையோர ஹோட்டல்கள் அருகில் வாகனங்கள் நிறுத்தப்படுகின்றன' (slides_spec) which is not directly stated; the article only says hotels operate along the roadside and drivers stop vehicles there to rest, so this is a mild paraphrase rather than an invented fact.
+  fact-check: The caption's English line 'Karur-Trichy bypass lorries parked at night cause accidents' and the Tamil claim that the roads are 'இரண்டு வழிகளில் போக்குவரத்து' are accurate, but the reel_script's statement that accidents occur 'நிற்கும் லாரிகள் மீது மோதி அவ்வப்போது வாகன விபத்துகள் நடைபெற்று வருகின்றன' is grammatically awkward and repeats the same fact twice within the first lines, mixing the cause and the occurrence of accidents into one unclear sentence.
+  fact-check: The slides_spec 'லாரிகள் நிறுத்தம்' and hl2 'இரவில் விபத்து அபாயம்' are consistent with the article, but slide 'ஏன்?' line 'நீண்ட தூரம் செல்லும் ஓட்டுநர்கள் ஓய்வெடுக்க நிறுத்துகின்றனர்' combines two separate causes (rest and hotels) into one line, which is a mixing of facts.
+hl1 shortened at a natural break: 'பைபாஸ் சாலையில் இரவில் லாரிகள் அணிவகுப்பு' -> 'பைபாஸ் சாலையில் லாரிகள் அணிவகுப்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3161 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3161 tokens, model takes 4096 - not sent
+viral: voice send line, caption - கரூர்-திருச்சி பைபாஸ் சாலையோரம் இரவில் அணிவகுக்கும் லாரிகளால் விபத்து
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3098 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('நேற்று முன்தினம் தனக்கு சொந்தமான பஜாஜ் சிடி-100 பைக்கில் பஞ்')
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'அய்யர்மலையில் 1,017 படிகளில் உருண்டு தரிசனம்' -> 'அய்யர்மலையில் 1,017 படிகளில் உருண்டு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2910 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2910 tokens, model takes 4096 - not sent
-viral: caption - குளித்தலை அருகே பைக்கிலிருந்து விழுந்து விவசாயி உயிரிழப்பு
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3302 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3302 tokens, model takes 4096 - not sent
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Lawyers protest against Kulithalai inspe'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0437","first":"RN-584"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+carousel news: one wide picture made for 'Kulithalai: Kaliamman temple cooling fes'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0837","first":"RN-587"}
+posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Farmer dies after falling from bike near'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0437","first":"RN-585"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Grandson rolls up 1,017 steps to Ratnagi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0837","first":"RN-588"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Lorries parked along Karur-Trichy bypass'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0837","first":"RN-589"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmer-dies-after-falling-from-bike/4403878
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lawyers-protest-against-inspector/4403887
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-demand-release-of-water-from-amaravati-dam/4403874
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cauvery-increase-in-salinity-in-drinking-water-councillors-petition-to-the-collector/4403889
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/traffic-officials-conduct-surprise-vehicle-checking/4403886
-candidate filter: collected=5
-to write: 5 Karur district candidates (max 5 stories)
-round: top 5 of 5 candidates
-candidates waiting: 5 Karur; time left 79 min
+manual link added: https://www.dinakaran.com/district/karur-15122026-02/amp
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/worship-at-the-kaliamman-temple-cooling-ceremony-devotees/4403873
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/rathinagirisvara-temple-walking-on-the-hill-staircase/4403888
+candidate filter: collected=3
+to write: 3 Karur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinakaran.com/district/karur-15122026-02/amp
+carousel news (low-interest): wide picture for 'Kulithalai: Kaliamman temple cooling fes'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 78 min
-filed: 5 Karur district stories (target 5), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 5
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
