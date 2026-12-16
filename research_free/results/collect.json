@@ -3,21 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/son-goes-missing-mother-files-complaint/4404947",
-  "manual link added: https://www.polimernews.com/districtnews/scooter-sent-for-service-not-returned-even-after-3-months-12914185",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/a-case-has-been-registered-against-6-people-for-gambling-with-money/4404949",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mother-complains-about-missing-son/4404938",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/valayuthampalayam-near-insures-2-people-who-sold-gutkha/4404943",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mosquito-eradication-in-manjamedu-area/4404946",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "try (N) manual=True: https://www.polimernews.com/districtnews/scooter-sent-for-se",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,8 +25,6 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -35,217 +33,215 @@
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21355 tokens, model takes 4096 - not sent",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21417 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21530 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2888 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7",
   "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21404 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
-  "too large for groq/allam-2-7b - skipped for 30 min",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7",
+  "switching away from groq/allam-2-7b for 10 min",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "குளித்தலை அருகே பணம் வைத்து சூதாடிய 6 பேர் மீது வழக்கு பதிவு",
-   "english_headline": "Six people booked for gambling for money at Papakkapatti lake near Kulithalai",
-   "category": "Crime & Safety",
-   "location": "Papakkapatti, Kulithalai taluk, Karur district",
+   "tamil_headline": "கிருஷ்ணராயபுரம் மஞ்சமேடு பகுதியில் கொசு ஒழிப்புப் பணி",
+   "english_headline": "Mosquito fogging work held in Manjamedu area of Krishnarayapuram town panchayat",
+   "category": "Health",
+   "location": "Manjamedu area, Krishnarayapuram town panchayat, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சூதாட்டம்",
-    "loc": "பாப்பக்காபட்டி, குளித்தலை",
-    "hl1": "குளித்தலை அருகே 6 பேர் மீது வழக்கு",
-    "hl2": "ஒருவர் பிடிபட்டார்",
+    "cat": "சுகாதாரம்",
+    "loc": "கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரம் கொசு ஒழிப்பு",
+    "hl2": "டவுன் பஞ்சாயத்து பணி",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன பணி?",
       "lines": [
-       "குளித்தலை அடுத்த பாப்பக்காபட்டி ஏரியில் பணம் வைத்து",
-       "தகவலின்படி குளித்தலை போலீசார் சம்பவ இடத்தை சுற்றி வளைத்தனர்",
-       "அப்போது 6 பேர் பணம் வைத்து சூதாடிக்கொண்டிருந்தனர்"
+       "கொசு மருந்து அடிக்கும் பணி நடைபெற்றது",
+       "மஞ்சமேடு குடியிருப்பு பகுதியில் டிசம்பர் 15 நடந்தது",
+       "இரவில் கொசுக்கள் பரவல் அதிகமாக இருந்தது"
       ]
      },
      {
-      "title": "யார் பிடிபட்டனர்?",
+      "title": "மற்ற பணிகள்",
       "lines": [
-       "காளிதாஸ், <b>46</b> வயது மட்டும் பிடிபட்டார்",
-       "தமிழ்வாணன், ராஜா, சக்திவேல், அருண் அரசன், கோபால் ஆகிய",
-       "தப்பியவர்களின் வயது <b>32</b> முதல் <b>48</b> வரை"
+       "தூய்மை பணி நடைபெற்றது",
+       "கழிவு குப்பை அகற்றப்பட்டது",
+       "நல்ல குடிநீர் மூடி வைக்கப்பட்டது"
       ]
      },
      {
-      "title": "அடுத்து என்ன?",
+      "title": "யார் பார்வை?",
       "lines": [
-       "6 பேர் மீது குளித்தலை போலீசார் வழக்கு பதிவு செய்தனர்",
-       "போலீசார் தொடர்ந்து விசாரித்து வருகின்றனர்"
+       "டவுன் பஞ்சாயத்து தூய்மை பணியாளர்கள் ஈடுபட்டனர்",
+       "சுகாதார மேற்பார்வையாளர் சண்முகம் பணிகளைப் பார்வையிட்டார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை அருகே பாப்பக்காபட்டி ஏரியில் பணம் வைத்து சூதாடிய 6 பேர் மீது வழக்கு பதிவாகியுள்ளது. தகவலின்படி, குளித்தலை போலீசார் சம்பவ இடத்தை சுற்றி வளைத்தனர். அப்போது 6 பேர் பணம் வைத்து சூதாடிக்கொண்டிருந்தனர். இவர்களில் காளிதாஸ் என்பவர் மட்டும் பிடிபட்டார். தமிழ்வாணன், ராஜா, சக்திவேல், அருண் அரசன், கோபால் ஆகிய 5 பேர் தப்பி ஓடிவிட்டனர். குளித்தலை போலீசார் 6 பேர் மீதும் வழக்கு பதிவு செய்து விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🃏 குளித்தலை அருகே பணம் வைத்து சூதாடிய 6 பேர் மீது வழக்கு பதிவு\n📍 இடம்: பாப்பக்காபட்டி ஏரி, குளித்தலை அடுத்த பகுதி\n👮 நடவடிக்கை: 6 பேர் மீது வழக்கு பதிவு; போலீசார் விசாரணை\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த பாப்பக்காபட்டி ஏரியில் பணம் வைத்து சூதாடுவதாக வந்த தகவலின்படி, குளித்தலை போலீசார் சம்பவ இடத்தை சுற்றி வளைத்தனர். அப்போது 6 பேர் பணம் வைத்து சூதாடிக்கொண்டிருந்தனர். இவர்களில் காளிதாஸ் மட்டும் பிடிபட்டார். தமிழ்வாணன், ராஜா, சக்திவேல், அருண் அரசன், கோபால் ஆகிய 5 பேர் தப்பி ஓடினர். 6 பேர் மீதும் குளித்தலை போலீசார் வழக்கு பதிவு செய்து விசாரித்து வருகின்றனர்.\n\nKulithalai gambling case, six booked | Karur news\n📍 பாப்பக்காபட்டி, குளித்தலை, கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "Kulithalai police in khaki uniform stand in a small group at the edge of a village lake at Papakkapatti, Karur district, in the bright morning sun. Behind them the calm water of the lake reflects a clear deep-blue sky with a few white clouds, and green palm trees and paddy fields line the bank. Two or three officers, seen from behind and at a distance, are scanning the open grassy ground where the men had been gambling, while one constable holds a wooden lathi. Nearby, a few bare-footed village men in shirts and veshti stand far off, slightly blurred, watching. Warm golden-hour light casts long shadows on the dry earth; the uniforms are a crisp olive-khaki and the grass a rich green. The mood is firm and orderly. Professional DSLR, 35 mm, eye level, the police group large and central, with a clean grassy foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a scattered patch of playing cards and a few coins lying on a flat mat of dry grass and sand at the edge of a village lake in Papakkapatti, Karur district. In the soft background, out of focus, a khaki-uniformed police officer's boots and the blurred shapes of a few men from behind walking away along the lake bank. Bright morning sunlight highlights the glossy cards and the metallic coins, with a warm earthy tone of the sand and green reeds at the water's edge. The water surface shines with a deep blue reflection. No readable text on the cards. Professional DSLR, 35 mm, slightly high angle, the cards and coins large and in the centre of the frame, a clean simple foreground of sand. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/a-case-has-been-registered-against-6-people-for-gambling-with-money/4404949",
-   "published": "2026-12-16T07:24:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "கிருஷ்ணராயபுரம் மஞ்சமேடு பகுதியில் இரவில் கொசுக்கள் பரவியதால் மக்கள் அவதிப்பட்டனர். இந்நிலையில் டிசம்பர் 15ஆம் தேதி மஞ்சமேடு குடியிருப்பு பகுதியில் கொசு மருந்து அடிக்கும் பணி நடைபெற்றது. டவுன் பஞ்சாயத்து சார்பில் இந்தப் பணி மேற்கொள்ளப்பட்டது. மேலும் தூய்மைப் பணி, கழிவு குப்பை அகற்றுதல் மற்றும் நல்ல குடிநீரை மூடி வைக்கும் பணிகளும் நடைபெற்றன. டவுன் பஞ்சாயத்து தூய்மைப் பணியாளர்கள் இப்பணிகளில் ஈடுபட்டனர். சுகாதார மேற்பார்வையாளர் சண்முகம் பணிகளைப் பார்வையிட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🦟 கிருஷ்ணராயபுரம் மஞ்சமேடுவில் கொசு ஒழிப்புப் பணி\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்துக்கு உட்பட்ட மஞ்சமேடு பகுதியில் இரவு நேரங்களில் கொசுக்கள் பரவியதால் மக்கள் அவதிப்பட்டனர். இதையடுத்து டிசம்பர் 15 மஞ்சமேடு குடியிருப்பு பகுதியில் டவுன் பஞ்சாயத்து சார்பில் கொசு மருந்து அடிக்கும் பணி நடைபெற்றது. தூய்மைப் பணி, கழிவு குப்பை அகற்றுதல், நல்ல குடிநீரை மூடி வைத்தல் ஆகிய பணிகளும் மேற்கொள்ளப்பட்டன. டவுன் பஞ்சாயத்து தூய்மைப் பணியாளர்கள் இதில் ஈடுபட்டனர். பணிகளை சுகாதார மேற்பார்வையாளர் சண்முகம் பார்வையிட்டார்.\n\nKrishnarayapuram mosquito fogging Manjamedu | Karur news\n📍 மஞ்சமேடு, கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A town panchayat sanitation worker in a green uniform and mask stands on a quiet residential street in Krishnarayapuram, pulling a mosquito fogging machine that releases a soft white mist between two rows of houses in the Manjamedu colony. Seen from behind and slightly to the side, the worker is in the centre-left of the frame with the misty fog drifting in the morning sunlight. The street is lined with single-storey tiled-roof and concrete houses painted in cream, pale green and terracotta, with potted plants on a doorstep and a red-and-yellow plastic bucket nearby. Bright morning sun from the side casts long shadows across the clean road, and a clear deep-blue sky with a few clouds sits above the rooftops. Vivid natural colours, crisp detail, high dynamic range. Professional DSLR, 35 mm, eye level, the worker large and central, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a covered blue plastic water storage drum with a tight lid, placed beside a neat heap of collected garbage in a metal bin on a clean residential street, showing the work of covering drinking water and removing waste to prevent mosquitoes. Behind it, a sanitation worker's broom leans against a whitewashed compound wall painted in soft cream, and a faint wisp of white fogging mist hangs in the warm morning light. Vivid but natural colours, strong light and shadow, crisp texture on the plastic and concrete. Professional DSLR, 35 mm, eye level, the drum large and central with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mosquito-eradication-in-manjamedu-area/4404946",
+   "published": "2026-12-16T07:23:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/c4a420827197def2.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/f666278a9d0ebb1b.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/5881f24f4fa47592.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/bf30f5c7b1c7c450.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "குளித்தலை அருகே மாணவர் மாயம்: தாய் லாலாபேட்டை போலீசில் புகார்",
-   "english_headline": "Student missing near Kulithalai since 29 Nov; mother files complaint at Lalapet police, probe on",
+   "tamil_headline": "வேலாயுதம்பாளையம் அருகே குட்கா விற்ற 2 பேர் கைது",
+   "english_headline": "Two arrested for selling banned gutka near Velayuthampalayam, Karur",
    "category": "Crime & Safety",
-   "location": "Keezhasinthalavadi, Kulithalai taluk, Karur district",
+   "location": "Velayuthampalayam, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மாயம் புகார்",
-    "loc": "கீழசிந்தலவாடி, குளித்தலை",
-    "hl1": "குளித்தலை அருகே மாணவர் மாயம்",
-    "hl2": "லாலாபேட்டை போலீசார் தேடுதல்",
+    "cat": "போலீஸ் நடவடிக்கை",
+    "loc": "வேலாயுதம்பாளையம்",
+    "hl1": "வேலாயுதம்பாளையத்தில் குட்கா 2 பேர் கைது",
+    "hl2": "டீ கடை, அய்யம்பாளையம் பகுதி",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "குளித்தலை அடுத்த கீழசிந்தலவாடியைச் சேர்ந்த மாணவர்",
-       "நவம்பர் <b>29</b> மாலை <b>4:30</b> மணியளவில் வீட்டில் இருந்து காணவில்லை"
+       "தடை செய்யப்பட்ட குட்கா விற்றதாக <b>2 பேர்</b> கைது",
+       "வேலாயுதம்பாளையம் போலீசார் நடவடிக்கை எடுத்தனர்",
+       "ரோந்துப் பணியின்போது போலீசார் பிடித்தனர்"
       ]
      },
      {
-      "title": "தாயின் புகார்",
+      "title": "எங்கே?",
       "lines": [
-       "மகனைக் காணவில்லை என தாய் கனகவள்ளி புகார் அளித்தார்",
-       "லாலாபேட்டை போலீசார் வழக்குப் பதிவு செய்தனர்",
-       "மாணவரைத் தேடும் பணி நடைபெறுகிறது"
+       "புகழூர் நான்கு சாலை பகுதியில் ரோந்து",
+       "டீ கடையில் குட்கா விற்றதாக ஒருவர் கைது",
+       "அய்யம்பாளையம் பகுதியில் மற்றொருவர் கைது"
       ]
      },
      {
-      "title": "மாணவரின் படிப்பு",
+      "title": "யார்?",
       "lines": [
-       "திருவெறும்பூரில் உள்ள அரசு கல்லூரியில் பி.எஸ்.சி. பிசியாலஜி",
-       "மாணவர் ஒருவரை ஒருதலையாகக் காதலித்து வந்ததாகத் தாயிடம்"
+       "சக்திவேல், <b>47</b> என்பவர் கைது",
+       "விஜயகுமார், <b>45</b> என்பவர் கைது",
+       "எஸ்.ஐ. கதிரவன் உள்ளிட்ட போலீசார் ஈடுபட்டனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை அருகே மாணவர் ஒருவர் மாயமாகி உள்ளார். கீழசிந்தலவாடியைச் சேர்ந்த ஜனார்த்தனன் நவம்பர் 29ஆம் தேதி மாலை 4:30 மணியளவில் வீட்டில் இருந்து காணாமல் போனார். பல இடங்களில் தேடியும் எந்தத் தகவலும் கிடைக்கவில்லை. இதையடுத்து அவரது தாய் கனகவள்ளி, மகனைக் காணவில்லை என லாலாபேட்டை போலீசில் புகார் அளித்தார். போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர். திருவெறும்பூரில் உள்ள அரசு கல்லூரியில் பி.எஸ்.சி. பிசியாலஜி மூன்றாம் ஆண்டு படித்து வருகிறார். மாணவர்களின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🔎 குளித்தலை அருகே மாணவர் மாயம்: தாய் போலீசில் புகார்\n📍 இடம்: கீழசிந்தலவாடி, குளித்தலை\n🗓️ நாள்: நவம்பர் 29\n🕘 நேரம்: மாலை 4:30 மணி\n👮 நடவடிக்கை: லாலாபேட்டை போலீசார் வழக்குப் பதிவு செய்து தேடுதல்\nℹ️ மக்கள் கவனத்திற்கு: மாணவரைப் பற்றி தகவல் தெரிந்தவர்கள் லாலாபேட்டை போலீசாருக்குத் தெரிவிக்கவும்.\n📢 மாணவர்களின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த கீழசிந்தலவாடியைச் சேர்ந்த மாணவர் ஜனார்த்தனன், நவம்பர் 29 மாலை 4:30 மணியளவில் வீட்டில் இருந்து காணாமல் போனார். பல இடங்களில் தேடியும் எந்தத் தகவலும் கிடைக்கவில்லை.\nஅவரது தாய் கனகவள்ளி கொடுத்த புகாரின்படி லாலாபேட்டை போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர். திருவெறும்பூரில் உள்ள அரசு கல்லூரியில் பி.எஸ்.சி. பிசியாலஜி மூன்றாம் ஆண்டு படித்து வருகிறார்.\n\nKulithalai student missing, Lalapet police search | Karur news\n📍 கீழசிந்தலவாடி, குளித்தலை, கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A Lalapet police constable in khaki uniform stands at the entrance of a rural police station in Karur district, Tamil Nadu, reviewing a complaint register on a wooden table while a middle-aged woman in a cotton saree waits beside him, seen from behind at a distance. The setting is a simple single-storey government police station building with a tiled roof, a painted yellow-and-cream wall and a small flagpole in the yard, with a few two-wheelers parked outside and green neem trees behind. The light is warm golden-hour sunlight from the side, casting long soft shadows across the courtyard, with a clear deep-blue sky and a few white clouds above. The colours are vivid but natural: the khaki of the uniform, the bright saree in deep maroon, the yellow wall and green foliage. The mood is calm, serious and respectful, with softer muted tones. Shot as if with a professional DSLR, 35 mm lens, eye level, the police station building large and central in the frame, a clean simple foreground of the courtyard. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a wooden table at a rural police station in Karur district, Tamil Nadu, with an open complaint register book and a blue ballpoint pen resting on its page, beside a steel tumbler of water and a stack of folded papers. Behind the table, out of focus, a khaki-uniformed policeman's sleeve is visible, and a sunlit window with green neem leaves outside lets in warm golden-hour light. The table has a worn brown wooden texture with natural grain, the register pages are off-white, and the pen is a clear blue. The light is soft and warm with gentle shadows, a clear deep-blue sky visible through the window, colours rich but natural, and the mood quiet and sober. Shot as if with a professional DSLR, 35 mm lens, slightly high angle, the register and pen large and in the centre of the frame, with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/son-goes-missing-mother-files-complaint/4404947",
-   "published": "2026-12-16T07:24:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('குளித்தலை: குளித்தலை அடுத்த கீழசிந்தலவாடியை சேர்ந்தவர் விஸ்வ'); known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/e5a4337ab706f809.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/206359f00102318f.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் ஓலா ஷோரூமில் 3 மாதமாக சர்வீஸ் வாகனம் திருப்பித் தரப்படவில்லை",
-   "english_headline": "Karur Ola showroom keeps customers' scooters for 3 months after service; customers stage protest",
-   "category": "Consumer & Services",
-   "location": "Karur city, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வாடிக்கையாளர் புகார்",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் சர்வீசுக்கு 3 மாதமாக வரவில்லை",
-    "hl2": "வாடிக்கையாளர்கள் தர்ணா",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "கரூர் ஓலா மின்சார வாகன ஷோரூமில் சர்வீஸுக்கு விட்ட வாகனங்கள்",
-       "3 மாதங்களாகியும் திருப்பித் தரப்படவில்லை",
-       "வாடிக்கையாளர்கள் தர்ணாவில் ஈடுபட்டனர்"
-      ]
-     },
-     {
-      "title": "ஏன் தாமதம்?",
-      "lines": [
-       "குறிப்பிட்ட உதிரிபாகமும் மென்பொருளும் இன்னும் தலைமை",
-       "ஷோரூம் தரப்பில் இதுவே காரணம் எனக் கூறப்பட்டது"
-      ]
-     },
-     {
-      "title": "போலீசார் நடவடிக்கை",
-      "lines": [
-       "பாதிக்கப்பட்டோரிடம் போலீசார் பேச்சுவார்த்தை நடத்தினர்",
-       "பின்னர் வாடிக்கையாளர்கள் அனுப்பி வைக்கப்பட்டனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூரில் சர்வீசுக்கு விட்ட வாகனம் 3 மாதங்களாகியும் திரும்பக் கிடைக்கவில்லை. கரூரில் உள்ள ஓலா மின்சார வாகன ஷோரூமில் வாடிக்கையாளர்கள் தங்களது வாகனங்களை சர்வீசுக்கு விட்டிருந்தனர். 3 மாதங்களாகியும் வாகனங்களைத் திருப்பிக் கொடுக்கவில்லை என்று அவர்கள் புகார் கூறினர். இதனால் வாடிக்கையாளர்கள் தர்ணாவில் ஈடுபட்டனர். குறிப்பிட்ட உதிரிபாகமும் மென்பொருளும் இன்னும் தலைமை அலுவலகத்திலிருந்து வரவில்லை என்று ஷோரூம் தரப்பில் கூறப்பட்டது. பாதிக்கப்பட்டோரிடம் போலீசார் பேச்சுவார்த்தை நடத்தி அனுப்பி வைத்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛵 கரூரில் சர்வீசுக்கு விட்ட ஸ்கூட்டர் 3 மாதமாக வரவில்லை: வாடிக்கையாளர்கள் தர்ணா\n\n📰 முழு விவரம்:\nகரூரில் உள்ள ஓலா மின்சார வாகன ஷோரூமில் வாடிக்கையாளர்கள் தங்களது வாகனங்களை சர்வீசுக்கு விட்டிருந்தனர். 3 மாதங்களாகியும் வாகனங்களைத் திருப்பிக் கொடுக்காமல் அலைக்கழிப்பதாகக் கூறி அவர்கள் தர்ணாவில் ஈடுபட்டனர்.\nஷோரூம் தரப்பில், குறிப்பிட்ட உதிரிபாகமும் மென்பொருளும் இன்னும் தலைமை அலுவலகத்திலிருந்து வரவில்லை என்று கூறப்பட்டது.\nபாதிக்கப்பட்டோரிடம் போலீசார் பேச்சுவார்த்தை நடத்தி அனுப்பி வைத்தனர்.\n\nKarur Ola showroom scooter service delay protest | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A group of customers sits in a calm dharna in front of an Ola electric scooter showroom in Karur city, with several white and black electric scooters parked behind them waiting for service. Tamil Nadu police in khaki stand nearby, talking with the protesters. The showroom is a modern shop front with a large glass shutter and a clean concrete forecourt, painted walls in a soft cream and blue. Seen from slightly behind and at a distance, the protesters wear everyday shirts, sarees and salwar in vivid colours of maroon, green and yellow. Bright morning sun casts warm light and crisp shadows across the forecourt, under a clear deep-blue sky with a few clouds. Rich natural colours with strong detail, yet a calm, respectful mood suited to a consumer complaint. Professional DSLR, 35 mm, eye level, the group large and central in the frame, a clean simple foreground of pavement. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a row of parked electric scooters with a service tag hanging from the handlebar, lined up in front of a showroom shutter in Karur city. The scooters are white and black with their seats and wheels in sharp focus, placed on a clean concrete floor with morning sunlight reflecting off the glossy body panels. Behind them, a blurred protester in a green saree stands with her back turned, and a police khaki sleeve is visible at the edge. Warm, vivid light with deep shadows and natural colours, the mood calm and sober. Professional DSLR, 35 mm, slightly low angle, the scooters large in the centre of the frame with a clean foreground of pavement. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.polimernews.com/districtnews/scooter-sent-for-service-not-returned-even-after-3-months-12914185",
-   "published": "2026-12-16T12:07:32+05:30",
+   "reel_script": "வேலாயுதம்பாளையம் அருகே தடை செய்யப்பட்ட குட்கா விற்ற இருவர் போலீசாரால் கைது செய்யப்பட்டனர். வேலாயுதம்பாளையம் போலீஸ் எஸ்.ஐ. கதிரவன் உள்ளிட்ட போலீசார், டிசம்பர் 14ஆம் தேதி புகழூர் நான்கு சாலை பகுதியில் ரோந்துப் பணியில் ஈடுபட்டிருந்தனர். அப்போது டீ கடையில் குட்கா விற்றதாக சக்திவேல் என்பவர் கைது செய்யப்பட்டார். அதேபோல் அய்யம்பாளையம் பகுதியில் குட்கா விற்பனை செய்ததாக விஜயகுமார் என்பவரும் கைது செய்யப்பட்டார். சக்திவேல், விஜயகுமார். தமிழக அரசால் தடை செய்யப்பட்ட புகையிலை பொருட்களை விற்றதாக இவர்கள் மீது போலீசார் நடவடிக்கை எடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚔 வேலாயுதம்பாளையம் அருகே குட்கா விற்ற 2 பேர் கைது\n📍 இடம்: புகழூர் நான்கு சாலை பகுதி (டீ கடை) மற்றும் அய்யம்பாளையம் பகுதி\n👮 நடவடிக்கை: டீ கடையில் குட்கா விற்றதாக சக்திவேல், 47 கைது; அய்யம்பாளையம் பகுதியில் குட்கா விற்றதாக விஜயகுமார், 45 கைது\n\n📰 முழு விவரம்:\nவேலாயுதம்பாளையம் அருகே தமிழக அரசால் தடை செய்யப்பட்ட புகையிலை குட்கா பொருட்களை விற்றதாக இருவர் போலீசாரால் கைது செய்யப்பட்டனர்.\nவேலாயுதம்பாளையம் போலீஸ் எஸ்.ஐ. கதிரவன் உள்ளிட்ட போலீசார் டிசம்பர் 14 புகழூர் நான்கு சாலை பகுதியில் ரோந்துப் பணியில் ஈடுபட்டிருந்தனர்.\n\nVelayuthampalayam gutka sale arrest | Karur news\n📍 வேலாயுதம்பாளையம், கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Velayuthampalayam #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu police sub-inspector in khaki uniform stands beside a roadside tea shop in Velayuthampalayam, Karur, while a seized pile of banned gutka packets lies in a plastic tray on a wooden table in front of him. The tea shop is a simple open-fronted stall with a steel tea kettle, glass tumblers and a small hanging bench, set on a quiet village road lined with green neem and palm trees. Two police constables in khaki stand at a distance, one seen from behind, the other slightly blurred, while a local man in a white shirt and veshti walks past on a bicycle. The morning is bright, with warm golden sunlight and a clear deep-blue sky dotted with a few clouds. Colours are rich and vivid: the khaki uniforms, the green foliage, the red-and-white tea shop poster-free walls and the silver steel vessels catch the sun. Shot as a professional DSLR photo with a 35 mm lens at eye level, the seized packets are the bright central subject in clean, sharp focus with a simple foreground of the wooden table. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of seized banned gutka packets stacked neatly in a plain plastic crate on a wooden tabletop at a tea stall, with a few loose packets and a stainless steel tea glass beside them. Soft warm daylight falls from the side, creating strong light and shadow and crisp texture on the glossy packets, which carry no readable text. Behind, slightly out of focus, a khaki-clad police constable's arm and a green painted wall appear, with the blurred shape of a roadside palm tree. The palette is vivid yet natural: the orange and red of the packets, the warm wood, the deep green foliage. Shot with a professional DSLR and a 35 mm lens at eye level, the packets fill the centre of the frame as the main subject, with a clean simple wooden foreground edge. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/valayuthampalayam-near-insures-2-people-who-sold-gutkha/4404943",
+   "published": "2026-12-16T07:21:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/1af376133142d5c9.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/124611f869ebd448.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/d94594743d2784bc.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/86d6d4a1ae111650.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "குளித்தலை அருகே மனநலம் பாதித்த தாய் காணாமல் போனார்: மகன் புகார்",
+   "english_headline": "Mentally unwell mother missing near Kulithalai since 12 Dec; son files complaint, Thogaimalai police probe",
+   "category": "Crime & Safety",
+   "location": "Azhagapuri village, RT Malai panchayat, near Kulithalai, Karur district",
+   "importance": "Medium",
+   "scope": "",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "காணவில்லை",
+    "loc": "அழகாபுரி, குளித்தலை",
+    "hl1": "குளித்தலை அருகே தாய் காணவில்லை",
+    "hl2": "டிசம்பர் 12 முதல் தேடுதல்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "குளித்தலை அருகே அழகாபுரி கிராமத்தில் ஒரு பெண் காணவில்லை",
+       "டிசம்பர் <b>12</b> மாலை <b>4 மணி</b> அளவில் வீட்டில்",
+       "அவருக்குச் சற்று மனநிலை பாதிப்பு உள்ளது"
+      ]
+     },
+     {
+      "title": "யார் புகார்?",
+      "lines": [
+       "காணாமல் போனவரின் மகன் ஆனந்த், <b>22</b> வயது",
+       "தோகைமலை போலீசாரிடம் புகார் அளித்தார்",
+       "போலீசார் வழக்குப் பதிவு செய்துள்ளனர்"
+      ]
+     },
+     {
+      "title": "இப்போது நிலை?",
+      "lines": [
+       "போலீசார் தொடர்ந்து தேடி வருகின்றனர்",
+       "தகவல் தெரிந்தவர்கள் போலீசுக்குத் தெரிவிக்கலாம்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குளித்தலை அருகே அழகாபுரி கிராமத்தில் மனநலம் பாதிக்கப்பட்ட ஒரு பெண் காணாமல் போயுள்ளார். டிசம்பர் 12ஆம் தேதி மாலை சுமார் 4 மணி அளவில் வீட்டில் இருந்த அவர் காணவில்லை. குளித்தலை அடுத்த ஆர்.டி. மலை பஞ்சாயத்தைச் சேர்ந்த அழகாபுரி கிராமத்தைச் சேர்ந்தவர் இந்திராணி. காணாமல் போனவரின் மகன் ஆனந்த், புகார் அளித்தார். பல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை. புகாரின்படி தோகைமலை போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர். தகவல் தெரிந்தவர்கள் தோகைமலை போலீசுக்குத் தெரிவிக்கலாம். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🔍 குளித்தலை அருகே மனநலம் பாதித்த தாய் காணவில்லை: மகன் புகார்\n📍 இடம்: அழகாபுரி கிராமம், ஆர்.டி. மலை பஞ்சாயத்து, குளித்தலை அருகே\n🗓️ நாள்: டிசம்பர் 12, 2026 (மாலை சுமார் 4 மணி)\n👮 நடவடிக்கை: தோகைமலை போலீசார் வழக்குப் பதிவு செய்து தேடுதல்\nℹ️ மக்கள் கவனத்திற்கு: இந்திராணி பற்றி தகவல் தெரிந்தால் தோகைமலை போலீசுக்குத் தெரிவிக்கவும்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த ஆர்.டி. மலை பஞ்சாயத்து, அழகாபுரி கிராமத்தைச் சேர்ந்த இந்திராணி, சற்று மனநிலை பாதிக்கப்பட்டவர். டிசம்பர் 12ஆம் தேதி மாலை சுமார் 4 மணி அளவில் வீட்டில் இருந்து அவர் காணாமல் போனார்.\nபல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை.\nஇந்திராணியின் மகன் ஆனந்த், அளித்த புகாரின்படி தோகைமலை போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர்.\n\nMissing mentally unwell woman near Kulithalai, Karur | Karur news\n📍 அழகாபுரி, குளித்தலை, கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #காணவில்லை #KarurNews",
+   "prompts": "A young man in a plain shirt stands at the gate of a village house in Azhagapuri village near Kulithalai, looking down a dusty village road in the warm afternoon sun, while a Tamil Nadu police constable in khaki uniform stands beside him writing in a notebook. The place is a rural village street with a tiled-roof house, a painted compound wall, a concrete electric pole and green paddy fields visible at the edge of the frame. The son is seen from behind and slightly to the side, his shirt in soft blue and the constable's uniform in khaki. Bright afternoon sunlight with warm golden tones, a clear sky with a few clouds, and a calm, respectful mood with softer daylight and muted tones. Professional DSLR photograph, 35 mm lens, eye level, the main subject large and centred, clean simple foreground of dry earth and a low stone step. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a folded paper complaint sheet and a blue ballpoint pen resting on a wooden table in a rural police station room, with a Tamil Nadu police officer in khaki sleeves visible slightly out of focus behind it. The table holds a stack of files and a glass of water; soft window light falls across the paper. The mood is calm and serious, with muted tones, natural colours and crisp detail. Professional DSLR photograph, 35 mm lens, slightly high angle, the paper and pen large and centred against a clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of a quiet village lane in Azhagapuri near Kulithalai, with a few mud-walled houses, a concrete electric pole and a small group of villagers standing at a distance in cotton saree and shirt, seen from behind. Beyond the lane, green paddy fields and a line of banana trees stretch toward the horizon under a clear deep-blue sky in late-afternoon light. The mood is calm and respectful, with softer daylight and muted tones, still sharp and clear. Professional DSLR photograph, 35 mm lens, eye level, the village lane leading to the centre of the frame, with a clean dirt-road foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mother-complains-about-missing-son/4404938",
+   "published": "2026-12-16T07:19:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('மலை பஞ்சாயத்து, அழகாபுரி கிராமத்தை சேர்ந்தவர் ஆனந்த், 22.'); known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/8391865fa9176980.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/7ef2cb725ed9d8f9.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/e2dee7e2587c9c2b.jpg#ai"
    ]
   }
  ]
