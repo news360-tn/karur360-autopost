@@ -1,6 +1,22 @@
-writing [N]: பள்ளிகளில் ரூ.5.95 லட்சம் வினா விடை புத்தகங்கள் தேக்கம் கணக்
+writing [N]: பனிப்பொழிவால் கருகும் சேனைக்கிழங்கு பயிர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: பயணிகள் நிழற்கூடம் சேதம்: அச்சத்தில் பொதுமக்கள்
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: கல்யாண பசுபதீஸ்வரர் கோவிலில் ஆருத்ரா தரிசன விழா தொடக்கம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,169 +27,161 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: சேதமான கழிப்பிடம் பொதுமக்கள் அவதி
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: நெரூர் சதாசிவ பிரம்மேந்திராள் அதிஷ்டானத்தில் மண்டல பூஜை
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21684 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21684 tokens, model takes 4096 - not sent
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
+ok gemini/gemini-3-flash-preview (14s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2861 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2861 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2821 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2821 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft gives the date 'டிசம்பர் 15' (December 15) for the festival start, and states 'நேற்று (டிசம்பர் 15)' in the caption, but the article only says 'நேற்று மாலை' (yesterday evening) with no date; the specific date is an invented detail.
+  The draft gives the date 'டிசம்பர் 22', 'டிசம்பர் 23' and 'டிசம்பர் 24' for the events, but the article only gives day numbers (22, 23, 24) with no month; attaching the month 'டிசம்பர்' is an unsupported detail.
+  The reel_script says 'Arudra' festival 'புகழ்பெற்ற' (famous) temple, an adjective not in the article.
+  The reel_script describes the Panchamurti procession, a key event listed in the article (24 காலை 10:00 பஞ்ச மூர்த்திகள் ஊர்வலம்), and the 10:00 time is omitted from the reel_script, which is a minor omission but the 'மட்டையடி' event description as 'சித்சபா பிரவேசம்' is missing, meaning an important named event is left out.
+  The reel_script says 'மாணிக்கவாசகருக்குச் சிறப்பு அபிஷேகமும், நடராஜ மூர்த்திக்கு மகா தீபாராதனையும்' but the article says the Manikkavasagar abhishekam and the Nataraja maha deepa aradhana were shown; the draft's 'Manikkavasagar' detail is accurate, however the reel_script omits the 'Manikkavasagar udpirakara purappadu' event for 22nd and the 'Thirukalyana' wording is fine.
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  fact-check: The draft gives the date 'டிசம்பர் 15' (December 15) for the festival start, and states 'நேற்று (டிசம்பர் 15)' in the caption, but the article only says 'நேற்று மாலை' (yesterday evening) with no date; the specific date is an invented detail.
+  fact-check: The draft gives the date 'டிசம்பர் 22', 'டிசம்பர் 23' and 'டிசம்பர் 24' for the events, but the article only gives day numbers (22, 23, 24) with no month; attaching the month 'டிசம்பர்' is an unsupported detail.
+  fact-check: The reel_script says 'Arudra' festival 'புகழ்பெற்ற' (famous) temple, an adjective not in the article.
+  fact-check: The reel_script describes the Panchamurti procession, a key event listed in the article (24 காலை 10:00 பஞ்ச மூர்த்திகள் ஊர்வலம்), and the 10:00 time is omitted from the reel_script, which is a minor omission but the 'மட்டையடி' event description as 'சித்சபா பிரவேசம்' is missing, meaning an important named event is left out.
+  fact-check: The reel_script says 'மாணிக்கவாசகருக்குச் சிறப்பு அபிஷேகமும், நடராஜ மூர்த்திக்கு மகா தீபாராதனையும்' but the article says the Manikkavasagar abhishekam and the Nataraja maha deepa aradhana were shown; the draft's 'Manikkavasagar' detail is accurate, however the reel_script omits the 'Manikkavasagar udpirakara purappadu' event for 22nd and the 'Thirukalyana' wording is fine.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3100 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3100 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22393 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22393 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The caption's English line 'Neru South public toilet damaged, bushes grow | Karur news' is not a problem by itself, but the caption body and reel do not invent facts; however the reel_script says 'கரூர் அருகே' and the article says 'கரூர் அருகே' so that is fine. No factual problems found in the reel or slides beyond the caption's English line being a translation rather than a Tamil claim, so the only issue is that the reel_script says 'மக்கள் கோரியுள்ளனர்' which the article does not explicitly attribute to people as a request in those words, though the article does state it is necessary for the panchayat to act and that the toilet should be repaired and opened for public use.
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The caption's English line 'Neru South public toilet damaged, bushes grow | Karur news' is not a problem by itself, but the caption body and reel do not invent facts; however the reel_script says 'கரூர் அருகே' and the article says 'கரூர் அருகே' so that is fine. No factual problems found in the reel or slides beyond the caption's English line being a translation rather than a Tamil claim, so the only issue is that the reel_script says 'மக்கள் கோரியுள்ளனர்' which the article does not explicitly attribute to people as a request in those words, though the article does state it is necessary for the panchayat to act and that the toilet should be repaired and opened for public use.
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the mandala puja concluded 'yesterday' (நேற்று), but the draft states the date as டிசம்பர் 15 (December 15), which is not stated in the article and cannot be verified from it.
-  The article does not give a date for the mandala puja conclusion; the draft's 'டிசம்பர் 15' is an invented date that appears in the reel_script, slides_spec and caption.
-  The reel_script says the kumbabhishekam was held at both the adhishtanam and the Kasi Viswanathar and Visalakshi Amman temples; this matches the article, but the reel_script's claim that the mandala puja 'நிறைவு' happened at 'இந்தக் கோவிலில்' is acceptable, while the slides_spec line 'காசி விஸ்வநாதர், விசாலாட்சி அம்மன் கோவிலும் உள்ளடக்கம்' is ungrammatical and has no clear meaning in Tamil.
-  The caption says the Sadasiva Brahmendral mandala puja was 'மஹா கும்பாபிஷேக மண்டல பூஜை' and that the temples 'பவுர்ணமி, வியாழக்கிழமைகளில் சிறப்பு அபிஷேகம் நடந்து வருகிறது' - the article says the special abhishekam is held at the adhishtanam, so the caption's attribution to both temples is a slight extension not in the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the mandala puja concluded 'yesterday' (நேற்று), but the draft states the date as டிசம்பர் 15 (December 15), which is not stated in the article and cannot be verified from it.
-  fact-check: The article does not give a date for the mandala puja conclusion; the draft's 'டிசம்பர் 15' is an invented date that appears in the reel_script, slides_spec and caption.
-  fact-check: The reel_script says the kumbabhishekam was held at both the adhishtanam and the Kasi Viswanathar and Visalakshi Amman temples; this matches the article, but the reel_script's claim that the mandala puja 'நிறைவு' happened at 'இந்தக் கோவிலில்' is acceptable, while the slides_spec line 'காசி விஸ்வநாதர், விசாலாட்சி அம்மன் கோவிலும் உள்ளடக்கம்' is ungrammatical and has no clear meaning in Tamil.
-  fact-check: The caption says the Sadasiva Brahmendral mandala puja was 'மஹா கும்பாபிஷேக மண்டல பூஜை' and that the temples 'பவுர்ணமி, வியாழக்கிழமைகளில் சிறப்பு அபிஷேகம் நடந்து வருகிறது' - the article says the special abhishekam is held at the adhishtanam, so the caption's attribution to both temples is a slight extension not in the article.
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-free models unavailable: no free model answered: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded 
-ok anthropic/claude-haiku-5-5
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3-flash-preview (14s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script and slides say the rain/frost damage is 'பனிப்பொழிவு' causing 'கருகி', which matches the article; however the caption states 'கடந்த ஆண்டை விட இந்த ஆண்டு குளிர் அதிகமாக இருப்பதே இந்தப் பாதிப்புக்குக் காரணம் என்று கூறப்படுகிறது' - the article does say the cold is more severe than last year and the frost damages crops, so this is acceptable.
+  The caption uses the date 'டிசம்பர் 17, 2026' as the posting date, which is allowed and not a claim from the article.
+  The reel_script states the damaged crops include cotton and banana 'தற்போது கடும் குளிரால் பாதிக்கப்பட்டுள்ளன' - the article mentions these crops are damaged, so this is supported.
+  The reel_script says the farming revenue is 'வழக்கமாக... ஏக்கருக்கு 1 லட்சம் ரூபாய் வரை லாபம் கிடைத்து வந்தது' and that the crops 'வாழ்வாதாரம் பாதிக்கப்பட்டுள்ளதாக' - the phrase 'வாழ்வாதாரம் பாதிக்கப்பட்டுள்ளதாக' (livelihood affected) is not stated in the article, which only says farmers are distressed (வேதனை).
+  The slides_spec 'பாதிக்கப்பட்ட' slide lists villages (தொக்குப்பட்டிபுதூர், சீரங்க கவுண்டனூர், etc.) as affected, but the article only says these are areas where crops are grown under the Amaravathi irrigation; it does not explicitly state each village's crops are damaged.
+attempt 2 gemini/gemini-3-flash-preview: 5 problems
+  fact-check: The reel_script and slides say the rain/frost damage is 'பனிப்பொழிவு' causing 'கருகி', which matches the article; however the caption states 'கடந்த ஆண்டை விட இந்த ஆண்டு குளிர் அதிகமாக இருப்பதே இந்தப் பாதிப்புக்குக் காரணம் என்று கூறப்படுகிறது' - the article does say the cold is more severe than last year and the frost damages crops, so this is acceptable.
+  fact-check: The caption uses the date 'டிசம்பர் 17, 2026' as the posting date, which is allowed and not a claim from the article.
+  fact-check: The reel_script states the damaged crops include cotton and banana 'தற்போது கடும் குளிரால் பாதிக்கப்பட்டுள்ளன' - the article mentions these crops are damaged, so this is supported.
+  fact-check: The reel_script says the farming revenue is 'வழக்கமாக... ஏக்கருக்கு 1 லட்சம் ரூபாய் வரை லாபம் கிடைத்து வந்தது' and that the crops 'வாழ்வாதாரம் பாதிக்கப்பட்டுள்ளதாக' - the phrase 'வாழ்வாதாரம் பாதிக்கப்பட்டுள்ளதாக' (livelihood affected) is not stated in the article, which only says farmers are distressed (வேதனை).
+  fact-check: The slides_spec 'பாதிக்கப்பட்ட' slide lists villages (தொக்குப்பட்டிபுதூர், சீரங்க கவுண்டனூர், etc.) as affected, but the article only says these are areas where crops are grown under the Amaravathi irrigation; it does not explicitly state each village's crops are damaged.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23086 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23086 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2916 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2916 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - நெரூர் தெற்கில் சேதமான பொது கழிப்பிடம்: பொதுமக்கள் அவதி
+viral: caption - கரூர் அருகே மறவாப்பாளையத்தில் பயணிகள் நிழற்கூடம் சேதம்: பொதுமக்கள் அச்சம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3986 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3986 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3048 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3048 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article says the mandala puja concluded 'yesterday' (நேற்று) but gives no calendar date; the draft states December 15 (டிசம்பர் 15), which is not in the article.
-  The article says the Maha Kumbabhishekam was held on Oct. 23 without a year or month name given as 'அக்டோபர்'; the draft's 'அக்டோபர் 23ஆம் தேதி' matches, but the reel_script and slides_spec's 'டிசம்பர் 15' date for the concluding rites is an invented detail not supported by the article.
-  The article does not state the place as 'நெரூரில்' in the headline sense only; however the article does not mention the concluding ceremony being on any date other than 'நேற்று', so 'டிசம்பர் 15 காலை' in the reel_script and slides_spec is a fabricated date and time.
-  The caption's sentence 'டிசம்பர் 15 நிறைவு பெற்றது' repeats the invented date as a fact.
-  The article states the special abhishekam takes place on Pournami and Thursdays at the Sathasiva Brahmendrar adhistanam; the draft's caption presents this as ongoing, which is consistent, but the reel_script omits it, which is acceptable.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article says the mandala puja concluded 'yesterday' (நேற்று) but gives no calendar date; the draft states December 15 (டிசம்பர் 15), which is not in the article.
-  fact-check: The article says the Maha Kumbabhishekam was held on Oct. 23 without a year or month name given as 'அக்டோபர்'; the draft's 'அக்டோபர் 23ஆம் தேதி' matches, but the reel_script and slides_spec's 'டிசம்பர் 15' date for the concluding rites is an invented detail not supported by the article.
-  fact-check: The article does not state the place as 'நெரூரில்' in the headline sense only; however the article does not mention the concluding ceremony being on any date other than 'நேற்று', so 'டிசம்பர் 15 காலை' in the reel_script and slides_spec is a fabricated date and time.
-  fact-check: The caption's sentence 'டிசம்பர் 15 நிறைவு பெற்றது' repeats the invented date as a fact.
-  fact-check: The article states the special abhishekam takes place on Pournami and Thursdays at the Sathasiva Brahmendrar adhistanam; the draft's caption presents this as ongoing, which is consistent, but the reel_script omits it, which is acceptable.
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  slides_spec 'எந்தெந்தப்' is an unfinished/ungrammatical title that has no clear meaning in Tamil
+  reel_script says the Rs 1 lakh per acre profit 'had been' earned, while the article says it 'has been' earned (tense shift; the article's statement is about the current season's yield)
+  the caption's 'இந்த ஆண்டு வழக்கத்தை விட அதிகளவில் கடும் குளிர் நிலவுகிறது' and the reel's 'வழக்கத்தை விட கடும் குளிர்' omit the article's comparison to last year (cold is harsher than last year), a fact not reflected in the reel
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 500 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 870 ('அவற்றில், 2023 முதல் 2026 வரை, 6 லட்சத்து, 30 ஆயிரத்து, 870 '); 415 ('விற்பனையாகாத, 2 லட்சத்து, 45 ஆயிரத்து, 415 ரூபாய் மதிப்புள்ள'); 7,500 ('இதேபோல், கோட்டைமேடு பள்ளியில், 2024- – 25-ம் கல்வியாண்டில், '); 180 ('2024 முதல் 2026 மார்ச் 30 வரை, 1 லட்சத்து, 26 ஆயிரத்து, 180 '); 50 ('இதில், 7 லட்சத்து, 57 ஆயிரத்து, 50 ரூபாய்க்கு புத்தகங்கள் வி')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+  fact-check: slides_spec 'எந்தெந்தப்' is an unfinished/ungrammatical title that has no clear meaning in Tamil
+  fact-check: reel_script says the Rs 1 lakh per acre profit 'had been' earned, while the article says it 'has been' earned (tense shift; the article's statement is about the current season's yield)
+  fact-check: the caption's 'இந்த ஆண்டு வழக்கத்தை விட அதிகளவில் கடும் குளிர் நிலவுகிறது' and the reel's 'வழக்கத்தை விட கடும் குளிர்' omit the article's comparison to last year (cold is harsher than last year), a fact not reflected in the reel
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article says the mandala puja concluded 'நேற்று' (yesterday) but gives no calendar date; the draft states 'டிசம்பர் 15' as the date of the closing event and in the caption, which is not in the article.
-  The article does not say the event was held on 'டிசம்பர் 15'; the date is an invented detail in reel_script, slides_spec and caption.
-  The caption states the mandala puja 'டிசம்பர் 15 நிறைவு பெற்றது', presenting an unsupported date as fact.
-  The article says the Kumbabhishekam was held on 'அக்., 23' without a year; the draft's 'அக்டோபர் 23' is a reasonable match, but the draft's reel_script says the Kumbabhishekam was held on 23 October and the caption repeats it, which is consistent with the article.
-  The draft says the event was also held at the Kasi Viswanathar and Visalakshi Amman temple as a separate concluding event ('காசி விஸ்வநாதர், விசாலாட்சி அம்மன் கோவிலிலும் இந்த நிகழ்வு நடைபெற்றது'); the article describes these as one combined Maha Kumbabhishekam/mandala puja, so this mixes separate facts.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article says the mandala puja concluded 'நேற்று' (yesterday) but gives no calendar date; the draft states 'டிசம்பர் 15' as the date of the closing event and in the caption, which is not in the article.
-  fact-check: The article does not say the event was held on 'டிசம்பர் 15'; the date is an invented detail in reel_script, slides_spec and caption.
-  fact-check: The caption states the mandala puja 'டிசம்பர் 15 நிறைவு பெற்றது', presenting an unsupported date as fact.
-  fact-check: The article says the Kumbabhishekam was held on 'அக்., 23' without a year; the draft's 'அக்டோபர் 23' is a reasonable match, but the draft's reel_script says the Kumbabhishekam was held on 23 October and the caption repeats it, which is consistent with the article.
-  fact-check: The draft says the event was also held at the Kasi Viswanathar and Visalakshi Amman temple as a separate concluding event ('காசி விஸ்வநாதர், விசாலாட்சி அம்மன் கோவிலிலும் இந்த நிகழ்வு நடைபெற்றது'); the article describes these as one combined Maha Kumbabhishekam/mandala puja, so this mixes separate facts.
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script leaves out the headline's key number(s) 17 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - நெரூரில் சதாசிவ பிரம்மேந்திராள் அதிஷ்டானத்தில் மண்டல பூஜை நிறைவு
+viral: caption - கரூரில் கல்யாண பசுபதீஸ்வரர் கோவிலில் ஆருத்ரா தரிசன விழா தொடக்கம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7
-images made: 2 for 'Damaged public toilet at Neru South over'
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  numbers not found in the article: 1044500, 126, 1352000, 245415, 307500, 594950
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 44 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 500 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 6 ('அவற்றில், 2023 முதல் 2026 வரை, 6 லட்சத்து, 30 ஆயிரத்து, 870 '); 870 ('அவற்றில், 2023 முதல் 2026 வரை, 6 லட்சத்து, 30 ஆயிரத்து, 870 '); 45 ('விற்பனையாகாத, 2 லட்சத்து, 45 ஆயிரத்து, 415 ரூபாய் மதிப்புள்ள')
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0037","first":"RN-613"}
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3985 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3985 tokens, model takes 4096 - not sent
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Passenger shelter at Maravapalayam near '
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script says the yam crop profit of up to one lakh rupees per acre was earned in the past ("கிடைத்து வந்தது"), but the article says the profit was obtained from yam farming ("கிடைத்துள்ளது") with no past-tense framing, and the slides_spec states it as already obtained; the slides and reel wording is an inconsistent time framing.
+  The reel_script says farmers "தொடர்ந்து இழப்பைச் சந்தித்து வருகின்றனர்" (continuously facing losses), which is an added claim not stated in the article; the article only says crops are being damaged and farmers are worried.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script says the yam crop profit of up to one lakh rupees per acre was earned in the past ("கிடைத்து வந்தது"), but the article says the profit was obtained from yam farming ("கிடைத்துள்ளது") with no past-tense framing, and the slides_spec states it as already obtained; the slides and reel wording is an inconsistent time framing.
+  fact-check: The reel_script says farmers "தொடர்ந்து இழப்பைச் சந்தித்து வருகின்றனர்" (continuously facing losses), which is an added claim not stated in the article; the article only says crops are being damaged and farmers are worried.
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0136","first":"RN-616"}
 posting job started at once
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 1044500, 126, 1352000, 245415, 307500, 594950
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 44 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 500 ('அதன்படி, குமரன் உயர்நிலைப்பள்ளிக்கு, 2023- – 24-ம் கல்வியாண்'); 6 ('அவற்றில், 2023 முதல் 2026 வரை, 6 லட்சத்து, 30 ஆயிரத்து, 870 '); 870 ('அவற்றில், 2023 முதல் 2026 வரை, 6 லட்சத்து, 30 ஆயிரத்து, 870 '); 45 ('விற்பனையாகாத, 2 லட்சத்து, 45 ஆயிரத்து, 415 ரூபாய் மதிப்புள்ள')
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'அரவக்குறிச்சியில் பனியால் கருகும் சேனைக்கிழங்கு' -> 'அரவக்குறிச்சியில் கருகும் சேனைக்கிழங்கு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - கரூர் பள்ளிகளில் ரூ.5.95 லட்சம் வினா விடை புத்தகங்கள் தேக்கம்: கணக்கு முரண்பாடு
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3685 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3685 tokens, model takes 4096 - not sent
+viral: caption - அரவக்குறிச்சியில் பனிப்பொழிவால் சேனைக்கிழங்கு பயிர்கள் கருகல்: விவசாயிகள் கவலை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7
-switching away from groq/allam-2-7b for 10 min
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3144 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 3 for 'Karur schools: Rs 5.95 lakh worth of exa'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0038","first":"RN-614"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Mandala puja concludes at Sadasiva Brahm'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0038","first":"RN-615"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/rs-5-95-lakh-request-for-clarification-of-question-and-answer-books-stagnation-account-discrepancy-in-schools/4405362
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/public-suffers-from-damaged-toilet/4404953
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mandala-puja-at-sadashiva-brahmendra-ashtishthanam-nerur/4404933
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/arudra-darshan-ceremony-begins-at-kalyana-pashupateshwara-temple/4404937
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/potato-crop-withers-due-to-snowfall/4404940
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/passenger-camel-damaged-people-panicked/4404942
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -183,10 +191,10 @@ try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-kar
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Karur district stories (target 3), reels only
+NOT filed (N) கல்யாண பசுபதீஸ்வரர் கோவிலில் ஆருத்ரா தரிசன விழா தொ: duplicate after write
+NOT filed (N) பனிப்பொழிவால் கருகும் சேனைக்கிழங்கு பயிர்: duplicate after write
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min
+filed: 1 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 1
