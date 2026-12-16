@@ -3,21 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mother-complains-about-missing-son/4404938",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/valayuthampalayam-near-insures-2-people-who-sold-gutkha/4404943",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mosquito-eradication-in-manjamedu-area/4404946",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/tomorrow-victory-house-project-special-gram-sabha-meeting/4404941",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/15/சாலையின்-நடுவில்-மின்கம்பம்-மாற்றி-அமைக்க-கோரிக்கை",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/coriander-hay-price-hike-garlic-sold-for-rs-1600/4404951",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
-  "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 11})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,223 +25,254 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21355 tokens, model takes 4096 - not sent",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21530 tokens, model takes 4096 - not sent",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.6-flash (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.6-flash (16s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.6-flash (47s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "ok gemini/gemini-3.6-flash (53s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (21s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.5-flash (51s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (9s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (9s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21889 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2867 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3140 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7",
-  "switching away from groq/allam-2-7b for 10 min",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கிருஷ்ணராயபுரம் மஞ்சமேடு பகுதியில் கொசு ஒழிப்புப் பணி",
-   "english_headline": "Mosquito fogging work held in Manjamedu area of Krishnarayapuram town panchayat",
-   "category": "Health",
-   "location": "Manjamedu area, Krishnarayapuram town panchayat, Karur district",
+   "tamil_headline": "கரூரில் கோரை புல் கட்டு ரூ.1,600 வரை விலை உயர்வு: 3,706 ஏக்கரில் விளைச்சல் பாதிப்பு",
+   "english_headline": "Korai grass price rises to Rs 1,600 per bundle in Karur due to low yield from water shortage",
+   "category": "Business & Prices",
+   "location": "Nerur, Karur district",
    "importance": "Medium",
-   "scope": "local",
+   "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சுகாதாரம்",
-    "loc": "கிருஷ்ணராயபுரம்",
-    "hl1": "கிருஷ்ணராயபுரம் கொசு ஒழிப்பு",
-    "hl2": "டவுன் பஞ்சாயத்து பணி",
+    "cat": "விலை உயர்வு",
+    "loc": "நெரூர், கரூர்",
+    "hl1": "கரூரில் கோரை புல் விலை உயர்வு",
+    "hl2": "ஒரு கட்டு ரூ.1,600 விற்பனை",
     "slides": [
      {
-      "title": "என்ன பணி?",
+      "title": "சாகுபடி பாதிப்பு",
       "lines": [
-       "கொசு மருந்து அடிக்கும் பணி நடைபெற்றது",
-       "மஞ்சமேடு குடியிருப்பு பகுதியில் டிசம்பர் 15 நடந்தது",
-       "இரவில் கொசுக்கள் பரவல் அதிகமாக இருந்தது"
+       "அமராவதி, காவிரி பாசனப் பகுதிகளில் <b>3,706 ஏக்கர்</b> சாகுபடி",
+       "அணைகளில் தண்ணீர் குறைவால் கோரை விளைச்சல் சரிந்தது",
+       "சந்தைக்கு கோரை புல் வரத்து வெகுவாகக் குறைந்தது"
       ]
      },
      {
-      "title": "மற்ற பணிகள்",
+      "title": "விலை உயர்வு",
       "lines": [
-       "தூய்மை பணி நடைபெற்றது",
-       "கழிவு குப்பை அகற்றப்பட்டது",
-       "நல்ல குடிநீர் மூடி வைக்கப்பட்டது"
+       "<b>6 மாதங்களுக்கு முன்:</b> ஒரு கட்டு ரூ.1,250",
+       "<b>தற்போது:</b> ஒரு கட்டு ரூ.1,600 வரை விற்பனை",
+       "16 இன்ச் அளவுள்ள 6 முடி கொண்ட கட்டுக்கு இந்த விலை"
       ]
      },
      {
-      "title": "யார் பார்வை?",
+      "title": "பயன்பாடு",
       "lines": [
-       "டவுன் பஞ்சாயத்து தூய்மை பணியாளர்கள் ஈடுபட்டனர்",
-       "சுகாதார மேற்பார்வையாளர் சண்முகம் பணிகளைப் பார்வையிட்டார்"
+       "பாய்கள், திரைச்சீலைகள் செய்ய கோரை புல் பயன்படுகிறது",
+       "சேலம் ஓமலூர் மற்றும் வெளிநாடுகளுக்கு ஏற்றுமதி",
+       "ஆயிரக்கணக்கான தொழிலாளர்கள் வேலைவாய்ப்பு பெறுகின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கிருஷ்ணராயபுரம் மஞ்சமேடு பகுதியில் இரவில் கொசுக்கள் பரவியதால் மக்கள் அவதிப்பட்டனர். இந்நிலையில் டிசம்பர் 15ஆம் தேதி மஞ்சமேடு குடியிருப்பு பகுதியில் கொசு மருந்து அடிக்கும் பணி நடைபெற்றது. டவுன் பஞ்சாயத்து சார்பில் இந்தப் பணி மேற்கொள்ளப்பட்டது. மேலும் தூய்மைப் பணி, கழிவு குப்பை அகற்றுதல் மற்றும் நல்ல குடிநீரை மூடி வைக்கும் பணிகளும் நடைபெற்றன. டவுன் பஞ்சாயத்து தூய்மைப் பணியாளர்கள் இப்பணிகளில் ஈடுபட்டனர். சுகாதார மேற்பார்வையாளர் சண்முகம் பணிகளைப் பார்வையிட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🦟 கிருஷ்ணராயபுரம் மஞ்சமேடுவில் கொசு ஒழிப்புப் பணி\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்துக்கு உட்பட்ட மஞ்சமேடு பகுதியில் இரவு நேரங்களில் கொசுக்கள் பரவியதால் மக்கள் அவதிப்பட்டனர். இதையடுத்து டிசம்பர் 15 மஞ்சமேடு குடியிருப்பு பகுதியில் டவுன் பஞ்சாயத்து சார்பில் கொசு மருந்து அடிக்கும் பணி நடைபெற்றது. தூய்மைப் பணி, கழிவு குப்பை அகற்றுதல், நல்ல குடிநீரை மூடி வைத்தல் ஆகிய பணிகளும் மேற்கொள்ளப்பட்டன. டவுன் பஞ்சாயத்து தூய்மைப் பணியாளர்கள் இதில் ஈடுபட்டனர். பணிகளை சுகாதார மேற்பார்வையாளர் சண்முகம் பார்வையிட்டார்.\n\nKrishnarayapuram mosquito fogging Manjamedu | Karur news\n📍 மஞ்சமேடு, கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
-   "prompts": "A town panchayat sanitation worker in a green uniform and mask stands on a quiet residential street in Krishnarayapuram, pulling a mosquito fogging machine that releases a soft white mist between two rows of houses in the Manjamedu colony. Seen from behind and slightly to the side, the worker is in the centre-left of the frame with the misty fog drifting in the morning sunlight. The street is lined with single-storey tiled-roof and concrete houses painted in cream, pale green and terracotta, with potted plants on a doorstep and a red-and-yellow plastic bucket nearby. Bright morning sun from the side casts long shadows across the clean road, and a clear deep-blue sky with a few clouds sits above the rooftops. Vivid natural colours, crisp detail, high dynamic range. Professional DSLR, 35 mm, eye level, the worker large and central, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a covered blue plastic water storage drum with a tight lid, placed beside a neat heap of collected garbage in a metal bin on a clean residential street, showing the work of covering drinking water and removing waste to prevent mosquitoes. Behind it, a sanitation worker's broom leans against a whitewashed compound wall painted in soft cream, and a faint wisp of white fogging mist hangs in the warm morning light. Vivid but natural colours, strong light and shadow, crisp texture on the plastic and concrete. Professional DSLR, 35 mm, eye level, the drum large and central with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mosquito-eradication-in-manjamedu-area/4404946",
-   "published": "2026-12-16T07:23:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூரில் கோரை புல் கட்டு ரூ.1,600 வரை உயர்ந்துள்ளது. அமராவதி, மேட்டூர் அணைகளில் நீர் திறப்பு இல்லாததால் காவிரி பாசனப் பகுதிகளில் கோரை சாகுபடி பாதிக்கப்பட்டுள்ளது. வாங்கல், நெரூர், தோட்டக்குறிச்சி உட்பட பல பகுதிகளில் 3,706 ஏக்கரில் கோரை சாகுபடி செய்யப்படுகிறது. விளைச்சல் குறைந்து சந்தைக்கு வரத்து சரிந்ததால் கோரை புல் விலை உயர்ந்துள்ளதாக நெரூர் விவசாயிகள் தெரிவித்தனர். 6 மாதங்களுக்கு முன் ரூ.1,250-க்கு விற்ற ஒரு கட்டு கோரை தற்போது ரூ.1,600 வரை விற்கப்படுகிறது. கரூரில் இருந்து வாங்கப்படும் கோரை புல் சேலம் ஓமலூர் பகுதிக்கு அனுப்பப்பட்டு பாய்கள் தயாரிக்கப்பட்டு ஏற்றுமதி செய்யப்படுகின்றன. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 கரூரில் கோரை புல் கட்டு ரூ.1,600 வரை விலை உயர்வு - சாகுபடி பாதிப்பால் வரத்து குறைந்தது\n📍 இடம்: நெரூர், கரூர் மாவட்டம்\n💰 விலை மாற்றம்: ரூ.1,250-லிருந்து ரூ.1,600 வரை உயர்வு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் அமராவதி மற்றும் காவிரி ஆற்றுப் பாசனப் பகுதிகளான வாங்கல், நெரூர், தோட்டக்குறிச்சி, வேலாயுதம்பாளையம் உள்ளிட்ட இடங்களில் 3,706 ஏக்கர் பரப்பளவில் கோரை பயிர் சாகுபடி செய்யப்பட்டு வருகிறது. மேட்டூர் மற்றும் அமராவதி அணைகளில் இருந்து போதிய தண்ணீர் திறக்கப்படாததால் கோரை புல் விளைச்சல் வெகுவாகப் பாதிக்கப்பட்டுள்ளது. வரத்து குறைந்ததால், 6 மாதங்களுக்கு முன்பு ரூ.1,250-க்கு விற்பனையான 16 இன்ச் அளவுள்ள 6 முடி கொண்ட ஒரு கட்டு கோரை புல், தற்போது ரூ.1,600 வரை விலை உயர்ந்துள்ளதாக விவசாயிகள் தெரிவித்துள்ளனர். கரூரில் அறுவடை செய்யப்படும் கோரை புல் சேலம் ஓமலூர் பகுதிக்கு அனுப்பப்பட்டு பாய்கள் உற்பத்தி செய்யப்படுகின்றன.\n\n🌾 சாகுபடி பரப்பு: 3,706 ஏக்கர்\nKorai grass price hike in Karur | Karur news\n📍 Nerur, Karur | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Nerur #KarurNews #கரூர்",
+   "prompts": "A group of farmers in Nerur, Karur, are stacking large bundles of harvested Korai grass in a field. The scene takes place in the agricultural lands near the Cauvery river basin, where the ground looks dry and the irrigation channels are empty. Two men wearing shirts and veshtis are seen from behind, lifting a heavy bundle of the long, green-and-yellow grass. The bundles are tied tightly with thin ropes, each consisting of six smaller units as described in the news. The bright morning sun casts long shadows across the field, highlighting the vibrant green of the unharvested grass and the straw-yellow of the dried stalks. The mood is industrious but calm, with crisp details on the texture of the grass and the cracked earth of the dry field. Professional DSLR, 35mm, eye level, subject centered. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA detailed close-up shot focuses on the texture and binding of the Korai grass bundles stacked on the ground in Nerur. The frame is filled with the ends of the 16-inch grass stalks, showing their cylindrical shape and the natural variation in color from deep green to sun-bleached tan. The thick twine used to secure the six bundles together is clearly visible, emphasizing the commodity that has seen a price rise to 1,600 rupees. In the background, the blurred landscape of Karur's rural fields and a few coconut trees provide context. The lighting is warm golden-hour light, creating a high dynamic range that brings out the intricate details of the grass fibers. There is no text or signage visible. Professional DSLR, macro-style 35mm lens, slightly high angle looking down at the stack. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot captures the vast Korai grass cultivation fields in the Nerur area of Karur under a clear deep-blue sky. In the foreground, several large bundles of grass are scattered across the harvested section of the field, while in the mid-ground, a few laborers in colorful sarees and shirts are seen from a distance, working near a dry irrigation canal. The landscape features the typical Karur greenery with distant palm trees and the flat horizon of the river irrigation belt. The bright midday sun illuminates the entire scene, making the green crops and the yellow harvested bundles pop with vivid, natural color. The composition shows the scale of the 3,706-acre cultivation area affected by the water shortage. Professional DSLR, 35mm, high angle to show the expanse of the fields, clean foreground with a single bundle of grass. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/coriander-hay-price-hike-garlic-sold-for-rs-1600/4404951",
+   "published": "2026-12-16T07:26:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3.6-flash) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3.6-flash, 1 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/5881f24f4fa47592.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/bf30f5c7b1c7c450.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/c7a993b4d3cf8ead.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/b0902a2f628728c0.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/c4cc168a4e9879d0.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "வேலாயுதம்பாளையம் அருகே குட்கா விற்ற 2 பேர் கைது",
-   "english_headline": "Two arrested for selling banned gutka near Velayuthampalayam, Karur",
-   "category": "Crime & Safety",
-   "location": "Velayuthampalayam, Karur district",
-   "importance": "Medium",
-   "scope": "local",
+   "tamil_headline": "கரூரில் டிசம்பர் 17 வெற்றி வீடு திட்டம் சிறப்பு கிராம சபை கூட்டம்: பயனாளிகள் பட்டியலுக்கு ஒப்புதல்",
+   "english_headline": "Special Grama Sabha meeting tomorrow across Karur district for Vetri Veedu Thittam beneficiary list approval",
+   "category": "Government & Services",
+   "location": "Karur town, Karur district",
+   "importance": "High",
+   "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போலீஸ் நடவடிக்கை",
-    "loc": "வேலாயுதம்பாளையம்",
-    "hl1": "வேலாயுதம்பாளையத்தில் குட்கா 2 பேர் கைது",
-    "hl2": "டீ கடை, அய்யம்பாளையம் பகுதி",
+    "cat": "சிறப்பு கூட்டம்",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் டிசம்பர் 17 கிராம சபை கூட்டம்",
+    "hl2": "வெற்றி வீடு திட்ட ஒப்புதல்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "எப்போது, எங்கே?",
       "lines": [
-       "தடை செய்யப்பட்ட குட்கா விற்றதாக <b>2 பேர்</b> கைது",
-       "வேலாயுதம்பாளையம் போலீசார் நடவடிக்கை எடுத்தனர்",
-       "ரோந்துப் பணியின்போது போலீசார் பிடித்தனர்"
+       "நாளை <b>டிசம்பர் 17</b> சிறப்பு கூட்டம்",
+       "கரூர் மாவட்ட அனைத்து பஞ்சாயத்துகள்",
+       "வெற்றி வீடு திட்டம் குறித்த கூட்டம்"
       ]
      },
      {
-      "title": "எங்கே?",
+      "title": "என்ன விஷயம்?",
       "lines": [
-       "புகழூர் நான்கு சாலை பகுதியில் ரோந்து",
-       "டீ கடையில் குட்கா விற்றதாக ஒருவர் கைது",
-       "அய்யம்பாளையம் பகுதியில் மற்றொருவர் கைது"
+       "2026-27ம் ஆண்டு கூடுதல் ஒதுக்கீடு",
+       "தேர்வு செய்யப்பட்ட பயனாளிகள் பட்டியல்",
+       "இறுதிப் பெயர் பட்டியல் சமர்ப்பிப்பு"
       ]
      },
      {
-      "title": "யார்?",
+      "title": "ஒப்புதல்",
       "lines": [
-       "சக்திவேல், <b>47</b> என்பவர் கைது",
-       "விஜயகுமார், <b>45</b> என்பவர் கைது",
-       "எஸ்.ஐ. கதிரவன் உள்ளிட்ட போலீசார் ஈடுபட்டனர்"
+       "கிராம சபையில் பட்டியல் வைக்கப்படும்",
+       "பொதுமக்கள் ஒப்புதல் பெறப்படும்",
+       "கலெக்டர் <b>பிரசன்னா ராமசாமி</b> தகவல்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "வேலாயுதம்பாளையம் அருகே தடை செய்யப்பட்ட குட்கா விற்ற இருவர் போலீசாரால் கைது செய்யப்பட்டனர். வேலாயுதம்பாளையம் போலீஸ் எஸ்.ஐ. கதிரவன் உள்ளிட்ட போலீசார், டிசம்பர் 14ஆம் தேதி புகழூர் நான்கு சாலை பகுதியில் ரோந்துப் பணியில் ஈடுபட்டிருந்தனர். அப்போது டீ கடையில் குட்கா விற்றதாக சக்திவேல் என்பவர் கைது செய்யப்பட்டார். அதேபோல் அய்யம்பாளையம் பகுதியில் குட்கா விற்பனை செய்ததாக விஜயகுமார் என்பவரும் கைது செய்யப்பட்டார். சக்திவேல், விஜயகுமார். தமிழக அரசால் தடை செய்யப்பட்ட புகையிலை பொருட்களை விற்றதாக இவர்கள் மீது போலீசார் நடவடிக்கை எடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚔 வேலாயுதம்பாளையம் அருகே குட்கா விற்ற 2 பேர் கைது\n📍 இடம்: புகழூர் நான்கு சாலை பகுதி (டீ கடை) மற்றும் அய்யம்பாளையம் பகுதி\n👮 நடவடிக்கை: டீ கடையில் குட்கா விற்றதாக சக்திவேல், 47 கைது; அய்யம்பாளையம் பகுதியில் குட்கா விற்றதாக விஜயகுமார், 45 கைது\n\n📰 முழு விவரம்:\nவேலாயுதம்பாளையம் அருகே தமிழக அரசால் தடை செய்யப்பட்ட புகையிலை குட்கா பொருட்களை விற்றதாக இருவர் போலீசாரால் கைது செய்யப்பட்டனர்.\nவேலாயுதம்பாளையம் போலீஸ் எஸ்.ஐ. கதிரவன் உள்ளிட்ட போலீசார் டிசம்பர் 14 புகழூர் நான்கு சாலை பகுதியில் ரோந்துப் பணியில் ஈடுபட்டிருந்தனர்.\n\nVelayuthampalayam gutka sale arrest | Karur news\n📍 வேலாயுதம்பாளையம், கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Velayuthampalayam #KarurNews #கரூர்",
-   "prompts": "A Tamil Nadu police sub-inspector in khaki uniform stands beside a roadside tea shop in Velayuthampalayam, Karur, while a seized pile of banned gutka packets lies in a plastic tray on a wooden table in front of him. The tea shop is a simple open-fronted stall with a steel tea kettle, glass tumblers and a small hanging bench, set on a quiet village road lined with green neem and palm trees. Two police constables in khaki stand at a distance, one seen from behind, the other slightly blurred, while a local man in a white shirt and veshti walks past on a bicycle. The morning is bright, with warm golden sunlight and a clear deep-blue sky dotted with a few clouds. Colours are rich and vivid: the khaki uniforms, the green foliage, the red-and-white tea shop poster-free walls and the silver steel vessels catch the sun. Shot as a professional DSLR photo with a 35 mm lens at eye level, the seized packets are the bright central subject in clean, sharp focus with a simple foreground of the wooden table. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of seized banned gutka packets stacked neatly in a plain plastic crate on a wooden tabletop at a tea stall, with a few loose packets and a stainless steel tea glass beside them. Soft warm daylight falls from the side, creating strong light and shadow and crisp texture on the glossy packets, which carry no readable text. Behind, slightly out of focus, a khaki-clad police constable's arm and a green painted wall appear, with the blurred shape of a roadside palm tree. The palette is vivid yet natural: the orange and red of the packets, the warm wood, the deep green foliage. Shot with a professional DSLR and a 35 mm lens at eye level, the packets fill the centre of the frame as the main subject, with a clean simple wooden foreground edge. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/valayuthampalayam-near-insures-2-people-who-sold-gutkha/4404943",
-   "published": "2026-12-16T07:21:00+05:30",
+   "reel_script": "கரூரில் டிசம்பர் 17ஆம் தேதி சிறப்பு கிராம சபை கூட்டம் நடக்கிறது. கரூர் மாவட்டத்தில் உள்ள அனைத்து கிராம பஞ்சாயத்துகளிலும் சிறப்பு கிராம சபை கூட்டம் நடைபெறுகிறது. டிசம்பர் 17ஆம் தேதி வெற்றி வீடு திட்டம் தொடர்பாக இக்கூட்டம் கூட்டப்படுகிறது. 2026-27ஆம் ஆண்டின் கூடுதல் ஒதுக்கீட்டிற்கு தேர்வு செய்யப்பட்ட பயனாளிகளின் விவரங்கள் வைக்கப்படும். இந்த கூட்டத்தில் பயனாளிகளின் இறுதி பெயர் பட்டியல் சமர்ப்பிக்கப்படும். கிராம சபை ஒப்புதல் பெற்ற பிறகு பயனாளிகள் இறுதி செய்யப்படுவார்கள். இத்தகவலை கரூர் மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி செய்திக்குறிப்பில் தெரிவித்துள்ளார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏠 கரூரில் டிசம்பர் 17 வெற்றி வீடு திட்டம் சிறப்பு கிராம சபை கூட்டம்: பயனாளிகள் பட்டியல் ஒப்புதல்\n📍 இடம்: கரூர் மாவட்டத்தின் அனைத்து கிராம பஞ்சாயத்துகள்\n🗓️ நாள்: 17 டிசம்பர் 2026\nℹ️ மக்கள் கவனத்திற்கு: பஞ்சாயத்து கிராம சபை கூட்டத்தில் பயனாளிகள் பட்டியல் ஒப்புதலுக்கு வைக்கப்படும்.\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் உள்ள அனைத்து கிராம பஞ்சாயத்துகளிலும் நாளை (டிசம்பர் 17) வெற்றி வீடு திட்டம் தொடர்பாக சிறப்பு கிராம சபை கூட்டம் நடைபெறுகிறது. இக்கூட்டத்தில் வெற்றி வீடு திட்டத்தின் கீழ் 2026-27ஆம் ஆண்டின் கூடுதல் ஒதுக்கீட்டிற்கு தேர்வு செய்யப்பட்ட பயனாளிகளின் இறுதி பெயர் பட்டியல் வைக்கப்பட்டு கிராம சபையின் ஒப்புதல் பெறப்படும் என்று மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார்.\n\nKarur Grama Sabha meeting tomorrow Vetri Veedu Thittam | Karur news\n📍 கரூர் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கிராமசபை #கரூர்",
+   "prompts": "A row of rural villagers sit on plastic chairs and mats inside a simple government panchayat hall in Karur district, seen from behind at a slight distance, as a panchayat official in a white shirt and dark trousers sits at a wooden table at the front holding a thick typed beneficiary list. Men in shirts and veshti and women in bright cotton sarees sit listening attentively in the bright morning light coming through open windows, with a whitewashed wall and a framed wall calendar behind the table. Colours are rich: a deep red saree, a yellow shirt, green tiled floor and cream walls. Clear bright daylight, crisp detail, a clean foreground of the empty aisle. Shot as a professional DSLR, 35 mm, eye level, the main table and official in the centre of the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of neatly typed beneficiary name lists in Tamil on a polished wooden table at a village panchayat office, with a blue ballpoint pen and a steel tumbler of water placed beside the papers. Warm golden morning light falls across the paper edges and wood grain, with a green potted plant and a bright blue steel almirah softly out of focus behind. Vivid natural colours, strong light and shadow, high dynamic range, sharp focus on the documents. Shot as a professional DSLR, 35 mm, slightly high angle, the stack of papers large and in the centre of the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of a village panchayat office building in Karur district with a tiled roof, whitewashed walls and a small government signage area left blank, a few two-wheelers parked in the courtyard and a tall green neem tree. Several villagers, seen from behind and far away, walk toward the entrance in the warm golden-hour light, with a clear deep-blue sky and a few clouds above. Paddy fields visible beyond the boundary wall. Vivid greens and warm earth tones, crisp detail. Shot as a professional DSLR, 35 mm, from a different angle than the cover, the building centred in the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/tomorrow-victory-house-project-special-gram-sabha-meeting/4404941",
+   "published": "2026-12-16T07:20:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3.5-flash) - NOT CLEAN, held from posting - problems: fact-check: Caption adds year 2026 to the meeting date (🗓️ நாள்: 17 டிசம்பர் 2026), which is not mentioned in the article",
+   "note": "free-model draft gemini/gemini-3.5-flash, 4 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/b5919f5ae3276438.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/37cdfb9e7aab1022.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/422d7834a6bec38c.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கிருஷ்ணராயபுரத்தில் சாலை நடுவே மின்கம்பம்: மாற்ற கோரிக்கை",
+   "english_headline": "Electric pole in middle of road in Krishnarayapuram; residents demand it be relocated",
+   "category": "Civic Issues",
+   "location": "Krishnarayapuram town, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சாலைப் பணி",
+    "loc": "கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரத்தில் நடுவே மின்கம்பம்",
+    "hl2": "மாற்ற பொதுமக்கள் கோரிக்கை",
+    "slides": [
+     {
+      "title": "எங்கே?",
+      "lines": [
+       "கிருஷ்ணராயபுரம் பேரூராட்சி பகுதி",
+       "அக்ரஹாரம், காலனி, வேடத்தெரு, அங்காளம்மன் கோயில் தெரு",
+       "தமிழ்நாடு நகர்ப்புற சாலை மேம்பாட்டுத் திட்டப் பணி"
+      ]
+     },
+     {
+      "title": "என்ன பிரச்சினை?",
+      "lines": [
+       "சாலையின் நடுவில் பல ஆண்டுகளுக்கு முன் நடப்பட்ட மின்கம்பம்",
+       "மின்கம்பத்தை அகற்றாமல் சுற்றிலும் சாலை அமைக்கப்படுகிறது",
+       "ரூ.1.36 கோடி மதிப்பில் சாலைப்பணிகள் நடைபெறுகின்றன"
+      ]
+     },
+     {
+      "title": "பொதுமக்கள்",
+      "lines": [
+       "மின்கம்பங்களை அகற்றி சாலையோரம் அமைக்க வேண்டும்",
+       "அதன் பிறகு சாலைப்பணிகளை தொடங்கி முடிக்க வேண்டும்",
+       "இது குறித்து அப்பகுதி மக்கள் கோரிக்கை விடுத்துள்ளனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கிருஷ்ணராயபுரத்தில் சாலையின் நடுவே இருக்கும் மின்கம்பத்தால் பொதுமக்கள் சிரமப்படுகின்றனர். அக்ரஹாரம், காலனி, வேடத்தெரு, அங்காளம்மன் கோயில் தெரு உள்ளிட்ட பகுதிகளில் கிருஷ்ணராயபுரம் பேரூராட்சி சார்பில் சாலைப்பணிகள் நடைபெறுகின்றன. தமிழ்நாடு நகர்ப்புற சாலை மேம்பாட்டுத் திட்டத்தின் கீழ் ரூ.1.36 கோடி மதிப்பில் இந்தப் பணிகள் நடக்கின்றன. காலனி முதல் கிழக்கு வேடத்தெரு வரை மண் சாலையை தார்ச்சாலையாக மாற்றும் பணிக்காக ஜல்லி கொட்டப்படுகிறது. ஆனால் சாலையின் நடுவே பல ஆண்டுகளுக்கு முன் நடப்பட்ட மின்கம்பம் அகற்றப்படாமல், அதைச் சுற்றி சாலை அமைக்கப்படுகிறது. எனவே, மின்கம்பங்களை அகற்றி சாலையோரம் அமைத்த பிறகு சாலைப்பணிகளைத் தொடங்கி முடிக்க வேண்டும் என அப்பகுதி மக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🛣️ கிருஷ்ணராயபுரத்தில் சாலை நடுவே மின்கம்பம்: மாற்ற கோரிக்கை\n📍 இடம்: கிருஷ்ணராயபுரம் பேரூராட்சி, கரூர் மாவட்டம்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் பேரூராட்சிக்குள்பட்ட அக்ரஹாரம், காலனி, வேடத்தெரு, அங்காளம்மன் கோயில் தெரு உள்ளிட்ட பகுதிகளில் தமிழ்நாடு நகர்ப்புற சாலை மேம்பாட்டுத் திட்டத்தின் கீழ் ரூ.1.36 கோடி மதிப்பில் சாலைப்பணிகள் நடைபெறுகின்றன.\nகாலனி முதல் கிழக்கு வேடத்தெரு வரை மண் சாலையை தார்ச்சாலையாக மாற்றும் பணிக்காக ஜல்லி கொட்டப்படுகிறது.\nஆனால் சாலையின் நடுவே பல ஆண்டுகளுக்கு முன் நடப்பட்ட மின்கம்பத்தை அகற்றாமல் அதைச் சுற்றி சாலை அமைக்கப்படுகிறது.\nஎனவே, மின்கம்பங்களை அகற்றி சாலையோரம் அமைத்த பிறகு சாலைப்பணிகளைத் தொடங்கி முடிக்க வேண்டும் என அப்பகுதி மக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\nKrishnarayapuram road pole demand | Karur news\n📍 கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A row of residents in simple cotton shirts, saris and salwars stands at the edge of a freshly gravelled town road in Krishnarayapuram, pointing towards a tall concrete electric pole standing in the middle of the road. The place is a narrow residential street of a small Tamil Nadu town, with single-storey houses painted in cream and pale yellow, tiled roofs, and a plain concrete compound wall on one side. Heaps of grey crushed stone (jelly) are dumped across the dirt road, and the pole rises from the middle of the gravel surface with its cross-arm and wires overhead. The people are seen from behind or in profile at a distance, some holding folded papers, one man in a white veshti and a woman in a green saree. Bright morning sun casts crisp shadows across the stones; the sky is clear deep blue with a few soft clouds. Colours are vivid but natural: the green saree, the pale yellow walls, the warm brown earth. Taken with a professional DSLR, 35 mm lens, eye level, the central pole large and clearly visible, with a clean foreground of gravel. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the same street in Krishnarayapuram town, with the electric pole standing in the middle of the newly laid gravel road as the central subject, shot from a slightly different angle, looking down the road towards the Angalamman temple lane. On the left, a line of old houses with sloping tiled roofs and small doorways; on the right, a few shops with open fronts and a roadside water tap. Gravel and jelly stones spread across the road, with a roller or a pile of road-work material at the far end. A small group of residents stands on the roadside, seen from behind, looking at the pole. Golden-hour light warms the walls and the stones, with long soft shadows and a clear sky. Rich, natural colours: the orange-red tiles, the blue sky, the grey stones. Taken with a professional DSLR, 35 mm lens, slightly high angle, the pole in the centre and a clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/15/சாலையின்-நடுவில்-மின்கம்பம்-மாற்றி-அமைக்க-கோரிக்கை",
+   "published": "2026-12-16T04:58:23+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/d94594743d2784bc.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/86d6d4a1ae111650.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "குளித்தலை அருகே மனநலம் பாதித்த தாய் காணாமல் போனார்: மகன் புகார்",
-   "english_headline": "Mentally unwell mother missing near Kulithalai since 12 Dec; son files complaint, Thogaimalai police probe",
-   "category": "Crime & Safety",
-   "location": "Azhagapuri village, RT Malai panchayat, near Kulithalai, Karur district",
-   "importance": "Medium",
-   "scope": "",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "காணவில்லை",
-    "loc": "அழகாபுரி, குளித்தலை",
-    "hl1": "குளித்தலை அருகே தாய் காணவில்லை",
-    "hl2": "டிசம்பர் 12 முதல் தேடுதல்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "குளித்தலை அருகே அழகாபுரி கிராமத்தில் ஒரு பெண் காணவில்லை",
-       "டிசம்பர் <b>12</b> மாலை <b>4 மணி</b> அளவில் வீட்டில்",
-       "அவருக்குச் சற்று மனநிலை பாதிப்பு உள்ளது"
-      ]
-     },
-     {
-      "title": "யார் புகார்?",
-      "lines": [
-       "காணாமல் போனவரின் மகன் ஆனந்த், <b>22</b> வயது",
-       "தோகைமலை போலீசாரிடம் புகார் அளித்தார்",
-       "போலீசார் வழக்குப் பதிவு செய்துள்ளனர்"
-      ]
-     },
-     {
-      "title": "இப்போது நிலை?",
-      "lines": [
-       "போலீசார் தொடர்ந்து தேடி வருகின்றனர்",
-       "தகவல் தெரிந்தவர்கள் போலீசுக்குத் தெரிவிக்கலாம்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "குளித்தலை அருகே அழகாபுரி கிராமத்தில் மனநலம் பாதிக்கப்பட்ட ஒரு பெண் காணாமல் போயுள்ளார். டிசம்பர் 12ஆம் தேதி மாலை சுமார் 4 மணி அளவில் வீட்டில் இருந்த அவர் காணவில்லை. குளித்தலை அடுத்த ஆர்.டி. மலை பஞ்சாயத்தைச் சேர்ந்த அழகாபுரி கிராமத்தைச் சேர்ந்தவர் இந்திராணி. காணாமல் போனவரின் மகன் ஆனந்த், புகார் அளித்தார். பல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை. புகாரின்படி தோகைமலை போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர். தகவல் தெரிந்தவர்கள் தோகைமலை போலீசுக்குத் தெரிவிக்கலாம். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🔍 குளித்தலை அருகே மனநலம் பாதித்த தாய் காணவில்லை: மகன் புகார்\n📍 இடம்: அழகாபுரி கிராமம், ஆர்.டி. மலை பஞ்சாயத்து, குளித்தலை அருகே\n🗓️ நாள்: டிசம்பர் 12, 2026 (மாலை சுமார் 4 மணி)\n👮 நடவடிக்கை: தோகைமலை போலீசார் வழக்குப் பதிவு செய்து தேடுதல்\nℹ️ மக்கள் கவனத்திற்கு: இந்திராணி பற்றி தகவல் தெரிந்தால் தோகைமலை போலீசுக்குத் தெரிவிக்கவும்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த ஆர்.டி. மலை பஞ்சாயத்து, அழகாபுரி கிராமத்தைச் சேர்ந்த இந்திராணி, சற்று மனநிலை பாதிக்கப்பட்டவர். டிசம்பர் 12ஆம் தேதி மாலை சுமார் 4 மணி அளவில் வீட்டில் இருந்து அவர் காணாமல் போனார்.\nபல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை.\nஇந்திராணியின் மகன் ஆனந்த், அளித்த புகாரின்படி தோகைமலை போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர்.\n\nMissing mentally unwell woman near Kulithalai, Karur | Karur news\n📍 அழகாபுரி, குளித்தலை, கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #காணவில்லை #KarurNews",
-   "prompts": "A young man in a plain shirt stands at the gate of a village house in Azhagapuri village near Kulithalai, looking down a dusty village road in the warm afternoon sun, while a Tamil Nadu police constable in khaki uniform stands beside him writing in a notebook. The place is a rural village street with a tiled-roof house, a painted compound wall, a concrete electric pole and green paddy fields visible at the edge of the frame. The son is seen from behind and slightly to the side, his shirt in soft blue and the constable's uniform in khaki. Bright afternoon sunlight with warm golden tones, a clear sky with a few clouds, and a calm, respectful mood with softer daylight and muted tones. Professional DSLR photograph, 35 mm lens, eye level, the main subject large and centred, clean simple foreground of dry earth and a low stone step. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a folded paper complaint sheet and a blue ballpoint pen resting on a wooden table in a rural police station room, with a Tamil Nadu police officer in khaki sleeves visible slightly out of focus behind it. The table holds a stack of files and a glass of water; soft window light falls across the paper. The mood is calm and serious, with muted tones, natural colours and crisp detail. Professional DSLR photograph, 35 mm lens, slightly high angle, the paper and pen large and centred against a clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of a quiet village lane in Azhagapuri near Kulithalai, with a few mud-walled houses, a concrete electric pole and a small group of villagers standing at a distance in cotton saree and shirt, seen from behind. Beyond the lane, green paddy fields and a line of banana trees stretch toward the horizon under a clear deep-blue sky in late-afternoon light. The mood is calm and respectful, with softer daylight and muted tones, still sharp and clear. Professional DSLR photograph, 35 mm lens, eye level, the village lane leading to the centre of the frame, with a clean dirt-road foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mother-complains-about-missing-son/4404938",
-   "published": "2026-12-16T07:19:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('மலை பஞ்சாயத்து, அழகாபுரி கிராமத்தை சேர்ந்தவர் ஆனந்த், 22.'); known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/8391865fa9176980.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/7ef2cb725ed9d8f9.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/e2dee7e2587c9c2b.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/0e1a62627475a99f.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/6dfb190747a6e0d2.jpg#ai"
    ]
   }
  ]
