@@ -3,27 +3,34 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/ranganatha-blessed-with-a-stone-crown/4403883",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sanitation-workers-invited-to-register-with-welfare-board/4403884",
-  "candidate filter: collected=2",
-  "to write: 2 Karur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Karur; time left 79 min",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/differently-abled-man-injured-after-being-hit-by-new-bus/4404945",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/private-sector-job-camp-on-18th/4404935",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sister-in-law-lodges-complaint/4404952",
+  "candidate filter: collected=3",
+  "to write: 3 Karur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min",
-  "filed: 2 Karur district stories (target 2), reels only",
+  "NOT filed (N) தங்கை மாயம் அக்கா புகார்: duplicate after write",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 77 min",
+  "filed: 2 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -34,161 +41,177 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~20669 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_genera",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3151 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3127 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3316 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2635 tokens, model takes 4096 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2633 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2897 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3185 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் ரங்கநாதர் கோவிலில் கல்வைத்த கிரீட அலங்காரத்தில் பெருமாள் அருள்பாலிப்பு",
-   "english_headline": "Lord Ranganathar blesses devotees in Karur temple in a stone-studded crown adornment during Vaikunta Ekadasi festival",
-   "category": "Temples & Events",
-   "location": "Karur town, Karur district",
+   "tamil_headline": "கரூர் வெண்ணைமலையில் டிசம்பர் 18ல் தனியார் வேலைவாய்ப்பு முகாம்",
+   "english_headline": "Private job camp at Karur Vennaimalai district employment office on 18 December",
+   "category": "Government & Services",
+   "location": "Vennaimalai, Karur, Karur district",
+   "importance": "High",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வேலை வாய்ப்பு",
+    "loc": "கரூர் வெண்ணைமலை",
+    "hl1": "கரூரில் 18ல் தனியார் வேலை முகாம்",
+    "hl2": "200க்கும் மேற்பட்ட",
+    "slides": [
+     {
+      "title": "எப்போது, எங்கே?",
+      "lines": [
+       "டிசம்பர் <b>18</b>ஆம் தேதி காலை <b>10</b> மணி முதல் மதியம் <b>2</b> மணி வரை",
+       "கரூர் வெண்ணைமலை மாவட்ட வேலைவாய்ப்பு அலுவலகம்"
+      ]
+     },
+     {
+      "title": "எத்தனை வேலைகள்?",
+      "lines": [
+       "<b>25</b>க்கும் மேற்பட்ட தனியார் நிறுவனங்கள் பங்கேற்கின்றன",
+       "<b>200</b>க்கும் மேற்பட்ட பணியிடங்களை நிரப்ப உள்ளன"
+      ]
+     },
+     {
+      "title": "யார்",
+      "lines": [
+       "8ஆம் வகுப்பு முதல் பட்டப்படிப்பு வரை படித்தவர்கள்",
+       "டிப்ளமோ, ஐ.டி.ஐ., பொறியியல் பட்டதாரிகள்"
+      ]
+     },
+     {
+      "title": "என்ன",
+      "lines": [
+       "சுயவிபரக் குறிப்பு, கல்விச் சான்று, ஆதார் அட்டை",
+       "முன்பதிவு இணையதளம்: tnprivatejobs.tn.gov.in"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் டிசம்பர் பதினெட்டாம் தேதி தனியார் வேலைவாய்ப்பு முகாம் நடைபெறுகிறது. இருநூறுக்கும் மேற்பட்ட பணியிடங்களை இருபத்தைந்துக்கும் மேற்பட்ட தனியார் நிறுவனங்கள் நிரப்ப உள்ளன. கரூர் வெண்ணைமலையில் உள்ள மாவட்ட வேலைவாய்ப்பு அலுவலகத்தில் காலை பத்து மணி முதல் மதியம் இரண்டு மணி வரை முகாம் நடைபெறும். எட்டாம் வகுப்பு முதல் பட்டப்படிப்பு, டிப்ளமோ, ஐ.டி.ஐ., பொறியியல் பட்டதாரிகள் அனைவரும் கலந்துகொள்ளலாம். வேலை தேடும் இளைஞர்கள் சுயவிபரக் குறிப்பு, கல்விச் சான்று, ஆதார் அட்டையுடன் பங்கேற்கலாம். விருப்பமுள்ளோர் அரசின் தனியார் வேலைவாய்ப்பு இணையதளத்தில் முன்பதிவு செய்துகொள்ளலாம். விவரங்களுக்கு தொடர்பு எண்கள் விவரப்பகுதியில் உள்ளன. வேலை தேடிக்கொண்டிருக்கும் உங்கள் உறவினர்களுக்கு இதை உடனே அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💼 கரூரில் டிசம்பர் 18ல் தனியார் வேலை முகாம்: 200க்கும் மேற்பட்ட பணியிடங்கள்\n🗓️ நாள்: டிசம்பர் 18\n🕘 நேரம்: காலை 10 மணி முதல் மதியம் 2 மணி வரை\n📍 இடம்: கரூர் வெண்ணைமலை, மாவட்ட வேலைவாய்ப்பு அலுவலகம்\n📞 தொடர்புக்கு: 04324-223555, 94990-55912, 93452-61136\nℹ️ மக்கள் கவனத்திற்கு: சுயவிபரக் குறிப்பு, உரிய கல்விச் சான்று, ஆதார் அட்டையுடன் பங்கேற்கலாம். வேலையளிப்போரும் வேலை தேடுவோரும் www.tnprivatejobs.tn.gov.in இணையதளத்தில் பதிவு செய்யலாம்.\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n📢 வேலை தேடிக்கொண்டிருக்கும் உங்கள் உறவினர்களுக்கு இதை உடனே அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகரூர் வெண்ணைமலையில் உள்ள மாவட்ட வேலைவாய்ப்பு அலுவலகத்தில் டிசம்பர் 18ஆம் தேதி காலை 10 மணி முதல் மதியம் 2 மணி வரை தனியார் வேலைவாய்ப்பு முகாம் நடைபெறுகிறது. 25க்கும் மேற்பட்ட தனியார் நிறுவனங்கள் பங்கேற்று 200க்கும் மேற்பட்ட பணியிடங்களை நிரப்ப உள்ளன. 8ஆம் வகுப்பு முதல் பட்டப்படிப்பு, டிப்ளமோ, ஐ.டி.ஐ., பொறியியல் பட்டதாரிகள் அனைவரும் கலந்துகொள்ளலாம்.\n\nKarur private job camp on 18 Dec, 200+ vacancies | Karur news\n📍 வெண்ணைமலை, கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Vennaimalai #வேலைவாய்ப்பு #KarurNews",
+   "prompts": "A line of young job seekers in neat shirts and sarees stands with files of resumes and certificates outside the government district employment office building in Vennaimalai, Karur, as the job camp opens in the morning. The building is a clean two-storey government block with a tiled roof, cream and green painted walls, and a simple entrance gate with a few potted plants beside it. Candidates are seen from behind and at a distance, holding plastic document folders with their resumes and education certificates, and a few men in trousers and shirts carry small bags. Morning sun is bright and warm, the sky is a clear deep blue with a few clouds, and the colours are vivid with the green plants and bright sarees standing out. The mood is hopeful and orderly. Shot as a professional DSLR photo at 35 mm, eye level, with the building large and central and a clean foreground of the queue. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a neat stack of resume papers and education certificate files placed on a wooden table at a job camp registration desk inside the employment office in Karur. Beside the papers lies a green plastic document folder and a small pen, with soft daylight coming through a window and falling across the table. Behind the table, a blurred figure of a company representative in a shirt sits far away. The colours are warm and rich, with crisp detail on the paper edges and natural shadows. The mood is calm and purposeful. Shot as a professional DSLR photo at 35 mm, slightly high angle, with the papers large and central and a clean blurred background. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/private-sector-job-camp-on-18th/4404935",
+   "published": "2026-12-16T07:17:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script leaves out the headline's key number(s) 18, 200 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead; source/outlet name or link appears: www.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/3bbe679b877beec0.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/6d83f050069ba96c.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கரூர் அருகே புதிய பஸ் மோதி மாற்றுத்திறனாளி பெண் காயம்",
+   "english_headline": "Disabled woman injured as new bus hits wall near Karur",
+   "category": "Crime & Safety",
+   "location": "Thandonrimalai area, Karur-Paliyam road, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கோவில் விழா",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் கல்வைத்த அலங்காரத்தில் பெருமாள்",
-    "hl2": "வைகுண்ட ஏகாதசி பகல்பத்து",
+    "cat": "சாலை விபத்து",
+    "loc": "தான்தோன்றிமலை, கரூர்",
+    "hl1": "தான்தோன்றிமலையில் புதிய பஸ் மோதி காயம்",
+    "hl2": "மாற்றுத்திறனாளி பெண்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "கரூர் அபய பிரதான ரங்கநாதர் கோவிலில் பெருமாள் அருள்பாலிப்பு",
-       "வைகுண்ட ஏகாதசி பெருவிழாவின் பகல்பத்து உற்சவம்",
-       "கல்வைத்த கிரீட அலங்காரத்தில் எழுந்தருளினார்"
+       "கரூர் - பாளையம் சாலையில் புதிய பஸ்சின் சேஸ்",
+       "பஸ்சை ஓட்டியவர் ரவிக்குமார், <b>30</b> வயது",
+       "பஸ்சை ஓட்டி பாடி கட்டுவதற்காக கொண்டு சென்றபோது விபத்து"
       ]
      },
      {
-      "title": "நேற்றைய நிகழ்வு",
+      "title": "எப்படி நடந்தது?",
       "lines": [
-       "பகல்பத்து உற்சவத்தின் 5ஆம் நாளில் சிறப்பு அபிஷேகம்",
-       "வாசனை திரவியங்களால் மூலவர், உற்சவருக்கு அபிஷேகம்",
-       "திரளான பக்தர்கள் சுவாமி தரிசனம் செய்தனர்"
+       "முன்னால் டூவீலரில் சென்ற அம்சவள்ளிமீது மோதாமல் இருக்க பஸ்",
+       "அப்போது முன்னால் ஆக்டிவா மொபட்டில் சென்ற பூமாதேவி மீது",
+       "பின்னர் பஸ்சின் சேஸ் தடுப்புச்சுவரில் மோதி நின்றது"
       ]
      },
      {
-      "title": "அடுத்த நிகழ்வுகள்",
+      "title": "காயம், நடவடிக்கை",
       "lines": [
-       "<b>19</b>ஆம் தேதி மோகினி அலங்காரம் (நாச்சியார் திருக்கோலம்)",
-       "<b>20</b>ஆம் தேதி அதிகாலை <b>4</b> மணிக்கு சொர்க்கவாசல் திறப்பு",
-       "அன்று முதல் ராப்பத்து உற்சவம் தொடக்கம்"
+       "பூமாதேவி, <b>50</b> வயது, தலையில் படுகாயம் அடைந்தார்",
+       "கரூர் தனியார் மருத்துவமனையில் சிகிச்சை பெற்று வருகிறார்",
+       "தான்தோன்றிமலை போலீசார் விசாரிக்கின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் அபய பிரதான ரங்கநாதர் கோவிலில் பெருமாள் கல்வைத்த கிரீட அலங்காரத்தில் அருள்பாலித்தார். வைகுண்ட ஏகாதசி பெருவிழாவின் பகல்பத்து உற்சவத்தின் 5ஆம் நாளான டிசம்பர் 14ஆம் தேதி இந்த அலங்காரம் நடைபெற்றது. மூலவர் மற்றும் உற்சவருக்கு வாசனை திரவியங்களால் சிறப்பு அபிஷேகம் செய்யப்பட்டு தீபாராதனை காட்டப்பட்டது. கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகளைச் சேர்ந்த திரளான பக்தர்கள் சுவாமி தரிசனம் செய்தனர். வரும் 19ஆம் தேதி சுவாமிக்கு மோகினி அலங்காரம் எனப்படும் நாச்சியார் திருக்கோலம் நடைபெறுகிறது. 20ஆம் தேதி அதிகாலை 4 மணிக்கு பரமபத வாசல் எனப்படும் சொர்க்கவாசல் திறக்கப்படுகிறது. அன்று முதல் திருவாய்மொழி திருநாள் எனப்படும் ராப்பத்து உற்சவம் தொடங்குகிறது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🙏 கரூரில் கல்வைத்த கிரீட அலங்காரத்தில் ரங்கநாதர் அருள்பாலிப்பு\n🗓️ நாள்: 19ஆம் தேதி – மோகினி அலங்காரம் (நாச்சியார் திருக்கோலம்)\n🕘 நேரம்: 20ஆம் தேதி அதிகாலை 4 மணி – சொர்க்கவாசல் (பரமபத வாசல்) திறப்பு\n📍 இடம்: அபய பிரதான ரங்கநாதர் கோவில், கரூர்\n\n📰 முழு விவரம்:\nகரூர் அபய பிரதான ரங்கநாதர் கோவிலில் வைகுண்ட ஏகாதசி பெருவிழா நடைபெற்று வருகிறது. விழாவின் முதல் பகுதியான பகல்பத்து உற்சவத்தின் 5ஆம் நாளில் பெருமாள் கல்வைத்த கிரீட அலங்காரத்தில் எழுந்தருளினார். மூலவர், உற்சவருக்கு வாசனை திரவியங்களால் சிறப்பு அபிஷேகம் செய்யப்பட்டு தீபாராதனை காட்டப்பட்டது. கரூர் மற்றும் சுற்றுவட்டாரப் பகுதிகளைச் சேர்ந்த திரளான பக்தர்கள் தரிசனம் செய்தனர்.\n\nஅன்று முதல் திருவாய்மொழி திருநாள் எனப்படும் ராப்பத்து உற்சவம் ஆரம்பமாகிறது.\nKarur Ranganathar temple Vaikunta Ekadasi festival | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 15 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A large crowd of devotees stands in front of the Abaya Pradhana Ranganathar temple in Karur town during the Vaikunta Ekadasi festival, looking up at the richly decorated deity of Lord Ranganathar wearing a sparkling stone-studded crown. The temple is a traditional South Indian stone mandapam with carved pillars, a tall gopuram rising behind, and rows of brass oil lamps glowing along the walls. Women in bright silk sarees in magenta, green and gold stand with folded hands, and men in white veshti and shirts wait in a neat line, seen mostly from behind and at a distance. The deity glows in golden light, with fragrant flower garlands and a brass aarti plate with a camphor flame in the foreground. Warm golden-hour light falls through the temple entrance, with deep shadows and rich, vivid colours: red, saffron, gold and deep green. Shot on a professional DSLR, 35 mm, eye level, the deity large and centred, a clean stone floor in the foreground, a calm, devotional, joyful mood. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of an ornate, gold-coloured crown adorned with sparkling stones and red and green gems, placed on the deity of Lord Ranganathar inside the Karur temple sanctum. Brass deepam oil lamps with flickering yellow flames surround the crown, and jasmine and marigold garlands hang in front of it. Warm soft light, rich golden tones with deep red and green accents, crisp detail on the stones and metal work. Shot on a professional DSLR, 35 mm lens, shallow depth of field, the crown large and centred in the frame, a calm, reverent mood. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/ranganatha-blessed-with-a-stone-crown/4403883",
-   "published": "2026-12-15T03:24:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் - பாளையம் சாலையில் புதிய பஸ் தடுப்புச்சுவரில் மோதியதில் மாற்றுத்திறனாளி பெண் காயமடைந்தார். கரூர் மாவட்டம் மின்னாம்பள்ளி பெரிய கவுண்டன்புதூர் பகுதியைச் சேர்ந்த டிரைவர் ரவிக்குமார் புதிய பஸ்சை பாடி கட்டுவதற்காக தான்தோன்றிமலை பகுதியில் ஓட்டிச் சென்றார். முன்னால் டூவீலரில் சென்ற அம்சவள்ளி மீது மோதாமல் இருக்க பஸ்சின் சேஸ் திருப்பப்பட்டது. அப்போது முன்னால் ஆக்டிவா மொபட்டில் சென்ற பூமாதேவி மீது மோதியது. பின்னர் பஸ்சின் சேஸ் தடுப்புச்சுவரில் மோதி இடித்து நின்றது. விபத்தில் பூமாதேவி தலையில் படுகாயம் அடைந்தார். அவர் கரூர் தனியார் மருத்துவமனையில் சிகிச்சை பெற்று வருகிறார். அவர் கரூர் கலெக்டர் அலுவலகத்தில் மாற்றுத்திறனாளிகள் நல துறையில் கணக்காளராகப் பணியாற்றி வருகிறார். தான்தோன்றிமலை போலீசார் விசாரிக்கின்றனர். தினமும் அந்தச் சாலையில் பயணிப்பவர்களுக்கு, கவனமாக இருக்க இதை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚌 தான்தோன்றிமலையில் புதிய பஸ் மோதி மாற்றுத்திறனாளி பெண் படுகாயம்\n👮 தான்தோன்றிமலை போலீசார் விசாரிக்கின்றனர்.\n📢 தினமும் அந்தச் சாலையில் பயணிப்பவர்களுக்கு, கவனமாக இருக்க இதை அனுப்புங்கள்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nகரூர் - பாளையம் சாலை தான்தோன்றிமலை பகுதியில் புதிய பஸ்சின் சேஸ் தடுப்புச்சுவரில் மோதியதில் மாற்றுத்திறனாளி பெண் தொழிலாளி காயமடைந்தார். பாடி கட்டுவதற்காக பஸ்சை ஓட்டிச் சென்ற மின்னாம்பள்ளி பெரிய கவுண்டன்புதூரைச் சேர்ந்த டிரைவர் ரவிக்குமார், முன்னால் டூவீலரில் சென்ற அம்சவள்ளி மீது மோதாமல் இருக்க பஸ்சைத் திருப்பினார். அப்போது முன்னால் ஆக்டிவா மொபட்டில் சென்ற பூமாதேவி, மீது மோதிய பஸ், தடுப்புச்சுவரில் மோதி நின்றது.\n👩‍⚕️ பூமாதேவி தலையில் படுகாயம் அடைந்து கரூர் தனியார் மருத்துவமனையில் சிகிச்சை பெற்று வருகிறார். அவர் கரூர் கலெக்டர் அலுவலகத்தில் மாற்றுத்திறனாளிகள் நல துறையில் கணக்காளராகப் பணியாற்றுகிறார்.\n\nKarur new bus hits wall, disabled woman injured | Karur news\n📍 தான்தோன்றிமலை, கரூர் மாவட்டம் | 16 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A bare new bus chassis without its body stands halted in front of a damaged concrete boundary wall on the Karur-Paliyam road at Thandonrimalai, Karur, its front pushed in after it struck the wall. Two Tamil Nadu police in khaki stand at a distance beside the road in the warm glow of street lamps and headlights, with a few onlookers seen from behind on the far pavement. The road is wide and tarred, with green roadside trees and a plain cream-painted compound wall; a red-and-white moped lies near the kerb, just a short distance from the chassis. The scene is shot at night with warm golden street-lamp light, deep blue sky with a few clouds above, rich tones and crisp detail, while the mood is sombre and calm. Camera: professional DSLR, 35 mm, eye level, the bus chassis large and in the centre, clean simple foreground of road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close detail of the crumpled front end of a bare new bus chassis pressed against a broken section of a concrete boundary wall on the Karur-Paliyam road in Thandonrimalai, Karur. Chunks of broken concrete and dust lie on the tarred road, and a red moped with its front wheel bent sits partly under the edge of the chassis. Warm street-lamp light and headlight glow fall across the metal frame and cracked wall at night, with deep blue sky above, vivid but natural colours of red, grey and green, and sharp detail. The mood is calm and sombre. Camera: professional DSLR, 35 mm, eye level, the damaged chassis and wall large in the centre, clean simple foreground of road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/differently-abled-man-injured-after-being-hit-by-new-bus/4404945",
+   "published": "2026-12-16T07:22:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('கரூர் மாவட்டம், மின்னாம்பள்ளி பெரிய கவுண்டன்புதூர் பகுதியை ச'); 41 ('அப்போது, முன்னால் டூவீலரில் சென்ற அம்சவள்ளி, 41; என்பவர் மீத'); 50 ('அதில், முன்னால் ஆக்டிவா மொபட்டில், சென்று கொண்டிருந்த மாற்று')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261215/4b58851659005dac.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261215/96eaa0cbfe774b49.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கரூரில் தூய்மை பணியாளர்கள் நலவாரியத்தில் பதிவு செய்யலாம்",
-   "english_headline": "Karur: sanitation workers can register with the welfare board, collector says",
-   "category": "Government & Services",
-   "location": "Karur district",
-   "importance": "Medium",
-   "scope": "district",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "அரசு அறிவிப்பு",
-    "loc": "கரூர் மாவட்டம்",
-    "hl1": "கரூரில் தூய்மை பணியாளர்கள் செய்ய அழைப்பு",
-    "hl2": "தமிழ்நாடு நலவாரியத்தில்",
-    "slides": [
-     {
-      "title": "யார் பதிவு",
-      "lines": [
-       "அரசு, தனியார் நிறுவனங்களில் தற்காலிக, ஒப்பந்த அடிப்படையில்",
-       "தமிழ்நாடு தூய்மை பணியாளர் நலவாரியத்தில் உறுப்பினராகப் பதிவு"
-      ]
-     },
-     {
-      "title": "என்ன ஆவணங்கள்?",
-      "lines": [
-       "ஆதார் அட்டை, ரேஷன் அட்டை",
-       "வங்கி கணக்கு புத்தகம், பணிச்சான்று",
-       "பாஸ்போர்ட் அளவு புகைப்படம்"
-      ]
-     },
-     {
-      "title": "நிறுவனங்களுக்கான",
-      "lines": [
-       "சம்பந்தப்பட்ட நிறுவனங்களே பணியாளர் விவரங்களை tncwwb",
-       "tncwwb இணையதளம்: tncwwb dot com"
-      ]
-     },
-     {
-      "title": "தொடர்பு கொள்ள",
-      "lines": [
-       "மாவட்ட மேலாளர் அலுவலகம், தாட்கோ, அறை எண் 61, இரண்டாம் தளம்",
-       "அரசு கூடுதல் கட்டடம், கலெக்டர் அலுவலகம், கரூர் 639007",
-       "தொலைபேசி: 04324 296486"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூர் மாவட்டத்தில் தூய்மை பணியாளர்கள் நலவாரியத்தில் பதிவு செய்யலாம் என கலெக்டர் பிரசன்னா ராமசாமி அறிவித்துள்ளார். அரசு மற்றும் தனியார் நிறுவனங்களில் தற்காலிகமாகவும், ஒப்பந்த அடிப்படையிலும் பணிபுரியும் தூய்மை பணியாளர்கள் இதில் பதிவு செய்யலாம். தமிழ்நாடு தூய்மை பணியாளர் நலவாரியத்தில் உறுப்பினர்களாக பதிவு செய்ய நடவடிக்கை மேற்கொள்ளப்பட்டு வருகிறது. ஆதார் அட்டை, ரேஷன் அட்டை, வங்கி கணக்கு புத்தகம், பணிச்சான்று, பாஸ்போர்ட் அளவு புகைப்படம் ஆகிய ஆவணங்களுடன் விண்ணப்பிக்கலாம். சம்பந்தப்பட்ட நிறுவனங்களே பணியாளர்களின் விவரங்களை இணையதளத்தில் பதிவேற்றம் செய்யலாம். கூடுதல் விவரங்களுக்கு மாவட்ட மேலாளர் அலுவலகம், தாட்கோ, கலெக்டர் அலுவலகம், கரூரை தொடர்பு கொள்ளலாம். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "📢 கரூரில் தூய்மை பணியாளர்கள் நலவாரியத்தில் பதிவு செய்யலாம்\n📍 இடம்: மாவட்ட மேலாளர் அலுவலகம், தாட்கோ, அறை எண் 61, இரண்டாம் தளம், அரசு கூடுதல் கட்டடம், கலெக்டர் அலுவலகம், கரூர் - 639007\n📞 தொடர்புக்கு: 04324 296486\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் அரசு மற்றும் தனியார் நிறுவனங்களில் தற்காலிகமாகவும், ஒப்பந்த அடிப்படையிலும் பணிபுரியும் தூய்மை பணியாளர்களை தமிழ்நாடு தூய்மை பணியாளர் நலவாரியத்தில் உறுப்பினர்களாக பதிவு செய்ய நடவடிக்கை எடுக்கப்பட்டு வருவதாக கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார்.\nஆதார் அட்டை, ரேஷன் அட்டை, வங்கி கணக்கு புத்தகம், பணிச்சான்று, பாஸ்போர்ட் அளவு புகைப்படம் ஆகியவற்றுடன் விண்ணப்பிக்கலாம்.\nதற்காலிக, ஒப்பந்த பணியாளர்களின் விவரங்களை சம்பந்தப்பட்ட நிறுவனங்களே tncwwb இணையதளத்தில் பதிவேற்றம் செய்யலாம்.\n\n🌐 இணையதளம்: tncwwb.com\nKarur sanitation workers welfare board registration | Karur news\n📍 கரூர் மாவட்டம் | 15 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A Karur district sanitation worker in a green corporation uniform stands at the counter of a government office in Karur town, handing a bundle of documents across to a clerk seated behind a desk. The setting is the collectorate complex, a cream-and-terracotta government building with tall windows, a wooden counter and a row of neatly stacked files. Two other sanitation workers in bright uniforms wait behind in a line, seen from behind and slightly blurred, and a khaki-clad official sits at a desk further back. On the counter lie a small pile of identity papers, a passbook with a blue cover and a passport-size photo. Bright, clear morning daylight streams through the windows, casting warm golden light on the floor and walls, a clear deep-blue sky visible through the glass. Vivid, natural colours: the green uniforms, the cream walls and the wooden desk stand out, crisp detail with strong light and shadow. Calm and respectful mood. Shot on a professional DSLR, 35 mm lens, eye level, the worker and counter large and centred, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a neat stack of official documents on a wooden government desk: a rectangular Aadhaar-style card, a ration card, a bank passbook with a blue cover, a folded work certificate and a passport-size photograph, all placed beside a computer keyboard and a stack of files. Soft natural daylight from a nearby window falls across the papers, creating warm highlights and gentle shadows, with a blurred cream wall and a green file cabinet in the background. Colours are rich yet natural: the blue passbook, the pale cards, the green cabinet. No readable text or numbers visible. Clear, sharp detail, shallow depth of field, professional DSLR, 35 mm lens, slightly high angle, the documents large and centred in the frame, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sanitation-workers-invited-to-register-with-welfare-board/4403884",
-   "published": "2026-12-15T03:25:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; numbers not found in the article: 296486; slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 3 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261215/60b35aa8cb39900d.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261215/4ed54d05dab6f3c6.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/55bef710d41dc938.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261216/f5d5a59439ce312e.jpg#ai"
    ]
   }
  ]
