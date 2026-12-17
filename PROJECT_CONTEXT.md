@@ -88,6 +88,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-17 | `72ec95b` | Power cut never lost: no Hold before its day is over; English in brackets out of the voice |
+| 2026-12-17 | `47cdb7e` | autofix: corrected held news |
+| 2026-12-17 | `5011d47` | stories shared / Instagram pause |
+| 2026-12-17 | `2b1932e` | stories shared / Instagram pause |
+| 2026-12-17 | `45e3f89` | powercut: daily report |
+| 2026-12-17 | `eb1ecb7` | powercut: notices written |
+| 2026-12-17 | `97537fa` | stories shared / Instagram pause |
+| 2026-12-17 | `f1ab421` | facebook RN-632 |
+| 2026-12-17 | `6f87da9` | posted RN-632 |
 | 2026-12-17 | `35b9341` | Power cut: a fast-lane notice whose cut day is over is never posted |
 | 2026-12-17 | `64e21dc` | pick: written and posted |
 | 2026-12-17 | `304bfa0` | pick: picked news saved |
@@ -109,13 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-17 | `c0961d8` | powercut: notices written |
 | 2026-12-17 | `ee0ef87` | stories shared / Instagram pause |
 | 2026-12-17 | `8841298` | facebook RN-631 |
-| 2026-12-17 | `854859a` | posted RN-631 |
-| 2026-12-17 | `e266932` | stories shared / Instagram pause |
-| 2026-12-17 | `d6a2f21` | stories shared / Instagram pause |
-| 2026-12-17 | `a5b1957` | autofix: corrected held news |
-| 2026-12-17 | `c08af11` | facebook RN-630 |
-| 2026-12-17 | `26546d6` | posted RN-630 |
-| 2026-12-17 | `e08bddd` | pick: written and posted |
-| 2026-12-17 | `2bbb317` | pick: picked news saved |
-| 2026-12-17 | `93469b6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
