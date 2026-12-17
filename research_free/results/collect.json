@@ -3,21 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/the-number-of-filled-lakes-is-down-81-from-last-year-only-744-have-full-capacity/4406591",
-  "manual link added: https://www.hindutamil.in/news/tamilnadu/extension-of-the-ban-on-the-registration-of-temple-lands-what-arguments-were-presented-in-the-high-court",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/organic-farmers-federation-holds-meeting/4405907",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/worship-in-shiva-temples-on-the-occasion-of-margazhi-month/4405902",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/workers-in-the-maintenance-of-street-lights/4405897",
+  "manual link added: https://www.dinakaran.com/district/karur-171226-3",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinakaran.com/district/karur-171226-3",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/extension-of-the-ba",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/the-number-of",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,246 +25,251 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3.6-flash (38s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21785 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3285 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~23428 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21698 tokens, model takes 4096 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3741 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4529 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2727 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3295 tokens, model takes 4096 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/allam-2-7b: groq allam-2-7b 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7",
+  "switching away from groq/allam-2-7b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "வானகத்தில் இயற்கை விவசாயிகள் கூட்டம்: 19வது மாநாடு பிப்ரவரியில்",
-   "english_headline": "Natural farmers' federation prep meeting at Vanagam near Karur; 19th conference planned for February",
-   "category": "Weather & Agriculture",
-   "location": "Vanagam, near Karur, Karur district",
+   "tamil_headline": "கிருஷ்ணராயபுரம் அருகே பஞ்சாயத்து தொழிலாளர்கள் புதிய தெரு விளக்குகள் அமைப்பு",
+   "english_headline": "Panchayat workers install new street lights near Krishnarayapuram after old lights failed",
+   "category": "Civic Issues",
+   "location": "Pillapalayam, Krishnarayapuram taluk, Karur district",
    "importance": "Medium",
-   "scope": "district",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "இயற்கை விவசாயம்",
-    "loc": "வானகம், கரூர்",
-    "hl1": "கரூர் அருகே இயற்கை விவசாயிகள் கூட்டம்",
-    "hl2": "19வது மாநாடு பிப்ரவரியில்",
+    "cat": "தெரு விளக்கு",
+    "loc": "பிள்ளபாளையம், கிருஷ்ணராயபுரம்",
+    "hl1": "பிள்ளபாளையத்தில் புதிய தெரு விளக்குகள்",
+    "hl2": "பழுதான விளக்குகள் மாற்றம்",
     "slides": [
      {
-      "title": "என்ன கூட்டம்?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "தென்னிந்திய இயற்கை விவசாயிகள் கூட்டமைப்பின் 19வது மாநாடு",
-       "முன்னாள் துணைவேந்தர் ராமசாமி தலைமையில் நடந்தது",
-       "கரூர் அருகே நம்மாழ்வார் உயிர் சூழல் நடுவம் வானகத்தில்"
+       "பஞ்சாயத்து அலுவலகம் சாலையில் தெரு விளக்குகள் பழுது",
+       "கொம்பாடிப்பட்டி வாய்க்கால் பாலம் சாலையிலும் பழுது",
+       "இதனால் இரவில் மக்கள் அவதிப்பட்டனர்"
       ]
      },
      {
-      "title": "எடுக்கப்பட்ட",
+      "title": "பணி நடைபெறுகிறது",
       "lines": [
-       "இயற்கை விவசாயப் பொருட்களுக்கு சந்தை வாய்ப்பு உருவாக்குதல்",
-       "லாபகரமான விலையில் விற்பனை செய்ய நடவடிக்கை",
-       "இயற்கை விவசாயத்துக்கு தனித்துறை அமைக்க அரசுகளை"
+       "பஞ்சாயத்து நிர்வாகம் சார்பில் பணி",
+       "பழுதடைந்த மின் விளக்குகள் மாற்றப்படுகின்றன",
+       "புதிய தெரு விளக்குகள் அமைக்கப்படுகின்றன"
       ]
      },
      {
-      "title": "மாநாடு எப்போது?",
+      "title": "யார் பணியில்?",
       "lines": [
-       "வரும் <b>பிப்ரவரி</b> மாதம் மாநாடு நடத்த முடிவு",
-       "முதல்வர் விஜய் பங்கேற்கும் வகையில் திட்டம்"
-      ]
-     },
-     {
-      "title": "பங்கேற்றவர்கள்",
-      "lines": [
-       "ஒருங்கிணைப்புக் குழுத் தலைவர் பி.ஆர். பாண்டியன்",
-       "50க்கும் மேற்பட்டோர் பங்கேற்பு"
+       "பஞ்சாயத்து தொழிலாளர்கள் ஈடுபட்டுள்ளனர்",
+       "கிருஷ்ணராயபுரம் அடுத்த பிள்ளபாளையத்தில் பணி",
+       "இரவு நேரப் பாதுகாப்புக்கு இது உதவும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் அருகே வானகத்தில் இயற்கை விவசாயிகள் கூட்டம் நடைபெற்றது. தென்னிந்திய இயற்கை விவசாயிகள் கூட்டமைப்பின் 19வது மாநாட்டுக்கான தயாரிப்புக் கூட்டம் இது. முன்னாள் துணைவேந்தர் ராமசாமி தலைமையில் கூட்டம் நடந்தது. இயற்கை விவசாயப் பொருட்களுக்கு சந்தை வாய்ப்பை உருவாக்கவும், லாபகரமான விலையில் விற்பனை செய்யவும் நடவடிக்கை எடுக்கப்படும். இயற்கை விவசாயத்துக்கு தனித்துறை அமைக்கவும், புதிய தொழில்நுட்பங்களை உருவாக்கவும் மத்திய, மாநில அரசுகளை வலியுறுத்த முடிவு செய்யப்பட்டது. வரும் பிப்ரவரி மாதம் முதல்வர் விஜய் பங்கேற்கும் வகையில் மாநாடு நடத்த முடிவு எடுக்கப்பட்டது. ஒருங்கிணைப்புக் குழுத் தலைவர் பி.ஆர். பாண்டியன் உள்ளிட்ட 50க்கும் மேற்பட்டோர் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 கரூர் அருகே இயற்கை விவசாயிகள் கூட்டம்: 19வது மாநாடு பிப்ரவரியில்\n\n📰 முழு விவரம்:\nதென்னிந்திய இயற்கை விவசாயிகள் கூட்டமைப்பின் 19வது மாநாட்டுக்கான தயாரிப்புக் கூட்டம், முன்னாள் துணைவேந்தர் ராமசாமி தலைமையில் கரூர் அருகே நம்மாழ்வார் உயிர் சூழல் நடுவம் வானகத்தில் நடைபெற்றது.\nஇயற்கை விவசாயப் பொருட்களுக்கு சந்தை வாய்ப்பு உருவாக்குதல், லாபகரமான விலையில் விற்பனை செய்ய நடவடிக்கை எடுத்தல், இயற்கை விவசாயத்துக்கு தனித்துறை அமைத்தல், புதிய தொழில்நுட்பங்களுக்கு மத்திய, மாநில அரசுகளை வலியுறுத்துதல் உள்ளிட்ட பல முடிவுகள் எடுக்கப்பட்டன.\nவரும் பிப்ரவரி மாதம் முதல்வர் விஜய் பங்கேற்கும் வகையில் மாநாடு நடத்த முடிவு செய்யப்பட்டது.\nஒருங்கிணைப்புக் குழுத் தலைவர் பி.ஆர். பாண்டியன், ஒருங்கிணைப்பாளர் கருப்பையா, வானக பொறுப்பாளர் ரமேஷ், இயற்கை விவசாயிகள் பழனிசாமி, பாபு, மவுனசாமி, சண்முகசுந்தரம், செந்தில் குமார் உள்ளிட்ட 50க்கும் மேற்பட்டோர் பங்கேற்றனர்.\n\nNatural farmers meeting at Vanagam near Karur | Karur news\n📍 வானகம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A group of more than fifty natural farmers sits in a neat semicircle on mats and chairs inside an open-sided meeting hall at Vanagam, near Karur, while a senior man in a white shirt and veshti speaks from the front. The hall is a simple rural Tamil Nadu farm-centre building with a tiled roof, whitewashed pillars and green potted plants, opening onto a lush campus of tall trees. Most men wear cotton shirts and veshtis in cream, white and soft checks, a few in bright red and yellow towels over the shoulder. Shafts of bright morning sun fall across the floor and the mats, with a clear deep-blue sky with a few clouds visible through the trees. Colours are vivid and natural: fresh green leaves, earthy brown mats, warm yellow light and rich blue sky, the mood purposeful and hopeful. Shot on a professional DSLR, 35 mm, eye level, the central group large in the centre of the frame with the backs of two farmers in the clean foreground, seen partly from behind and far enough away that no face is clear. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a table at the front of the meeting hall at Vanagam, set with a row of baskets and cloth bags filled with natural farm produce: heaps of brown and golden millet grains, bright green leafy vegetables, a few ripe red tomatoes and small yellow bananas, arranged neatly beside a stack of plain notebooks and a steel water jug. A green potted plant and the edge of a whitewashed pillar frame the scene, with soft blurred figures of farmers in cream shirts and veshtis seated far behind. Warm morning sunlight from one side creates strong highlights and deep shadows on the produce, making the colours rich and crisp: vivid greens, golden browns and bright reds. The mood is calm, productive and proud. Shot on a professional DSLR, 35 mm, slightly high angle, the produce display large and in the centre, with the foreground of a dark wooden table edge kept clean and simple. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/organic-farmers-federation-holds-meeting/4405907",
-   "published": "2026-12-17T07:10:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534490/karur360/kkw2cdm6b9q6lcznwitk.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534553/karur360/ecxunxn7jmr6fnizmajq.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் மாவட்டத்தில் நிரம்பிய ஏரிகள் 81% சரிவு: 744 ஏரிகளில் மட்டுமே முழு கொள்ளளவு",
-   "english_headline": "Full lakes in Tamil Nadu fall 81% from last year; only 744 lakes full, Karur tank count stays at zero",
-   "category": "Weather & Agriculture",
-   "location": "Karur district, Tamil Nadu (state-wide report)",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "ஏரி நிலவரம்",
-    "loc": "கரூர் மாவட்டம்",
-    "hl1": "கரூர் மாவட்டத்தில் ஏரிகள் நிரம்பவில்லை",
-    "hl2": "தமிழகத்தில் 81% சரிவு",
-    "slides": [
-     {
-      "title": "மாநில நிலவரம்",
-      "lines": [
-       "நிரம்பிய ஏரிகள் கடந்த ஆண்டைவிட 81 சதவீதம் சரிவு",
-       "டிசம்பர் 17 வரை <b>744</b> ஏரிகள் மட்டுமே முழு கொள்ளளவு",
-       "கடந்த ஆண்டு டிசம்பர் 16 அன்று <b>3,952</b> ஏரிகள் நிரம்பியிருந்தன"
-      ]
-     },
-     {
-      "title": "கரூர் நிலவரம்",
-      "lines": [
-       "கரூரில் இரு ஆண்டுகளிலும் ஒரு ஏரி கூட நிரம்பவில்லை",
-       "கரூரில் உள்ள <b>19</b> ஏரிகளில் <b>18</b> வறண்டுள்ளன"
-      ]
-     },
-     {
-      "title": "பிற மாவட்டங்கள்",
-      "lines": [
-       "வட மாவட்டங்களில் நிரம்பிய ஏரிகள் <b>62</b> மட்டுமே",
-       "தென் மாவட்டங்களில் நிரம்பிய ஏரிகள் <b>605</b> ஆக சரிவு",
-       "கன்னியாகுமரியில் மட்டும் நிரம்பிய ஏரிகள் உயர்வு"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூர் மாவட்டத்தில் ஒரு ஏரி கூட இரு ஆண்டுகளிலும் நிரம்பவில்லை. தமிழகத்தில் நிரம்பிய ஏரிகளின் எண்ணிக்கை கடந்த ஆண்டைவிட 81 சதவீதம் சரிந்துள்ளது. தற்போது 744 ஏரிகளில் மட்டுமே முழு கொள்ளளவு தண்ணீர் உள்ளது. கடந்த ஆண்டு டிசம்பர் 16ஆம் தேதி 3,952 ஏரிகள் நிரம்பியிருந்தன. கரூரில் உள்ள 19 ஏரிகளில் 18 ஏரிகள் வறண்டுள்ளன. வட மாவட்டங்களில் நிரம்பிய ஏரிகள் 62 மட்டுமே உள்ளன. தென் மாவட்டங்களில் நிரம்பிய ஏரிகள் 605 ஆக சரிந்துள்ளன. கன்னியாகுமரியில் மட்டும் நிரம்பிய ஏரிகள் 564 ஆக உயர்ந்துள்ளன. பருவமழை பற்றாக்குறையாக உள்ளதால் பாசனப் பகுதிகள் பாதிக்கப்பட்டுள்ளன. நிலத்தடி நீர்மட்டம் குறைந்து, கோடை காலத்தில் குடிநீர் தட்டுப்பாடு ஏற்பட வாய்ப்பு உள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌊 கரூரில் ஒரு ஏரி கூட நிரம்பவில்லை; தமிழகத்தில் 81% சரிவு\n\n📰 முழு விவரம்:\nதமிழகத்தில் நிரம்பிய ஏரிகளின் எண்ணிக்கை கடந்த ஆண்டைவிட 81 சதவீதம் சரிந்துள்ளது. நீர்வளத்துறை கட்டுப்பாட்டில் 37 மாவட்டங்களில் 14,141 பாசன ஏரிகள் உள்ளன. கடந்த ஆண்டு டிசம்பர் 16ஆம் தேதி 3,952 ஏரிகள் நிரம்பியிருந்தன; நேற்று (டிசம்பர் 16) நிலவரப்படி 744 ஏரிகள் மட்டுமே நிரம்பியுள்ளன.\n🏞️ கால் பங்கு அல்லது அதற்கும் குறைவாக நீர் உள்ள ஏரிகள்: 7,290 (கடந்த ஆண்டு 1,629)\n🏜️ முற்றிலும் வறண்ட ஏரிகள்: 355-லிருந்து 2,005 ஆக உயர்வு\n🌧️ வட மாவட்டங்கள்: 3,837 ஏரிகளில் 1,711 நிரம்பியிருந்தன; இந்த ஆண்டு 62 மட்டுமே நிரம்பியுள்ளன. சென்னையில் 7-லிருந்து பூஜ்ஜியம், திருவள்ளூரில் 355-லிருந்து 25.\n🌾 டெல்டா, மத்திய மாவட்டங்கள்: 2,154 ஏரிகளில் நிரம்பியவை 445-லிருந்து 13 ஆக குறைவு; தஞ்சாவூரில் 352 நிரம்பியிருந்தவை இப்போது பூஜ்ஜியம்.\n⛰️ மேற்கு மாவட்டங்கள்: 454 ஏரிகளில் 113-லிருந்து 64 ஆக குறைவு; கோவையில் 7-லிருந்து 12 ஆக உயர்வு. சேலம், திருப்பூர், ஈரோட்டில் நிரம்பிய ஏரிகள் பூஜ்ஜியம். கரூரில் 19 ஏரிகளில் 18 வறண்டுள்ளன.\n🌴 தென் மாவட்டங்கள்: 7,696 ஏரிகளில் நிரம்பியவை 1,683-லிருந்து 605 ஆக சரிவு. மதுரையில் 389-லிருந்து 3, தென்காசியில் 351-லிருந்து 20, திருநெல்வேலியில் 295-லிருந்து 7 ஆக சரிந்துள்ளன. கன்னியாகுமரியில் மட்டும் 416-லிருந்து 564 ஆக உயர்ந்துள்ளது.\n💧 ஏரி நீர் குறைவால் பாசனப் பகுதிகள் பாதிக்கப்பட்டுள்ளன. நிலத்தடி நீர்மட்டம் குறைந்து கிராமப்புறங்களில் கோடையில் குடிநீர் தட்டுப்பாடு ஏற்பட வாய்ப்புள்ளது.\n\nKarur lakes not full, Tamil Nadu 81% fall | Karur news\n📍 கரூர் மாவட்டம், தமிழ்நாடு | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #ஏரி #கரூர்",
-   "prompts": "A cracked, completely dry irrigation tank bed (ஏரி) in a village of Karur district stretches to the horizon under a clear, bright midday sun. Its grey-brown mud has split into deep polygon-shaped cracks, with only a thin muddy puddle left in one low corner and a few dry reeds along the bank. A tall earthen bund runs across the frame, bare of grass, with a row of palmyra palms and a couple of dry neem trees behind it. A solitary farmer in a white veshti and a faded shirt stands far off on the bund, seen from behind, looking across the empty tank. Vivid natural colours: rich ochre and burnt-umber earth, deep blue sky with a few white clouds, green palms. Calm, sober mood conveying drought. Professional DSLR, 35 mm, eye level, the cracked lakebed large and central, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the cracked, dry clay floor of a village irrigation tank in Karur district, Tamil Nadu. Deep, curling mud plates with sharp-edged fissures fill the frame, lit by strong warm sunlight that casts crisp shadows into each crack. A small, shallow pool of murky water sits in one hollow, with a few dry twigs and a single dried leaf stuck in the mud. Sharp detail, high dynamic range, warm earth tones contrasted with the deep blue sky visible at the top edge. Calm, muted mood. Professional DSLR, 35 mm, slightly high angle, the cracked earth as the main subject in the centre, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/the-number-of-filled-lakes-is-down-81-from-last-year-only-744-have-full-capacity/4406591",
-   "published": "2026-12-17T22:08:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area); caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('வறண்ட ஏரிகள், 4-லிருந்து, 166 ஆக உயர்ந்துள்ளன.'); 166 ('வறண்ட ஏரிகள், 4-லிருந்து, 166 ஆக உயர்ந்துள்ளன.'); 155 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 2 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 131 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 2 ('தஞ்சாவூரில், 352, புதுக்கோட்டையில், 47, அரியலூரில், 13, நாகப')",
+   "reel_script": "கிருஷ்ணராயபுரம் அடுத்த பிள்ளபாளையத்தில் இரவில் தெரு விளக்குகள் பழுதாகி மக்கள் அவதிப்பட்டனர். பஞ்சாயத்து அலுவலகம் சாலை மற்றும் கொம்பாடிப்பட்டி வாய்க்கால் பாலம் சாலையில் இருந்த விளக்குகள் பழுதாகின. இதையடுத்து பஞ்சாயத்து நிர்வாகம் சார்பில் பழுதடைந்த மின் விளக்குகள் மாற்றப்படுகின்றன. புதிய தெரு விளக்குகள் அமைக்கும் பணியில் பஞ்சாயத்து தொழிலாளர்கள் ஈடுபட்டுள்ளனர். இந்தப் பணி இரவு நேரப் பாதுகாப்புக்கு உதவும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💡 கிருஷ்ணராயபுரம் அடுத்த பிள்ளபாளையத்தில் புதிய தெரு விளக்குகள் அமைப்பு\n📍 இடம்: பிள்ளபாளையம், கிருஷ்ணராயபுரம் அடுத்து, கரூர் மாவட்டம்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் அடுத்த பிள்ளபாளையத்தில் பஞ்சாயத்து அலுவலகம் சாலை மற்றும் கொம்பாடிப்பட்டி வாய்க்கால் பாலம் சாலையில் இருந்த தெரு விளக்குகள் பழுதாகின. இதனால் இரவு நேரங்களில் மக்கள் அவதிப்பட்டனர்.\nஇதையடுத்து பஞ்சாயத்து நிர்வாகம் சார்பில் பழுதடைந்த மின் விளக்குகள் மாற்றப்பட்டு, புதிய தெரு விளக்குகள் அமைக்கும் பணியில் பஞ்சாயத்து தொழிலாளர்கள் ஈடுபட்டுள்ளனர்.\n\nKrishnarayapuram street lights replaced | Karur news\n📍 பிள்ளபாளையம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "Two panchayat workers in plain shirts and veshti stand on a ladder beside a new concrete street light pole on a village road in Pillapalayam, Krishnarayapuram taluk, Karur district, fixing a fresh bright LED street lamp to the top of the pole. The setting is an open rural road lined with green paddy fields and a few low village houses with painted walls in cream and terracotta. A third worker below holds the ladder steady and passes a tool, and an old, dark lamp lies on the roadside beside a bundle of wires. Bright morning sun falls across the road, casting crisp shadows; the sky is a clear deep blue with a few soft clouds, and the greens of the trees and fields are rich and vivid. The mood is calm and purposeful. Shot on a professional DSLR, 35 mm, at eye level with the main worker and the new pole large and in the centre of the frame, with a clean simple foreground of road. Men are seen from behind or at a distance, faces not visible. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a newly installed street light pole on a village road in Pillapalayam, Karur district, with its fresh white-and-grey LED lamp head fitted at the top and copper-and-PVC wiring neatly clipped along the concrete post. Beside it, a worker's hand in a plain shirt sleeve tightens a bolt with a spanner, and the old broken lamp fixture sits on the dusty ground nearby. Behind, a blurred row of trees and a low wall of a village house in warm cream paint. Bright, warm morning sunlight rakes across the pole, bringing out the texture of the concrete and the metal, with vivid contrast and natural colours. Shot on a professional DSLR, 35 mm, at a low eye-level angle with the new light and pole large and centred, clean simple foreground. No faces visible. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/workers-in-the-maintenance-of-street-lights/4405897",
+   "published": "2026-12-17T07:03:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The reel_script and slides claim the lights are being replaced and that the work 'helps night-time security' (இரவு நேரப் பாதுகாப்புக்கு உதவும்); the article only says people suffered at night and workers were installing new lights, with no mention of security benefit, which is an invented detail.; fact-check: The reel_script says the 'பஞ்சாயத்து அலுவலகம் சாலை மற்றும் கொம்பாடிப்பட்டி வாய்க்கால் பாலம் சாலையில் இருந்த விளக்குகள் பழுதாகின' — the article says the damaged lights were on those roads, which matches, but the reel_script's second sentence presents the replacement as 'பழுதடைந்த மின் விளக்குகள் மாற்றப்படுகின்றன' which is consistent; however the slide line 'இரவு நேரப் பாதுகாப்புக்கு இது உதவும்' is not supported by the article.",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534561/karur360/bvkzy4h7ivbd7qdttkno.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534564/karur360/ojluufkml5qju1x7k9g3.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797535486/karur360/nydv664yo7i0dgjyxdbr.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797535518/karur360/uqyuxiqlbtcsckpksnth.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "கரூர் கோயில் நிலங்கள் பதிவுக்கான தடை நீட்டிப்பு: உயர் நீதிமன்றம் உத்தரவு",
-   "english_headline": "Ban on registration of Karur temple lands extended by Madurai High Court until further hearing",
-   "category": "Government & Services",
-   "location": "Karur district",
-   "importance": "Medium",
-   "scope": "district",
+   "tamil_headline": "கிருஷ்ணராயபுரம்: மார்கழி மாதத்தை முன்னிட்டு சிவன் கோவில்களில் சிறப்பு வழிபாடு",
+   "english_headline": "Krishnarayapuram: special worship at Shiva temples on the occasion of Margazhi month",
+   "category": "Temples & Events",
+   "location": "Karuppathur near Krishnarayapuram and Lalapet, Krishnarayapuram taluk, Karur district",
+   "importance": "Low",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கோயில் நிலம்",
-    "loc": "கரூர் மாவட்டம்",
-    "hl1": "கோயில் நிலப் பதிவுக்கான தடை நீட்டிப்பு",
-    "hl2": "உயர் நீதிமன்ற மதுரை அமர்வு",
+    "cat": "கோவில் வழிபாடு",
+    "loc": "கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரம் சிறப்பு வழிபாடு",
+    "hl2": "திரளான பக்தர்கள் பங்கேற்பு",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "கருப்பத்தூர்",
       "lines": [
-       "கோயில் நிலங்கள் பதிவுக்கு அனுமதித்த உத்தரவுக்கு எதிரான",
-       "கரூர் மாவட்டக் கோயில்களின் நிலங்கள் தொடர்பானது",
-       "உயர் நீதிமன்ற மதுரை அமர்வில் விசாரணை"
+       "கிருஷ்ணராயபுரம் அடுத்த கருப்பத்தூரில் சிம்மபுரீஸ்வரர் சிவன்",
+       "மார்கழி மாதத்தை முன்னிட்டு சிறப்பு வழிபாடு நடந்தது",
+       "சிவனுக்கு சிறப்பு அபிஷேகம் மற்றும் அலங்காரம் செய்யப்பட்டது"
       ]
      },
      {
-      "title": "முக்கிய தகவல்",
+      "title": "லாலாப்பேட்டை",
       "lines": [
-       "<b>471</b> சர்வே எண்களில் <b>3,084 ஏக்கர்</b> நிலம் முதல்",
-       "<b>3,390 பேர்</b> இந்த நிலங்களில் பட்டா பெற்றுள்ளனர்",
-       "ரயத்துவாரி பட்டா 1965 முதல் 1967 வரை வழங்கப்பட்டது"
+       "லாலாப்பேட்டை சிவனடியார் குழுவினர் அதிகாலையில் காவிரி",
+       "செம்போர்ஜோதீஸ்வரர் சிவன் கோவிலில் பூஜை செய்தனர்",
+       "திருவெம்பாவை பாடல்கள் பாடி திருவீதி உலா சென்றனர்"
       ]
      },
      {
-      "title": "நீதிமன்ற உத்தரவு",
+      "title": "ஊர்வலம்",
       "lines": [
-       "ஓய்வு பெற்ற நீதிபதிகள் குழு விசாரணை நடத்தலாம் என அரசு யோசனை",
-       "அறநிலையத் துறை ஆட்சேபம் தெரிவித்தது",
-       "விசாரணை வரை கோயில் நிலப் பதிவுக்கான தடை நீட்டிப்பு"
+       "ஊர்வலத்தில் நால்வர் படம் வைத்து பக்தி பாடல்கள் பாடினர்",
+       "கொடிக்கால் தெரு வழியாகச் சென்றனர்",
+       "மாரியம்மன் கோவில் வளாகத்தில் ஊர்வலம் நிறைவடைந்தது"
+      ]
+     },
+     {
+      "title": "பக்தர்கள்",
+      "lines": [
+       "கருப்பத்தூரில் திரளான பக்தர்கள் கலந்துகொண்டனர்",
+       "சிவனடியார் குழுவினர் அதிகாலை நேர வழிபாட்டில் ஈடுபட்டனர",
+       "மார்கழி மாதத்தில் சிவன் கோவில்களில் வழிபாடு தொடர்கிறது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் மாவட்டக் கோயில் நிலங்களின் பத்திரப் பதிவுக்கான தடை நீட்டிக்கப்பட்டுள்ளது. மதுரை உயர் நீதிமன்றம் இந்த உத்தரவைப் பிறப்பித்தது. பதிவுக்கு அனுமதி வழங்கிய அரசாணையை ரத்து செய்யக் கோரி ராதாகிருஷ்ணன் என்பவர் மனு தாக்கல் செய்தார். கரூர் பாலசுப்பிரமணிய சுவாமி கோயில், கல்யாண பசுபதீஸ்வரர் சுவாமி கோயில் உள்ளிட்ட கோயில்களின் நிலங்கள் இதில் அடங்கும். முதல் கட்டமாக 471 சர்வே எண்களில் உள்ள 3,084 ஏக்கர் நிலங்களைப் பதிவு செய்ய அனுமதி வழங்கப்பட்டது. இந்த நிலங்களில் 3,390 பேர் பட்டா பெற்றுள்ளனர். ஓய்வு பெற்ற நீதிபதிகள் குழு விசாரணை நடத்தலாம் என தமிழக அரசு யோசனை தெரிவித்தது. அறநிலையத் துறை இதற்கு ஆட்சேபம் தெரிவித்தது. விசாரணை முடியும் வரை கோயில் நிலப் பதிவுக்கான தடை நீட்டிக்கப்படுவதாக நீதிபதிகள் உத்தரவிட்டனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🛕 கரூர் கோயில் நிலப் பதிவுக்கான தடை நீட்டிப்பு: உயர் நீதிமன்றம் உத்தரவு\n📍 இடம்: கரூர் மாவட்டம்\n🗓️ நாள்: டிசம்பர் 17\n👮 நடவடிக்கை: முதல் கட்டமாக 471 சர்வே எண்களில் உள்ள 3,084 ஏக்கர் நிலங்களைப் பதிவு செய்ய அனுமதி; 3,390 பேர் இந்த நிலங்களில் பட்டா பெற்றுள்ளனர்.\nℹ️ மக்கள் கவனத்திற்கு: விசாரணை முடியும் வரை கோயில் நிலப் பதிவுக்கான தடை நீட்டிக்கப்பட்டுள்ளது. ராதாகிருஷ்ணன் என்பவர் தாக்கல் செய்த மனு விசாரணையில் உள்ளது.\n\n📰 முழு விவரம்:\nகோயில் நிலங்கள் பத்திரப் பதிவுக்கு அனுமதித்த உத்தரவுக்கு எதிரான வழக்கில், ஓய்வு பெற்ற நீதிபதிகள் விசாரணைக்கு உத்தரவிடலாம் என உயர் நீதிமன்றத்தில் தமிழக அரசு யோசனை தெரிவித்தது. கரூர் மாவட்டத்தில் உள்ள பாலசுப்பிரமணிய சுவாமி கோயில், கல்யாண பசுபதீஸ்வரர் சுவாமி கோயில், ரவீஸ்வரர் சுவாமி கோயில், குப்புச்சிபாளையம் விக்ருதீஸ்வரர் கோயில் ஆகியவற்றுக்குச் சொந்தமான நிலங்கள் தொடர்பானது இந்த வழக்கு.\n\nKarur temple land registration ban extended | Karur news\n📍 கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A row of lawyers in black coats and white shirts sit and stand inside the Madurai High Court bench courtroom as the judges hear the case on temple land registration, the case files and a pen drive with a 21,000-page report resting on the table before them. The setting is a high-ceilinged court hall with dark polished wooden benches, cream walls and tall windows letting in bright morning daylight, with the judges' raised bench in the background. Several people in formal clothes sit on the benches seen from behind, some turning pages of thick files bound with red tape, while a court clerk in a white shirt stands near the bench. Vivid natural colours: the deep maroon and gold of the judges' dais, the white and black of the lawyers' attire, warm wood tones and sunlight streaming across the floor. Calm, serious mood. Shot with a professional DSLR, 35 mm lens, eye level, the main subject large and in the centre, a clean simple foreground of the wooden table with files. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of temple land records and patta documents tied with red tape on a wooden table, with a silver pen drive labelled only by its plain metal body resting on top, beside an open file of case papers and a black fountain pen. The background is softly blurred, showing the edge of a dark wooden bench and warm daylight from a window. Rich, natural colours: deep red tape, cream paper, dark wood and polished silver. Calm, respectful tone with crisp detail. Professional DSLR, 35 mm, slightly high angle, the stack of papers large and in the centre. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Madurai High Court building's courtroom corridor with its arched pillars, cream walls and tall windows letting in bright daylight, where a group of lawyers in black coats talk quietly in small clusters seen from behind, carrying files and bundles of papers. Beyond the arches a glimpse of the court compound with a green tree and a bright blue sky with a few clouds. Vivid natural tones: cream stone, black coats, warm wood and fresh green foliage. Calm, measured mood. Professional DSLR, 35 mm, eye level, the group of lawyers large and in the centre, a clean foreground of polished stone floor. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.hindutamil.in/news/tamilnadu/extension-of-the-ban-on-the-registration-of-temple-lands-what-arguments-were-presented-in-the-high-court",
-   "published": "2026-12-17T16:06:28Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area); caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('அப்போது தமிழக கோயில்களின் சொத்துக்கள் தொடர்பாக 21 ஆயிரம் பக்'); 1965 ('இது கோயில்களுக்கு செய்யப்பட்டுள்ள மாபெரும் துரோகம்’ என்று வா'); 1967 ('இது கோயில்களுக்கு செய்யப்பட்டுள்ள மாபெரும் துரோகம்’ என்று வா'); 60 ('இந்த நிலங்களில் 3,390 பேர் பட்டா பெற்றுள்ளனர்..60 ஆண்டுகளுக்')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 2 validator problem(s)",
+   "reel_script": "கிருஷ்ணராயபுரம் பகுதியில் மார்கழி மாதத்தை முன்னிட்டு சிவன் கோவில்களில் சிறப்பு வழிபாடு நடைபெற்றது. கருப்பத்தூரில் உள்ள சிம்மபுரீஸ்வரர் சிவன் கோவிலில் சிறப்பு அபிஷேகம் மற்றும் அலங்காரம் செய்யப்பட்டது. திரளான பக்தர்கள் கலந்துகொண்டனர். லாலாப்பேட்டை சிவனடியார் குழுவினர் அதிகாலையில் காவிரி ஆற்றில் குளித்துவிட்டு, செம்போர்ஜோதீஸ்வரர் சிவன் கோவிலில் பூஜை செய்தனர். பின்னர் திருவெம்பாவை பாடல்கள் பாடி திருவீதி உலா சென்றனர். ஊர்வலத்தில் நால்வர் படம் வைத்து பக்தி பாடல்கள் பாடினர். கொடிக்கால் தெரு வழியாகச் சென்ற ஊர்வலம், மாரியம்மன் கோவில் வளாகத்தில் நிறைவடைந்தது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🙏 கிருஷ்ணராயபுரம்: மார்கழியில் சிவன் கோவில்களில் சிறப்பு வழிபாடு\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் அடுத்த கருப்பத்தூரில் உள்ள சிம்மபுரீஸ்வரர் சிவன் கோவிலில் மார்கழி மாதத்தை முன்னிட்டு சிறப்பு வழிபாடு நடைபெற்றது. சிவனுக்கு சிறப்பு அபிஷேகம் மற்றும் அலங்காரம் செய்யப்பட்டது. திரளான பக்தர்கள் கலந்துகொண்டனர்.\n🛕 லாலாப்பேட்டை சிவனடியார் குழுவினர் அதிகாலையில் காவிரி ஆற்றில் குளித்துவிட்டு, செம்போர்ஜோதீஸ்வரர் சிவன் கோவிலில் பூஜை செய்தனர்.\n🎶 பின்னர் திருவெம்பாவை பாடல்கள் பாடி, லாலாப்பேட்டை முக்கிய வீதிகள் வழியாக திருவீதி உலா சென்றனர். ஊர்வலத்தில் நால்வர் படம் வைத்து பக்தி பாடல்கள் பாடப்பட்டன.\n🚩 கொடிக்கால் தெரு வழியாகச் சென்ற ஊர்வலம், மாரியம்மன் கோவில் வளாகத்தில் நிறைவடைந்தது.\n\nKrishnarayapuram Shiva temples Margazhi worship | Karur news\n📍 கருப்பத்தூர், லாலாப்பேட்டை, கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A crowd of devotees stands in the inner hall of a Shiva temple in Karur district during Margazhi early-morning worship, while the priest pours milk and water over the large black Shiva lingam, which is decorated with fresh flower garlands. The temple has a stone pillared mandapam with carved columns and a small brass oil lamp burning, its warm flame softening the scene. Devotees in saris and dhotis stand in rows from behind and far away, many with folded hands, some wearing white and bright silk saris in deep red, orange and green against the pale stone. Shafts of bright early-morning sunlight enter through the open doorway, creating strong light and shadow across the floor. The mood is calm and devout, with vivid but natural colours and crisp detail. Shot on a professional DSLR, 35 mm, eye level, with the lingam large and centred and a clean stone pillar in the foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close view of the decorated Shiva lingam at the Simhapureeswarar temple, shown as a dark stone pillar bathed in milk and water after abhishekam, with fresh white jasmine and marigold garlands draped over its top and a brass vessel of holy water nearby. Soft golden light from a brass oil lamp falls across the wet stone surface, showing its shine and texture. Behind it, the edge of a carved stone pillar and a few devotees' feet on the cool floor are visible, slightly blurred. Colours are rich and vivid: bright yellow and orange flowers, a red cloth, and polished brass glowing warmly. The mood is sacred and calm. Shot on a professional DSLR, 35 mm, slightly high angle, with the lingam large and centred and a clean foreground of flower petals. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/worship-in-shiva-temples-on-the-occasion-of-margazhi-month/4405902",
+   "published": "2026-12-17T07:07:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534570/karur360/bkqkrurvzw0ctlgiylf0.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534602/karur360/lqffyy6dwtadxfjelowu.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797534606/karur360/mw2wpxqg4rgbnx4zydwx.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797535596/karur360/tigeo0wd6esy4vq3u2nm.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797535599/karur360/sfzabslzxkmadvwczmtt.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "இனுங்கூர் விதைப்பண்ணையில் மரக்கன்று நாற்றங்கால்: ரூ.24.9 லட்சத்தில் பணி",
+   "english_headline": "Inungur state seed farm: Rs 24.9 lakh sapling nursery work reviewed by Karur collector",
+   "category": "Government & Services",
+   "location": "Inungur panchayat, Kulithalai taluk, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வளர்ச்சித் திட்டம்",
+    "loc": "இனுங்கூர், குளித்தலை",
+    "hl1": "இனுங்கூர் விதைப்பண்ணையில் மரக்கன்று பணி",
+    "hl2": "ரூ.24.9 லட்சம் மதிப்பீட்டில்",
+    "slides": [
+     {
+      "title": "எங்கே ஆய்வு?",
+      "lines": [
+       "இனுங்கூர், சத்தியமங்கலம் ஊராட்சிகளில் <b>ரூ.5.73 கோடி</b>",
+       "கலெக்டர் பிரசன்னா ராமசாமி நேரில் ஆய்வு",
+       "குளித்தலை ஒன்றியம், இனுங்கூர் ஊராட்சி"
+      ]
+     },
+     {
+      "title": "மரக்கன்று பணி",
+      "lines": [
+       "மாநில அரசு விதைப்பண்ணையில் <b>சுமார் 20,000</b> மரக்கன்றுகள்",
+       "2026-2027க்கான நாற்றங்கால் பணி: <b>ரூ.24.9 லட்சம்</b>",
+       "2 அடிக்கு மேல் வளர்ந்த கன்றுகள் பைகளில் பராமரிப்பு"
+      ]
+     },
+     {
+      "title": "பிற பணிகள்",
+      "lines": [
+       "உசிலம்பட்டி குளம் அருகே <b>650</b> மரக்கன்றுகள் நடவு",
+       "தினமும் தண்ணீர் ஊற்றி பராமரிக்க அறிவுறுத்தல்",
+       "அய்யர்மலை ஆரம்ப சுகாதார நிலையத்திலும் ஆய்வு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "இனுங்கூர் பகுதியில் மரக்கன்று நாற்றங்கால் பணியை கலெக்டர் பிரசன்னா ராமசாமி ஆய்வு செய்தார். விதைப்பண்ணையில் சுமார் 20,000 மரக்கன்றுகள் வளர்க்கப்படுகின்றன. இதற்கு ரூ.24.9 லட்சம் நிர்வாக அனுமதி பெறப்பட்டுள்ளது. கன்றுகள் 2 அடிக்கு மேல் வளர்ந்து, தனித்தனி பைகளில் வைத்து பராமரிக்கப்படுகின்றன. சத்தியமங்கலம் ஊராட்சியில் உசிலம்பட்டி குளம் அருகே 650 மரக்கன்றுகள் நடவு செய்யும் பணியும் ஆய்வு செய்யப்பட்டது. அனைத்து கன்றுகளுக்கும் தினமும் தண்ணீர் ஊற்ற அலுவலர்களுக்கு அறிவுறுத்தப்பட்டது. அய்யர்மலை அரசு ஆரம்ப சுகாதார நிலையத்திலும் மருத்துவ சேவை, மருந்து இருப்பு குறித்து கலெக்டர் கேட்டறிந்தார். அனைத்துப் பணிகளையும் தரமாக, குறித்த காலத்திற்குள் முடிக்க வேண்டும் என கலெக்டர் உத்தரவிட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌱 இனுங்கூர் விதைப்பண்ணையில் மரக்கன்று நாற்றங்கால் பணி: கலெக்டர் ஆய்வு\n\n📰 முழு விவரம்:\nகுளித்தலை ஒன்றியம் இனுங்கூர் மற்றும் சத்தியமங்கலம் ஊராட்சிகளில் ரூ.5.73 கோடி மதிப்பீட்டில் நடைபெறும் வளர்ச்சித் திட்டப் பணிகளை மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி ஆய்வு செய்தார்.\nசிறப்பு உதவித் திட்டம் 2025-2026ன் கீழ் இனுங்கூர் மயானச் சாலையிலிருந்து உப்பாறு பாலம் செல்லும் சாலையில் ரூ.1.95 கோடியில் கட்டப்படும் பாலம் மற்றும் ரூ.1.81 கோடியில் கட்டப்படும் மற்றொரு பாலப் பணிகளையும் பார்வையிட்டார்.\nவேளாண்மைத் துறைக்குச் சொந்தமான மாநில அரசு விதைப்பண்ணையில், இனுங்கூர் ஊராட்சி மூலம் VB-G RAM G 2026-2027க்கு சுமார் 20,000 மரக்கன்றுகள் அமைக்கும் பணிக்கு ரூ.24.9 லட்சத்தில் நிர்வாக அனுமதி பெறப்பட்டுள்ளது. கன்றுகள் தற்போது 2 அடிக்கு மேல் வளர்ந்து தனித்தனி பைகளில் பராமரிக்கப்படுகின்றன.\nவிளையாட்டு வீரர்களுக்கான நவீன உடற்பயிற்சிக் கூடம், கழிப்பறைகள், உடைமாற்றும் அறைகள், நிர்வாகக் கட்டடம் ஆகியவற்றையும் விரைந்து முடிக்க அறிவுறுத்தப்பட்டது.\nசத்தியமங்கலம் ஊராட்சியில் உசிலம்பட்டி குளம் அருகே VB-G RAM G திட்டத்தில் ரூ.8.36 லட்சத்தில் 650 மரக்கன்றுகள் நடவு செய்யப்படுகின்றன. அனைத்துக் கன்றுகளுக்கும் தினமும் தண்ணீர் ஊற்றி, பாதுகாப்புடனும் தொடர் பராமரிப்புடனும் வளர்க்க வேண்டும் என அலுவலர்களுக்கு அறிவுறுத்தப்பட்டது.\nஅய்யர்மலை அரசு ஆரம்ப சுகாதார நிலையத்தில் மருத்துவர், பணியாளர் வருகை, மருந்து இருப்பு, நோயாளிகளுக்கு மருந்து வழங்கல் குறித்தும் கலெக்டர் கேட்டறிந்தார். ஆய்வின்போது வட்டார வளர்ச்சி அலுவலர் முத்துக்குமார், உதவிப் பொறியாளர்கள், அரசு கலைக் கல்லூரி முதல்வர் அன்பரசு, மருத்துவர் ஹேமாவதி உள்ளிட்டோர் உடனிருந்தனர்.\n\nKarur collector reviews Inungur sapling nursery work | Karur news\n📍 இனுங்கூர், குளித்தலை, கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A district collector in a crisp cream shirt stands at the edge of a state government seed farm in Inungur, Karur district, pointing toward rows of young saplings in black polythene bags, each about two feet tall, while officials in shirts and trousers gather around him. The farm is a flat open field with a low brick boundary wall, green sprouting seedlings in neat rows stretching into the distance, and a few sheds with tin roofs at the back. Bright morning sunlight from the side, warm golden tones, a clear deep-blue sky with scattered white clouds, vivid greens of the plants against the earthy brown soil. Shot with a professional DSLR, 35 mm lens, eye level, the collector large and in the centre, seen from a slight angle with the sapling bags in the foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of rows of young neem and tamarind saplings, each planted in its own black polythene bag, standing on a dry earthen floor at a state seed farm in Karur district. The saplings are about two feet tall, with fresh bright green leaves, and a plastic watering can rests on the soil beside them. A few bags are slightly wet from recent watering. Warm morning sunlight casts soft shadows across the bags, vivid greens and rich brown earth, crisp detail on the leaves. Shot with a professional DSLR, 35 mm lens, slightly high angle, the saplings large and centred in the frame with a clean foreground of soil. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/district/karur-171226-3",
+   "published": "2026-12-17T04:42:32+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The draft spells the Sathiyamangalam-area location name 'உசிலம்பட்டி' correctly in caption but reel_script says 'உசிலம்பட்டி குளம்' while article says 'உசிலம்பள்ளி குளம்' (Usilampalli pond) - place name differs from the article; fact-check: The reel_script states the 650 saplings planting work and 20,000 saplings work are in the same two-part sentence structure, but slides_spec describes '2026-2027க்கான நாற்றங்கால் பணி' while the article states the Rs.24.9 lakh administrative approval is for VB-G RAM G 2026-2027 - acceptable, but the reel_script's 'குளித்தலை ஒன்றியம்' location line is not in the reel; main issue below; fact-check: The reel_script omits the important fact that the 'ரூ.5.73 கோடி' development projects covering the two bridges (Rs.1.95 crore and Rs.1.81 crore) were reviewed, which is an important article fact missing from the reel; fact-check: The reel_script says the Rs.24.9 lakh work is 'நாற்றங்கால்' (nursery) for 20,000 saplings, but the caption's 'மாநில அரசு விதைப்பண்ணை' wording is fine; the reel says 'விதைப்பண்ணையில் சுமார் 20,000 மரக்கன்றுகள் வளர்க்கப்படுகின்றன' which is accurate",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 4 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797535606/karur360/czryzpc3nigeeakgsbpo.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797535608/karur360/pfwbwl2jlyyyg3eshz1r.jpg#ai"
    ]
   }
  ]
