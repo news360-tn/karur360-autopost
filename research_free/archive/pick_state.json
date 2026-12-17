@@ -13,7 +13,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-17T08:20:53.399511+05:30",
-   "picked_at": "2026-12-18T04:35:52.694004+05:30"
+   "picked_at": "2026-12-18T04:35:52.694004+05:30",
+   "posted": true
   },
   "Cc56967f": {
    "id": "Cc56967f",
@@ -38,7 +39,8 @@
    "score": 4.0,
    "power_cut": false,
    "listed_at": "2026-12-17T08:20:53.399511+05:30",
-   "picked_at": "2026-12-18T04:35:52.694006+05:30"
+   "picked_at": "2026-12-18T04:35:52.694006+05:30",
+   "refused": "not filed: stale: announced date 17 Dec has passed"
   },
   "Cf64ab28": {
    "id": "Cf64ab28",
@@ -51,7 +53,8 @@
    "score": 4.0,
    "power_cut": false,
    "listed_at": "2026-12-17T08:20:53.399511+05:30",
-   "picked_at": "2026-12-18T04:35:52.694008+05:30"
+   "picked_at": "2026-12-18T04:35:52.694008+05:30",
+   "refused": "not filed: stale: announced date 17 Dec has passed"
   },
   "C473c161": {
    "id": "C473c161",
@@ -100,7 +103,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-18T04:33:54.520259+05:30",
-   "picked_at": "2026-12-18T04:35:52.693999+05:30"
+   "picked_at": "2026-12-18T04:35:52.693999+05:30",
+   "posted": true
   },
   "C4c0b9a6": {
    "id": "C4c0b9a6",
@@ -114,7 +118,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-18T04:33:54.520259+05:30",
-   "picked_at": "2026-12-18T04:35:52.694002+05:30"
+   "picked_at": "2026-12-18T04:35:52.694002+05:30",
+   "posted": true
   }
  },
  "rounds": {
@@ -804,7 +809,11 @@
     "Cc03c011",
     "Ccf41510",
     "Cf64ab28"
-   ]
+   ],
+   "refused": {
+    "Cf64ab28": "not filed: stale: announced date 17 Dec has passed",
+    "Ccf41510": "not filed: stale: announced date 17 Dec has passed"
+   }
   }
  },
  "retry": {},
