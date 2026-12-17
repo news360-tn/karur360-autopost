@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lighting-on-the-digital-board-of-the-corporation-office-building/4405889",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-busy-harvesting-groundnut/4405892",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/traffic-congestion-removal/4405888",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/college-students-mother-lodges-complaint-with-police/4405893",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-as-goats-flock-to-road/4405903",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/urge-to-remove-the-boulder-placed-on-the-barrier-wall/4405906",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,11 +13,11 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 68 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,242 +25,257 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (15s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
+  "ok gemini/gemini-3-flash-preview (21s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (22s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (28s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok gemini/gemini-3-flash-preview (8s)",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~21464 tokens, model takes 7000 - not sent",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22264 tokens, model takes 4096 - not sent",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21652 tokens, model takes 4096 - not sent",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3881 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3059 tokens, model takes 4096 - not sent",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2910 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3573 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3027 tokens, model takes 4096 - not sent",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் மாநகராட்சி அலுவலக கட்டடத்தில் பல மாதங்களாக எரியாத டிஜிட்டல் போர்டு மீண்டும் ஒளிர்கிறது",
-   "english_headline": "Karur Corporation office digital board lights up again after months of being dark, repaired with new lights",
-   "category": "Government & Services",
+   "tamil_headline": "கரூரில் சாலைகளை ஆக்கிரமிக்கும் கால்நடைகள்: ஆம்புலன்ஸ் செல்ல முடியாமல் அவதி",
+   "english_headline": "Stray cattle and goats block roads in Karur city; ambulances and motorists struggle to reach hospital",
+   "category": "Civic Issues",
    "location": "Karur city, Karur district",
-   "importance": "Low",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "மாநகராட்சி",
-    "loc": "கரூர் மாநகராட்சி",
-    "hl1": "கரூர் மாநகராட்சி அலுவலக போர்டில் விளக்கு",
-    "hl2": "இரவில் மீண்டும் எரிகிறது",
-    "slides": [
-     {
-      "title": "என்ன பிரச்சினை?",
-      "lines": [
-       "புதிய கட்டடத்தில் உள்ள டிஜிட்டல் போர்டு பல மாதங்களாக",
-       "அதனால் அலுவலக கட்டடம் இரவில் இருளில் மூழ்கி இருந்தது",
-       "இதுகுறித்து நாளிதழில் செய்தி வெளியானது"
-      ]
-     },
-     {
-      "title": "என்ன நடவடிக்கை?",
-      "lines": [
-       "டிஜிட்டல் போர்டில் புதிய மின் விளக்குகள் பொருத்தப்பட்டன",
-       "இரவு நேரத்தில் எரியும் வகையில் போர்டு சீரமைக்கப்பட்டது",
-       "போர்டில் தற்போது விளக்குகள் எரிகின்றன"
-      ]
-     },
-     {
-      "title": "பின்னணி",
-      "lines": [
-       "2016-21ல் அதிமுக ஆட்சியில் புதிய கட்டடம் கட்டப்பட்டது",
-       "இரவிலும் எரியும் வகையில் டிஜிட்டல் பெயர் பலகை வைக்கப்பட்டது"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூர் மாநகராட்சி அலுவலக கட்டடத்தில் பல மாதங்களாக எரியாமல் இருந்த டிஜிட்டல் போர்டில் மீண்டும் விளக்குகள் எரிகின்றன. இந்த போர்டு இரவு நேரத்தில் எரியும் வகையில் வைக்கப்பட்டது. ஆனால் பல மாதங்களாக விளக்குகள் எரியாததால், அலுவலக கட்டடம் இரவு நேரத்தில் இருளில் மூழ்கி இருந்தது. இதுகுறித்து நாளிதழில் செய்தி வெளியானது. இதையடுத்து, அலுவலக கட்டட டிஜிட்டல் போர்டில் புதிய மின் விளக்குகள் பொருத்தப்பட்டன. போர்டு இரவு நேரத்தில் எரியும் வகையில் சீரமைக்கப்பட்டுள்ளது. 2016-21ல் அதிமுக ஆட்சியில் புதிய கட்டடம் கட்டப்பட்டபோது இந்த டிஜிட்டல் பெயர் பலகை வைக்கப்பட்டது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "💡 கரூர் மாநகராட்சி அலுவலக கட்டடத்தில் டிஜிட்டல் போர்டு மீண்டும் ஒளிர்கிறது\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சி அலுவலக புதிய கட்டடத்தில் உள்ள டிஜிட்டல் போர்டு சீரமைக்கப்பட்டதால் விளக்குகள் எரிகின்றன.\n2016-21ல் அதிமுக ஆட்சியில் புதிய கட்டடம் கட்டப்பட்டபோது, இரவிலும் எரியும் வகையில் டிஜிட்டல் பெயர் பலகை வைக்கப்பட்டது.\nபல மாதங்களாக அந்த போர்டில் விளக்குகள் எரியாததால், அலுவலக கட்டடம் இரவில் இருளில் மூழ்கி இருந்தது. இதுகுறித்து நாளிதழில் செய்தி வெளியானது.\nஇதையடுத்து, புதிய மின் விளக்குகள் பொருத்தப்பட்டு, இரவு நேரத்தில் எரியும் வகையில் போர்டு சீரமைக்கப்பட்டுள்ளது.\n\nKarur Corporation office digital board lights up again | Karur news\n📍 கரூர் மாநகராட்சி அலுவலகம், கரூர் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A Karur Corporation electrician on a ladder fixes new lights on the large digital signboard of the new municipal office building in Karur city, as the board glows bright in the blue dusk. The building is a modern multi-storey government office with glass windows and a clean concrete facade, set on a wide road with a few parked two-wheelers and an autorickshaw at the kerb. The worker, seen from behind in a light shirt and dark trousers, stands on a metal ladder beside the board, and a second worker holds the ladder below. The illuminated board shines warm white and bright in the centre of the frame, its light reflecting on the glass windows, while the sky turns from deep blue to soft orange at the horizon. Shot on a professional DSLR, 35 mm, eye level, the main building large and central with a clean foreground of the road, vivid yet natural colours, crisp detail and strong contrast between the glowing board and the dusk sky. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the repaired digital name board on the Karur Corporation office building, its new LED lights glowing evenly across the panel at dusk. The board sits on the upper front of a modern government office with grey concrete and glass, and the lit panel fills the centre of the frame, with its bright white light against the deep blue evening sky. Below it, the building's windows show faint interior light, and a few parked two-wheelers sit at the edge of the road in the lower foreground. The scene feels quiet and clear, with rich blue dusk tones, crisp edges on the building and vivid warm glow from the lights. Shot on a professional DSLR, 35 mm, slightly low angle, the glowing board large and in the centre, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lighting-on-the-digital-board-of-the-corporation-office-building/4405889",
-   "published": "2026-12-17T07:00:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/c3e77d62427662c8.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/fcffc500e3454cc7.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கிருஷ்ணராயபுரம் ஒன்றியத்தில் உளுந்து அறுவடை பணி தீவிரம்",
-   "english_headline": "Urad bean harvest in full swing across Krishnarayapuram union farms",
-   "category": "Weather & Agriculture",
-   "location": "Krishnarayapuram union, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "விவசாயம்",
-    "loc": "கிருஷ்ணராயபுரம்",
-    "hl1": "கிருஷ்ணராயபுரத்தில் அறுவடை தீவிரம்",
-    "hl2": "மானாவாரி பயிர் அறுவடை",
+    "cat": "போக்குவரத்து இடையூறு",
+    "loc": "கரூர் மாநகரம்",
+    "hl1": "கரூரில் சாலைகளை மறிக்கும் கால்நடைகள்",
+    "hl2": "ஆம்புலன்ஸ் செல்லவும் சிரமம்",
     "slides": [
      {
-      "title": "எங்கே அறுவடை?",
+      "title": "என்ன நடக்கிறது?",
       "lines": [
-       "கிருஷ்ணராயபுரம் ஒன்றியத்தில் அறுவடை நடந்து வருகிறது",
-       "வீரியபாளையம், வயலூர், பாப்பகாப்பட்டி பகுதிகளில் உளுந்து",
-       "கருப்பத்தூர், சிந்தலவாடி பகுதிகளிலும் உளுந்து"
+       "கரூர் மாநகர சாலைகளில் சுற்றித்திரியும் <b>ஆடு, மாடுகள்</b>",
+       "திருமாநிலையூர், பசுபதிபாளையம் பகுதிகளில் பாதிப்பு",
+       "உரிமையாளர்கள் மேய்ச்சலுக்காக அவிழ்த்து விடுகின்றனர்"
       ]
      },
      {
-      "title": "பயிர் நிலை",
+      "title": "எங்கு பாதிப்பு?",
       "lines": [
-       "மானாவாரியில் பயிரிடப்பட்ட உளுந்து",
-       "மழைநீரால் பயிர்கள் நன்கு வளர்ந்துள்ளன",
-       "செடிகளில் பூக்கள் பூத்து காய்கள் பிடித்துள்ளன"
+       "<b>அரசு மருத்துவக் கல்லூரி</b> மருத்துவமனை சாலை",
+       "காமராஜர் மார்க்கெட், பாலம்மாள்புரம் பகுதிகள்",
+       "அரசு காலனி சாலைகளிலும் கால்நடைகள் ஆக்கிரமிப்பு"
       ]
      },
      {
-      "title": "அறுவடை பணி",
+      "title": "என்ன ஆபத்து?",
       "lines": [
-       "விவசாய தொழிலாளர்களைக் கொண்டு அறுவடை நடக்கிறது",
-       "விவசாயிகள் அறுவடை பணியில் மும்முரமாக உள்ளனர்"
+       "திடீரென குறுக்கே ஓடுவதால் <b>விபத்து அபாயம்</b>",
+       "ஆம்புலன்ஸ் வாகனங்கள் செல்ல முடியாமல் தவிப்பு",
+       "வாகன ஓட்டிகள், பொதுமக்கள் கடும் அவதி"
+      ]
+     },
+     {
+      "title": "கோரிக்கை",
+      "lines": [
+       "கால்நடை உரிமையாளர்கள் மீது நடவடிக்கை தேவை",
+       "மாநகராட்சி நிர்வாகம் தலையிட பொதுமக்கள் கோரிக்கை",
+       "சாலைகளில் பாதுகாப்பாக பயணிக்க வலியுறுத்தல்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கிருஷ்ணராயபுரம் ஒன்றியத்தில் உளுந்து அறுவடை பணி தீவிரமாக நடந்து வருகிறது. வீரியபாளையம், வயலூர், பாப்பகாப்பட்டி, கருப்பத்தூர், சிந்தலவாடி ஆகிய பகுதிகளில் மானாவாரியில் உளுந்து பயிரிடப்பட்டுள்ளது. மழைநீரைப் பெற்று உளுந்துப் பயிர்கள் நன்கு வளர்ந்துள்ளன. தற்போது செடிகளில் பூக்கள் பூத்து காய்கள் பிடித்துள்ளன. இந்நிலையில் விவசாய தொழிலாளர்களைக் கொண்டு அறுவடை பணி நடைபெற்று வருகிறது. விவசாயிகள் அறுவடை பணியில் மும்முரமாக ஈடுபட்டுள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 கிருஷ்ணராயபுரத்தில் உளுந்து அறுவடை பணி மும்முரம்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் ஒன்றியத்தில் மானாவாரியில் பயிரிடப்பட்ட உளுந்தை அறுவடை செய்யும் பணி நடந்து வருகிறது.\nவீரியபாளையம், வயலூர், பாப்பகாப்பட்டி, கருப்பத்தூர், சிந்தலவாடி ஆகிய பகுதிகளில் உளுந்து பயிரிடப்பட்டுள்ளது.\nமழைநீரைப் பெற்று பயிர்கள் வளர்ச்சி கண்டுள்ளன. தற்போது செடிகளில் பூக்கள் பூத்து காய்கள் பிடித்து வருகின்றன.\nவிவசாய தொழிலாளர்களைக் கொண்டு அறுவடை பணி நடைபெற்று வருகிறது.\n\nUrad bean harvest in Krishnarayapuram farms | Karur news\n📍 கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
-   "prompts": "A group of women farm labourers in colourful cotton sarees harvest urad bean plants by hand in a rain-fed field in Krishnarayapuram union, Karur district. The field is flat open farmland in the Karur countryside, with rows of low green urad bushes bearing dark pods, some plants already uprooted and piled in small bundles on the soil. The workers are bent over the rows, seen from behind and from a distance, one woman lifting a bundle of pod-laden bean plants. Bright morning sun with warm golden light and a clear deep-blue sky with a few clouds. Vivid natural colours: the sarees in magenta, yellow and green against rich green leaves and brown soil, strong light and shadow, crisp detail. Professional DSLR, 35 mm, eye level, the workers and harvested bundles large and in the centre of a clean simple foreground of bean plants. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of freshly harvested urad bean plants lying on a farm field in Karur district: dense clusters of dark green pods, small yellow flowers and ripe brown-black pods on thin stems, the plants gathered into a heap beside a worker's bare feet and a woven basket. Soft natural daylight, a clear bright sky in the blurred background, vivid greens and rich earth tones, sharp detail on the pods and leaves. Professional DSLR, 35 mm, slightly high angle, the bean pile large and in the centre of the frame, the workers only partly visible from behind and out of focus. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-busy-harvesting-groundnut/4405892",
-   "published": "2026-12-17T07:01:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூரில் சாலைகளை ஆக்கிரமிக்கும் கால்நடைகளால் ஆம்புலன்ஸ் வாகனங்கள் கூட செல்ல முடியாமல் தவிக்கின்றன. கரூர் மாநகராட்சிக்குட்பட்ட திருமாநிலையூர், காமராஜர் மார்க்கெட், பாலம்மாள்புரம் உள்ளிட்ட பகுதிகளில் ஏராளமானோர் கால்நடைகளை வளர்த்து வருகின்றனர். உரிமையாளர்கள் இவற்றைத் தங்களது இடங்களில் கட்டிப் போடாமல், பகல் நேரங்களில் சாலைகளில் அவிழ்த்து விடுகின்றனர். இதனால் ஆடு, மாடுகள் முக்கிய சாலைகளை ஆக்கிரமித்து நடமாடுகின்றன. குறிப்பாக, கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்குச் செல்லும் சாலையில் கால்நடைகளின் நடமாட்டம் அதிகமாக உள்ளது. இவை கூட்டமாகச் சாலையின் குறுக்கே நிற்பதாலும், திடீரென ஓடுவதாலும் வாகன ஓட்டிகள் விபத்தில் சிக்கும் அபாயம் ஏற்பட்டுள்ளது. நோயாளிகளுடன் அவசரமாகச் செல்லும் ஆம்புலன்ஸ் வாகனங்கள் கூடச் செல்ல முடியாமல் சிரமப்படுகின்றன. பொதுமக்களுக்கு இடையூறு ஏற்படுத்தும் உரிமையாளர்கள் மீது மாநகராட்சி நிர்வாகம் கடும் நடவடிக்கை எடுக்க வேண்டும் எனப் பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🐄 கரூரில் சாலைகளை ஆக்கிரமிக்கும் கால்நடைகள் - ஆம்புலன்ஸ் செல்ல முடியாமல் வாகன ஓட்டிகள் அவதி\n📍 இடம்: கரூர் மாநகரம்\n🗓️ நாள்: டிசம்பர் 17\nℹ️ மக்கள் கவனத்திற்கு: சாலைகளில் கால்நடைகளை அவிழ்த்து விடும் உரிமையாளர்கள் மீது மாநகராட்சி நிர்வாகம் நடவடிக்கை எடுக்க வேண்டும் எனப் பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சிக்குட்பட்ட திருமாநிலையூர், காமராஜர் மார்க்கெட், பாலம்மாள்புரம், அரசு காலனி, பசுபதிபாளையம் உள்ளிட்ட பகுதிகளில் கால்நடைகள் சாலைகளில் சுற்றித்திரிகின்றன. உரிமையாளர்கள் இவற்றைத் தங்களது இடங்களில் கட்டிப் பராமரிக்காமல், பகல் நேரங்களில் மேய்ச்சலுக்காகச் சாலைகளில் அவிழ்த்து விடுகின்றனர். இதனால் ஆடு, மாடுகள் முக்கிய சாலைகளை ஆக்கிரமித்து நடமாடுவதால் வாகன ஓட்டிகள் சிரமப்படுகின்றனர். குறிப்பாக, கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்குச் செல்லும் சாலையில் கால்நடைகளின் நடமாட்டம் அதிகமாக உள்ளது. இவை திடீரெனச் சாலையின் குறுக்கே ஓடுவதால் விபத்துகள் ஏற்படும் அபாயம் உள்ளது. நோயாளிகளுடன் செல்லும் ஆம்புலன்ஸ் வாகனங்கள் கூடச் செல்ல முடியாமல் தவிக்கின்றன.\n\nKarur stray cattle blocking hospital road | Karur news\n📍 Karur city, Karur | 17 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Pasupathipalayam #CivicIssues #கரூர்",
+   "prompts": "A herd of five large brown and white cows and several goats stand stubbornly in the middle of a busy asphalt road, directly blocking a white ambulance with its lights on. The scene is set on the main road leading to the Karur Government Medical College Hospital, with the hospital's distinctive multi-storey concrete entrance visible in the background. Motorists on two-wheelers are seen from behind, stopped and waiting for the animals to move. The bright morning sun casts long shadows on the road, highlighting the dusty coats of the cattle. The mood is one of civic frustration but remains calm and respectful. The colors are vivid, with the bright white of the ambulance contrasting against the grey road and the natural earthy tones of the livestock. Professional DSLR, 35mm, eye level, with the cattle and the front of the ambulance as the central focus. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot focuses on three goats and a large cow standing right in front of the front wheel of a silver car and a black two-wheeler. The camera is at a low angle, emphasizing the height of the cattle relative to the vehicles. The texture of the animals' fur and the cracked asphalt of the Karur city street are sharp and detailed. In the blurred background, more stray animals can be seen wandering near the roadside shops of Pasupathipalayam. The lighting is warm and golden, typical of a clear Karur afternoon. The colors of the scene are rich, featuring the vibrant painted mudguards of the two-wheeler and the natural browns of the goats. The composition is tight, making the livestock the undeniable subject of the civic issue, with a clean foreground of the road surface. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot from a slightly elevated position shows a long stretch of the road near Kamarajar Market where multiple groups of cattle and goats have occupied both lanes. From this perspective, several two-wheelers and a town bus are seen navigating slowly around the animals. The urban landscape of Karur is visible, with low-rise commercial buildings and power lines on concrete TNEB poles lining the street. People are visible only as distant figures on their vehicles, seen from behind. The sky is a deep, clear blue with a few wispy clouds. The mood is busy and chaotic, captured with high dynamic range to show detail in both the shaded shop fronts and the sunlit road. The frame is balanced, with the line of traffic and the scattered animals creating a sense of a systemic city-wide problem. Professional DSLR, wide-angle lens, capturing the scale of the obstruction. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-as-goats-flock-to-road/4405903",
+   "published": "2026-12-17T07:08:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 2 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/a57c302f7e74bd33.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/4f602f46e2361437.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/bb1a0802522cc2f2.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/3ffecae34945fd03.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/95b5ccd31831ba02.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "குளித்தலையில் நெடுஞ்சாலை ஆக்கிரமிப்புகள் அகற்றம்: நெரிசல் குறைய வாய்ப்பு",
-   "english_headline": "Encroachments removed from Kulithalai highways; removal ordered by the High Court, Madurai bench, to reduce congestion",
-   "category": "Roads & Transport",
-   "location": "Kulithalai town, Karur district",
+   "tamil_headline": "கிருஷ்ணராயபுரம் அருகே கல்லூரி மாணவி மாயம்: தாய் போலீசில் புகார்",
+   "english_headline": "College student missing from Krishnarayapuram area; mother files police complaint, Mayanur police search",
+   "category": "Crime & Safety",
+   "location": "Kuchipatti, Krishnarayapuram town panchayat area, Kulithalai taluk, Karur district",
    "importance": "Medium",
-   "scope": "local",
+   "scope": "",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை ஆக்கிரமிப்பு",
-    "loc": "குளித்தலை",
-    "hl1": "குளித்தலையில் ஆக்கிரமிப்புகள் அகற்றம்",
-    "hl2": "போக்குவரத்து நெரிசல்",
+    "cat": "மாயம்",
+    "loc": "குச்சிபட்டி, கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரம் அருகே மாணவி மாயம்",
+    "hl2": "தாய் புகார்: போலீசார்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "நெடுஞ்சாலைத் துறையினர் ஆக்கிரமிப்புகளை அகற்றினர்",
-       "சுவர்கள் மற்றும் தடுப்புகள் அகற்றப்பட்டன",
-       "போலீஸ் பாதுகாப்புடன் பொக்லைன் மூலம் பணி"
+       "குச்சிபட்டியைச் சேர்ந்த கல்லூரி மாணவி மாயமானார்",
+       "நாகலட்சுமி, பி.காம். முதலாம் ஆண்டு படிக்கிறார்",
+       "<b>17 டிசம்பர்</b> தினம் காலை 9 மணியளவில் குளிக்கச் சென்றார்"
       ]
      },
      {
       "title": "எங்கே?",
       "lines": [
-       "குளித்தலையிலிருந்து முசிறி செல்லும் நெடுஞ்சாலை",
-       "குளித்தலை நகர்ப் பகுதி, கரூர் - திருச்சி மெயின் ரோடு"
+       "கிராமத்தில் உள்ள பஞ்சாயத்து குடிநீர் சின்டெக்ஸ் தொட்டி அருகே",
+       "வீட்டுக்கு திரும்பி வரவில்லை"
       ]
      },
      {
-      "title": "ஏன்?",
+      "title": "போலீஸ் நடவடிக்கை",
       "lines": [
-       "நெரிசலால் அடிக்கடி விபத்து நடந்து வந்தது",
-       "சென்னை உயர்நீதிமன்ற மதுரைக் கிளை உத்தரவு",
-       "ஜனவரி 10க்குள் அறிக்கை தாக்கல் செய்ய அரசுக்கு உத்தரவு"
-      ]
-     },
-     {
-      "title": "அதிகாரிகள்",
-      "lines": [
-       "கரூர் கலெக்டர் பிரசன்னா ராமசாமி உத்தரவிட்டார்",
-       "குளித்தலை ஆர்.டி.ஓ. சிவக்குமார் தலைமையில் கூட்டம்",
-       "நெடுஞ்சாலைத் துறை உதவி செயற்பொறியாளர் கணபதி பணியை"
+       "தாய் இந்திரா கொடுத்த புகாரில் வழக்குப் பதிவு",
+       "மாயனூர் போலீசார் தேடி வருகின்றனர்",
+       "தகவல் இருந்தால் போலீசுக்குத் தெரிவிக்கவும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலையில் நெடுஞ்சாலை ஆக்கிரமிப்புகள் அகற்றப்பட்டுள்ளன. நெடுஞ்சாலைத் துறையினர் போலீஸ் பாதுகாப்புடன் பொக்லைன் இயந்திரம் மூலம் இப்பணியை மேற்கொண்டனர். குளித்தலையிலிருந்து முசிறி செல்லும் நெடுஞ்சாலையிலும், குளித்தலை நகர்ப் பகுதியில் கரூர் - திருச்சி மெயின் ரோட்டிலும் ஆக்கிரமித்துக் கட்டப்பட்டிருந்த சுவர்களும் தடுப்புகளும் அகற்றப்பட்டன. குளித்தலை நகராட்சிக்குட்பட்ட நெடுஞ்சாலைகளில் போக்குவரத்து நெரிசலால் அடிக்கடி விபத்துகள் நடந்து வந்தன. இதையடுத்து சென்னை உயர்நீதிமன்ற மதுரைக் கிளை பொதுநல வழக்கில் கடந்த மாதம் தீர்ப்பளித்தது. ஜனவரி 10க்குள் தமிழகத்தின் அனைத்து நெடுஞ்சாலைகளிலும் உள்ள ஆக்கிரமிப்புகளை அகற்றி அறிக்கை தாக்கல் செய்ய அரசுக்கு உத்தரவிட்டது. கரூர் கலெக்டர் பிரசன்னா ராமசாமி நேரில் ஆய்வு செய்து, புதன்கிழமை ஆக்கிரமிப்புகளை அகற்ற உத்தரவிட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚧 குளித்தலையில் நெடுஞ்சாலை ஆக்கிரமிப்புகள் அகற்றம்\n📍 இடம்: குளித்தலையிலிருந்து முசிறி செல்லும் நெடுஞ்சாலை, குளித்தலை நகர்ப் பகுதியில் கரூர் - திருச்சி மெயின் ரோடு\n👮 நடவடிக்கை: ஆக்கிரமித்துக் கட்டப்பட்டிருந்த சுவர்கள், தடுப்புகள் அனைத்தும் அகற்றம்\n\n📰 முழு விவரம்:\nகுளித்தலை நகராட்சிக்குட்பட்ட நெடுஞ்சாலைகளில் போக்குவரத்து நெரிசலால் அடிக்கடி விபத்துகள் நடந்து வந்தன. இதையடுத்து, சென்னை உயர்நீதிமன்ற மதுரைக் கிளை பொதுநல வழக்கில் கடந்த மாதம் தீர்ப்பளித்து, ஜனவரி 10க்குள் தமிழகத்தின் அனைத்து நெடுஞ்சாலைகளிலும் உள்ள ஆக்கிரமிப்புகளை அகற்றி அறிக்கை தாக்கல் செய்ய அரசுக்கு உத்தரவிட்டது.\nகரூர் கலெக்டர் பிரசன்னா ராமசாமி கடந்த வாரம் நேரில் ஆய்வு செய்தார். பின்னர் குளித்தலை ஆர்.டி.ஓ. சிவக்குமார் தலைமையில் அதிகாரிகள் கூட்டம் நடைபெற்றது. கலெக்டர் அலுவலகக் கூட்டத்தில் புதன்கிழமை ஆக்கிரமிப்புகளை அகற்ற கலெக்டர் உத்தரவிட்டார்.\nநெடுஞ்சாலைத் துறை உதவி செயற்பொறியாளர் கணபதி தலைமையில், உதவி பொறியாளர் ஜெயபால், ஆர்.ஐ. சேகர் முன்னிலையில் போலீஸ் பாதுகாப்புடன் பொக்லைன் இயந்திரம் மூலம் பணி நடைபெற்றது.\n\nKulithalai highway encroachments removed | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A yellow JCB excavator breaks down an illegally built concrete boundary wall along the Karur-Trichy main road in Kulithalai town, as highways department officials and police in khaki stand watching at a safe distance. The scene is a busy two-lane tarred town highway lined with shop fronts, painted compound walls and a few green trees, with two-wheelers and a red-and-white town bus passing by on the road. Officials in shirts and trousers and police in khaki stand at the roadside, seen from behind and far away, while the excavator's bucket lifts a chunk of grey concrete into the air. Bright morning sun casts strong shadows across the warm-toned road and the rich colours of the shop facades, with a clear deep-blue sky and a few clouds above. Photographed with a professional DSLR, 35 mm lens, at eye level, the excavator large and central in the frame with a clean, simple foreground of road surface. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of heaps of broken grey concrete blocks, rubble and cut barrier pieces piled on the edge of a town highway in Kulithalai, the debris of the encroachment removal drive. In the background a yellow excavator arm is partly visible, and a few policemen in khaki stand at the roadside. Bright warm sunlight, strong shadows and crisp texture on the broken concrete, with a clear blue sky above. Vivid natural colours in the surrounding painted shop walls and green roadside trees. Photographed with a professional DSLR, 35 mm lens, slightly high angle, the rubble large and central in the frame with a clean foreground of tarmac. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/traffic-congestion-removal/4405888",
-   "published": "2026-12-17T06:59:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "reel_script": "கிருஷ்ணராயபுரம் அருகே கல்லூரி மாணவி நாகலட்சுமி மாயமானார். குச்சிபட்டியைச் சேர்ந்த அவர் பி.காம். முதலாம் ஆண்டு படித்து வருகிறார். டிசம்பர் 15ஆம் தேதி காலை 9 மணியளவில் கிராமத்தில் உள்ள பஞ்சாயத்து குடிநீர் சின்டெக்ஸ் தொட்டி அருகே குளிக்கச் சென்றார். அதன் பின் வெகு நேரமாகியும் அவர் வீட்டுக்குத் திரும்பவில்லை. குடும்பத்தினர் பல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை. இதையடுத்து தாய் இந்திரா போலீசில் புகார் அளித்தார். அதன்பேரில் மாயனூர் போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர். மாணவி குறித்து தகவல் தெரிந்தவர்கள் போலீசுக்குத் தெரிவிக்குமாறு கேட்டுக்கொள்ளப்படுகிறது. மாணவர்களின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🔎 கிருஷ்ணராயபுரம் அருகே கல்லூரி மாணவி மாயம்: தாய் போலீசில் புகார்\n🕘 நேரம்: டிசம்பர் 15 காலை 9 மணியளவில் கிராமத்தில் உள்ள பஞ்சாயத்து குடிநீர் சின்டெக்ஸ் தொட்டி அருகே குளிக்கச் சென்றார்.\n👮 நடவடிக்கை: தாய் இந்திரா கொடுத்த புகாரின்படி, மாயனூர் போலீசார் வழக்குப் பதிவு செய்து தேடி வருகின்றனர்.\nℹ️ மக்கள் கவனத்திற்கு: மாணவி குறித்து தகவல் தெரிந்தவர்கள் போலீசுக்குத் தெரிவிக்கவும்.\n📢 மாணவர்களின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த கிருஷ்ணராயபுரம் டவுன் பஞ்சாயத்து, குச்சிபட்டியைச் சேர்ந்தவர் விவசாயக் கூலித் தொழிலாளி இந்திரா, 41. இவரது மகள் நாகலட்சுமி, தனியார் கல்லூரியில் பி.காம். முதலாம் ஆண்டு படித்து வருகிறார்.\n\nவெகு நேரமாகியும் வீட்டுக்கு வரவில்லை. பல இடங்களில் தேடியும், விசாரித்தும் எந்தத் தகவலும் கிடைக்கவில்லை.\nKrishnarayapuram college student missing, police search | Karur news\n📍 குச்சிபட்டி, கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu police constable in khaki uniform stands beside a white police jeep at the edge of a village near a tall white sintex water tank on a concrete stand, while a middle-aged woman in a faded cotton saree with a folded hand stands at a distance, seen from behind, waiting by a row of paddy fields. The bright morning sun, around 9 AM, casts long soft shadows across dusty village earth road in Kuchipatti, Krishnarayapuram, Karur district. The mood is calm, serious and respectful: muted but still vivid tones, the green paddy field, the deep blue clear sky with a few clouds, the white tank and the khaki uniform standing out. Professional DSLR photograph, 35 mm lens, eye level, the main subject large in the centre, a clean simple foreground of dry earth and a small pile of stones, no text or signboards visible. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a plastic white sintex drinking-water tank on a concrete platform at the edge of a village, with a dusty earth path and a simple metal tap at its base, a few empty plastic water pots placed on the ground nearby, and a faint trail of wet footprints on the dry soil leading away toward a green banana and paddy field. Early morning bright sunlight, crisp detail, rich natural colours of white tank, green leaves and brown soil, calm and sombre mood. Professional DSLR photograph, 35 mm lens, slightly high angle, the tank large in the centre of the frame, clean simple foreground, no readable text, letters, labels or logos. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nWide shot of a quiet village road in Kuchipatti, Krishnarayapuram, Karur district, with a white sintex water tank on the left, lush green paddy fields stretching to the horizon on the right, and two police officers in khaki standing far off near a white police jeep parked at the roadside, seen from behind, talking together. A few villagers walk at a distance. Warm golden-hour morning light, clear deep-blue sky with a few clouds, vivid natural greens and soft shadows, calm respectful mood. Professional DSLR photograph, 35 mm lens, eye level from a different angle than the cover, the police jeep and tank clearly visible, no readable text, signboards or logos. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/college-students-mother-lodges-complaint-with-police/4405893",
+   "published": "2026-12-17T07:01:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/925643da803fb419.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/a2242b41df1f7b30.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/f518277f2af7da9b.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/1dee93f8fc4b5457.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/20cc514f428131c8.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கரூரில் சாலை நடுவே ஆபத்தான பாறாங்கல்: விபத்தில் சிக்கும் வாகன ஓட்டிகள்",
+   "english_headline": "Dangerous boulder on damaged road divider in Karur Ramanur junction causes accidents; residents demand immediate repair",
+   "category": "Civic Issues",
+   "location": "Ramanur - Kolanthanur Road, Karur city, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சாலைப் பிரச்சனை",
+    "loc": "ராமானூர், கரூர்",
+    "hl1": "கரூரில் சாலை நடுவே ஆபத்தான பாறாங்கல்",
+    "hl2": "விபத்தில் சிக்கும் வாகன",
+    "slides": [
+     {
+      "title": "முக்கிய சாலை",
+      "lines": [
+       "ராமானூர் - கொளந்தானூர் சாலை",
+       "அரசு மருத்துவக் கல்லூரிக்குச் செல்லும் முக்கிய வழி",
+       "தினமும் <b>ஆயிரக்கணக்கானோர்</b> பயணம்"
+      ]
+     },
+     {
+      "title": "என்ன பிரச்சனை?",
+      "lines": [
+       "ராமானூர் பிரிவில் தடுப்புச்சுவர் இடிந்து சேதமடைந்துள்ளது",
+       "எச்சரிக்கை பலகை, ஒளிரும் ஸ்டிக்கர்கள் இல்லை",
+       "தடுப்புச்சுவர் முனையில் <b>பெரிய பாறாங்கல்</b> உள்ளது"
+      ]
+     },
+     {
+      "title": "விபத்து அபாயம்",
+      "lines": [
+       "இரவு நேரத்தில் பாறாங்கல் தெரிவதில்லை",
+       "வாகனங்கள் மோதி கீழே விழுந்து காயமடைகின்றனர்",
+       "பசுபதிபாளையம் சாலை பிரியும் இடத்தில் ஆபத்து"
+      ]
+     },
+     {
+      "title": "மக்கள் கோரிக்கை",
+      "lines": [
+       "மாநகராட்சி அதிகாரிகள் பாறாங்கல்லை அகற்ற வேண்டும்",
+       "தடுப்புச்சுவரை உடனடியாகச் சீரமைக்க வலியுறுத்தல்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் சாலை நடுவே வைக்கப்பட்டுள்ள பாறாங்கல்லால் வாகன ஓட்டிகள் விபத்தில் சிக்கி வருகின்றனர். கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்குச் செல்லும் ராமானூர் - கொளந்தானூர் சாலையை தினமும் ஆயிரக்கணக்கானோர் பயன்படுத்துகின்றனர். இந்தச் சாலையில் உள்ள ராமானூர் பிரிவு பகுதியில் வாகனங்களை ஒழுங்குபடுத்த அமைக்கப்பட்டிருந்த தடுப்புச்சுவர் தற்போது முற்றிலும் இடிந்து சேதமடைந்துள்ளது. இங்கு அரசு மருத்துவக் கல்லூரி சாலை மற்றும் பசுபதிபாளையம் சாலைகள் பிரிகின்றன. சேதமடைந்த தடுப்புச்சுவர் பகுதியில் எச்சரிக்கை பலகையோ அல்லது ஒளிரும் ஸ்டிக்கர்களோ வைக்கப்படவில்லை. அதற்குப் பதிலாகத் தடுப்புச்சுவர் முனையில் ஒரு பெரிய பாறாங்கல் வைக்கப்பட்டுள்ளது. இரவு நேரங்களில் இந்தப் பாறாங்கல் வாகன ஓட்டிகளுக்குத் தெரிவதில்லை. இதனால் மருத்துவமனைக்கு அவசரமாகச் செல்பவர்களும் இருசக்கர வாகன ஓட்டிகளும் கல்லின் மீது மோதி கீழே விழுந்து காயமடைகின்றனர். மாநகராட்சி அதிகாரிகள் உடனடியாக இந்தப் பாறாங்கல்லை அகற்றித் தடுப்புச்சுவரைச் சீரமைக்க வேண்டும் என்று பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚠️ கரூரில் சாலை நடுவே ஆபத்தான பாறாங்கல் - விபத்தில் சிக்கும் வாகன ஓட்டிகள்!\n📍 இடம்: ராமானூர் - கொளந்தானூர் சாலை, கரூர்.\n🗓️ நாள்: டிசம்பர் 17, 2026.\nℹ️ மக்கள் கவனத்திற்கு: இரவு நேரங்களில் இந்தச் சாலையில் செல்லும் வாகன ஓட்டிகள் எச்சரிக்கையாக இருக்கவும்.\n📢 அந்தப் பகுதியில் வாகனம் ஓட்டும் உங்கள் உறவினர்களுக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்குச் செல்லும் ராமானூர் - கொளந்தானூர் சாலையை நோயாளிகள், பொதுமக்கள், ஆம்புலன்ஸ் வாகனங்கள் மற்றும் மாணவர்கள் என தினமும் ஆயிரக்கணக்கானோர் பயன்படுத்தி வருகின்றனர். போக்குவரத்து நெரிசல் மிகுந்த இந்தச் சாலையில், ராமானூர் பிரிவு பகுதியில் வாகனங்களை ஒழுங்குபடுத்துவதற்காக அமைக்கப்பட்டிருந்த தடுப்புச்சுவர் தற்போது முற்றிலும் இடிந்து சேதமடைந்துள்ளது.\n\nஇந்த ராமானூர் பிரிவு வழியாகவே அரசு மருத்துவக் கல்லூரி சாலை மற்றும் பசுபதிபாளையம் சாலைகள் பிரிந்து செல்கின்றன. தற்போது சேதமடைந்த தடுப்புச்சுவர் முனையில் எச்சரிக்கை பலகையோ அல்லது ஒளிரும் ஸ்டிக்கர்களோ இல்லாத நிலையில், ஒரு பெரிய பாறாங்கல் வைக்கப்பட்டுள்ளது. இரவு நேரங்களில் இந்தப் பாறாங்கல் வாகன ஓட்டிகளின் கண்களுக்குத் தெரிவதில்லை. இதனால் மருத்துவமனைக்கு அவசரமாகச் செல்பவர்களும், இருசக்கர வாகன ஓட்டிகளும் எதிர்பாராத விதமாகப் பாறாங்கல்லின் மீது மோதி கீழே விழுந்து காயமடைகின்றனர். மாநகராட்சி அதிகாரிகள் உடனடியாகத் தலையிட்டு, சாலை நடுவே உள்ள பாறாங்கல்லை அகற்றித் தடுப்புச்சுவரைச் சீரமைக்க வேண்டும் என்று பொதுமக்கள் வலியுறுத்தியுள்ளனர்.\nKarur Ramanur road dangerous boulder accidents | Karur news\n📍 Ramanur, Karur | 17 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Pasupathipalayam #சாலைவிபத்து #KarurNews",
+   "prompts": "A large, jagged grey boulder sits at the broken end of a crumbling concrete road divider at the Ramanur-Kolanthanur junction in Karur. The divider is cracked with green bushes and wild weeds growing out of the center. In the background, the busy asphalt road stretches toward the direction of the Government Medical College Hospital. A few two-wheelers and a distant white ambulance are seen navigating the junction from a distance. The scene is captured in the bright morning sun, creating sharp shadows on the road. The colors are vivid, with the grey stone contrasting against the green foliage and the dark grey road. Professional DSLR, 35mm, eye level, the boulder and broken divider are large and centered in the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA detailed close-up shot focuses on the heavy, rough-textured boulder resting on the shattered edge of the concrete divider. The concrete is broken into jagged chunks with exposed gravel, and there are no reflective stickers or warning signs present on the hazard. Small green plants sprout from the cracks between the stone and the broken masonry. The background shows the blurred texture of the Ramanur road surface. The lighting is warm golden-hour light, highlighting the uneven, dangerous surface of the rock and the debris. High dynamic range, crisp detail, with a clean foreground focusing entirely on the obstruction. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Ramanur junction shows the damaged road divider and the boulder as a central obstacle where the road splits toward Pasupathipalayam. From a slightly high angle, several commuters on two-wheelers wearing shirts and trousers are seen from behind, steering their vehicles wide to avoid the broken divider. The urban Karur streetscape includes utility poles with TNEB transformers and low-rise commercial buildings in the distance under a clear deep-blue sky. The mood is serious and civic-focused, with natural but rich colors like the green of the roadside trees and the varied colors of the passing vehicles. Professional DSLR, 35mm, wide-angle view to show the hazard in the context of the busy traffic flow. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/urge-to-remove-the-boulder-placed-on-the-barrier-wall/4405906",
+   "published": "2026-12-17T07:09:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 2 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/d5af9f0ca2cd1f0b.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/c411276323d8f476.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/b774513b8c765cd1.jpg#ai"
    ]
   }
  ]
