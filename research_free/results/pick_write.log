@@ -1,13 +1,12 @@
-writing [N]: பூங்காக்களில் மின்விளக்கு அமைக்க வேண்டுகோள்
-writing [N]: நல்லூர் பஞ்., அலுவலகத்தில் மனு வழங்கிய பொதுமக்கள்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: கோயில் நிலங்கள் பதிவுக்கான தடை நீட்டிப்பு - உயர் நீதிமன்றத்த
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: நிரம்பிய ஏரிகளின் எண்ணிக்கை கடந்தாண்டைவிட 81 சதவீதம் சரிவு; 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: இயற்கை விவசாயிகள் கூட்டமைப்பு கூட்டம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -18,6 +17,12 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.6-flash (38s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 37 ('தமிழகத்தில், 37 மாவட்டங்களில் நீர்வளத்துறை கட்டுப்பாட்டில், '); 1,629 ('கடந்த ஆண்டு இந்த எண்ணிக்கை, 1,629 ஆக இருந்தது.'); 3,837 ('வட மாவட்டங்களில் உள்ள, 3,837 ஏரிகளில் கடந்த ஆண்டு, 1,711 ஏரி'); 1,711 ('வட மாவட்டங்களில் உள்ள, 3,837 ஏரிகளில் கடந்த ஆண்டு, 1,711 ஏரி'); 62 ('இந்த ஆண்டு, 62 மட்டுமே நிரம்பியுள்ளன.'); 4 ('வறண்ட ஏரிகள், 4-லிருந்து, 166 ஆக உயர்ந்துள்ளன.')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
@@ -26,99 +31,128 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21785 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21785 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft says the meeting was 'organised by' (ஏற்பாடு செய்தது) the federation; the article only says the federation's preparatory meeting was held, which is a minor wording addition but the slide claims the federation organised it, which is not stated.
+  The reel_script and slides say the 19th conference will be held in February and that Chief Minister Vijay will attend; the article says the conference is planned for the coming Feb. with Vijay's participation as the aim (முதல்வர் விஜய் பங்கேற்கும் வகையில்), so 'will attend' is stated as a certainty not in the article.
+  The reel_script says the decision was to 'urge central and state governments' for new technologies; the article says they decided to ask the governments to take steps, which is close but the reel_script phrasing 'வலியுறுத்தவும்' is an acceptable paraphrase, so this item is not a problem.
+  The slides_spec line 'இயற்கை விவசாயிகள் உள்பட 50க்கும் மேற்பட்டோர்' and the caption's statement that Ramasamy was former vice-chancellor are supported; however the caption lists the 19th conference as 'Vanagam, Karur' with a 'Natural farmers meeting' English footer, which is not a problem per the rules.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft says the meeting was 'organised by' (ஏற்பாடு செய்தது) the federation; the article only says the federation's preparatory meeting was held, which is a minor wording addition but the slide claims the federation organised it, which is not stated.
+  fact-check: The reel_script and slides say the 19th conference will be held in February and that Chief Minister Vijay will attend; the article says the conference is planned for the coming Feb. with Vijay's participation as the aim (முதல்வர் விஜய் பங்கேற்கும் வகையில்), so 'will attend' is stated as a certainty not in the article.
+  fact-check: The reel_script says the decision was to 'urge central and state governments' for new technologies; the article says they decided to ask the governments to take steps, which is close but the reel_script phrasing 'வலியுறுத்தவும்' is an acceptable paraphrase, so this item is not a problem.
+  fact-check: The slides_spec line 'இயற்கை விவசாயிகள் உள்பட 50க்கும் மேற்பட்டோர்' and the caption's statement that Ramasamy was former vice-chancellor are supported; however the caption lists the 19th conference as 'Vanagam, Karur' with a 'Natural farmers meeting' English footer, which is not a problem per the rules.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3285 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3285 tokens, model takes 4096 - not sent
+viral: caption - வானகத்தில் இயற்கை விவசாயிகள் கூட்டம்: 19வது மாநாடு பிப்ரவரியில்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23428 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23428 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 155 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 2 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 131 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 25 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 2,154 ('டெல்டா மற்றும் மத்திய மாவட்டங்களில் உள்ள, 2,154 ஏரிகளில் நிர')
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 389 ('நிரம்பிய ஏரிகள் மதுரையில், 389-லிருந்து 3 ஆகவும், தென்காசியி'); 351 ('நிரம்பிய ஏரிகள் மதுரையில், 389-லிருந்து 3 ஆகவும், தென்காசியி'); 20 ('நிரம்பிய ஏரிகள் மதுரையில், 389-லிருந்து 3 ஆகவும், தென்காசியி'); 295 ('நிரம்பிய ஏரிகள் மதுரையில், 389-லிருந்து 3 ஆகவும், தென்காசியி')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'அரவக்குறிச்சி பூங்காக்களில் மின்விளக்கு கோரிக்கை' -> 'அரவக்குறிச்சி மின்விளக்கு கோரிக்கை'
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('அப்போது தமிழக கோயில்களின் சொத்துக்கள் தொடர்பாக 21 ஆயிரம் பக்'); 1965 ('இது கோயில்களுக்கு செய்யப்பட்டுள்ள மாபெரும் துரோகம்’ என்று வா'); 1967 ('இது கோயில்களுக்கு செய்யப்பட்டுள்ள மாபெரும் துரோகம்’ என்று வா'); 60 ('இந்த நிலங்களில் 3,390 பேர் பட்டா பெற்றுள்ளனர்..60 ஆண்டுகளுக்')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('வறண்ட ஏரிகள், 4-லிருந்து, 166 ஆக உயர்ந்துள்ளன.'); 166 ('வறண்ட ஏரிகள், 4-லிருந்து, 166 ஆக உயர்ந்துள்ளன.'); 155 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 2 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 131 ('நிரம்பிய ஏரிகள் சென்னையில், 7-லிருந்து பூஜ்ஜியமாகவும், செங்க'); 2 ('தஞ்சாவூரில், 352, புதுக்கோட்டையில், 47, அரியலூரில், 13, நாகப')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - அரவக்குறிச்சியில் பூங்காக்களில் மின்விளக்கு அமைக்க பொதுமக்கள் கோரிக்கை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 35 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Aravakurichi residents urge street light'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2037","first":"RN-632"}
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21365 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21365 tokens, model takes 4096 - not sent
-posting job started at once
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article never states the date 'டிசம்பர் 16' (16 December); the draft invents it, calling the petition event 'நேற்று (டிசம்பர் 16)' in the slides and 'டிசம்பர் 16ஆம் தேதி' in the reel and caption. The article only says the event was 'நேற்று' (yesterday) and the camp closes on 23rd.
-  The article says the camp's closing day is on the 23rd, but does not give the month; the draft adds 'டிசம்பர்' (December) to the 23rd, which is not stated in the article.
-  The reel_script and slides say the petitions were given at the panchayat office on 'காலை' (morning) - the article does say 'நேற்று காலை', so this is correct, but the draft's headline phrase 'கோரிக்கை மனுக்கள் வழங்கினர்' is fine; no issue there.
-  The caption's 'மக்கள் கவனத்திற்கு' line says petitions can be submitted at the 23 December camp, which is a reasonable reading, but it adds a claim that people 'should' submit there, which is not stated in the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article never states the date 'டிசம்பர் 16' (16 December); the draft invents it, calling the petition event 'நேற்று (டிசம்பர் 16)' in the slides and 'டிசம்பர் 16ஆம் தேதி' in the reel and caption. The article only says the event was 'நேற்று' (yesterday) and the camp closes on 23rd.
-  fact-check: The article says the camp's closing day is on the 23rd, but does not give the month; the draft adds 'டிசம்பர்' (December) to the 23rd, which is not stated in the article.
-  fact-check: The reel_script and slides say the petitions were given at the panchayat office on 'காலை' (morning) - the article does say 'நேற்று காலை', so this is correct, but the draft's headline phrase 'கோரிக்கை மனுக்கள் வழங்கினர்' is fine; no issue there.
-  fact-check: The caption's 'மக்கள் கவனத்திற்கு' line says petitions can be submitted at the 23 December camp, which is a reasonable reading, but it adds a claim that people 'should' submit there, which is not stated in the article.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The draft states the event took place on December 16, but the article only says 'நேற்று' (yesterday) without giving a date; the date is invented.
-  The draft says the closing day of the Collector's camp is on the 23rd 'in this same office compound' (இதே அலுவலக வளாகத்தில்) – the article says the camp closing day will be held at the Nallur panchayat office compound, which matches, but the draft's month/date framing of the 23rd is not stated in the article (article gives only the 23rd, no month).
-  The caption's date line 'டிசம்பர் 17, 2026 வெளியீட்டு தேதியின்படி முந்தைய நாள்' implies the event was on December 16 and the posting date is December 17, which relies on the invented December date rather than the article.
-  The reel_script and slides omit the note that the petitions were given in front of officials per the article only as 'முன்னிலையில்' – not a problem in itself, but the slide heading 'யார் முன்னிலையில்?' and 'முன்னிலை வகித்தனர்' wording is fine; no further issue beyond the invented date.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The draft states the event took place on December 16, but the article only says 'நேற்று' (yesterday) without giving a date; the date is invented.
-  fact-check: The draft says the closing day of the Collector's camp is on the 23rd 'in this same office compound' (இதே அலுவலக வளாகத்தில்) – the article says the camp closing day will be held at the Nallur panchayat office compound, which matches, but the draft's month/date framing of the 23rd is not stated in the article (article gives only the 23rd, no month).
-  fact-check: The caption's date line 'டிசம்பர் 17, 2026 வெளியீட்டு தேதியின்படி முந்தைய நாள்' implies the event was on December 16 and the posting date is December 17, which relies on the invented December date rather than the article.
-  fact-check: The reel_script and slides omit the note that the petitions were given in front of officials per the article only as 'முன்னிலையில்' – not a problem in itself, but the slide heading 'யார் முன்னிலையில்?' and 'முன்னிலை வகித்தனர்' wording is fine; no further issue beyond the invented date.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  not grounded: location 'பஞ்சாயத்து' is not in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - குளித்தலை அருகே நல்லூர் பஞ்., அலுவலகத்தில் பொதுமக்கள் மனு வழங்கல்
+viral: caption - கரூர் மாவட்டத்தில் நிரம்பிய ஏரிகள் 81% சரிவு: 744 ஏரிகளில் மட்டுமே முழு கொள்ளளவு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3741 tokens, model takes 4096 - not sent
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 35 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('அதுவரை கோயில் நிலப் பதிவுக்கான தடை நீட்டிக்கப்படுகிறது’ என உத்தரவிட்டனர்..“எந்த தவறும் செய்யாத என்னை அசிங்கப்படுத்தினர்” - தவெக நிர்வாகி காலில் விழுந்த இளைஞர் வ') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 112 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1965 ('இது கோயில்களுக்கு செய்யப்பட்டுள்ள மாபெரும் துரோகம்’ என்று வா'); 1967 ('இது கோயில்களுக்கு செய்யப்பட்டுள்ள மாபெரும் துரோகம்’ என்று வா'); 60 ('இந்த நிலங்களில் 3,390 பேர் பட்டா பெற்றுள்ளனர்..60 ஆண்டுகளுக்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - கரூர் கோயில் நிலங்கள் பதிவுக்கான தடை நீட்டிப்பு: உயர் நீதிமன்றம் உத்தரவு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4529 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Natural farmers' federation prep meeting'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0039","first":"RN-634"}
+posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Public submit petitions at Nallur Pancha'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-2039","first":"RN-633"}
+images made: 2 for 'Full lakes in Tamil Nadu fall 81% from l'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0039","first":"RN-635"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 3 for 'Ban on registration of Karur temple land'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-0040","first":"RN-636"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/appeal-for-lighting-in-parks/4405890
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-public-petitioned-at-the-nallur-police-station/4405891
-candidate filter: collected=2
-to write: 2 Karur district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Karur; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/the-number-of-filled-lakes-is-down-81-from-last-year-only-744-have-full-capacity/4406591
+manual link added: https://www.hindutamil.in/news/tamilnadu/extension-of-the-ban-on-the-registration-of-temple-lands-what-arguments-were-presented-in-the-high-court
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/organic-farmers-federation-holds-meeting/4405907
+candidate filter: collected=3
+to write: 3 Karur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/extension-of-the-ba
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/the-number-of
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 75 min
-filed: 2 Karur district stories (target 2), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min
+filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
