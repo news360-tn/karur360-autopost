@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/dmk-municipal-president-arrested-who-took-bribe-of-rs-12-lakh/4405904",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/construction-worker-killed-as-lorry-hits-bike/4405901",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-police-of-the-singapore-womens-action-force-admitted-20-students-to-the-school/4405899",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lighting-on-the-digital-board-of-the-corporation-office-building/4405889",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-busy-harvesting-groundnut/4405892",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/traffic-congestion-removal/4405888",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -24,23 +24,17 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
@@ -49,15 +43,15 @@
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~22568 tokens, model takes 7000 - not sent",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22568 tokens, model takes 4096 - not sent",
+  "skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~21464 tokens, model takes 7000 - not sent",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22264 tokens, model takes 4096 - not sent",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21652 tokens, model takes 4096 - not sent",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
@@ -66,205 +60,207 @@
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2948 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3881 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3380 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2910 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3573 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3027 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் அருகே 20 மாணவர்கள் மீண்டும் பள்ளியில் சேர்ப்பு",
-   "english_headline": "20 out-of-school children readmitted to government school near Karur by Singappen police team",
-   "category": "Education",
-   "location": "Mayanur, Karur district",
-   "importance": "Medium",
+   "tamil_headline": "கரூர் மாநகராட்சி அலுவலக கட்டடத்தில் பல மாதங்களாக எரியாத டிஜிட்டல் போர்டு மீண்டும் ஒளிர்கிறது",
+   "english_headline": "Karur Corporation office digital board lights up again after months of being dark, repaired with new lights",
+   "category": "Government & Services",
+   "location": "Karur city, Karur district",
+   "importance": "Low",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கல்வி",
-    "loc": "மாயனூர், கரூர்",
-    "hl1": "மாயனூரில் 20 மாணவர்கள் பள்ளியில்",
-    "hl2": "சிங்கப்பெண் அதிரடி படை",
+    "cat": "மாநகராட்சி",
+    "loc": "கரூர் மாநகராட்சி",
+    "hl1": "கரூர் மாநகராட்சி அலுவலக போர்டில் விளக்கு",
+    "hl2": "இரவில் மீண்டும் எரிகிறது",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன பிரச்சினை?",
       "lines": [
-       "பள்ளிக்குச் செல்லாத <b>20 மாணவ, மாணவியர்</b> மீட்கப்பட்டனர்",
-       "மாயனூர் நரிக்குறவர் குடியிருப்பில் இருந்தனர்",
-       "சிங்கப்பெண் அதிரடி படை போலீசார் நடவடிக்கை"
+       "புதிய கட்டடத்தில் உள்ள டிஜிட்டல் போர்டு பல மாதங்களாக",
+       "அதனால் அலுவலக கட்டடம் இரவில் இருளில் மூழ்கி இருந்தது",
+       "இதுகுறித்து நாளிதழில் செய்தி வெளியானது"
       ]
      },
      {
-      "title": "எப்படி நடந்தது?",
+      "title": "என்ன நடவடிக்கை?",
       "lines": [
-       "பெண் போலீசார் கவுசல்யா, சரஸ்வதி குடியிருப்புக்குச் சென்றனர்",
-       "பெற்றோரிடம் கல்வியின் அவசியம் விளக்கப்பட்டது",
-       "அரசுப் பள்ளி சலுகைகள், வேலை வாய்ப்பு குறித்தும் விளக்கம்"
+       "டிஜிட்டல் போர்டில் புதிய மின் விளக்குகள் பொருத்தப்பட்டன",
+       "இரவு நேரத்தில் எரியும் வகையில் போர்டு சீரமைக்கப்பட்டது",
+       "போர்டில் தற்போது விளக்குகள் எரிகின்றன"
       ]
      },
      {
-      "title": "இப்போது என்ன?",
+      "title": "பின்னணி",
       "lines": [
-       "20 பேரும் மலைப்பட்டி அரசு நடுநிலைப்பள்ளியில்",
-       "கரூர் எஸ்.பி. ரகுபதி போலீசாருக்குப் பாராட்டு தெரிவித்தார்"
+       "2016-21ல் அதிமுக ஆட்சியில் புதிய கட்டடம் கட்டப்பட்டது",
+       "இரவிலும் எரியும் வகையில் டிஜிட்டல் பெயர் பலகை வைக்கப்பட்டது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் அருகே 20 மாணவர்கள் மீண்டும் பள்ளிக்குச் செல்ல வழி பிறந்துள்ளது. மாயனூர் நரிக்குறவர் குடியிருப்பில் பள்ளிக்குச் செல்லாமல் இருந்த 20 மாணவ, மாணவியர் குறித்து தகவல் கிடைத்தது. சிங்கப்பெண் அதிரடி படையைச் சேர்ந்த பெண் போலீசார் கவுசல்யா, சரஸ்வதி ஆகியோர் அங்கு சென்றனர். மாணவர்களின் பெற்றோரைச் சந்தித்து கல்வியின் அவசியம் குறித்து விளக்கினர். அரசுப் பள்ளியில் வழங்கப்படும் சலுகைகள், எதிர்காலத்தில் கிடைக்கக்கூடிய வேலை வாய்ப்புகள் குறித்தும் எடுத்துரைத்தனர். இதையடுத்து, 20 மாணவ, மாணவியரும் மலைப்பட்டி அரசு நடுநிலைப்பள்ளியில் சேர்க்கப்பட்டனர். கரூர் எஸ்.பி. ரகுபதி, சிங்கப்பெண் அதிரடி படை போலீசாருக்குப் பாராட்டு தெரிவித்துள்ளார். பள்ளி, கல்லூரி செல்லும் பிள்ளைகளின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🎒 கரூர் அருகே பள்ளிக்குச் செல்லாத 20 மாணவர்கள் மீண்டும் பள்ளியில் சேர்ப்பு\n📍 இடம்: மாயனூர், கரூர் மாவட்டம்\n🗓️ நாள்: டிசம்பர் 15, 2026\n📢 பள்ளி, கல்லூரி செல்லும் பிள்ளைகளின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nமாயனூர் நரிக்குறவர் குடியிருப்பில் பள்ளிக்குச் சரிவர செல்லாமல் வீட்டில் இருந்த 20 மாணவ, மாணவியரை சிங்கப்பெண் அதிரடி படை போலீசார் மீட்டனர். பெண் போலீசார் கவுசல்யா, சரஸ்வதி ஆகியோர் பெற்றோரைச் சந்தித்து கல்வியின் அவசியம், அரசுப் பள்ளி சலுகைகள், எதிர்கால வேலை வாய்ப்புகள் குறித்து விளக்கினர். பின்னர் 20 மாணவ, மாணவியரும் மலைப்பட்டி அரசு நடுநிலைப்பள்ளியில் சேர்க்கப்பட்டனர். கரூர் எஸ்.பி. ரகுபதி போலீசாருக்குப் பாராட்டு தெரிவித்துள்ளார்.\n\nKarur 20 out-of-school children readmitted to school | Karur news\n📍 மாயனூர், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Mayanur #KarurNews #கரூர்",
-   "prompts": "Two women police officers in khaki uniform walk with a group of about twenty school children in white-and-blue Tamil Nadu government school uniform through the gate of a government middle school in Malaipatti, near Mayanur, Karur. The children carry school bags on their backs and walk in a neat line, seen from behind and from a distance, while a few parents in simple cotton sarees and shirts stand at the side. The school is a single-storey government building with a plain concrete gate, green painted walls and a few neem trees in the courtyard. Bright morning sun from the side creates warm light and clear shadows on the paved path. Colours are vivid but natural: the children's white shirts and blue skirts and shorts, the khaki of the police, the bright green of the trees and the deep blue sky with a few clouds. Mood is hopeful and warm. Camera: professional DSLR, 35 mm lens, eye level, main group large and centred, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a neatly arranged row of school bags and a pair of small school shoes placed on the step of a government school classroom doorway, with a child's hand just reaching to pick up one bag. Behind it, out of focus, two women police in khaki uniform stand talking with a parent in a cotton saree. The wall is painted pale green, sunlight falls warmly on the concrete step, and the bags are bright blue and red for vivid contrast. Morning light, clear sky visible through the doorway, natural colours, crisp detail on the bags. Camera: professional DSLR, 35 mm lens, shallow depth of field, slightly high angle, main subject large and centred. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-police-of-the-singapore-womens-action-force-admitted-20-students-to-the-school/4405899",
-   "published": "2026-12-17T07:05:00+05:30",
+   "reel_script": "கரூர் மாநகராட்சி அலுவலக கட்டடத்தில் பல மாதங்களாக எரியாமல் இருந்த டிஜிட்டல் போர்டில் மீண்டும் விளக்குகள் எரிகின்றன. இந்த போர்டு இரவு நேரத்தில் எரியும் வகையில் வைக்கப்பட்டது. ஆனால் பல மாதங்களாக விளக்குகள் எரியாததால், அலுவலக கட்டடம் இரவு நேரத்தில் இருளில் மூழ்கி இருந்தது. இதுகுறித்து நாளிதழில் செய்தி வெளியானது. இதையடுத்து, அலுவலக கட்டட டிஜிட்டல் போர்டில் புதிய மின் விளக்குகள் பொருத்தப்பட்டன. போர்டு இரவு நேரத்தில் எரியும் வகையில் சீரமைக்கப்பட்டுள்ளது. 2016-21ல் அதிமுக ஆட்சியில் புதிய கட்டடம் கட்டப்பட்டபோது இந்த டிஜிட்டல் பெயர் பலகை வைக்கப்பட்டது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💡 கரூர் மாநகராட்சி அலுவலக கட்டடத்தில் டிஜிட்டல் போர்டு மீண்டும் ஒளிர்கிறது\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சி அலுவலக புதிய கட்டடத்தில் உள்ள டிஜிட்டல் போர்டு சீரமைக்கப்பட்டதால் விளக்குகள் எரிகின்றன.\n2016-21ல் அதிமுக ஆட்சியில் புதிய கட்டடம் கட்டப்பட்டபோது, இரவிலும் எரியும் வகையில் டிஜிட்டல் பெயர் பலகை வைக்கப்பட்டது.\nபல மாதங்களாக அந்த போர்டில் விளக்குகள் எரியாததால், அலுவலக கட்டடம் இரவில் இருளில் மூழ்கி இருந்தது. இதுகுறித்து நாளிதழில் செய்தி வெளியானது.\nஇதையடுத்து, புதிய மின் விளக்குகள் பொருத்தப்பட்டு, இரவு நேரத்தில் எரியும் வகையில் போர்டு சீரமைக்கப்பட்டுள்ளது.\n\nKarur Corporation office digital board lights up again | Karur news\n📍 கரூர் மாநகராட்சி அலுவலகம், கரூர் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A Karur Corporation electrician on a ladder fixes new lights on the large digital signboard of the new municipal office building in Karur city, as the board glows bright in the blue dusk. The building is a modern multi-storey government office with glass windows and a clean concrete facade, set on a wide road with a few parked two-wheelers and an autorickshaw at the kerb. The worker, seen from behind in a light shirt and dark trousers, stands on a metal ladder beside the board, and a second worker holds the ladder below. The illuminated board shines warm white and bright in the centre of the frame, its light reflecting on the glass windows, while the sky turns from deep blue to soft orange at the horizon. Shot on a professional DSLR, 35 mm, eye level, the main building large and central with a clean foreground of the road, vivid yet natural colours, crisp detail and strong contrast between the glowing board and the dusk sky. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the repaired digital name board on the Karur Corporation office building, its new LED lights glowing evenly across the panel at dusk. The board sits on the upper front of a modern government office with grey concrete and glass, and the lit panel fills the centre of the frame, with its bright white light against the deep blue evening sky. Below it, the building's windows show faint interior light, and a few parked two-wheelers sit at the edge of the road in the lower foreground. The scene feels quiet and clear, with rich blue dusk tones, crisp edges on the building and vivid warm glow from the lights. Shot on a professional DSLR, 35 mm, slightly low angle, the glowing board large and in the centre, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/lighting-on-the-digital-board-of-the-corporation-office-building/4405889",
+   "published": "2026-12-17T07:00:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/c3e77d62427662c8.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/fcffc500e3454cc7.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கிருஷ்ணராயபுரம் ஒன்றியத்தில் உளுந்து அறுவடை பணி தீவிரம்",
+   "english_headline": "Urad bean harvest in full swing across Krishnarayapuram union farms",
+   "category": "Weather & Agriculture",
+   "location": "Krishnarayapuram union, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விவசாயம்",
+    "loc": "கிருஷ்ணராயபுரம்",
+    "hl1": "கிருஷ்ணராயபுரத்தில் அறுவடை தீவிரம்",
+    "hl2": "மானாவாரி பயிர் அறுவடை",
+    "slides": [
+     {
+      "title": "எங்கே அறுவடை?",
+      "lines": [
+       "கிருஷ்ணராயபுரம் ஒன்றியத்தில் அறுவடை நடந்து வருகிறது",
+       "வீரியபாளையம், வயலூர், பாப்பகாப்பட்டி பகுதிகளில் உளுந்து",
+       "கருப்பத்தூர், சிந்தலவாடி பகுதிகளிலும் உளுந்து"
+      ]
+     },
+     {
+      "title": "பயிர் நிலை",
+      "lines": [
+       "மானாவாரியில் பயிரிடப்பட்ட உளுந்து",
+       "மழைநீரால் பயிர்கள் நன்கு வளர்ந்துள்ளன",
+       "செடிகளில் பூக்கள் பூத்து காய்கள் பிடித்துள்ளன"
+      ]
+     },
+     {
+      "title": "அறுவடை பணி",
+      "lines": [
+       "விவசாய தொழிலாளர்களைக் கொண்டு அறுவடை நடக்கிறது",
+       "விவசாயிகள் அறுவடை பணியில் மும்முரமாக உள்ளனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கிருஷ்ணராயபுரம் ஒன்றியத்தில் உளுந்து அறுவடை பணி தீவிரமாக நடந்து வருகிறது. வீரியபாளையம், வயலூர், பாப்பகாப்பட்டி, கருப்பத்தூர், சிந்தலவாடி ஆகிய பகுதிகளில் மானாவாரியில் உளுந்து பயிரிடப்பட்டுள்ளது. மழைநீரைப் பெற்று உளுந்துப் பயிர்கள் நன்கு வளர்ந்துள்ளன. தற்போது செடிகளில் பூக்கள் பூத்து காய்கள் பிடித்துள்ளன. இந்நிலையில் விவசாய தொழிலாளர்களைக் கொண்டு அறுவடை பணி நடைபெற்று வருகிறது. விவசாயிகள் அறுவடை பணியில் மும்முரமாக ஈடுபட்டுள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 கிருஷ்ணராயபுரத்தில் உளுந்து அறுவடை பணி மும்முரம்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் ஒன்றியத்தில் மானாவாரியில் பயிரிடப்பட்ட உளுந்தை அறுவடை செய்யும் பணி நடந்து வருகிறது.\nவீரியபாளையம், வயலூர், பாப்பகாப்பட்டி, கருப்பத்தூர், சிந்தலவாடி ஆகிய பகுதிகளில் உளுந்து பயிரிடப்பட்டுள்ளது.\nமழைநீரைப் பெற்று பயிர்கள் வளர்ச்சி கண்டுள்ளன. தற்போது செடிகளில் பூக்கள் பூத்து காய்கள் பிடித்து வருகின்றன.\nவிவசாய தொழிலாளர்களைக் கொண்டு அறுவடை பணி நடைபெற்று வருகிறது.\n\nUrad bean harvest in Krishnarayapuram farms | Karur news\n📍 கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
+   "prompts": "A group of women farm labourers in colourful cotton sarees harvest urad bean plants by hand in a rain-fed field in Krishnarayapuram union, Karur district. The field is flat open farmland in the Karur countryside, with rows of low green urad bushes bearing dark pods, some plants already uprooted and piled in small bundles on the soil. The workers are bent over the rows, seen from behind and from a distance, one woman lifting a bundle of pod-laden bean plants. Bright morning sun with warm golden light and a clear deep-blue sky with a few clouds. Vivid natural colours: the sarees in magenta, yellow and green against rich green leaves and brown soil, strong light and shadow, crisp detail. Professional DSLR, 35 mm, eye level, the workers and harvested bundles large and in the centre of a clean simple foreground of bean plants. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of freshly harvested urad bean plants lying on a farm field in Karur district: dense clusters of dark green pods, small yellow flowers and ripe brown-black pods on thin stems, the plants gathered into a heap beside a worker's bare feet and a woven basket. Soft natural daylight, a clear bright sky in the blurred background, vivid greens and rich earth tones, sharp detail on the pods and leaves. Professional DSLR, 35 mm, slightly high angle, the bean pile large and in the centre of the frame, the workers only partly visible from behind and out of focus. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-busy-harvesting-groundnut/4405892",
+   "published": "2026-12-17T07:01:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/ce1622170ff7c9f0.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/5902df140d1b346a.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/a57c302f7e74bd33.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/4f602f46e2361437.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "குளித்தலை அருகே பைக் மீது லாரி மோதி கட்டட மேஸ்திரி உயிரிழந்தார்",
-   "english_headline": "Kulithalai: construction mason dies after tipper lorry hits his bike near Melakurappalayam",
-   "category": "Crime & Safety",
-   "location": "Melakurappalayam road, Kulithalai taluk, Karur district",
+   "tamil_headline": "குளித்தலையில் நெடுஞ்சாலை ஆக்கிரமிப்புகள் அகற்றம்: நெரிசல் குறைய வாய்ப்பு",
+   "english_headline": "Encroachments removed from Kulithalai highways; removal ordered by the High Court, Madurai bench, to reduce congestion",
+   "category": "Roads & Transport",
+   "location": "Kulithalai town, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை விபத்து",
+    "cat": "சாலை ஆக்கிரமிப்பு",
     "loc": "குளித்தலை",
-    "hl1": "குளித்தலை அருகே பைக் மீது லாரி மோதி பலி",
-    "hl2": "டாரஸ் லாரி டிரைவர் மீது",
+    "hl1": "குளித்தலையில் ஆக்கிரமிப்புகள் அகற்றம்",
+    "hl2": "போக்குவரத்து நெரிசல்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "திருச்சி - கரூர் தேசிய நெடுஞ்சாலையில் விபத்து",
-       "மேல குறப்பாளையம் பிரிவு சாலையில் திரும்பியபோது மோதல்",
-       "டாரஸ் லாரி பைக் மீது மோதியது"
+       "நெடுஞ்சாலைத் துறையினர் ஆக்கிரமிப்புகளை அகற்றினர்",
+       "சுவர்கள் மற்றும் தடுப்புகள் அகற்றப்பட்டன",
+       "போலீஸ் பாதுகாப்புடன் பொக்லைன் மூலம் பணி"
       ]
      },
      {
-      "title": "யார்?",
+      "title": "எங்கே?",
       "lines": [
-       "கருங்குளப்பள்ளி கிராமத்தைச் சேர்ந்த கட்டட மேஸ்திரி",
-       "கொடுமுடி பகுதியில் கட்டட வேலை செய்து வந்தார்",
-       "தாயைப் பார்க்க பைக்கில் சென்றபோது காயம்"
+       "குளித்தலையிலிருந்து முசிறி செல்லும் நெடுஞ்சாலை",
+       "குளித்தலை நகர்ப் பகுதி, கரூர் - திருச்சி மெயின் ரோடு"
       ]
      },
      {
-      "title": "என்ன ஆனது?",
+      "title": "ஏன்?",
       "lines": [
-       "முதலுதவி அளிக்கப்பட்டு திருச்சிக்கு அழைத்துச் செல்லப்பட்டார்",
-       "வழியில் உயிரிழந்தார்",
-       "போலீசார் சடலத்தைக் கைப்பற்றினர்"
+       "நெரிசலால் அடிக்கடி விபத்து நடந்து வந்தது",
+       "சென்னை உயர்நீதிமன்ற மதுரைக் கிளை உத்தரவு",
+       "ஜனவரி 10க்குள் அறிக்கை தாக்கல் செய்ய அரசுக்கு உத்தரவு"
       ]
      },
      {
-      "title": "போலீசார் நடவடிக்கை",
+      "title": "அதிகாரிகள்",
       "lines": [
-       "டாரஸ் லாரி டிரைவர் மீது வழக்கு பதிவு",
-       "போலீசார் தொடர்ந்து விசாரணை நடத்தி வருகின்றனர்",
-       "மேலும் விவரங்கள் விசாரணைக்குப் பின் தெரியவரும்"
+       "கரூர் கலெக்டர் பிரசன்னா ராமசாமி உத்தரவிட்டார்",
+       "குளித்தலை ஆர்.டி.ஓ. சிவக்குமார் தலைமையில் கூட்டம்",
+       "நெடுஞ்சாலைத் துறை உதவி செயற்பொறியாளர் கணபதி பணியை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "குளித்தலை அருகே பைக் மீது லாரி மோதியதில் கட்டட மேஸ்திரி உயிரிழந்தார். கருங்குளப்பள்ளி கிராமத்தைச் சேர்ந்த குமரவேல் கொடுமுடி பகுதியில் கட்டட வேலை செய்து வந்தார். அவர் தனது தாயைப் பார்ப்பதற்காக குளித்தலை அரசு மருத்துவமனைக்கு பைக்கில் சென்று கொண்டிருந்தார். டிசம்பர் 15ஆம் தேதி மதியம் திருச்சி - கரூர் தேசிய நெடுஞ்சாலையில் மேல குறப்பாளையம் பிரிவு சாலையில் திரும்பியபோது விபத்து நடந்தது. திருச்சியிலிருந்து கரூர் நோக்கி சென்ற டாரஸ் லாரி அவரது பைக் மீது மோதியது. பலத்த காயமடைந்த அவருக்கு குளித்தலை அரசு மருத்துவமனையில் முதலுதவி அளிக்கப்பட்டது. மேல் சிகிச்சைக்காக திருச்சி அரசு மருத்துவமனைக்கு அழைத்துச் செல்லும் வழியில் அவர் உயிரிழந்தார். போலீசார் சடலத்தைக் கைப்பற்றி, டாரஸ் லாரி டிரைவர் மீது வழக்கு பதிவு செய்து விசாரித்து வருகின்றனர். அந்தப் பகுதியில் வாகனம் ஓட்டும் உங்கள் உறவினர்களுக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚛 குளித்தலை அருகே பைக் மீது லாரி மோதி கட்டட மேஸ்திரி உயிரிழப்பு\n🕘 நேரம்: டிசம்பர் 15ஆம் தேதி மதியம்\n📍 இடம்: திருச்சி - கரூர் தேசிய நெடுஞ்சாலை, மேல குறப்பாளையம் பிரிவு சாலை\n👮 நடவடிக்கை: குளித்தலை போலீசார் சடலத்தைக் கைப்பற்றி, டாரஸ் லாரி டிரைவர் மீது வழக்கு பதிவு செய்து விசாரித்து வருகின்றனர்.\n📢 அந்தப் பகுதியில் வாகனம் ஓட்டும் உங்கள் உறவினர்களுக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகுளித்தலை அரசு மருத்துவமனையில் சிகிச்சையில் உள்ள தாயைப் பார்க்கச் சென்ற கட்டட மேஸ்திரி குமரவேல் பைக்கில் சென்றபோது விபத்தில் சிக்கினார். கருங்குளப்பள்ளி கிராமத்தைச் சேர்ந்த இவர் கொடுமுடி பகுதியில் குடும்பத்துடன் தங்கி கட்டட வேலை செய்து வந்தார்.\n\n🚛 திருச்சியிலிருந்து கரூர் நோக்கி சென்ற டாரஸ் லாரி பைக் மீது மோதியது. பலத்த காயமடைந்தவருக்கு குளித்தலை அரசு மருத்துவமனையில் முதலுதவி அளிக்கப்பட்டது. மேல் சிகிச்சைக்காக திருச்சி அரசு மருத்துவமனைக்கு செல்லும் வழியில் உயிரிழந்தார்.\nKulithalai bike accident, lorry driver case | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #சாலை_விபத்து #KarurNews",
-   "prompts": "A police constable in khaki stands beside a damaged red Hero Splendor motorcycle and a large grey crusher tipper lorry parked at an angle on a wide national highway junction at Melakurappalayam, Kulithalai, Karur district, in bright morning sunlight under a clear deep-blue sky. The highway is a wide tarred road with white lane markings, green roadside trees, and a few roadside shops with painted walls in cream and yellow in the background. The motorcycle lies tilted with its front wheel bent, and the lorry's tipper body and big black tyres are clearly visible. Two police officers in khaki uniforms stand at a distance, seen from behind, and a few onlookers in shirts and sarees watch quietly from the far roadside. The mood is calm, respectful and sober, with softer daylight and muted tones while still crisp and sharp. Shot with a professional DSLR, 35 mm lens, at eye level, the lorry and motorcycle large and centred, a clean road surface in the foreground, no visible text or signboards. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the damaged red Hero Splendor motorcycle on the tarred road, its front wheel twisted and handlebars bent, with a grey crusher tipper lorry's large black tyre and steel chassis partly visible at the edge of the frame in bright morning sunlight. Dust and scattered gravel lie on the asphalt, white road lane markings run through the scene, and a low roadside wall with dull yellow paint sits behind. Colours are natural and rich: deep red of the bike, charcoal of the tyres, warm beige of the road, clear blue sky above. The mood is sober and respectful, softer muted tones, sharp fine detail. Professional DSLR, 35 mm, eye level, the motorcycle large and in the centre, a clean foreground of road surface, no readable text, no people in focus. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/construction-worker-killed-as-lorry-hits-bike/4405901",
-   "published": "2026-12-17T07:06:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 52 ('குளித்தலை அடுத்த கருங்குளப்பள்ளி கிராமத்தை சேர்ந்தவர் குமரவே')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "reel_script": "குளித்தலையில் நெடுஞ்சாலை ஆக்கிரமிப்புகள் அகற்றப்பட்டுள்ளன. நெடுஞ்சாலைத் துறையினர் போலீஸ் பாதுகாப்புடன் பொக்லைன் இயந்திரம் மூலம் இப்பணியை மேற்கொண்டனர். குளித்தலையிலிருந்து முசிறி செல்லும் நெடுஞ்சாலையிலும், குளித்தலை நகர்ப் பகுதியில் கரூர் - திருச்சி மெயின் ரோட்டிலும் ஆக்கிரமித்துக் கட்டப்பட்டிருந்த சுவர்களும் தடுப்புகளும் அகற்றப்பட்டன. குளித்தலை நகராட்சிக்குட்பட்ட நெடுஞ்சாலைகளில் போக்குவரத்து நெரிசலால் அடிக்கடி விபத்துகள் நடந்து வந்தன. இதையடுத்து சென்னை உயர்நீதிமன்ற மதுரைக் கிளை பொதுநல வழக்கில் கடந்த மாதம் தீர்ப்பளித்தது. ஜனவரி 10க்குள் தமிழகத்தின் அனைத்து நெடுஞ்சாலைகளிலும் உள்ள ஆக்கிரமிப்புகளை அகற்றி அறிக்கை தாக்கல் செய்ய அரசுக்கு உத்தரவிட்டது. கரூர் கலெக்டர் பிரசன்னா ராமசாமி நேரில் ஆய்வு செய்து, புதன்கிழமை ஆக்கிரமிப்புகளை அகற்ற உத்தரவிட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 குளித்தலையில் நெடுஞ்சாலை ஆக்கிரமிப்புகள் அகற்றம்\n📍 இடம்: குளித்தலையிலிருந்து முசிறி செல்லும் நெடுஞ்சாலை, குளித்தலை நகர்ப் பகுதியில் கரூர் - திருச்சி மெயின் ரோடு\n👮 நடவடிக்கை: ஆக்கிரமித்துக் கட்டப்பட்டிருந்த சுவர்கள், தடுப்புகள் அனைத்தும் அகற்றம்\n\n📰 முழு விவரம்:\nகுளித்தலை நகராட்சிக்குட்பட்ட நெடுஞ்சாலைகளில் போக்குவரத்து நெரிசலால் அடிக்கடி விபத்துகள் நடந்து வந்தன. இதையடுத்து, சென்னை உயர்நீதிமன்ற மதுரைக் கிளை பொதுநல வழக்கில் கடந்த மாதம் தீர்ப்பளித்து, ஜனவரி 10க்குள் தமிழகத்தின் அனைத்து நெடுஞ்சாலைகளிலும் உள்ள ஆக்கிரமிப்புகளை அகற்றி அறிக்கை தாக்கல் செய்ய அரசுக்கு உத்தரவிட்டது.\nகரூர் கலெக்டர் பிரசன்னா ராமசாமி கடந்த வாரம் நேரில் ஆய்வு செய்தார். பின்னர் குளித்தலை ஆர்.டி.ஓ. சிவக்குமார் தலைமையில் அதிகாரிகள் கூட்டம் நடைபெற்றது. கலெக்டர் அலுவலகக் கூட்டத்தில் புதன்கிழமை ஆக்கிரமிப்புகளை அகற்ற கலெக்டர் உத்தரவிட்டார்.\nநெடுஞ்சாலைத் துறை உதவி செயற்பொறியாளர் கணபதி தலைமையில், உதவி பொறியாளர் ஜெயபால், ஆர்.ஐ. சேகர் முன்னிலையில் போலீஸ் பாதுகாப்புடன் பொக்லைன் இயந்திரம் மூலம் பணி நடைபெற்றது.\n\nKulithalai highway encroachments removed | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A yellow JCB excavator breaks down an illegally built concrete boundary wall along the Karur-Trichy main road in Kulithalai town, as highways department officials and police in khaki stand watching at a safe distance. The scene is a busy two-lane tarred town highway lined with shop fronts, painted compound walls and a few green trees, with two-wheelers and a red-and-white town bus passing by on the road. Officials in shirts and trousers and police in khaki stand at the roadside, seen from behind and far away, while the excavator's bucket lifts a chunk of grey concrete into the air. Bright morning sun casts strong shadows across the warm-toned road and the rich colours of the shop facades, with a clear deep-blue sky and a few clouds above. Photographed with a professional DSLR, 35 mm lens, at eye level, the excavator large and central in the frame with a clean, simple foreground of road surface. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of heaps of broken grey concrete blocks, rubble and cut barrier pieces piled on the edge of a town highway in Kulithalai, the debris of the encroachment removal drive. In the background a yellow excavator arm is partly visible, and a few policemen in khaki stand at the roadside. Bright warm sunlight, strong shadows and crisp texture on the broken concrete, with a clear blue sky above. Vivid natural colours in the surrounding painted shop walls and green roadside trees. Photographed with a professional DSLR, 35 mm lens, slightly high angle, the rubble large and central in the frame with a clean foreground of tarmac. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/traffic-congestion-removal/4405888",
+   "published": "2026-12-17T06:59:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/256064410224283d.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/864d85c42018cb24.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கூடலூர் நகராட்சி தலைவர் ரூ.12 லட்சம் லஞ்சம் வாங்கியதாக கைது",
-   "english_headline": "Koodalur municipal chairman arrested for allegedly taking Rs 12 lakh bribe, Coimbatore district",
-   "category": "Crime & Safety",
-   "location": "Koodalur municipality near Periyanaickenpalayam, Coimbatore district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "லஞ்ச வழக்கு",
-    "loc": "கூடலூர் நகராட்சி",
-    "hl1": "கூடலூர் நகராட்சி தலைவர் கைது",
-    "hl2": "ரூ.12 லட்சம் லஞ்சம் புகார்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "ரியல் எஸ்டேட் பிரமுகரிடம் ரூ.12 லட்சம் லஞ்சம் கேட்டதாக",
-       "திமுக நகராட்சி தலைவர் அறிவரசு, கைது",
-       "பிட்டர் வேலாயுதம் ஆகியோரும் கைது"
-      ]
-     },
-     {
-      "title": "எப்படி",
-      "lines": [
-       "ரூ.2 லட்சம் பணத்தை அலுவலகம் அருகே பெற்றபோது பிடிபட்டார்",
-       "லஞ்ச ஒழிப்பு போலீசார் கையும் களவுமாகப் பிடித்தனர்",
-       "நகராட்சி அலுவலகத்தில் சோதனை; ஆவணங்கள் கைப்பற்றப்பட்டன"
-      ]
-     },
-     {
-      "title": "பின்னணி",
-      "lines": [
-       "திட்ட அனுமதிக்கான கோப்புகள் நிறுத்தி வைக்கப்பட்டதாக புகார்",
-       "மேலும் ரூ.5 லட்சம் கேட்டதாக கூறப்படுகிறது",
-       "அனுமதி ரத்து செய்யப்படும் என மிரட்டியதாக புகார்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கோவை கூடலூர் நகராட்சி தலைவர் ரூ.12 லட்சம் லஞ்சம் வாங்கியதாக கைது செய்யப்பட்டார். பெரியநாயக்கன்பாளையம் அருகே ரியல் எஸ்டேட் பிரமுகர் பரமேஸ்வரனிடம் லஞ்சம் கேட்கப்பட்டதாக புகார் எழுந்தது. திமுக நகராட்சி தலைவர் அறிவரசு, மற்றும் பிட்டர் வேலாயுதம் ஆகியோர் கைது செய்யப்பட்டனர். திட்ட அனுமதிக்கான கோப்புகளை நிறுத்தி வைத்து, மேலும் ரூ.5 லட்சம் கேட்டதாக புகாரில் கூறப்பட்டுள்ளது. பரமேஸ்வரன் லஞ்ச ஒழிப்பு போலீசில் புகார் அளித்தார். ரூ.2 லட்சம் பணத்தை அலுவலகம் அருகே பெற்றபோது வேலாயுதம் கையும் களவுமாகப் பிடிபட்டார். அவர் அளித்த தகவலின் அடிப்படையில் அறிவரசு கைது செய்யப்பட்டார். நகராட்சி அலுவலகத்தில் சோதனை நடத்தி முக்கிய ஆவணங்கள் கைப்பற்றப்பட்டன. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚖️ கூடலூர் நகராட்சி தலைவர் ரூ.12 லட்சம் லஞ்சம் வாங்கியதாக கைது\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n\n📰 முழு விவரம்:\nகோவை மாவட்டம், பெரியநாயக்கன்பாளையம் அருகே உள்ள கூடலூர் நகராட்சியில் ரியல் எஸ்டேட் பிரமுகரிடம் ரூ.12 லட்சம் லஞ்சம் பெற்றதாக, திமுக நகராட்சி தலைவர் அறிவரசு, பிட்டர் வேலாயுதம் ஆகியோர் கைது செய்யப்பட்டனர். இது லஞ்சம் வாங்கியதாகக் கூறப்படும் குற்றச்சாட்டு; வழக்கு விசாரணையில் உள்ளது.\nரியல் எஸ்டேட் தொழில் செய்யும் பரமேஸ்வரன், 2024ஆம் ஆண்டு ஒரு ஏக்கர் நிலத்தை வாங்கி, டி.டி.சி.பி. திட்ட அனுமதி கோரி இணையவழியில் விண்ணப்பித்தார். அப்போது ரூ.10 லட்சம் லஞ்சம் கொடுத்ததாக அவர் தெரிவித்துள்ளார். 2025ஆம் ஆண்டு முழுவதும் எந்த முன்னேற்றமும் இல்லை. பிப்ரவரி 2026இல் டி.டி.சி.பி. அனுமதி கிடைத்தது.\nஉள்ளாட்சி அனுமதிக்காக கோப்புகள் நகராட்சிக்கு அனுப்பப்பட்டன. ஆனால் அனுமதி தராமல் கோப்புகளை நிறுத்தி வைத்ததாகப் புகார். அறிவரசின் அறிவுறுத்தலின்படி, மேலும் ரூ.5 லட்சம் கொடுத்தால் மட்டுமே மனைப் பிரிவு அனுமதி என வேலாயுதம் கூறியதாகப் புகார். பதவிக்காலம் முடிய இரண்டு மாதங்களே உள்ளதால் உடனே பணம் தர வேண்டும்; இல்லையேல் அனுமதி ரத்து என மிரட்டியதாகவும் கூறப்படுகிறது.\nலஞ்சம் தர விரும்பாத பரமேஸ்வரன் லஞ்ச ஒழிப்பு போலீசில் புகார் அளித்தார். முதல் கட்டமாக ரூ.2 லட்சத்துடன் நகராட்சி அலுவலகம் சென்றபோது, அலுவலகத்திலிருந்து 200 மீட்டர் தொலைவில் வேலாயுதம் அப்பணத்தைப் பெற்றார். லஞ்ச ஒழிப்புத் துறை டி.எஸ்.பி. இம்மானுவேல் தலைமையிலான போலீசார் அவரைக் கையும் களவுமாகப் பிடித்தனர். அவரது தகவலின் அடிப்படையில் அறிவரசு கைது செய்யப்பட்டார். நகராட்சி அலுவலகத்தில் சோதனை நடத்தி முக்கிய ஆவணங்கள் கைப்பற்றப்பட்டன.\n\nKoodalur municipal chairman arrested for bribe | Karur 360 news\n📍 கூடலூர், பெரியநாயக்கன்பாளையம் அருகே, கோவை மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Coimbatore #KarurNews #கோவை #லஞ்சம்",
-   "prompts": "A group of anti-corruption police in khaki uniforms walk out of a government municipal office building in Koodalur, carrying seized official files and documents in cardboard boxes. The office is a plain two-storey government block with a tiled roof, cream-painted walls and a wide open entrance with steps. A white government jeep and a parked two-wheeler stand in front, and a few municipal staff stand at a distance near the gate. The men in khaki are seen from behind and at a distance, with their faces not visible. Bright morning sun with clear deep-blue sky and a few clouds lights the scene, giving strong light and shadow on the cream walls and the green potted plants beside the steps. The colours are vivid but natural: the khaki uniforms, the bright cream and terracotta tones of the building, the green trees behind. The mood is serious and calm. Shot as a professional DSLR photo, 35 mm, at eye level, with the building and the police group large and centred, and a clean simple foreground of the paved road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden table inside a government office, with stacks of Rs 2000 and Rs 500 cash bundles tied with rubber bands laid out beside a pile of official files with thick brown cardboard covers and loose papers. A khaki sleeve of an anti-corruption police officer is visible at the edge of the frame, while the rest of the room is softly blurred. Warm light from a window falls across the table, creating rich highlights on the cash and the paper, with deep shadows in the corners. The colours are natural and vivid: the pale green and pink of the notes, the brown files, the white paper and the wooden grain of the table. The mood is calm and factual. Professional DSLR photo, 35 mm, shot slightly high, with the cash and files large and in the centre of the frame and a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/dmk-municipal-president-arrested-who-took-bribe-of-rs-12-lakh/4405904",
-   "published": "2026-12-17T07:08:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 55 ('கோவை மாவட்டம், பெரிய நாயக்கன்பாளையம் அருகே கூடலூர் நகராட்சிய')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/0b90576cd50b0178.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/51fd0de48a40ba2c.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/925643da803fb419.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/a2242b41df1f7b30.jpg#ai"
    ]
   }
  ]
