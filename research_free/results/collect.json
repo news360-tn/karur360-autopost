@@ -3,39 +3,30 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/entrepreneurship-training-camp-on-home-textile-export/4405895",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/government-agricultural-college-holds-rally-on-soil-fertility/4405885",
-  "manual link added: https://www.dinakaran.com/district/karur/karur-171226-1",
-  "candidate filter: collected=3",
-  "to write: 3 Karur district candidates (max 3 stories)",
-  "round: top 3 of 3 candidates",
-  "candidates waiting: 3 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/district/karur/karur-171226-1",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/appeal-for-lighting-in-parks/4405890",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-public-petitioned-at-the-nallur-police-station/4405891",
+  "candidate filter: collected=2",
+  "to write: 2 Karur district candidates (max 2 stories)",
+  "round: top 2 of 2 candidates",
+  "candidates waiting: 2 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "carousel news (low-interest): wide picture for 'Awareness rally on soil health held in U'",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min",
-  "filed: 3 Karur district stories (target 3), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 75 min",
+  "filed: 2 Karur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
@@ -46,43 +37,23 @@
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21960 tokens, model takes 4096 - not sent",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
-  "too large for groq/allam-2-7b - skipped for 30 min",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
   "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
   "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21365 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -90,187 +61,123 @@
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "உப்பிடமங்கலத்தில் மண் வளம் குறித்த விழிப்புணர்வு பேரணி",
-   "english_headline": "Awareness rally on soil health held in Uppidamangalam on World Soil Day by Karur Government Agricultural College",
-   "category": "Weather & Agriculture",
-   "location": "Uppidamangalam, Karur district",
+   "tamil_headline": "அரவக்குறிச்சியில் பூங்காக்களில் மின்விளக்கு அமைக்க பொதுமக்கள் கோரிக்கை",
+   "english_headline": "Aravakurichi residents urge street lights in three parks over snake fear at night",
+   "category": "Civic Issues",
+   "location": "Aravakurichi, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மண் வளம்",
-    "loc": "உப்பிடமங்கலம்",
-    "hl1": "உப்பிடமங்கலத்தில் மண் வளப் பேரணி",
-    "hl2": "உலக மண் தினத்தையொட்டி",
+    "cat": "பொதுமக்கள் கோரிக்கை",
+    "loc": "அரவக்குறிச்சி",
+    "hl1": "அரவக்குறிச்சி மின்விளக்கு கோரிக்கை",
+    "hl2": "விஷ ஜந்துக்கள் நடமாட்டம்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "எங்கே?",
       "lines": [
-       "கரூர் அரசு வேளாண்மை கல்லூரி சார்பில் பேரணி",
-       "உலக மண் தினத்தையொட்டி நடைபெற்றது",
-       "உப்பிடமங்கலத்தில் விழிப்புணர்வு பேரணி"
+       "அரவக்குறிச்சியில் பொன் நகர், பாவா நகர், ஜீவா நகர் பகுதியில்",
+       "இரவு நேரங்களில் குழந்தைகளுடன் பொதுமக்கள் நடைபயிற்சி"
       ]
      },
      {
-      "title": "என்ன",
+      "title": "என்ன பிரச்சினை?",
       "lines": [
-       "மண்ணின் முக்கியத்துவம், மண் வள பாதுகாப்பு",
-       "மண் பரிசோதனை, இயற்கை உரப் பயன்பாடு",
-       "மண் அரிப்பைக் கட்டுப்படுத்துதல்"
+       "பூங்காக்களில் சோலார் மின் விளக்கு பொருத்தப்பட்டுள்ளது",
+       "போதிய வெளிச்சம் இல்லை என பொதுமக்கள் கூறுகின்றனர்",
+       "விஷ ஜந்துக்களின் நடமாட்டம் காணப்படுகிறது"
       ]
      },
      {
-      "title": "யார் பங்கேற்றனர்?",
+      "title": "பொதுமக்கள்",
       "lines": [
-       "கல்லூரி மாணவ, மாணவியர் அட்டைகளை எடுத்துச் சென்றனர்",
-       "கல்லூரி மாணவியர் பங்கேற்றனர்",
-       "உப்பிடமங்கலம் பகுதி விவசாயிகளும் பங்கேற்றனர்"
+       "பூங்காக்களில் அதிக வெளிச்சம் தரும் மின் விளக்குகள் அமைக்க",
+       "குழந்தைகளை விஷ ஜந்துக்கள் தீண்ட வாய்ப்பு உள்ளது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "உப்பிடமங்கலத்தில் மண் வளம் குறித்த விழிப்புணர்வுப் பேரணி நடைபெற்றது. கரூர் அரசு வேளாண்மை கல்லூரி சார்பில் உலக மண் தினத்தையொட்டி இந்தப் பேரணி நடந்தது. மண்ணின் முக்கியத்துவம், மண் வள பாதுகாப்பு, நிலையான வேளாண்மையின் அவசியம் குறித்து விழிப்புணர்வு ஏற்படுத்தப்பட்டது. மண் பரிசோதனை, இயற்கை உரங்களின் பயன்பாடு, சமச்சீர் உர மேலாண்மை பற்றியும் விளக்கப்பட்டது. மண் அரிப்பைக் கட்டுப்படுத்துவது குறித்த வாசகங்கள் அடங்கிய அட்டைகளை மாணவ, மாணவியர் எடுத்துச் சென்றனர். கல்லூரி மாணவியரும் உப்பிடமங்கலம் பகுதி விவசாயிகளும் பேரணியில் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌱 உப்பிடமங்கலத்தில் மண் வளம் குறித்த விழிப்புணர்வுப் பேரணி\n\n📰 முழு விவரம்:\nகரூர் அரசு வேளாண்மை கல்லூரி சார்பில், உலக மண் தினத்தையொட்டி உப்பிடமங்கலத்தில் விழிப்புணர்வுப் பேரணி நடைபெற்றது. மண்ணின் முக்கியத்துவம், மண் வள பாதுகாப்பு, நிலையான வேளாண்மையின் அவசியம், மண் பரிசோதனை, இயற்கை உரங்களின் பயன்பாடு, சமச்சீர் உர மேலாண்மை, மண் அரிப்பைக் கட்டுப்படுத்துதல் ஆகியவை குறித்த வாசகங்கள் அடங்கிய அட்டைகளை மாணவ, மாணவியர் எடுத்துச் சென்றனர். கரூர் அரசு வேளாண்மை கல்லூரி மாணவியர் மற்றும் உப்பிடமங்கலம் பகுதி விவசாயிகள் பேரணியில் பங்கேற்றனர்.\n\nSoil health awareness rally in Uppidamangalam, Karur | Karur news\n📍 உப்பிடமங்கலம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Uppidamangalam #KarurNews #கரூர்",
-   "prompts": "A rally of Government Agricultural College students and local farmers walks along a village road in Uppidamangalam, Karur district, on World Soil Day. In the centre, a group of young college students in simple shirts and salwar carry large placards with blank painted boards held high, their backs turned toward the camera and the message surfaces hidden. Farmers in white shirts and veshti walk alongside, some with a cloth towel on the shoulder. Brown and green paddy fields and a few banana trees stretch on both sides of the narrow tar road, low tiled-roof houses in the background. The scene is bright morning sun with warm golden light, clear deep-blue sky with a few white clouds, rich natural greens and earthy browns, vivid but natural colours, crisp detail. Shot with a professional DSLR, 35 mm lens, eye level, the group large and centred, a clean simple foreground of the road edge. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/government-agricultural-college-holds-rally-on-soil-fertility/4405885",
-   "published": "2026-12-17T06:57:00+05:30",
+   "reel_script": "அரவக்குறிச்சியில் மூன்று பூங்காக்களில் போதிய வெளிச்சம் இல்லை. பொன் நகர், பாவா நகர் மற்றும் ஜீவா நகர் பகுதிகளில் மூன்று பூங்காக்கள் செயல்பட்டு வருகின்றன. பள்ளிக் குழந்தைகள், பெற்றோர் மற்றும் பொதுமக்கள் இரவு நேரங்களில் நடைபயிற்சி மேற்கொள்வது வழக்கம். பூங்காக்களில் சோலார் மின் விளக்கு பொருத்தப்பட்டுள்ளது. ஆனால் போதிய வெளிச்சம் இல்லை என பொதுமக்கள் கூறுகின்றனர். மேலும் விஷ ஜந்துக்களின் நடமாட்டம் அதிகம் காணப்படுவதால் குழந்தைகளை தீண்ட வாய்ப்பு உள்ளது. எனவே அதிக வெளிச்சம் தரும் மின் விளக்குகள் அமைத்துத் தர பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌙 அரவக்குறிச்சி பூங்காக்களில் மின்விளக்கு வேண்டும் என கோரிக்கை\n\n📰 முழு விவரம்:\nஅரவக்குறிச்சியில் பொன் நகர், பாவா நகர் மற்றும் ஜீவா நகர் பகுதிகளில் மூன்று பூங்காக்கள் செயல்பட்டு வருகின்றன. பள்ளிக் குழந்தைகள், பெற்றோர் மற்றும் பொதுமக்கள் மன உளைச்சல் மற்றும் உடல் சோர்வைப் போக்க, இரவு நேரங்களில் குழந்தைகளை விளையாட விட்டு நடைபயிற்சி மேற்கொள்வது வழக்கம்.\nபூங்காக்களில் சோலார் மின் விளக்கு பொருத்தப்பட்டுள்ளதால் போதிய வெளிச்சம் இல்லை என பொதுமக்கள் கூறுகின்றனர். இரவில் விஷ ஜந்துக்களின் நடமாட்டம் காணப்படுவதால் குழந்தைகளை தீண்ட வாய்ப்பு உள்ளது. எனவே அதிக வெளிச்சம் தரும் மின் விளக்குகளை அமைத்துத் தர பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\nAravakurichi park lights demand | Karur news\n📍 அரவக்குறிச்சி, கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
+   "prompts": "A row of residents walks along the paved path of a neighbourhood park in Aravakurichi as dusk falls, with a few parents seen from behind watching children play on a swing in the background. Tall green trees and a low boundary wall line the park, and a solar-powered lamp post with a small solar panel on top stands at the centre of the path, its light looking weak against the darkening sky. The place is a typical Tamil Nadu town park with concrete benches and patches of grass, and a few two-wheelers are parked at the edge outside. The light is soft warm golden-hour dusk fading into deep blue, with a clear sky and a few clouds. Colours are rich and natural: the green of the trees, the red and yellow of the children's play equipment, and the warm glow of the lamp. Calm, slightly serious mood, showing the need for better lighting. Shot on a professional DSLR, 35 mm, at eye level, with the lamp post large and in the centre and a clean simple foreground of paved path. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the solar lamp post in the park, its small solar panel angled toward the sky and its dim bulb barely lit as the evening darkens. Behind it, the grass and low bushes of the park edge are softly blurred, with dark shadows creeping across the paved ground. The surface of the lamp post is weathered concrete and metal, and a few dry leaves lie on the path beside the base. The light is dusk blue and warm, with strong contrast between the faintly glowing lamp and the shadowed foliage. Colours are vivid but natural: the green leaves, grey concrete and the warm yellow of the small light. The mood is calm and serious, conveying concern for safety at night. Shot on a professional DSLR, 35 mm, at slightly low angle, with the lamp post large and in the centre and a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/appeal-for-lighting-in-parks/4405890",
+   "published": "2026-12-17T07:00:00+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "carousel news - free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/29e18c962087a618.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797520047/karur360/xdstspyof7pap0yrbmby.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797520051/karur360/fv8hikkla88jv8p5aipu.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரியில் வீட்டு உபயோக ஜவுளி ஏற்றுமதி பயிற்சி முகாம்",
-   "english_headline": "Export training camp on home textiles held at Karur Valluvar College of Science and Management",
-   "category": "Business & Prices",
-   "location": "Karur Valluvar College of Science and Management, Karur, Karur district",
+   "tamil_headline": "குளித்தலை அருகே நல்லூர் பஞ்., அலுவலகத்தில் பொதுமக்கள் மனு வழங்கல்",
+   "english_headline": "Public submit petitions at Nallur Panchayat office near Kulithalai ahead of Collector's camp closing on 23rd",
+   "category": "Government & Services",
+   "location": "Nallur Panchayat office, near Kulithalai, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "தொழில் பயிற்சி",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் ஜவுளி ஏற்றுமதி பயிற்சி முகாம்",
-    "hl2": "72 பேர் பங்கேற்பு",
-    "slides": [
-     {
-      "title": "என்ன நிகழ்ச்சி?",
-      "lines": [
-       "ஜவுளி ஏற்றுமதியில் தொழில்முனைவோர் வளர்ச்சி பயிற்சி முகாம்",
-       "மத்திய அரசின் டெக்ஸ்டைல்ஸ் கமிட்டி சார்பில் நடந்தது",
-       "கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரியில்"
-      ]
-     },
-     {
-      "title": "யார் பேசினார்?",
-      "lines": [
-       "டெக்ஸ்டைல்ஸ் கமிட்டி தர நிர்ணய அலுவலர் கவுரிசங்கர் தலைமை",
-       "தொழில்முனைவோரை ஊக்குவிக்கும் அவசியம் பற்றி பேசினார்",
-       "வளரும் வணிக வாய்ப்புகளை பயன்படுத்த அழைப்பு"
-      ]
-     },
-     {
-      "title": "என்ன விளக்கம்?",
-      "lines": [
-       "மத்திய அரசின் ஏற்றுமதி ஊக்குவிப்பு திட்டங்கள் விளக்கம்",
-       "அந்நிய செலாவணி, புதிய வேலைவாய்ப்புகள் பற்றி விளக்கம்",
-       "பொருளாதார வளர்ச்சியில் ஏற்றுமதியின் பங்கு விளக்கம்"
-      ]
-     },
-     {
-      "title": "பங்கேற்பாளர்கள்",
-      "lines": [
-       "ஏற்றுமதியாளர், உற்பத்தியாளர், கல்லூரி மாணவர்கள் உட்பட <b>72 பேர்</b>",
-       "டெக்ஸ்டைல்ஸ் கமிட்டி கரூர் அலுவலக பொறுப்பாளர் பாலாஜி"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கரூரில் வீட்டு உபயோக ஜவுளி ஏற்றுமதி குறித்த பயிற்சி முகாம் நடைபெற்றது. கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரியில் மத்திய அரசின் டெக்ஸ்டைல்ஸ் கமிட்டி சார்பில் இந்தப் பயிற்சி நடந்தது. தொழில்முனைவோர் வளர்ச்சி மற்றும் உலகளாவிய வணிக வாய்ப்பு என்ற தலைப்பில் இது நடைபெற்றது. டெக்ஸ்டைல்ஸ் கமிட்டி தர நிர்ணய அலுவலர் கவுரிசங்கர் தலைமை வகித்துப் பேசினார். தொழில்முனைவோரை ஊக்குவிப்பதன் அவசியம் குறித்து அவர் கூறினார். உள்நாட்டு உற்பத்தியாளர்கள், வணிகர்கள், மாணவர்கள் வளர்ந்து வரும் வணிக வாய்ப்புகளைப் பயன்படுத்த வேண்டும் என்றார். மத்திய அரசின் ஏற்றுமதி ஊக்குவிப்பு திட்டங்கள் குறித்து விரிவாக விளக்கப்பட்டது. அந்நிய செலாவணி ஈட்டுதல், புதிய வேலைவாய்ப்புகள் உருவாக்குதல் பற்றியும் விளக்கம் அளிக்கப்பட்டது. இந்திய பொருளாதார வளர்ச்சியில் ஏற்றுமதியின் பங்கு குறித்தும் பேசப்பட்டது. ஏற்றுமதியாளர்கள், உற்பத்தியாளர்கள், கல்லூரி மாணவர்கள் உட்பட மொத்தம் 72 பேர் கலந்துகொண்டனர். டெக்ஸ்டைல்ஸ் கமிட்டியின் கரூர் அலுவலக பொறுப்பாளர் பாலாஜி உள்ளிட்ட பலரும் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🧵 கரூரில் வீட்டு உபயோக ஜவுளி ஏற்றுமதி பயிற்சி முகாம்: 72 பேர் பங்கேற்பு\n📢 மாணவர்களின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரியில், மத்திய அரசின் டெக்ஸ்டைல்ஸ் கமிட்டி சார்பில் 'தொழில்முனைவோர் மேம்பாடு மற்றும் உலகளாவிய வணிக வாய்ப்புகள்' என்ற தலைப்பில் வீட்டு உபயோக ஜவுளிப் பொருட்கள் ஏற்றுமதி குறித்த பயிற்சி முகாம் நடைபெற்றது.\nடெக்ஸ்டைல்ஸ் கமிட்டி தர நிர்ணய அலுவலர் கவுரிசங்கர் தலைமை வகித்துப் பேசினார். தொழில்முனைவோரை ஊக்குவிப்பதன் அவசியம், உள்நாட்டு உற்பத்தியாளர்கள், வணிகர்கள், மாணவர்கள் வளர்ந்து வரும் வணிக வாய்ப்புகளைப் பயன்படுத்த வேண்டியதன் முக்கியத்துவம் குறித்துக் கூறினார்.\nமத்திய அரசின் ஏற்றுமதி ஊக்குவிப்புத் திட்டங்கள், அந்நிய செலாவணி ஈட்டுதல், புதிய வேலைவாய்ப்புகள் உருவாக்குதல், இந்திய பொருளாதார வளர்ச்சியில் ஏற்றுமதியின் பங்கு ஆகியவை குறித்து விரிவான விளக்கம் அளிக்கப்பட்டது.\nஏற்றுமதியாளர்கள், உற்பத்தியாளர்கள், கல்லூரி மாணவர்கள் உட்பட மொத்தம் 72 பேர் கலந்துகொண்டனர். டெக்ஸ்டைல்ஸ் கமிட்டியின் கரூர் அலுவலக பொறுப்பாளர் பாலாஜி உள்ளிட்ட பலர் பங்கேற்றனர்.\n\nKarur home textile export training camp | Karur news\n📍 கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரி, கரூர் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Textiles",
-   "prompts": "A Textiles Committee officer addresses a seminar hall at Karur Valluvar College of Science and Management, with a row of exporters, manufacturers and college students seated in neat rows of chairs facing a wooden dais. The hall is a bright, spacious lecture room in a two-storey college block in Karur town, with white walls, large windows letting in warm morning sunlight, and a projection screen behind the speaker. Seen from the back of the hall at eye level, the audience in colourful sarees, cotton shirts and students' clothes fills the lower frame, while the speaker stands in a light-coloured shirt at the centre of the dais near a table with a glass of water and a garland. Vivid, natural colours: green potted plants by the windows, saffron and blue sarees, polished wooden floor, crisp detail and strong light with soft shadows. Professional DSLR, 35 mm lens, eye level, the main subject large in the centre, clean simple foreground of empty chairs. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a display table at the college seminar hall in Karur, neatly stacked home textile products - folded cotton bed sheets in bright blues, reds and yellows, plush towels and printed cushion covers - arranged in front of rows of empty chairs. The table sits on a polished wooden stage in a bright college lecture hall with white walls, warm daytime light falling through tall windows and casting soft shadows across the fabric folds. The textiles show rich, vivid colours and visible weave texture, emphasising the export products that the training camp is about. Sharp focus on the fabrics in the centre of the frame, slightly blurred seating rows behind, a clean wooden foreground edge. Professional DSLR, 35 mm lens, slightly high angle, natural colours, crisp and detailed. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/entrepreneurship-training-camp-on-home-textile-export/4405895",
-   "published": "2026-12-17T07:02:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slide 4 line 1 longer than 60 characters",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261217/07924df17c98e20a.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797515613/karur360/dkblkclhatipn76suxqg.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கிருஷ்ணராயபுரம் அருகே லாலாப்பேட்டை சுரங்கப்பாதை: மேற்கூரை பணியை மார்ச்சுக்குள் முடிக்க உத்தரவு",
-   "english_headline": "Lalapettai subway near Krishnarayapuram: officer orders roof work to finish by March, asks contractor to stop water pooling",
-   "category": "Roads & Transport",
-   "location": "Lalapettai, Krishnarayapuram, Karur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சாலை பணி",
-    "loc": "லாலாப்பேட்டை, கிருஷ்ணராயபுரம்",
-    "hl1": "லாலாப்பேட்டை சுரங்கப்பாதை பணி ஆய்வு",
-    "hl2": "மேற்கூரை பணி மார்ச்சுக்குள்",
+    "cat": "மக்கள் தொடர்பு முகாம்",
+    "loc": "நல்லூர் பஞ்சாயத்து, குளித்தலை",
+    "hl1": "நல்லூரில் பொதுமக்கள் மனு வழங்கல்",
+    "hl2": "23ல் கலெக்டர் முகாம் நிறைவு",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "லாலாப்பேட்டை ரயில்வே சுரங்கப்பாதையை சேலம் கோட்ட கூடுதல்",
-       "விபத்து ஒத்திகை நிகழ்ச்சிக்கு வந்தபோது இந்த ஆய்வு நடந்தது",
-       "சுரங்கப்பாதையில் பஸ் சென்று திரும்பும் வகையில்"
+       "குளித்தலை அருகே நல்லூர் பஞ்., அலுவலக வளாகத்தில் பொதுமக்கள்",
+       "டிசம்பர் 16 காலை நடந்தது",
+       "பல்வேறு கோரிக்கை மனுக்கள் வழங்கப்பட்டன"
       ]
      },
      {
-      "title": "தண்ணீர் தேக்கம்",
+      "title": "யார் முன்னிலையில்?",
       "lines": [
-       "சுரங்கப்பாதையில் தண்ணீர் தேங்கி நின்றது",
-       "தண்ணீர் தேங்காமல் பார்க்கவும், சுத்தமாகப் பராமரிக்கவும்",
-       "மேற்கூரை அமைக்கும் பணி பல மாதங்களாகக் கிடப்பில் இருந்தது"
+       "தாசில்தார் மதிவாணன் தலைமையில் நடைபெற்றது",
+       "துணை தாசில்தார் நெப்போலியன், ஆர்.ஐ. முருகன் முன்னிலை",
+       "பஞ்., செயலாளர் மதி, வி.ஏ.ஓ. முனுசாமி முன்னிலை"
       ]
      },
      {
-      "title": "அடுத்த நடவடிக்கை",
+      "title": "அடுத்தது என்ன?",
       "lines": [
-       "மேற்கூரை அமைக்கும் பணியை மார்ச் மாதத்திற்குள் விரைந்து",
-       "பொதுமக்கள் நடந்து செல்ல நடைபாலம் அமைக்கும் திட்டம் உள்ளது",
-       "திட்டம் விரைந்து செயல்படுத்தப்படும் என அதிகாரி தெரிவித்தார்"
+       "வரும் <b>23</b>ஆம் தேதி கலெக்டரின் மக்கள் தொடர்பு முகாம்",
+       "அதே நல்லூர் பஞ்., அலுவலக வளாகத்தில் நடைபெற உள்ளது",
+       "பொதுமக்கள் தங்கள் கோரிக்கைகளை அளிக்கலாம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "லாலாப்பேட்டை ரயில்வே சுரங்கப்பாதையில் மேற்கூரை அமைக்கும் பணியை மார்ச் மாதத்திற்குள் முடிக்க உத்தரவிடப்பட்டுள்ளது. கிருஷ்ணராயபுரம் அருகே உள்ள இந்தச் சுரங்கப்பாதையை சேலம் ரயில்வே கோட்ட கூடுதல் மேலாளர் சரவணன் நேரில் ஆய்வு செய்தார். அவர் லாலாப்பேட்டையில் நடந்த விபத்து ஒத்திகை நிகழ்ச்சிக்கு வந்தபோது இந்த ஆய்வு நடந்தது. பஸ் சென்று திரும்பும் வகையில் சுரங்கப்பாதை அகலப்படுத்தும் பணி ஏற்கெனவே முடிந்துள்ளது. ஆனால் மேற்கூரை அமைக்கும் பணி பல மாதங்களாகக் கிடப்பில் இருந்தது. சுரங்கப்பாதையில் தண்ணீர் தேங்கி நிற்பதைக் கண்ட அதிகாரி, தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளவும், சுரங்கப்பாதையைச் சுத்தமாகப் பராமரிக்கவும் கட்டுமான ஒப்பந்தக்காரரிடம் வலியுறுத்தினார். பொதுமக்கள் நடந்து செல்ல நடைபாலம் அமைக்கும் திட்டம் உள்ளதாகவும், அது விரைந்து செயல்படுத்தப்படும் எனவும் அவர் தெரிவித்தார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚆 லாலாப்பேட்டை சுரங்கப்பாதை மேற்கூரை பணியை மார்ச்சுக்குள் முடிக்க உத்தரவு\n🗓️ லாலாப்பேட்டையில் நடந்த விபத்து ஒத்திகை நிகழ்ச்சிக்கு வந்தபோது அதிகாரி சுரங்கப்பாதையை ஆய்வு செய்தார்.\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் அருகே லாலாப்பேட்டை ரயில்வே சுரங்கப்பாதையை சேலம் ரயில்வே கோட்ட கூடுதல் மேலாளர் சரவணன் நேரில் பார்வையிட்டு விரைந்து முடிக்க உத்தரவிட்டார். ரயில்வே கேட் மூடப்பட்டதால் மாற்றுத் திட்டத்தில் அமைக்கப்பட்ட இச்சுரங்கப்பாதையில் பஸ் சென்று திரும்பும் வகையில் அகலப்படுத்தும் பணிகள் முடிந்தன. மேற்கூரை அமைக்கும் பணி தொடங்கப்பட்டு பல மாதங்களாகக் கிடப்பில் இருந்தது.\n\n💧 சுரங்கப்பாதையில் தண்ணீர் தேங்கி நின்றதைக் கண்டு, தண்ணீர் தேங்காமல் பார்க்கவும், சுத்தமாகப் பராமரிக்கவும் ஒப்பந்தக்காரரிடம் வலியுறுத்தினார்.\n🛠️ மேற்கூரை அமைக்கும் பணியை மார்ச் மாதத்திற்குள் விரைந்து முடிக்க உத்தரவிட்டார்.\n🚶 பொதுமக்கள் நடந்து செல்ல நடைபாலம் அமைக்கும் திட்டம் உள்ளது; விரைந்து செயல்படுத்தப்படும் என்று தெரிவித்தார்.\nLalapettai subway widening and roof work inspected | Karur news\n📍 லாலாப்பேட்டை, கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 17 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
-   "prompts": "A railway senior official in a white shirt and dark trousers stands at the mouth of the widened Lalapettai railway subway, looking inside with several department officers and contractor workers in helmets gathered behind him, as they inspect the water pooled on the subway floor. The place is a wide concrete railway underpass beneath an embankment on a village road in Lalapettai, Krishnarayapuram, Karur district, with smooth grey concrete walls, a partly built roof of steel and concrete slabs above, and a bus-width road running through it. Several officials in shirts and trousers, one in a light green shirt, seen from behind or in profile at a distance, point toward the inside while contractor workers in yellow safety vests and helmets stand near stacked construction materials and scaffolding. Shallow rainwater shines on the dark floor of the subway, reflecting the grey walls and the opening of light at the far end. Bright morning sun with warm golden light falls across the entrance, a clear deep-blue sky with a few clouds above the railway embankment, and tall green trees beyond. Colours are vivid but natural: the officials' white and green shirts, yellow vests, red-brown brick and strong contrast between sunlit concrete and shadowed interior. Shot with a professional DSLR, 35 mm lens, at eye level, the main official large and near the centre, clean simple foreground of wet concrete, sharp detail. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Lalapettai railway subway from the road side, showing the full width of the underpass with its concrete walls, roof work in progress and a line of standing rainwater stretching across the floor toward the far exit. Construction materials, stacked bricks, metal rods and a few scaffolding poles are placed along one wall, and a small group of contractor workers in helmets and yellow vests stands at a distance near the opening, seen from behind. Beyond the subway, a raised railway embankment and the rail track curve across the scene with a row of green palms and village houses in the background. Bright warm morning light enters from the open end and throws strong shadow across the walls, creating high dynamic range, crisp detail and rich natural colours: grey concrete, golden sunlight, green foliage and a clear blue sky with a few clouds. Taken with a professional DSLR, 35 mm lens, from a slightly high angle that differs from the cover, the subway opening framed as the central subject, with a clean wet-concrete foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/district/karur/karur-171226-1",
-   "published": "2026-12-17T04:41:10+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 48 ('கரூர் மாவட்டம், கிருஷ்ணராயபுரம் அருகே லாலாப்பேட்டை ரயில்வே க')",
+   "reel_script": "குளித்தலை அருகே நல்லூர் பஞ்சாயத்து அலுவலகத்தில் பொதுமக்கள் மனுக்களை வழங்கினர். டிசம்பர் 16ஆம் தேதி காலை பஞ்சாயத்து அலுவலக வளாகத்தில் இந்த நிகழ்வு நடைபெற்றது. தாசில்தார் மதிவாணன் தலைமையில் அதிகாரிகள் முன்னிலையில் பல்வேறு கோரிக்கை மனுக்கள் வழங்கப்பட்டன. துணை தாசில்தார் நெப்போலியன், ஆர்.ஐ. முருகன், பஞ்சாயத்து செயலாளர் மதி, வி.ஏ.ஓ. முனுசாமி ஆகியோர் முன்னிலை வகித்தனர். வரும் 23ஆம் தேதி கலெக்டரின் மக்கள் தொடர்பு முகாமின் நிறைவு நாள் இதே பஞ்சாயத்து அலுவலக வளாகத்தில் நடைபெற உள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "📋 குளித்தலை அருகே நல்லூர் பஞ்சாயத்தில் பொதுமக்கள் மனு வழங்கல்\n📍 இடம்: நல்லூர் பஞ்சாயத்து அலுவலக வளாகம், குளித்தலை அருகே, கரூர் மாவட்டம்\n🗓️ நாள்: டிசம்பர் 16 (வெளியீட்டு தேதியின்படி முந்தைய நாள்)\n🕘 நேரம்: காலை\n📅 அடுத்த நிகழ்வு: வரும் 23ஆம் தேதி கலெக்டரின் மக்கள் தொடர்பு முகாம் நிறைவு நாள், அதே பஞ்சாயத்து அலுவலக வளாகத்தில் நடைபெற உள்ளது.\n\n📰 முழு விவரம்:\nகுளித்தலை அடுத்த நல்லூர் பஞ்சாயத்து அலுவலக வளாகத்தில் டிசம்பர் 16 காலை பொதுமக்கள் பல்வேறு கோரிக்கை மனுக்களை வழங்கினர். தாசில்தார் மதிவாணன் தலைமையில், துணை தாசில்தார் நெப்போலியன், ஆர்.ஐ. முருகன், பஞ்சாயத்து செயலாளர் மதி, வி.ஏ.ஓ. முனுசாமி ஆகியோர் முன்னிலையில் மனுக்கள் பெறப்பட்டன.\n\nKulithalai Nallur panchayat petitions ahead of Collector camp | Karur news\n📍 நல்லூர், குளித்தலை, கரூர் மாவட்டம்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A line of villagers in everyday Tamil Nadu clothes, women in colourful cotton sarees and men in white shirts and veshti, stand in an orderly queue outside the Nallur Panchayat office building in Kulithalai, Karur district, each holding a petition paper in one hand. Seen from behind and slightly to the side, they face a long table set up in the office compound where government officials in formal shirts sit receiving applications. The panchayat office is a single-storey government block with a tiled roof, whitewashed walls and a tall flagpole in the courtyard, with a few tall neem trees behind it. Bright morning sunlight falls across the compound, a clear deep-blue sky with a few light clouds above, and the warm tones of the sarees and green trees give the scene a vivid, natural colour. The main group of people is central in the frame, shot with a 35 mm lens at eye level from a clean foreground of swept concrete. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden table covered with a neat stack of printed petition forms and papers, with a few hands from behind placing new application sheets on the pile, set in the verandah of the Nallur Panchayat office in Karur district. Beside the papers sits an open file folder and a steel glass of water on the table. Behind the table, the cream-painted wall and a corner of a government notice board frame the scene without any readable text. Soft, warm morning light from the side creates crisp shadows on the paper and the table grain, with a bright green potted plant at the edge for colour. The petitions are the clear focus of the image, shot with a 35 mm lens from a slightly high angle with a shallow depth of field. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-public-petitioned-at-the-nallur-police-station/4405891",
+   "published": "2026-12-17T07:00:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: not grounded: location 'பஞ்சாயத்து' is not in the article",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797515652/karur360/uo2k2ltago4flgfo2yxo.jpg#ai",
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797515656/karur360/ouc1icq1aboc89uj4yg3.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797520097/karur360/j7mw9bl1vmiradqvijnt.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797520163/karur360/i2lf2weim410riubwtzf.jpg#ai"
    ]
   }
  ]
