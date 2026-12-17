@@ -1,142 +1,177 @@
-writing [N]: சாலையில் ஆடுகள் கூட்டமாக செல்வதால் ஓட்டுனர்கள் அவதி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: தடுப்புச்சுவரில் வைக்கப்பட்டுள்ள பாறாங்கல்லை அகற்ற வலியுறுத்
-writing [N]: கல்லூரி மாணவி மாயம் போலீசில் தாய் புகார்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: கிருஷ்ணராயபுரம் அருகே ரயில்வே சுரங்கப்பாதை அகலப்படுத்தும் பண
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption needs 5 hashtags (Instagram max), has 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): பசுபதிபாளையம் ('இந்த பிரிவு வழியாகவே அரசு மருத்துவக் கல்லூரி சாலை மற்றும் பச')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (12s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (15s)
+writing [N]: அரசு வேளாண் கல்லூரி சார்பில் மண் வளம் குறித்த பேரணி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (5s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 2 gemini/gemini-3-flash-preview: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-ok gemini/gemini-3-flash-preview (21s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 2 gemini/gemini-3-flash-preview: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (22s)
-proofread rejected (2 problems)
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - கரூரில் சாலைகளை ஆக்கிரமிக்கும் கால்நடைகள்: ஆம்புலன்ஸ் செல்ல முடியாமல் அவதி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, plea
-ok gemini/gemini-3-flash-preview (28s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - கரூரில் சாலை நடுவே ஆபத்தான பாறாங்கல்: விபத்தில் சிக்கும் வாகன ஓட்டிகள்
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+writing [N]: வீட்டு உபயோக ஜவுளி ஏற்றுமதி குறித்த தொழில்முனைவோருக்கான பயிற
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (7s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok gemini/gemini-3-flash-preview (8s)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21960 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21960 tokens, model takes 4096 - not sent
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('கல்லூரி மாணவி மாயம் போலீசில் தாய் புகார்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  numbers not found in the article: 100
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 41 ('குளித்தலை:குளித்தலை அடுத்த கிருஷ்ணராயபுரம் டவுன் பஞ்., குச்ச')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('கல்லூரி மாணவி மாயம் போலீசில் தாய் புகார்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 41 ('குளித்தலை:குளித்தலை அடுத்த கிருஷ்ணராயபுரம் டவுன் பஞ்., குச்ச')
-  known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again
-hl1 shortened at a natural break: 'கிருஷ்ணராயபுரம் அருகே கல்லூரி மாணவி மாயம்' -> 'கிருஷ்ணராயபுரம் அருகே மாணவி மாயம்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3059 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3059 tokens, model takes 4096 - not sent
-viral: voice send line, caption - கிருஷ்ணராயபுரம் அருகே கல்லூரி மாணவி மாயம்: தாய் போலீசில் புகார்
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script and slides say the rally was 'நடைபெற்றது' in Uppidamangalam, which matches the article, but the reel_script says 'சமச்சீர் உர மேலாண்மை' and other items are fine; however, the slide 'யார் பங்கேற்றனர்?' lists 'கல்லூரி மாணவ, மாணவியர் விழிப்புணர்வு அட்டைகள்' as participants, mixing the students' action (carrying awareness cards) with the participant list, combining two facts into one line
+  The reel_script states the awareness cards were carried by students, which is correct, but the slide sentence 'கல்லூரி மாணவியர் பங்கேற்றனர்' and 'உப்பிடமங்கலம் பகுதி விவசாயிகளும் பங்கேற்றனர்' are accurate; no further factual error found in the reel_script itself
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script and slides say the rally was 'நடைபெற்றது' in Uppidamangalam, which matches the article, but the reel_script says 'சமச்சீர் உர மேலாண்மை' and other items are fine; however, the slide 'யார் பங்கேற்றனர்?' lists 'கல்லூரி மாணவ, மாணவியர் விழிப்புணர்வு அட்டைகள்' as participants, mixing the students' action (carrying awareness cards) with the participant list, combining two facts into one line
+  fact-check: The reel_script states the awareness cards were carried by students, which is correct, but the slide sentence 'கல்லூரி மாணவியர் பங்கேற்றனர்' and 'உப்பிடமங்கலம் பகுதி விவசாயிகளும் பங்கேற்றனர்' are accurate; no further factual error found in the reel_script itself
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - உப்பிடமங்கலத்தில் மண் வளம் குறித்த விழிப்புணர்வு பேரணி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-images made: 3 for 'Stray cattle and goats block roads in Ka'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-1642","first":"RN-626"}
-posting job started at once
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-images made: 3 for 'College student missing from Krishnaraya'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-1644","first":"RN-627"}
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The tamil_headline and slides_spec 'loc' say 'கரூர் வள்ளுவர் கல்லூரி', but the article names the venue as Karur Valluvar College of Science and Management (கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரி); the shortened name is a change from the article.
+  The reel_script does not mention the Tex-tiles Committee's Karur office coordinator Balaji, who took part in the event; this is an important participant fact missing from the reel_script.
+  The slides_spec line 'தலைமை: தர நிர்ணய அலுவலர் கவுரிசங்கர்' and the reel_script line describing the speaker are a stretch: the article says he presided and spoke, which is consistent, but the slide 'என்ன பேசப்பட்டது?' line 'ஏற்றுமதியின் பங்கு, புதிய வேலைவாய்ப்புகள் விளக்கம்' merges export-role and job-creation points as if they were one fact, which is loosely mixed.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The tamil_headline and slides_spec 'loc' say 'கரூர் வள்ளுவர் கல்லூரி', but the article names the venue as Karur Valluvar College of Science and Management (கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரி); the shortened name is a change from the article.
+  fact-check: The reel_script does not mention the Tex-tiles Committee's Karur office coordinator Balaji, who took part in the event; this is an important participant fact missing from the reel_script.
+  fact-check: The slides_spec line 'தலைமை: தர நிர்ணய அலுவலர் கவுரிசங்கர்' and the reel_script line describing the speaker are a stretch: the article says he presided and spoke, which is consistent, but the slide 'என்ன பேசப்பட்டது?' line 'ஏற்றுமதியின் பங்கு, புதிய வேலைவாய்ப்புகள் விளக்கம்' merges export-role and job-creation points as if they were one fact, which is loosely mixed.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
-images made: 3 for 'Dangerous boulder on damaged road divide'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-1646","first":"RN-628"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slide 4 line 1 longer than 60 characters
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - கரூர் வள்ளுவர் அறிவியல் மற்றும் மேலாண்மை கல்லூரியில் வீட்டு உபயோக ஜவுளி ஏற்றுமதி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+carousel news: one wide picture made for 'Awareness rally on soil health held in U'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-1923","first":"RN-629"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 35 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Export training camp on home textiles he'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-1923","first":"RN-630"}
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Reel script says the ordered completion is for the 'widening work' (அகலப்படுத்தும் பணி) in its opening line, but the article's order was to speed up completion generally; minor, but the headline/reel also says 'உத்தரவிடப்பட்டுள்ளது' while article says he 'உத்தரவிட்டார' (fine). Main issue: the slides_spec 'hl1' says 'பணி விரைவில்' and 'cat' 'சாலை பணி' are fine, but the caption states the subway 'LC-48' was built as an alternative plan, which matches the article.
+  Reel script states the subway 'was widened so buses can pass and return' only after the public protest, but also says the road-level 'மேற்கூரை அமைக்கும் பணி பல மாதங்களாக கிடப்பில் இருந்தது' without noting it was started first; the article says the roof work started and then lay dormant, so the reel omits that it had begun.
+  Caption says 'the widening work was completed' (அகலப்படுத்தும் பணிகள் முடிந்தன) which matches the article; however the caption's 'Lalapettai railway subway widening' English line is consistent with the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Reel script says the ordered completion is for the 'widening work' (அகலப்படுத்தும் பணி) in its opening line, but the article's order was to speed up completion generally; minor, but the headline/reel also says 'உத்தரவிடப்பட்டுள்ளது' while article says he 'உத்தரவிட்டார' (fine). Main issue: the slides_spec 'hl1' says 'பணி விரைவில்' and 'cat' 'சாலை பணி' are fine, but the caption states the subway 'LC-48' was built as an alternative plan, which matches the article.
+  fact-check: Reel script states the subway 'was widened so buses can pass and return' only after the public protest, but also says the road-level 'மேற்கூரை அமைக்கும் பணி பல மாதங்களாக கிடப்பில் இருந்தது' without noting it was started first; the article says the roof work started and then lay dormant, so the reel omits that it had begun.
+  fact-check: Caption says 'the widening work was completed' (அகலப்படுத்தும் பணிகள் முடிந்தன) which matches the article; however the caption's 'Lalapettai railway subway widening' English line is consistent with the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The article says the road-widening work on the subway was completed and roof work was delayed for months; the reel_script and slides say the whole work (widening/roof) was ordered to finish by March — the March deadline applies only to the roof work, which is consistent, but slide 2 says 'பஸ் சென்று திரும்பும் வகையில் அகலப்படுத்தும் பணி முன்பே' which is ambiguous and mixes two facts
+  The reel_script states the officer 'ordered' the roof work to be finished by March, and the article says he 'instructed' it, so this is fine; however the caption says 'விபத்து ஒத்திகை' context is omitted from the reel_script, which is a minor omission of the event where he visited
+  The reel_script omits the detail that the visit was at the accident drill event held in Lalapettai, an important context for the officer's visit, and the slide says 'என்ன நடந்தது' is cut mid-sentence: 'சேலம் கோட்ட கூடுதல்' (Salem division additional manager) is split across lines without completing the title, leaving an incomplete clause
+  The caption says the roof work 'தொடங்கப்பட்டு பல மாதங்களாகக் கிடப்பில் இருந்தது' (started and lay idle for months), which matches the article, but the reel_script and slide say the roof work was simply 'கிடப்பில் இருந்தது' — acceptable; no clear factual error found beyond the items above
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The article says the road-widening work on the subway was completed and roof work was delayed for months; the reel_script and slides say the whole work (widening/roof) was ordered to finish by March — the March deadline applies only to the roof work, which is consistent, but slide 2 says 'பஸ் சென்று திரும்பும் வகையில் அகலப்படுத்தும் பணி முன்பே' which is ambiguous and mixes two facts
+  fact-check: The reel_script states the officer 'ordered' the roof work to be finished by March, and the article says he 'instructed' it, so this is fine; however the caption says 'விபத்து ஒத்திகை' context is omitted from the reel_script, which is a minor omission of the event where he visited
+  fact-check: The reel_script omits the detail that the visit was at the accident drill event held in Lalapettai, an important context for the officer's visit, and the slide says 'என்ன நடந்தது' is cut mid-sentence: 'சேலம் கோட்ட கூடுதல்' (Salem division additional manager) is split across lines without completing the title, leaving an incomplete clause
+  fact-check: The caption says the roof work 'தொடங்கப்பட்டு பல மாதங்களாகக் கிடப்பில் இருந்தது' (started and lay idle for months), which matches the article, but the reel_script and slide say the roof work was simply 'கிடப்பில் இருந்தது' — acceptable; no clear factual error found beyond the items above
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 48 ('கரூர் மாவட்டம், கிருஷ்ணராயபுரம் அருகே லாலாப்பேட்டை ரயில்வே க')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - கிருஷ்ணராயபுரம் அருகே லாலாப்பேட்டை சுரங்கப்பாதை: மேற்கூரை பணியை மார்ச்சுக்குள் ம
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Lalapettai subway near Krishnarayapuram:'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-1924","first":"RN-631"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/college-students-mother-lodges-complaint-with-police/4405893
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drivers-suffer-as-goats-flock-to-road/4405903
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/urge-to-remove-the-boulder-placed-on-the-barrier-wall/4405906
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/entrepreneurship-training-camp-on-home-textile-export/4405895
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/government-agricultural-college-holds-rally-on-soil-fertility/4405885
+manual link added: https://www.dinakaran.com/district/karur/karur-171226-1
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Karur; time left 79 min
+try (N) manual=True: https://www.dinakaran.com/district/karur/karur-171226-1
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+carousel news (low-interest): wide picture for 'Awareness rally on soil health held in U'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 68 min
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
 filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
