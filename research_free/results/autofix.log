@@ -1,1 +1,126 @@
-06:40:07 0 held news to fix: []
+07:23:09 3 held news to fix: ['RN-646', 'RN-643', 'RN-644']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article describes Dhanushvel as a 'famous rowdy' (பிரபல ரவுடி), but the draft's reel_script and slides omit this and describe him only as a resident; not a factual error but the draft's slides say 'தனுஷ்வேல், என்பவரிடம்' which is fine. However, the 'விசாரணை தொடர்கிறது' (investigation continues) line in slides_spec is not stated in the article.
+  The slides_spec line 'விசாரணை தொடர்கிறது' (investigation is continuing) is an invented detail not present in the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The article describes Dhanushvel as a 'famous rowdy' (பிரபல ரவுடி), but the draft's reel_script and slides omit this and describe him only as a resident; not a factual error but the draft's slides say 'தனுஷ்வேல், என்பவரிடம்' which is fine. However, the 'விசாரணை தொடர்கிறது' (investigation continues) line in slides_spec is not stated in the article.
+  fact-check: The slides_spec line 'விசாரணை தொடர்கிறது' (investigation is continuing) is an invented detail not present in the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  slides_spec 'யார்?' slide says 'பிரபல ரவுடி என போலீசார் குறிப்பிட்டனர்' - the article states he is a famous rowdy but does not attribute this to police; the attribution 'போலீசார் குறிப்பிட்டனர்' is invented
+  slides_spec 'நடவடிக்கை' slide says 'குளித்தலை போலீசார் தொடர் கண்காணிப்பு' - continued surveillance by Kulithalai police is not in the article (the article says Nangavaram police/inspector)
+  slides_spec 'என்ன நடந்தது?' slide says 'நங்கவரம் போலீசார் கஞ்சா பறிமுதல் செய்தனர்' - fine, but the reel_script and caption do not state that the 'தகவல்' was received, which is in the article; however the reel_script omits the fact that the tip-off came from information, and the reel_script omits that Thanushvel was a famous rowdy, an important identifying fact
+  reel_script says 'ஒருவர் கைது செய்யப்பட்டார்' and headline/caption use 'ஒருவர்' - consistent, no issue
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: slides_spec 'யார்?' slide says 'பிரபல ரவுடி என போலீசார் குறிப்பிட்டனர்' - the article states he is a famous rowdy but does not attribute this to police; the attribution 'போலீசார் குறிப்பிட்டனர்' is invented
+  fact-check: slides_spec 'நடவடிக்கை' slide says 'குளித்தலை போலீசார் தொடர் கண்காணிப்பு' - continued surveillance by Kulithalai police is not in the article (the article says Nangavaram police/inspector)
+  fact-check: slides_spec 'என்ன நடந்தது?' slide says 'நங்கவரம் போலீசார் கஞ்சா பறிமுதல் செய்தனர்' - fine, but the reel_script and caption do not state that the 'தகவல்' was received, which is in the article; however the reel_script omits the fact that the tip-off came from information, and the reel_script omits that Thanushvel was a famous rowdy, an important identifying fact
+  fact-check: reel_script says 'ஒருவர் கைது செய்யப்பட்டார்' and headline/caption use 'ஒருவர்' - consistent, no issue
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - குளித்தலை அருகே 1 கிலோ கஞ்சா பறிமுதல்: ரவுடி தனுஷ்வேல் கைது
+07:24:14 RN-646 FIXED - posts with the corrected text: குளித்தலை அருகே 1 கிலோ கஞ்சா பறிமுதல்: ரவுடி தனுஷ்வேல் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The article says the student went to college 'நேற்று முன்தினம்' (the day before yesterday), but the draft gives a specific date of December 16 that the article does not state.
+  The caption's '🗓️ நாள்: டிசம்பர் 16, 2026' is a specific date presented as the event date, which the article does not provide.
+  The article does not say the missing student's name is பிரியதர்ஷினி in the sense of being tied to the father's complaint in the draft's caption explicitly; however the caption also names her father as ராசப்பன், which is in the article. (Name and father details match the article.)
+  The reel_script does not mention that the student's father is a daily-wage worker (கூலி தொழிலாளி), which is minor and not a required fact, so this is not a problem; no further issues found in the body text beyond the date issues.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The article says the student went to college 'நேற்று முன்தினம்' (the day before yesterday), but the draft gives a specific date of December 16 that the article does not state.
+  fact-check: The caption's '🗓️ நாள்: டிசம்பர் 16, 2026' is a specific date presented as the event date, which the article does not provide.
+  fact-check: The article does not say the missing student's name is பிரியதர்ஷினி in the sense of being tied to the father's complaint in the draft's caption explicitly; however the caption also names her father as ராசப்பன், which is in the article. (Name and father details match the article.)
+  fact-check: The reel_script does not mention that the student's father is a daily-wage worker (கூலி தொழிலாளி), which is minor and not a required fact, so this is not a problem; no further issues found in the body text beyond the date issues.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  known issue meta_article: cards talks about the article instead of the news ('தகவல் கிடைக்கவில்லை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - குளித்தலை அருகே கல்லூரி மாணவி மாயம்; தந்தை புகார்
+07:24:40 RN-643 FIXED - posts with the corrected text: குளித்தலை அருகே கல்லூரி மாணவி மாயம்; தந்தை புகார்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Caption says 'ரோப்காரில் எதிர்பாராத மின் தடையால்' - article says the unexpected power cut is one cause among others (also strong wind, etc.); minor but the reel says only power cut, which is a partial omission rather than an error
+  Reel_script says 'மின் தடையால் ரோப்காரில் பயணிகள் சிக்கிக்கொண்டால்' - article lists power cut and high wind as causes; draft presents only power cut as the cause, omitting wind
+  Caption states 'கோவிலுக்குச் செல்ல 1,017 படிகள் உள்ளன' and altitude 1,178 feet - these match the article, no problem; however caption says 'கடந்த ஆண்டு தமிழக அரசு சார்பில் ரோப்கார் தொடங்கப்பட்டு' which matches, so no problem here
+  Caption wording 'பக்தர்கள் பயன்படுத்தி வருகின்றனர்' is accurate; no issue
+  Reel_script says 'அந்தரத்தில் சிக்கிய 2 பேரை... மீட்டனர்' - article describes a drill simulating rescue of two people; the draft reports it as if rescue occurred, which is a claim of an actual rescue rather than a drill (the reel's first sentence does say drill, so the slide 'எப்படி மீட்பு?' with 'மீட்டனர்' is past tense about the drill, acceptable but slightly ambiguous)
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Caption says 'ரோப்காரில் எதிர்பாராத மின் தடையால்' - article says the unexpected power cut is one cause among others (also strong wind, etc.); minor but the reel says only power cut, which is a partial omission rather than an error
+  fact-check: Reel_script says 'மின் தடையால் ரோப்காரில் பயணிகள் சிக்கிக்கொண்டால்' - article lists power cut and high wind as causes; draft presents only power cut as the cause, omitting wind
+  fact-check: Caption states 'கோவிலுக்குச் செல்ல 1,017 படிகள் உள்ளன' and altitude 1,178 feet - these match the article, no problem; however caption says 'கடந்த ஆண்டு தமிழக அரசு சார்பில் ரோப்கார் தொடங்கப்பட்டு' which matches, so no problem here
+  fact-check: Caption wording 'பக்தர்கள் பயன்படுத்தி வருகின்றனர்' is accurate; no issue
+  fact-check: Reel_script says 'அந்தரத்தில் சிக்கிய 2 பேரை... மீட்டனர்' - article describes a drill simulating rescue of two people; the draft reports it as if rescue occurred, which is a claim of an actual rescue rather than a drill (the reel's first sentence does say drill, so the slide 'எப்படி மீட்பு?' with 'மீட்டனர்' is past tense about the drill, acceptable but slightly ambiguous)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+factcheck unavailable: no free model answered: None
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: could not be run
+claude rewrite failed: claude not available
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - அய்யர்மலை ரோப்காரில் சிக்கும் பயணிகளை மீட்க பேரிடர் மீட்புப் படையின் ஒத்திகை
+07:25:04 RN-644 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: could not be run
