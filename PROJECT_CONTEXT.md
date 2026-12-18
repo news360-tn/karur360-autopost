@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-18 | `c8a3c36` | Manual link: one-time repost input (only the given link skips the duplicate check) |
+| 2026-12-18 | `82132bc` | stories shared / Instagram pause |
 | 2026-12-18 | `2e311e1` | Power cut: Kovai Minnal pattern headline '<district> மாவட்டத்தில் <day> மின்தடை: <area> உள்ளிட்ட பகுதிகளில் <time>' (cover = part before ':'), no area-count line; advertise-with-us banner off (owner will enable later) |
 | 2026-12-18 | `b2a5743` | stories shared / Instagram pause |
 | 2026-12-18 | `8cefaa9` | powercut: notices written |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-18 | `66bff18` | stories shared / Instagram pause |
 | 2026-12-18 | `01ad782` | stories shared / Instagram pause |
 | 2026-12-18 | `6756343` | stories shared / Instagram pause |
-| 2026-12-18 | `17a9273` | stories shared / Instagram pause |
-| 2026-12-18 | `93fc9c2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
