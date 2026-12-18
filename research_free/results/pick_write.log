@@ -1,158 +1,90 @@
-writing [N]: நொய்யல் பகுதியில் இன்று மின் நிறுத்தம்
-writing [N]: கரூா் மாவட்டத்தில் தண்ணீா் இல்லாததால் 2,300 ஏக்கா் நெல் பயிா
+writing [N]: “இனி, 18 கிலோமீட்டர் சுத்த வேண்டியதில்லை!” - ஜூ.வி செய்தி எத
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.5-flash (59s)
+attempt 1 gemini/gemini-3.5-flash: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~21556 tokens, model takes 8000 - not sent
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 2 problems
+  Draft omits the article’s important cause that the bridge was built to connect to a planned ring‑road which was never constructed, leading to its non‑use
+  Caption states an announcement date of December 18, 2026, which is not mentioned in the article
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: Draft omits the article’s important cause that the bridge was built to connect to a planned ring‑road which was never constructed, leading to its non‑use
+  fact-check: Caption states an announcement date of December 18, 2026, which is not mentioned in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23219 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23219 tokens, model takes 4096 - not sent
-writing [N]: நிலத்தை அளக்க எதிர்ப்பு தெரிவித்து தீக்குளிக்க முயன்ற கணவன்,
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21995 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21995 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('ஜூ.வி-யில் செய்தி வந்ததுக்குப் பிறகு எங்களுக்கு விடிவுகாலம் '); 20 ('இந்த விவகாரத்தை நம் கவனத்துக்குக் கொண்டுவந்த மாவீரர் மக்கள் '); 18 ('“இனி, 18 கிலோமீட்டர் சுத்த வேண்டியதில்லை!” - ஜூ.வி செய்தி எத')
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script leaves out the headline's key number(s) 2 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('கரூர் மாவட்டம், வேலாயுதம்பாளையம் தளவாப்பாளையம் பகுதியை சேர்ந')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): அரவக்குறிச்சி ('இந்த ஆற்றின் குறுக்கே திருப்பூா் மாவட்டம் உடுமலைப்பேட்டையில்')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 53 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('கரூர் மாவட்டம், வேலாயுதம்பாளையம் தளவாப்பாளையம் பகுதியை சேர்ந')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
   hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('கரூா் மாவட்டத்தில் தண்ணீா் இல்லாததால் 2,300 ஏக்கா் நெல் பயிா்கள் பாதிப்பு: விவசாயிகள் கவலை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft adds advice to charge mobile phones and store drinking water, which is not stated in the article.
-  The draft's reel_script says the power cut is 'இந்த மின்நிறுத்தம் செய்யப்படுகிறது' (is being carried out for this reason), which the article does not mention as a cause beyond the monthly maintenance work already stated.
-  The caption says 'தொடர்புக்கு' (contact) for the engineer, which the article does not describe as a contact point.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft adds advice to charge mobile phones and store drinking water, which is not stated in the article.
-  fact-check: The draft's reel_script says the power cut is 'இந்த மின்நிறுத்தம் செய்யப்படுகிறது' (is being carried out for this reason), which the article does not mention as a cause beyond the monthly maintenance work already stated.
-  fact-check: The caption says 'தொடர்புக்கு' (contact) for the engineer, which the article does not describe as a contact point.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2909 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2909 tokens, model takes 4096 - not sent
-cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - கரூர் மாவட்டத்தில் இன்று (டிசம்பர் 19) மின்தடை: நொய்யல் உள்ளிட்ட பகுதிகளில் காலை 9 மணி முத
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
+  slide 2 line 1 longer than 60 characters
+  reel_script must tell how the story ENDED, as the article's last lines say ('“இனி, 18 கிலோமீட்டர் சுத்த வேண்டியதில்லை!” - ஜூ.வி செய்தி எதிரொலி; பயன்பாட்டுக்கு வரப்போகும் பாலம்!') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script has numbers without their meaning (50); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  slide 2 line 1 longer than 60 characters
+  reel_script must tell how the story ENDED, as the article's last lines say ('“இனி, 18 கிலோமீட்டர் சுத்த வேண்டியதில்லை!” - ஜூ.வி செய்தி எதிரொலி; பயன்பாட்டுக்கு வரப்போகும் பாலம்!') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3608 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3608 tokens, model takes 4096 - not sent
-viral: caption - வேலாயுதம்பாளையம் அருகே நிலத்தை அளக்க எதிர்ப்பு: கணவன், மனைவி கைது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261219-0401","first":"RN-662"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54,637 ('இந்த ஆற்றின் குறுக்கே திருப்பூா் மாவட்டம் உடுமலைப்பேட்டையில்'); 29,387 ('இந்த ஆற்றின் குறுக்கே திருப்பூா் மாவட்டம் உடுமலைப்பேட்டையில்'); அரவக்குறிச்சி ('இந்த ஆற்றின் குறுக்கே திருப்பூா் மாவட்டம் உடுமலைப்பேட்டையில்'); 7 ('இதனால் தற்போது அமராவதி அணையில் 63 அடி தண்ணீா் இருப்பதால் கரூ'); 18 ('இதனால் தற்போது அமராவதி அணையில் 63 அடி தண்ணீா் இருப்பதால் கரூ'); 800 ('இதனால் தற்போது அமராவதி அணையில் 63 அடி தண்ணீா் இருப்பதால் கரூ')
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3409 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3409 tokens, model takes 4096 - not sent
+viral: voice send line, caption - கரூர் கோயம்பள்ளி பாலம்: 11 ஆண்டுகளுக்குப் பின் அணுகுசாலை அமைக்க ரூ.7.46 கோடி ஒப்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3227 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3227 tokens, model takes 4096 - not sent
-viral: caption - கரூரில் தண்ணீர் இல்லாததால் 2,300 ஏக்கர் நெல் பயிர்கள் பாதிப்பு
-posting job started at once
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3920 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3548 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 3 for 'Husband and wife arrested for trying sel'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0401","first":"RN-663"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Karur: 2,300 acres of paddy crops damage'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0402","first":"RN-664"}
+images made: 3 for 'Koyampalli bridge in Karur: Rs 7.46 cror'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0437","first":"RN-665"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/18/power-outage-in-the-noyyal-area-today
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/man-wife-try-to-set-fire-to-a-plot-of-land-in-protest/4407666
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/18/2300-acres-of-paddy-crops-affected-in-karur-district-due-to-lack-of-water-farmers-concerned
-candidate filter: collected=3
-to write: 3 Karur district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Karur; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/man-wife-try-
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-auto images: 0 of 1 stories ({})
-posting job started at once
+manual link added: https://www.vikatan.com/government-and-politics/karur-bridge-finally-getting-access-roads
+candidate filter: collected=1
+to write: 1 Karur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Karur; time left 79 min
+try (N) manual=True: https://www.vikatan.com/government-and-politics/karur-bridge
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Karur district stories (target 3), reels only
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
+filed: 1 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
