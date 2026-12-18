@@ -1,6 +1,6 @@
-05:03:31 3 held news to fix: ['RN-637', 'RN-639', 'RN-640']
+05:54:57 1 held news to fix: ['RN-640']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,70 +17,13 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21915 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21915 tokens, model takes 4096 - not sent
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 43 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 43 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl1 shortened at a natural break: 'கிருஷ்ணராயபுரத்தில் புதிய தெரு விளக்குகள்' -> 'கிருஷ்ணராயபுரத்தில் தெரு விளக்குகள்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - கிருஷ்ணராயபுரம் அருகே தெரு விளக்குகள் பழுது: தொழிலாளர்கள் புதிய விளக்கு அமைப்பு
-05:04:58 RN-637 FIXED - posts with the corrected text: கிருஷ்ணராயபுரம் அருகே தெரு விளக்குகள் பழுது: தொழிலாளர்கள் புதிய விளக்கு அமைப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~24261 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~24261 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 131 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Caption says the Collector 'ordered' the works to be completed quickly (உத்தரவிட்டார்); the article only says the works should be completed quickly and reviewed on site (நேரில் பார்வையிட்டு விரைந்து முடிக்கவும்), which is a recommendation rather than an order
-  Caption says the Collector's review included the rest of the Inungur and Sathiyamangalam works in a way that merges separate facts: the 650 saplings planting and the Rs 8.36 lakh are in Sathiyamangalam panchayat near Usilampatti lake, which the draft attributes correctly, but the reel_script says the Rs 8.36 lakh and 650 saplings are in the same location as the 20,000 seedling nursery under the state seed farm; the article places them separately
-  Reel_script states the 20,000 saplings are being grown at the state seed farm and that the Rs 24.9 lakh administrative sanction covers them, but the article says the sanction is for the nursery work, which is acceptable; however the reel_script omits that the Collector instructed daily watering of the 650 planted saplings and the article's instruction to ensure saplings do not wilt, which is a notable action of the review
-  Reel_script omits the key result-type fact that the Collector gave specific instructions to the officials about completing all works with quality within deadlines and that the Collector directed daily watering; the caption includes the daily watering instruction but the reel_script does not, and the reel_script says the Collector 'instructed' only about the health centre and works generically
-  Caption omits that the Ayyarmalai health centre review included checking medicine stock and that the Collector asked patients directly about treatment and medicine availability
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Caption says the Collector 'ordered' the works to be completed quickly (உத்தரவிட்டார்); the article only says the works should be completed quickly and reviewed on site (நேரில் பார்வையிட்டு விரைந்து முடிக்கவும்), which is a recommendation rather than an order
-  fact-check: Caption says the Collector's review included the rest of the Inungur and Sathiyamangalam works in a way that merges separate facts: the 650 saplings planting and the Rs 8.36 lakh are in Sathiyamangalam panchayat near Usilampatti lake, which the draft attributes correctly, but the reel_script says the Rs 8.36 lakh and 650 saplings are in the same location as the 20,000 seedling nursery under the state seed farm; the article places them separately
-  fact-check: Reel_script states the 20,000 saplings are being grown at the state seed farm and that the Rs 24.9 lakh administrative sanction covers them, but the article says the sanction is for the nursery work, which is acceptable; however the reel_script omits that the Collector instructed daily watering of the 650 planted saplings and the article's instruction to ensure saplings do not wilt, which is a notable action of the review
-  fact-check: Reel_script omits the key result-type fact that the Collector gave specific instructions to the officials about completing all works with quality within deadlines and that the Collector directed daily watering; the caption includes the daily watering instruction but the reel_script does not, and the reel_script says the Collector 'instructed' only about the health centre and works generically
-  fact-check: Caption omits that the Ayyarmalai health centre review included checking medicine stock and that the Collector asked patients directly about treatment and medicine availability
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 120 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - இனுங்கூர் ஊராட்சியில் ரூ.5.73 கோடி வளர்ச்சித் திட்டப் பணிகள்: கலெக்டர் ஆய்வு
-05:05:45 RN-639 FIXED - posts with the corrected text: இனுங்கூர் ஊராட்சியில் ரூ.5.73 கோடி வளர்ச்சித் திட்டப் பணிகள்: கலெக்டர் ஆய்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22307 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22307 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script leaves out the headline's key number(s) 000, 21000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 21000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
   numbers not found in the article: 204000
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('கரூர்: கரூரில் நடந்த பிள்ளையார் நோன்பு திருவிழாவில், ஒரு கில'); 21 ('அதில், ஒரு கிலோ உப்பு, 21 ஆயிரம் ரூபாய்க்கும், குழந்தை சர்ட்'); 2 ('மேலும், பூஜை தேங்காய், மணமாலை, வாழைப்பழம், கல்கண்டு, பேரீச்ச'); 4,000 ('மேலும், பூஜை தேங்காய், மணமாலை, வாழைப்பழம், கல்கண்டு, பேரீச்ச')
 ok anthropic/claude-haiku-5-5
@@ -88,14 +31,12 @@ claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
   numbers not found in the article: 204000
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('கரூர்: கரூரில் நடந்த பிள்ளையார் நோன்பு திருவிழாவில், ஒரு கில'); 21 ('அதில், ஒரு கிலோ உப்பு, 21 ஆயிரம் ரூபாய்க்கும், குழந்தை சர்ட்'); 2 ('மேலும், பூஜை தேங்காய், மணமாலை, வாழைப்பழம், கல்கண்டு, பேரீச்ச'); 4,000 ('மேலும், பூஜை தேங்காய், மணமாலை, வாழைப்பழம், கல்கண்டு, பேரீச்ச')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script leaves out the headline's key number(s) 000, 21000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
   numbers not found in the article: 204000
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('கரூர்: கரூரில் நடந்த பிள்ளையார் நோன்பு திருவிழாவில், ஒரு கில'); 21 ('அதில், ஒரு கிலோ உப்பு, 21 ஆயிரம் ரூபாய்க்கும், குழந்தை சர்ட்'); 2 ('மேலும், பூஜை தேங்காய், மணமாலை, வாழைப்பழம், கல்கண்டு, பேரீச்ச'); 4,000 ('மேலும், பூஜை தேங்காய், மணமாலை, வாழைப்பழம், கல்கண்டு, பேரீச்ச')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - கரூர் பிள்ளையார் நோன்பு விழாவில் ஒரு கிலோ உப்பு ரூ.21,000-க்கு ஏலம்
-05:06:12 RN-640 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - numbers not found in the article: 204000
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2721 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2721 tokens, model takes 4096 - not sent
+viral: caption - கரூரில் பிள்ளையார் நோன்பு விழாவில் ஒரு கிலோ உப்பு ரூ.21,000-க்கு ஏலம்
+05:56:23 RN-640 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - numbers not found in the article: 204000
