@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `daaf5bd` | Reels: design rotation finds the power-cut test when the renderer runs alone (every reel had stayed A) |
+| 2026-12-19 | `fd702df` | stories shared / Instagram pause |
+| 2026-12-19 | `6448c30` | stories shared / Instagram pause |
+| 2026-12-19 | `869069f` | autofix: corrected held news |
+| 2026-12-19 | `3e9751e` | stories shared / Instagram pause |
+| 2026-12-19 | `7066d75` | stories shared / Instagram pause |
+| 2026-12-19 | `be74188` | stories shared / Instagram pause |
+| 2026-12-19 | `ef31660` | stories shared / Instagram pause |
+| 2026-12-19 | `e4965ce` | powercut: notices written |
+| 2026-12-19 | `db52516` | stories shared / Instagram pause |
+| 2026-12-19 | `9817220` | stories shared / Instagram pause |
 | 2026-12-19 | `c52c7d5` | tests: news mood test skips without playwright (GitHub test machine), like the other reel4 tests |
 | 2026-12-19 | `525f01f` | facebook RN-671 |
 | 2026-12-19 | `a9e91aa` | posted RN-671 |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `dee9f57` | stories shared / Instagram pause |
 | 2026-12-19 | `1cf6a1d` | pick: picked news saved |
 | 2026-12-19 | `91b4f0a` | pick: list sent |
-| 2026-12-19 | `1260307` | stories shared / Instagram pause |
-| 2026-12-19 | `5654c0f` | facebook RN-666 |
-| 2026-12-19 | `daba350` | posted RN-666 |
-| 2026-12-19 | `07d9235` | stories shared / Instagram pause |
-| 2026-12-19 | `7570c64` | stories shared / Instagram pause |
-| 2026-12-19 | `4009afa` | powercut: notices written |
-| 2026-12-19 | `a387696` | stories shared / Instagram pause |
-| 2026-12-19 | `9d24557` | autofix: corrected held news |
-| 2026-12-19 | `899f5ed` | stories shared / Instagram pause |
-| 2026-12-19 | `30e7088` | stories shared / Instagram pause |
-| 2026-12-19 | `a8de848` | powercut: notices written |
 <!-- recent-changes:end -->
