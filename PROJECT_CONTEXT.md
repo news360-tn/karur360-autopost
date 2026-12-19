@@ -88,6 +88,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `c5e7077` | Reels: TV news ticker with this news's own details (A, B, C); power-cut design H ready but off until the owner checks it |
+| 2026-12-19 | `e24d194` | stories shared / Instagram pause |
+| 2026-12-19 | `90fd94d` | stories shared / Instagram pause |
+| 2026-12-19 | `524211a` | stories shared / Instagram pause |
+| 2026-12-19 | `6ef0919` | stories shared / Instagram pause |
+| 2026-12-19 | `001a1a7` | stories shared / Instagram pause |
 | 2026-12-19 | `1f5bb6f` | Captions: one very long word shrinks the line instead of running under the like/share icons |
 | 2026-12-19 | `2831e8e` | stories shared / Instagram pause |
 | 2026-12-19 | `8f21eb1` | stories shared / Instagram pause |
@@ -112,10 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `f0ab85e` | stories shared / Instagram pause |
 | 2026-12-19 | `6cf6838` | pick: written and posted |
 | 2026-12-19 | `69ce1c8` | pick: picked news saved |
-| 2026-12-19 | `8b4f4b0` | pick: list sent |
-| 2026-12-19 | `7f98f4b` | autofix: corrected held news |
-| 2026-12-19 | `860f868` | stories shared / Instagram pause |
-| 2026-12-19 | `ebe11e5` | stories shared / Instagram pause |
-| 2026-12-19 | `e47124b` | stories shared / Instagram pause |
-| 2026-12-19 | `a9acd58` | powercut: daily report |
 <!-- recent-changes:end -->
