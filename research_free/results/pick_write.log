@@ -1,52 +1,122 @@
-writing [N]: சிறுபான்மையினர் தினவிழா நலத்திட்ட உதவி வழங்கல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (40s)
+writing [N]: பல ஆண்டுக்கு பின் பெட்ரோல் பங்க் வணிக வளாகம் ஆக்கிரமிப்பு அக
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (12s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-attempt 1 gemini/gemini-3.6-flash: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 ok gemini/gemini-3-flash-preview (10s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (2s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Caption includes a date (19 டிசம்பர் 2026) not mentioned in the article
-proofread rejected (1 problems)
-  fact-check: Caption includes a date (19 டிசம்பர் 2026) not mentioned in the article
-viral: caption - கரூரில் சிறுபான்மையினர் உரிமைகள் தின விழா: 35 பேருக்கு ரூ.53 லட்சத்தில் நலத்திட்
+ok gemini/gemini-3-flash-preview (6s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The caption includes specific dates (December 17, 18) for the encroachment removal, which are not mentioned in the article.
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The caption includes specific dates (December 17, 18) for the encroachment removal, which are not mentioned in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (33s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (2s)
+ok gemini/gemini-3-flash-preview (5s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The specific dates 'December 18 and 19' (டிசம்பர் 18, 19) mentioned in the reel script and caption are not in the article.
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The specific dates 'December 18 and 19' (டிசம்பர் 18, 19) mentioned in the reel script and caption are not in the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: False The photo shows a local event in an indoor setting with women in matching sarees, which does not depict Collector Prasan
-image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (11s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (39s)
+factcheck by gemini/gemini-3-flash-preview: 3 problems
+  The draft claims the 'petrol bunk' was demolished, but the article only mentions the removal of encroachments in the 'petrol bunk area' (பெட்ரோல் பங்க் பகுதி).
+  The mention of 'Poclain machines' (பொக்லைன் இயந்திரங்கள்) and the phrase 'இடித்து தள்ளப்பட்டன' (demolished/pushed down) are invented details not found in the article.
+  The caption attributes the current action to the 'Municipality' (நகராட்சி நிர்வாகம்), whereas the article states the current work is by the Highways Department and mentions the Municipality only for future prevention.
+attempt 4 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: The draft claims the 'petrol bunk' was demolished, but the article only mentions the removal of encroachments in the 'petrol bunk area' (பெட்ரோல் பங்க் பகுதி).
+  fact-check: The mention of 'Poclain machines' (பொக்லைன் இயந்திரங்கள்) and the phrase 'இடித்து தள்ளப்பட்டன' (demolished/pushed down) are invented details not found in the article.
+  fact-check: The caption attributes the current action to the 'Municipality' (நகராட்சி நிர்வாகம்), whereas the article states the current work is by the Highways Department and mentions the Municipality only for future prevention.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (5s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The caption mentions specific dates (December 18, 19) that are not in the article; the article only says 'last two days'.
+attempt 5 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The caption mentions specific dates (December 18, 19) that are not in the article; the article only says 'last two days'.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the 'mutual' encroachment removal was done by 'மாவட்ட நிர்வாகம், நெடுஞ்சாலைத்துறை, நகராட்சி நிர்வாகம் வேண்டும்' — the article says these bodies 'வேண்டும்' (should ensure); the draft's sentence is grammatically broken and lacks the 'உறுதிப்படுத்த' verb, so its meaning is unclear
+  reel_script omits 'எலக்ட்ரிக் கடை' and the two-wheeler/four-wheeler mechanic shops from the east side list, and the 'பெட்டிக்கடை' — these are minor, but the list of shops in the east side is incomplete relative to the article
+  reel_script states that the 'பெட்ரோல் பங்க் பகுதி' was removed, while the article describes the 'பெட்ரோல் பங்க் பகுதி' under the west side; the caption and headline consistently say 'பெட்ரோல் பங்க் நீக்கம்' which overstates a removal of the whole petrol pump (article only says the petrol pump area), so the claim differs from the article
+  slides_spec line 'பெட்ரோல் பங்க், வணிக வளாகங்களும் அகற்றம்' and headline 'கடைகள், பெட்ரோல் பங்க் நீக்கம்' imply full petrol-pump removal, a stronger claim than the article's 'பெட்ரோல் பங்க் பகுதி' (petrol pump area)
+  slides_spec line 'எச்சரிக்கை பலகை, தார்ச்சாலை அமைக்கப்படும்' presents the warning boards and tar road as decided/future actions, while the article only says the authorities 'should ensure' them — a stated commitment not in the article
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the 'mutual' encroachment removal was done by 'மாவட்ட நிர்வாகம், நெடுஞ்சாலைத்துறை, நகராட்சி நிர்வாகம் வேண்டும்' — the article says these bodies 'வேண்டும்' (should ensure); the draft's sentence is grammatically broken and lacks the 'உறுதிப்படுத்த' verb, so its meaning is unclear
+  fact-check: reel_script omits 'எலக்ட்ரிக் கடை' and the two-wheeler/four-wheeler mechanic shops from the east side list, and the 'பெட்டிக்கடை' — these are minor, but the list of shops in the east side is incomplete relative to the article
+  fact-check: reel_script states that the 'பெட்ரோல் பங்க் பகுதி' was removed, while the article describes the 'பெட்ரோல் பங்க் பகுதி' under the west side; the caption and headline consistently say 'பெட்ரோல் பங்க் நீக்கம்' which overstates a removal of the whole petrol pump (article only says the petrol pump area), so the claim differs from the article
+  fact-check: slides_spec line 'பெட்ரோல் பங்க், வணிக வளாகங்களும் அகற்றம்' and headline 'கடைகள், பெட்ரோல் பங்க் நீக்கம்' imply full petrol-pump removal, a stronger claim than the article's 'பெட்ரோல் பங்க் பகுதி' (petrol pump area)
+  fact-check: slides_spec line 'எச்சரிக்கை பலகை, தார்ச்சாலை அமைக்கப்படும்' presents the warning boards and tar road as decided/future actions, while the article only says the authorities 'should ensure' them — a stated commitment not in the article
+hl1 shortened at a natural break: 'குளித்தலையில் 10-க்கும் மேற்பட்ட கடைகள் அகற்றம்' -> 'குளித்தலையில் 10-க்கும் மேற்பட்ட கடைகள்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - குளித்தலையில் ஆக்கிரமிப்பு அகற்றம்: கடைகள், பெட்ரோல் பங்க் அகற்றப்பட்டன
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2626 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 31 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-carousel news: one wide picture made for 'Karur Minority Rights Day: Collector Pra'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1641","first":"RN-680"}
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Encroachments removed in Kulithalai: sho'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-2042","first":"RN-681"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/minorities-day-welfare-scheme-assistance/4407786
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/after-many-years-the-occupation-of-the-petrol-pump-complex-has-been-removed/4407780
 candidate filter: collected=1
 to write: 1 Karur district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-carousel news (low-interest): wide picture for 'Karur Minority Rights Day: Collector Pra'
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 74 min
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 73 min
 filed: 1 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 

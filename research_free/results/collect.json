@@ -3,16 +3,15 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/minorities-day-welfare-scheme-assistance/4407786",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/after-many-years-the-occupation-of-the-petrol-pump-complex-has-been-removed/4407780",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "carousel news (low-interest): wide picture for 'Karur Minority Rights Day: Collector Pra'",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 74 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 73 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -20,82 +19,123 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (40s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
   "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (12s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "ok gemini/gemini-3-flash-preview (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (2s)",
+  "ok gemini/gemini-3-flash-preview (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (33s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/openai/gpt-oss-120b (2s)",
+  "ok gemini/gemini-3-flash-preview (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (11s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (39s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2626 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூரில் சிறுபான்மையினர் உரிமைகள் தின விழா: 35 பேருக்கு ரூ.53 லட்சத்தில் நலத்திட்ட உதவிகள் வழங்கல்",
-   "english_headline": "Karur Minority Rights Day: Collector Prasanna Ramasamy distributes Rs 53 lakh welfare aid to 35 beneficiaries",
-   "category": "Government & Services",
-   "location": "Karur city, Karur district",
+   "tamil_headline": "குளித்தலையில் ஆக்கிரமிப்பு அகற்றம்: கடைகள், பெட்ரோல் பங்க் அகற்றப்பட்டன",
+   "english_headline": "Encroachments removed in Kulithalai: shops and petrol bunk cleared on highway under court order",
+   "category": "Roads & Transport",
+   "location": "Kulithalai town, Karur district",
    "importance": "Medium",
-   "scope": "district",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "நலத்திட்ட உதவி",
-    "loc": "கரூர்",
-    "hl1": "கரூரில் 35 பேருக்கு நலத்திட்ட உதவி",
-    "hl2": "ரூ.53 லட்சம் மதிப்பில்",
+    "cat": "ஆக்கிரமிப்பு அகற்றம்",
+    "loc": "குளித்தலை",
+    "hl1": "குளித்தலையில் 10-க்கும் மேற்பட்ட கடைகள்",
+    "hl2": "நீதிமன்ற உத்தரவின்படி பணி",
     "slides": [
      {
-      "title": "உரிமைகள் தின விழா",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "கரூர் நாரதகான சபாவில் விழா நடைபெற்றது",
-       "சிறுபான்மையினர் நலத்துறை சார்பில் ஏற்பாடு",
-       "சிறுபான்மையினர் உரிமைகள் தின விழா கொண்டாட்டம்"
+       "நெடுஞ்சாலைத்துறை சார்பில் ஆக்கிரமிப்பு அகற்றும் பணி",
+       "கடந்த <b>2 நாட்களாக</b> நடைபெற்றது",
+       "நீதிமன்ற உத்தரவின்படி பணி நடைபெறுகிறது"
       ]
      },
      {
-      "title": "ரூ.53 லட்ச உதவி",
+      "title": "கிழக்கு பகுதி",
       "lines": [
-       "<b>35 பயனாளிகளுக்கு</b> நலத்திட்ட உதவிகள் வழங்கப்பட்டன",
-       "மொத்தம் <b>ரூ.53 லட்சம்</b> மதிப்பில் உதவிகள் வழங்கல்",
-       "மகளிர் உதவும் சங்கங்கள் சார்பில் உதவிகள்"
+       "சுங்ககேட்டில் இருந்து முசிறி செல்லும் சாலையின் கிழக்கு பகுதி",
+       "10-க்கும் மேற்பட்ட ஓட்டல், மீன் கடை, மளிகைக் கடை அகற்றம்",
+       "எலக்ட்ரிக், மெக்கானிக், சலூன் கடைகளும் அகற்றம்"
       ]
      },
      {
-      "title": "அதிகாரிகள் வருகை",
+      "title": "மேற்கு பகுதி",
       "lines": [
-       "மாவட்ட கலெக்டர் <b>பிரசன்னா ராமசாமி</b> உதவி வழங்கினார்",
-       "நாடாளுமன்ற உறுப்பினர் <b>ஜோதிமணி</b> பங்கேற்பு",
-       "அலுவலர் <b>முகமது பைசல்</b> மற்றும் அதிகாரிகள் பங்கேற்பு"
+       "பேக்கரி, கோழிக்கடை, டயர் கடை அகற்றம்",
+       "ஓட்டல், பெட்ரோல் பங்க் பகுதி, வணிக வளாகங்களும் அகற்றம்",
+       "திருச்சி - கரூர் சாலையின் இருபுறமும் முன்பகுதி அகற்றம்"
+      ]
+     },
+     {
+      "title": "இனி என்ன?",
+      "lines": [
+       "ஆக்கிரமிப்பு செய்யாத வகையில் எச்சரிக்கை பலகை அமைக்கப்படும்",
+       "தார்ச்சாலை அமைத்து தடையில்லா போக்குவரத்து உறுதி செய்யப்படும்",
+       "மாவட்ட நிர்வாகம், நெடுஞ்சாலைத்துறை, நகராட்சி உறுதி செய்ய"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூரில் 35 பயனாளிகளுக்கு ரூ.53 லட்சம் மதிப்பில் நலத்திட்ட உதவிகள் வழங்கப்பட்டன. கரூர் நாரதகான சபாவில் சிறுபான்மையினர் நலத்துறை சார்பில் சிறுபான்மையினர் உரிமைகள் தின விழா நடைபெற்றது. இந்த விழாவில் மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி கலந்துகொண்டு நலத்திட்ட உதவிகளை வழங்கினார். கிறிஸ்தவர் மகளிர் உதவும் சங்கம் மற்றும் முஸ்லிம் மகளிர் உதவும் சங்கம் மூலம் இந்த உதவிகள் வழங்கப்பட்டன. இதன் மூலம் மொத்தம் 35 பயனாளிகள் பயன்பெற்றனர். நிகழ்ச்சியில் கரூர் நாடாளுமன்ற உறுப்பினர் ஜோதிமணி கலந்துகொண்டார். மாவட்ட பிற்படுத்தப்பட்டோர் நல அலுவலர் முகமது பைசல் உட்பட அரசுத் துறை அதிகாரிகள் பலர் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🤝 கரூரில் சிறுபான்மையினர் உரிமைகள் தின விழா - 35 பேருக்கு ரூ.53 லட்சத்தில் நலத்திட்ட உதவிகள் வழங்கல்\n📌 35 பயனாளிகளுக்கு ரூ.53 லட்சம் மதிப்பில் நலத்திட்ட உதவிகளை கலெக்டர் வழங்கினார்.\n📍 இடம்: நாரதகான சபா, கரூர்\n🗓️ நாள்: 19 டிசம்பர் 2026\n\n📰 முழு விவரம்:\nகரூர் நாரதகான சபாவில் சிறுபான்மையினர் நலத்துறை சார்பில் சிறுபான்மையினர் உரிமைகள் தின விழா நடைபெற்றது. விழாவில் கிறிஸ்தவர் மகளிர் உதவும் சங்கம் மற்றும் முஸ்லிம் மகளிர் உதவும் சங்கம் மூலம் 35 பயனாளிகளுக்கு ரூ.53 லட்சம் மதிப்பிலான நலத்திட்ட உதவிகளை மாவட்ட கலெக்டர் பிரசன்னா ராமசாமி வழங்கினார். இந்நிகழ்ச்சியில் கரூர் நாடாளுமன்ற உறுப்பினர் ஜோதிமணி, மாவட்ட பிற்படுத்தப்பட்டோர் நல அலுவலர் முகமது பைசல் உள்ளிட்ட அரசுத் துறை அதிகாரிகள் பலர் கலந்து கொண்டனர்.\n\nMinority Rights Day celebration in Karur | Karur news\n📍 Naradha Gana Sabha, Karur | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurCity #KarurNews #கரூர்",
-   "prompts": "Collector Prasanna Ramasamy hands a sealed envelope to a beneficiary as part of the minority‑rights‑day welfare distribution. The scene is set inside the Karur Nadarjan Sabha hall, a modest community building with tiled floor, whitewashed walls and a simple stage at the front, recognizable as a local civic venue in Karur. From behind the collector, officials in khaki stand to the side, while a line of 35 women in sarees and salwar‑kameez wait, their backs to the camera, some holding modest cloth bags. No vehicles are visible. The lighting is bright indoor daylight streaming through high windows, clear sky outside, giving vivid natural colours – deep reds of sarees, white of the hall, and the green of a potted plant. Shot with a DSLR, 35 mm lens, eye‑level, the collector and the envelope dominate the centre, framed cleanly for both square and 9:16 crops. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/minorities-day-welfare-scheme-assistance/4407786",
-   "published": "2026-12-19T07:05:00+05:30",
-   "verification": "DRAFT (gemini/gemini-3.6-flash) - fact-check: no problems found",
-   "note": "carousel news - free-model draft gemini/gemini-3.6-flash, 1 attempt(s), 0 validator problem(s)",
+   "reel_script": "குளித்தலையில் 10-க்கும் மேற்பட்ட கடைகள் அகற்றப்பட்டன. நெடுஞ்சாலைத்துறை சார்பில், நீதிமன்ற உத்தரவின்படி கடந்த 2 நாட்களாக ஆக்கிரமிப்புகள் அகற்றப்பட்டு வருகின்றன. சுங்ககேட்டில் இருந்து முசிறி செல்லும் நெடுஞ்சாலையின் கிழக்கு பகுதியில் ஓட்டல், மீன் கடை, மளிகைக் கடை, சலூன் உள்ளிட்ட கடைகள் முற்றிலும் அகற்றப்பட்டன. மேற்கு பகுதியில் பேக்கரி, கோழிக்கடை, டயர் கடை, பெட்ரோல் பங்க் பகுதி மற்றும் வணிக வளாகங்கள் அகற்றப்பட்டன. திருச்சி - கரூர் நெடுஞ்சாலையின் இருபுறமும் வணிக வளாகங்களின் முன் பகுதி ஆக்கிரமிப்பும் அகற்றப்பட்டது. இனி ஆக்கிரமிப்பு நடக்காத வகையில் எச்சரிக்கை பலகை மற்றும் தார்ச்சாலை அமைத்து, தடையில்லா போக்குவரத்தை உறுதி செய்ய மாவட்ட நிர்வாகம், நெடுஞ்சாலைத்துறை மற்றும் நகராட்சி நிர்வாகம் வலியுறுத்தப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 குளித்தலையில் 10-க்கும் மேற்பட்ட கடைகள் ஆக்கிரமிப்பு அகற்றம்\n\n📰 முழு விவரம்:\nகுளித்தலையில் நெடுஞ்சாலைத்துறை சார்பில், நீதிமன்ற உத்தரவின்படி கடந்த இரண்டு நாட்களாக ஆக்கிரமிப்புகள் அகற்றும் பணி நடைபெற்று வருகிறது. சுங்ககேட்டில் இருந்து முசிறி செல்லும் நெடுஞ்சாலையின் கிழக்கு பகுதியில் இயங்கி வந்த 10-க்கும் மேற்பட்ட ஓட்டல், மீன் கடை, எலக்ட்ரிக் கடை, மளிகைக் கடை, பெட்டிக்கடை, இருசக்கர வாகன மெக்கானிக், நான்கு சக்கர வாகன மெக்கானிக் கடை மற்றும் சலூன் கடைகள் முற்றிலும் அகற்றப்பட்டன.\nசாலையின் மேற்கு பகுதியில் இயங்கிய பேக்கரி கடை, கோழிக்கடை, டயர் கடை, ஓட்டல், பெட்ரோல் பங்க் பகுதி மற்றும் வணிக வளாகங்களும் அகற்றப்பட்டன. திருச்சி - கரூர் நெடுஞ்சாலையின் இருபுறமும் வணிக வளாகங்களின் முன் பகுதி ஆக்கிரமிப்பும் அகற்றப்பட்டது.\n🛣️ இனி ஆக்கிரமிப்பு செய்யாத வகையில் எச்சரிக்கை பலகை மற்றும் தார்ச்சாலை அமைத்து, பொதுமக்களுக்கு தடையில்லா போக்குவரத்தை உறுதி செய்ய மாவட்ட நிர்வாகம், நெடுஞ்சாலைத்துறை, நகராட்சி நிர்வாகம் உறுதிப்படுத்த வேண்டும்.\n\nKulithalai encroachment removal, shops and petrol bunk cleared | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A highway department JCB excavator clears the broken shed and rubble from the roadside of a busy highway in Kulithalai town, Karur district, while a few workers in shirts and trousers stand nearby. The wide tarred road runs straight through the town, with a line of old shop fronts on one side now half demolished: a pile of bricks, torn tin sheets and a wooden shop frame lying on the dusty verge. Two-wheelers and a red-and-white town bus pass slowly on the road, their riders seen from behind. Bright morning sun falls across the scene, with a clear deep-blue sky and a few soft clouds above the roofs of the remaining buildings. Colours are vivid: the yellow earth, the red bricks, green roadside trees and the bright blue of the sky. Shot from a professional DSLR at eye level, 35 mm, the excavator large and in the centre, with a clean foreground of tarred road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close view of the cleared roadside in Kulithalai town on the Trichy-Karur highway, showing a heap of broken bricks, twisted tin sheets and a fallen wooden shop board lying on the edge of the tarred road. Behind the rubble, the cut-off front of an old shop stands open, its bare walls and exposed beams catching strong warm sunlight. A few workers in khaki-coloured shirts and veshti stand at a distance, seen from behind, looking at the cleared site. Behind them the highway continues with a passing two-wheeler and a white car, slightly blurred. Clear morning light with strong shadows, rich earthy tones of brown and red contrasting with the green of a roadside tree. Taken with a professional DSLR at eye level, 35 mm, the rubble heap large in the centre of the frame, clean and simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/after-many-years-the-occupation-of-the-petrol-pump-complex-has-been-removed/4407780",
+   "published": "2026-12-19T07:02:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797678673/karur360/wlknu0oq5hx4pruqhm3h.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797693097/karur360/fd1fk98uf9a7flngqxo5.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797693130/karur360/is8guq2gllrms2vx7uuo.jpg#ai"
    ]
   }
  ]
