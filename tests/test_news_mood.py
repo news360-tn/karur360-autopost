@@ -6,7 +6,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "reel"))
 
-import reel4  # noqa: E402
+try:
+    import reel4  # noqa: E402
+except ImportError as e:      # 19 Dec: the GitHub test machine has no playwright (as the other reel4 tests)
+    raise unittest.SkipTest(f"reel4 needs {e.name}")
 
 
 class Mood(unittest.TestCase):
