@@ -1,6 +1,6 @@
-writing [N]: கடவூர் அருகே பொது இடத்தில் மது அருந்திய 4 பேர் மீது வழக்குப்
+writing [N]: கரூர் வெள்ளியணை பகுதியில் புழுதிபறக்கும் சாலையால் வாகன ஓட்டி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,118 +20,102 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21973 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21973 tokens, model takes 4096 - not sent
-writing [N]: காவிரி கூட்டு குடிநீர் குழாய் உடைந்து வீணாகிய தண்ணீர்
-writing [N]: கதவணையில் குறைந்தளவிலேயே நீர் இருப்பு கரூர், திண்டுக்கல்லில்
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+writing [N]: காய்ச்சல் தடுப்பு முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: கோரை புல் விலை உயர்வு: கட்டு ரூ.1,600-க்கு விற்பனை
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22663 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22663 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2984 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2984 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - கரூர் வெள்ளியணை சாலையில் புழுதி பறக்கும் அவதி: விரிவாக்கப் பணி தாமதம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - கரூர் மாநகராட்சியில் காய்ச்சல் தடுப்பு, தீவிர கொசு ஒழிப்பு முகாம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slide 1 line 3 longer than 60 characters
-  reel_script has 112 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): நொய்யல் ('இங்கு மேட்டூர் அணை, அமராவதி அணை, பவானி சாகர் அணை மற்றும் நொய')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for karur360 (299 MB, 30 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('கடவூர் அருகே பொது இடத்தில் மது அருந்திய 4 பேர் மீது வழக்குப்பதிவு - Dinakaran') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'நெரூர்' and the news itself, e.g. 'நெரூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): வேலாயுதம்பாளையம் ('கரூர் மாவட்டத்தில் அமராவதி மற்றும் காவிரி ஆற்றுப்பாசனத்திற்க'); வாங்கல் ('கரூர் மாவட்டத்தில் அமராவதி மற்றும் காவிரி ஆற்றுப்பாசனத்திற்க')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Dust-choked road from Velliyanai to Kood'
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2673 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2673 tokens, model takes 4096 - not sent
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1235","first":"RN-674"}
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says the water-pipe leak is in a 'Kulithalai' area, which matches, but the caption and slides attribute the pipe as a 'காவிரி கூட்டு குடிநீர் குழாய்' (fine), however the reel_script states the water 'வாய்க்காலில் சென்றது' correctly; no real factual mismatch found in the headline
-  reel_script mentions 'இந்த வீண் பொதுமக்களை பாதிக்கும்' which is an unsupported consequence not stated in the article (the article only says there is a water shortage and urges quick repair, not that the waste will affect residents)
-  caption adds the English line 'Kulithalai water pipe burst, Cauvery water wasted | Karur news', which is not a Tamil sentence but is an additional English claim; the caption's 'முழு விவரம்' section rewords the article as 'அதிகாரிகள் முன்வர வேண்டும்' (accurate), so the main issue is the unsupported consequence above
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says the water-pipe leak is in a 'Kulithalai' area, which matches, but the caption and slides attribute the pipe as a 'காவிரி கூட்டு குடிநீர் குழாய்' (fine), however the reel_script states the water 'வாய்க்காலில் சென்றது' correctly; no real factual mismatch found in the headline
-  fact-check: reel_script mentions 'இந்த வீண் பொதுமக்களை பாதிக்கும்' which is an unsupported consequence not stated in the article (the article only says there is a water shortage and urges quick repair, not that the waste will affect residents)
-  fact-check: caption adds the English line 'Kulithalai water pipe burst, Cauvery water wasted | Karur news', which is not a Tamil sentence but is an additional English claim; the caption's 'முழு விவரம்' section rewords the article as 'அதிகாரிகள் முன்வர வேண்டும்' (accurate), so the main issue is the unsupported consequence above
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 2 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3041 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3041 tokens, model takes 4096 - not sent
-viral: caption - கடவூர் அருகே பொது இடத்தில் மது அருந்திய 4 பேர் மீது வழக்கு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2694 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slide 3 must have 2-3 lines
-  caption must contain the exact follow line
-hl1 shortened at a natural break: 'குளித்தலையில் குழாய் உடைப்பு: குடிநீர் வீண்' -> 'குளித்தலையில் குழாய் குடிநீர் வீண்'
+  The draft says the price rise is in 'நெரூர் உள்ளிட்ட ஆற்றுப்பாசனப் பகுதிகள்' and the headline/slides make Nerur the focus, but the article reports the rise for the Karur district's Amaravathi and Kaveri irrigation areas generally; Nerur farmers are only one source quoted, so the location framing is inaccurate.
+  The reel_script says a bundle sells 'ரூ.1,250-இல் இருந்து ரூ.1,600 வரை', implying the 1,250 price is a current starting price; the article states it was the price 6 months ago, which the script omits, leaving the time context unclear.
+  The slides_spec loc field and hl1 headline attribute the rise specifically to 'நெரூர்' as the place, which is not supported by the article's district-wide framing.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft says the price rise is in 'நெரூர் உள்ளிட்ட ஆற்றுப்பாசனப் பகுதிகள்' and the headline/slides make Nerur the focus, but the article reports the rise for the Karur district's Amaravathi and Kaveri irrigation areas generally; Nerur farmers are only one source quoted, so the location framing is inaccurate.
+  fact-check: The reel_script says a bundle sells 'ரூ.1,250-இல் இருந்து ரூ.1,600 வரை', implying the 1,250 price is a current starting price; the article states it was the price 6 months ago, which the script omits, leaving the time context unclear.
+  fact-check: The slides_spec loc field and hl1 headline attribute the rise specifically to 'நெரூர்' as the place, which is not supported by the article's district-wide framing.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: voice send line, caption - குளித்தலை மணப்பாறை சாலையில் குடிநீர் குழாய் உடைப்பு: ஆயிரக்கணக்கான லிட்டர் வீண்
+proofread skipped: no free model answered: None
+viral: caption - கரூர் மாவட்டத்தில் கோரை புல் விலை உயர்வு: ஒரு கட்டு ரூ.1,600-க்கு விற்பனை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,050 ('மாயனூரில் காவிரியாற்றின் குறுக்கே, 1.05 டி.எம்.சி., (1,050 ம')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: voice send line, caption - மாயனூர் கதவணையில் 19.28 மில்லியன் கன அடி நீர் இருப்பு: கரூர், திண்டுக்கல்லில் கு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-images made: 2 for 'Four men booked for drinking liquor in a'
-ok anthropic/claude-haiku-5-5
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_genera
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0836","first":"RN-671"}
 posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Karur Corporation holds fever prevention'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1235","first":"RN-675"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Pipe crack on Kulithalai-Manapparai road'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0836","first":"RN-672"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Mayanur barrage holds only 19.28 million'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-0836","first":"RN-673"}
+images made: 2 for 'Korai grass prices rise in Karur distric'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261219-1236","first":"RN-676"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/district/karur/karur-191226-2
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cauvery-composite-drinking-water-pipe-ruptured-wasting-water/4407795
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/low-water-storage-in-barabanki-water-scarcity-in-karur-dindigul-at-risk/4407779
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/fever-camp/4407777
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/coriander-hay-price-hike-garlic-sold-for-rs-1600/4407792
+manual link added: https://www.dinakaran.com/district/karur/karur-191226-1
 candidate filter: collected=3
 to write: 3 Karur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Karur; time left 79 min
+try (N) manual=True: https://www.dinakaran.com/district/karur/karur-191226-1
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinakaran.com/district/karur/karur-191226-2
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})

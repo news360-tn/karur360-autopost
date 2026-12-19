@@ -3,16 +3,16 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/district/karur/karur-191226-2",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cauvery-composite-drinking-water-pipe-ruptured-wasting-water/4407795",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/low-water-storage-in-barabanki-water-scarcity-in-karur-dindigul-at-risk/4407779",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/fever-camp/4407777",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/coriander-hay-price-hike-garlic-sold-for-rs-1600/4407792",
+  "manual link added: https://www.dinakaran.com/district/karur/karur-191226-1",
   "candidate filter: collected=3",
   "to write: 3 Karur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinakaran.com/district/karur/karur-191226-1",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "try (N) manual=True: https://www.dinakaran.com/district/karur/karur-191226-2",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
@@ -24,7 +24,7 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -35,227 +35,222 @@
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21973 tokens, model takes 4096 - not sent",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 - not sent",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22663 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2673 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2984 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3041 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2694 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_genera",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கடவூர் அருகே பொது இடத்தில் மது அருந்திய 4 பேர் மீது வழக்கு",
-   "english_headline": "Four men booked for drinking liquor in a public place near Kadavur, Karur district",
-   "category": "Crime & Safety",
-   "location": "Kadavur taluk, Karur district",
+   "tamil_headline": "கரூர் வெள்ளியணை சாலையில் புழுதி பறக்கும் அவதி: விரிவாக்கப் பணி தாமதம்",
+   "english_headline": "Dust-choked road from Velliyanai to Koodalur in Karur as widening work drags on for weeks, vehicles forced onto detours",
+   "category": "Roads & Transport",
+   "location": "Velliyanai to Koodalur road, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போலீஸ் நடவடிக்கை",
-    "loc": "கடவூர், கரூர் மாவட்டம்",
-    "hl1": "கடவூர் அருகே 4 பேர் மீது வழக்கு",
-    "hl2": "பொது இடத்தில் மது",
+    "cat": "சாலை அவதி",
+    "loc": "வெள்ளியணை - கூடலூர்",
+    "hl1": "வெள்ளியணை சாலையில் புழுதி பறக்கும் அவதி",
+    "hl2": "விரிவாக்கப் பணி தாமதம்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன நடக்கிறது?",
       "lines": [
-       "பொது இடத்தில் மது அருந்தியதாக <b>4 பேர்</b> மீது வழக்கு",
-       "சிந்தாமணிபட்டி போலீசார் ரோந்து பணியில் ஈடுபட்டபோது நடவடிக்கை",
-       "பொதுமக்களுக்கு இடையூறாக மது அருந்தியதாக புகார் வந்தது"
+       "வெள்ளியணையில் இருந்து கூடலூர் நோக்கிச் செல்லும் சாலையில்",
+       "சாலையின் இருபுறமும் விரிவாக்கப் பணிகள் நடைபெறுகின்றன",
+       "பணி தொடங்கி வாரங்கள் கடந்தும் இன்னும் நடைபெறுகிறது"
       ]
      },
      {
-      "title": "யார்?",
+      "title": "வாகனங்களுக்கு",
       "lines": [
-       "சென்னம்பட்டி மகாமுனி",
-       "மணப்பாறை டி.உடையாபட்டி சூசைராஜ்",
-       "கோரமடை கதிர்வேல், சங்கிபூசாரியூர் கண்ணன்"
+       "பணி தாமதத்தால் வாகனங்கள் மாற்று வழியில் செல்கின்றன",
+       "மற்ற வாகனங்கள் சாலையில் எளிதாகச் செல்ல முடியவில்லை",
+       "தூசி பறந்து வாகனங்களுக்குப் பெரிதும் இடையூறாக உள்ளது"
       ]
      },
      {
-      "title": "எங்கே?",
+      "title": "மக்களின்",
       "lines": [
-       "மைலம்பட்டி தனியார் திருமண மஹால் அருகே",
-       "தரகம்பட்டி ஊராட்சி ஒன்றிய அலுவலகம் அருகே",
-       "எருதிக்கோன்பட்டி ரேஷன் கடை, மைலம்பட்டி சுடுகாடு அருகே"
+       "கடந்த சில வாரங்களாக இதே நிலை நீடிக்கிறது",
+       "விரிவாக்கப் பணிகளை விரைந்து முடிக்க வேண்டும்",
+       "எளிதாக வாகனங்கள் செல்ல ஏற்பாடு செய்ய வேண்டும் என அனைவரும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கடவூர் அருகே பொது இடத்தில் மது அருந்திய 4 பேர் மீது போலீசார் வழக்குப்பதிவு செய்துள்ளனர். கரூர் மாவட்டம் சிந்தாமணிபட்டி காவல் சரகத்தில் பொது இடங்களில் அமர்ந்து மது அருந்தி பொதுமக்களுக்கு இடையூறு செய்வதாக புகார் வந்தது. இதையடுத்து சிந்தாமணிபட்டி போலீசார் ரோந்து பணியில் ஈடுபட்டனர். மைலம்பட்டி தனியார் திருமண மஹால் அருகே, தரகம்பட்டி ஊராட்சி ஒன்றிய அலுவலகம் அருகே, எருதிக்கோன்பட்டி ரேஷன் கடை அருகே, மைலம்பட்டி சுடுகாடு அருகே ஆகிய இடங்களில் மது அருந்தியதாக சென்னம்பட்டி மகாமுனி, மணப்பாறை டி.உடையாபட்டி சூசைராஜ், கோரமடை கதிர்வேல், சங்கிபூசாரியூர் கண்ணன் ஆகிய 4 பேர் மீது வழக்குப்பதிவு செய்யப்பட்டது. இவர்கள் மீது போலீசார் தொடர்ந்து விசாரணை நடத்தி வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கடவூர் அருகே பொது இடத்தில் மது அருந்திய 4 பேர் மீது வழக்கு\n📍 இடம்: கடவூர், கரூர் மாவட்டம்\n👮 நடவடிக்கை: 4 பேர் மீது வழக்குப்பதிவு, விசாரணை நடைபெறுகிறது\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் சிந்தாமணிபட்டி காவல் சரகத்தில் பொது இடங்களில் அமர்ந்து மது அருந்தி பொதுமக்களுக்கு இடையூறு செய்வதாக தகவல் வந்தது. இதையடுத்து சிந்தாமணிபட்டி போலீசார் ரோந்து பணியில் ஈடுபட்டனர்.\nமைலம்பட்டி தனியார் திருமண மஹால் அருகே, தரகம்பட்டி ஊராட்சி ஒன்றிய அலுவலகம் அருகே, எருதிக்கோன்பட்டி ரேஷன் கடை அருகே, மைலம்பட்டி சுடுகாடு அருகே மது அருந்தியதாக சென்னம்பட்டி மகாமுனி, மணப்பாறை டி.உடையாபட்டி சூசைராஜ், கோரமடை கதிர்வேல், சங்கிபூசாரியூர் கண்ணன் ஆகிய 4 பேர் மீது போலீசார் வழக்குப்பதிவு செய்து விசாரித்து வருகின்றனர்.\n\nKadavur 4 booked for public drinking | Karur news\n📍 கடவூர், கரூர் மாவட்டம் | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kadavur #KarurNews #கரூர்",
-   "prompts": "A Tamil Nadu police patrol jeep stands on the roadside of a quiet rural road in Kadavur taluk, Karur district, near a plain two-storey marriage hall with a painted cream wall. Two khaki-uniformed policemen with caps stand in the road, seen from behind and at a distance, while four men in shirts and veshti are seated on a low stone bench under a big green neem tree, their backs to the camera, a few sealed liquor bottles and plastic cups lying on the ground in front of them. The light is bright morning sun with a clear deep-blue sky and a few white clouds; the paddy fields beyond the road are rich green. Colours are vivid but natural: the khaki of the police, the white shirts and red-checked towel of the men, the golden-brown earth. The mood is sober and matter-of-fact. Shot as a professional DSLR photograph, 35 mm lens, eye level, the police jeep and seated group large in the centre, clean simple foreground of dry road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a row of empty and sealed country liquor bottles and plastic tumblers laid on a low concrete step beside a rural roadside wall in Kadavur taluk, Karur district. Behind the objects, out of focus, a khaki-clad policeman's shoulder and arm are visible, the rest of the scene blurred. Warm golden-hour light falls across the bottles, creating strong highlights and soft shadows; the amber and green glass gleam, and the faded blue of the wall contrasts with the brown earth. The mood is calm and factual. Shot with a DSLR, 50 mm lens, shallow depth of field, eye level, the bottles large and centred in the frame, a clean simple foreground of dusty road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/district/karur/karur-191226-2",
-   "published": "2026-12-19T05:18:47+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261219/f0a742a86010ce24.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261219/0171709146b0a915.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "குளித்தலை மணப்பாறை சாலையில் குடிநீர் குழாய் உடைப்பு: ஆயிரக்கணக்கான லிட்டர் வீண்",
-   "english_headline": "Pipe crack on Kulithalai-Manapparai road wastes thousands of litres of Cauvery drinking water",
-   "category": "Civic Issues",
-   "location": "Kulithalai town, Karur district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குடிநீர் வீண்",
-    "loc": "குளித்தலை",
-    "hl1": "குளித்தலையில் குழாய் குடிநீர் வீண்",
-    "hl2": "ஆயிரக்கணக்கான லிட்டர் வீண்",
-    "slides": [
-     {
-      "title": "எங்கே நடந்தது?",
-      "lines": [
-       "குளித்தலை மணப்பாறை நெடுஞ்சாலை",
-       "கோட்டைமேடு வடிகால் வாய்க்கால் பாலம்",
-       "காவிரி கூட்டு குடிநீர் திட்டக் குழாய்"
-      ]
-     },
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "குழாயில் விரிசல் ஏற்பட்டது",
-       "அதிகாலையில் இருந்து <b>ஆயிரக்கணக்கான லிட்டர்</b> குடிநீர் வீணானது",
-       "தண்ணீர் வாய்க்காலில் சென்றது"
-      ]
-     },
-     {
-      "title": "ஏன் முக்கியம்?",
-      "lines": [
-       "தற்போது குடிநீர் பற்றாக்குறை உள்ளது",
-       "மணப்பாறை, மருங்காபுரி பகுதிகளுக்கு செல்லும் குடிநீர்",
-       "உடனடியாக சரி செய்ய அதிகாரிகள் முன்வர வேண்டும்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "குளித்தலை மணப்பாறை நெடுஞ்சாலையில் காவிரி குடிநீர் குழாய் உடைந்து ஆயிரக்கணக்கான லிட்டர் தண்ணீர் வீணானது. கோட்டைமேடு வடிகால் வாய்க்கால் பாலத்தில் உள்ள குடிநீர் குழாயில் விரிசல் ஏற்பட்டது. அதிகாலை முதல் காவிரி குடிநீர் வாய்க்காலில் சென்று கொண்டிருந்தது. இந்தக் குடிநீர் காவிரி ஆற்றில் இருந்து காவிரி கூட்டு குடிநீர் திட்டம் மூலம் மணப்பாறை மற்றும் மருங்காபுரி பகுதிகளுக்கு கொண்டு செல்லப்படுகிறது. தற்போது குடிநீர் பற்றாக்குறை நிலவும் நிலையில் இந்த வீண் அதிகரிக்கிறது. குழாய் உடைப்பு ஏற்பட்டால் உடனடியாக சரி செய்ய வேண்டும் என அதிகாரிகள் முன்வர வேண்டும். உங்கள் பகுதி குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚰 குளித்தலையில் குழாய் உடைப்பு: ஆயிரக்கணக்கான லிட்டர் குடிநீர் வீண்\n📍 இடம்: குளித்தலை மணப்பாறை நெடுஞ்சாலை, கோட்டைமேடு வடிகால் வாய்க்கால் பாலம்\n🗓️ நாள்: டிசம்பர் 19, 2026\n📢 உங்கள் பகுதி குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகுளித்தலை மணப்பாறை நெடுஞ்சாலையில், கோட்டைமேடு வடிகால் வாய்க்கால் பாலத்தில் அமைக்கப்பட்டுள்ள காவிரி கூட்டு குடிநீர் குழாயில் விரிசல் ஏற்பட்டது.\nஅதிகாலையில் இருந்து ஆயிரக்கணக்கான லிட்டர் காவிரி குடிநீர் வீணாகி வாய்க்காலில் சென்றது.\nகாவிரி ஆற்றில் இருந்து மணப்பாறை மற்றும் மருங்காபுரி பகுதிகளுக்கு கொண்டு செல்லப்படும் குடிநீர் இத்திட்டத்தின் மூலம் வழங்கப்படுகிறது.\nதற்போது குடிநீர் பற்றாக்குறை நிலவும் நிலையில், குழாய் உடைப்பை உடனடியாக சரி செய்ய அதிகாரிகள் முன்வர வேண்டும்.\n\nKulithalai pipe crack wastes Cauvery water | Karur news\n📍 குளித்தலை, கரூர் மாவட்டம் | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A cracked Cauvery drinking water pipe on a small road bridge in Kulithalai town leaks a strong stream of clean water that spills over the edge and falls into the drainage channel below. The place is a concrete bridge over a narrow drainage canal on the Kulithalai-Manapparai highway, with a metal guard railing, a tarmac road beside it, and a few two-wheelers and an autorickshaw passing at a distance. Two municipal workers in shirts and trousers stand far off on the road, looking towards the broken pipe, seen from behind. The pipe is a large grey metal main running along the bridge parapet, with a visible crack and bright water jetting out in a sparkling arc. Bright morning sun and clear deep-blue sky with a few light clouds, the water glistening in strong light and shadow. Crisp, vivid, natural colours: green roadside trees, a grey concrete bridge, a brown-green canal, the water shining clear. Shot with a professional DSLR, 35 mm lens, eye level, the broken pipe large and centred in a clean frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide view of the Kottaimedu drainage channel bridge on the Kulithalai-Manapparai road in Kulithalai town, showing the road curving over the canal with the water pipeline running along the side. Along the road are low houses with tiled roofs, green palm and banana trees, and a few two-wheelers and a town bus parked near the roadside, seen at a distance. Water from the leaking pipe glistens as it flows down into the canal, with a few women carrying steel water pots far away on the pavement, seen from behind. Warm golden-hour light, bright sky with a few clouds, rich vivid greens and clean whites of the bridge, crisp detail. Shot with a professional DSLR, 35 mm lens, slightly high angle, the bridge and canal running through the centre of the frame, clean simple foreground of road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cauvery-composite-drinking-water-pipe-ruptured-wasting-water/4407795",
-   "published": "2026-12-19T07:11:00+05:30",
+   "reel_script": "கரூர் வெள்ளியணை பகுதியில் சாலை விரிவாக்கப் பணிகளால் புழுதி பறக்கிறது. வெள்ளியணையில் இருந்து கூடலூர் நோக்கிச் செல்லும் சாலையின் இருபுறமும் விரிவாக்கப் பணிகள் நடைபெற்று வருகின்றன. பணிகள் தொடங்கி வாரங்கள் கடந்தும் இன்னும் முடியவில்லை. பணி தாமதத்தால் வாகனங்கள் மாற்று வழியில் செல்ல வேண்டியுள்ளது. சாலையில் தூசி பறந்து வாகனங்கள் செல்வதற்குப் பெரிதும் இடையூறாக உள்ளது. கடந்த சில வாரங்களாக இதே நிலை நீடிக்கிறது. இதைக் கட்டுப்படுத்த சாலை விரிவாக்கப் பணிகளை விரைந்து முடிக்க வேண்டும் என அனைவரும் எதிர்பார்க்கின்றனர். வெளியூர் செல்லும் உங்கள் குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚧 வெள்ளியணை - கூடலூர் சாலையில் புழுதியால் வாகன ஓட்டிகள் அவதி\n📌 சாலை விரிவாக்கப் பணிகளை விரைந்து முடித்து, வாகனங்கள் எளிதாகச் செல்ல ஏற்பாடு செய்ய வேண்டும் என அனைத்துத் தரப்பினரும் எதிர்பார்க்கின்றனர்.\n📍 இடம்: வெள்ளியணை - கூடலூர் சாலை, கரூர் மாவட்டம்\n📢 வெளியூர் செல்லும் உங்கள் குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் வெள்ளியணையில் இருந்து கூடலூர் நோக்கிச் செல்லும் சாலை தூசி பறக்கும் சாலையாக மாறியுள்ளது. சாலையின் இருபுறமும் விரிவாக்கப் பணிகள் நடைபெற்று வருகின்றன. பணிகள் தொடங்கி வாரங்கள் கடந்தும் இன்னும் நடைபெறுகிறது. பணி தாமதத்தால் வாகனங்கள் மாற்று வழியில் செல்கின்றன; மற்ற வாகனங்கள் சாலையில் எளிதாகச் செல்ல முடியாத நிலை உள்ளது. கடந்த சில வாரங்களாக இதே நிலை நீடிக்கிறது.\n\nKarur Velliyanai road dust, widening delay | Karur news\n📍 வெள்ளியணை, கரூர் மாவட்டம் | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Velliyanai #KarurNews #கரூர்",
+   "prompts": "A line of two-wheelers and a lorry raises a thick cloud of brown dust as they crawl along a half-widened rural road in Karur district, near Velliyanai. On one side the road is cut open, with raw red earth and gravel heaps piled up along the edge, while the other side is still a narrow old tar surface. Riders in shirts and trousers, and a man in a veshti on a bicycle, ride in the dust with cloth wrapped over their faces, seen from behind and at a distance. A TNSTC bus ahead is partly hidden in the haze. Bright morning sun with a clear deep-blue sky and a few clouds, the dust glowing golden in the light. Vivid natural colours: the red-brown earth, green paddy fields beyond the road, a yellow lorry, and a few bright sarees on passing women. Professional DSLR, 35 mm, eye level, the dusty stream of vehicles large in the centre and a clean foreground of gravel. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA dusty diversion lane on the Velliyanai to Koodalur road in Karur, where cars and two-wheelers are turned off the main road onto a rough mud track beside the widening works. Close shot of the churned loose gravel and dust-covered tyre tracks, with a few plastic water pots and a stone barricade at the edge, a car's windscreen covered in fine dust as it passes. Bright warm late-morning light and a clear blue sky, the dust cloud catching the sunlight. Colours are rich: the reddish earth, green banana and paddy fields on the side, a bright blue auto-rickshaw in the background. Camera: professional DSLR, 35 mm, slightly high angle, the vehicles and dust large in the centre, a clean simple foreground of gravel. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/district/karur/karur-191226-1",
+   "published": "2026-12-19T05:18:16+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261219/ef519761d5dc6323.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261219/d19b2c136e19a85f.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797663924/karur360/llejn2u1cwo3i1qxj3qu.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797663930/karur360/bliomybwzoy9ovj61vut.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "மாயனூர் கதவணையில் 19.28 மில்லியன் கன அடி நீர் இருப்பு: கரூர், திண்டுக்கல்லில் குடிநீர் தட்டுப்பாடு அபாயம்",
-   "english_headline": "Mayanur barrage holds only 19.28 million cubic feet of water; drinking water shortage risk in Karur and Dindigul districts",
-   "category": "Water & Civic Issues",
-   "location": "Mayanur barrage, Karur district",
-   "importance": "High",
-   "scope": "district",
+   "tamil_headline": "கரூர் மாநகராட்சியில் காய்ச்சல் தடுப்பு, தீவிர கொசு ஒழிப்பு முகாம்",
+   "english_headline": "Karur Corporation holds fever prevention and intensive mosquito control medical camp; Collector Prasanna Ramasamy takes the oath",
+   "category": "Health",
+   "location": "Karur Corporation office, Karur district",
+   "importance": "Medium",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "குடிநீர் அபாயம்",
-    "loc": "மாயனூர், கரூர்",
-    "hl1": "மாயனூரில் குறைந்த நீர் இருப்பு",
-    "hl2": "குடிநீர் தட்டுப்பாடு அபாயம்",
+    "cat": "சுகாதார முகாம்",
+    "loc": "கரூர் மாநகராட்சி",
+    "hl1": "கரூர் மாநகராட்சியில் காய்ச்சல் முகாம்",
+    "hl2": "தீவிர கொசு ஒழிப்புப் பணி",
     "slides": [
      {
-      "title": "நீர் இருப்பு நிலை",
+      "title": "எங்கே நடந்தது?",
       "lines": [
-       "மாயனூர் கதவணையில் <b>19.28 மில்லியன் கன அடி</b> நீர் மட்டுமே உள்ளது",
-       "மொத்த கொள்ளளவு 1.05 டி.எம்.சி. (1,050 மில்லியன் கன அடி)",
-       "டிசம்பர் 18 காலை 6 மணி நிலவரப்படி வினாடிக்கு 386 கன அடி"
+       "கரூர் மாநகராட்சி அலுவலகத்தில் முகாம்",
+       "காய்ச்சல் தடுப்பு, தீவிர கொசு ஒழிப்பு மருத்துவ முகாம்"
       ]
      },
      {
-      "title": "மேட்டூர் அணை நிலை",
+      "title": "கலெக்டர் நடவடிக்கை",
       "lines": [
-       "அக்டோபர் 22 முதல் மேட்டூர் அணையில் நீர் திறப்பு படிப்படியாக",
-       "மேட்டூர் அணை நீர்மட்டம் <b>62.63 அடி</b>; இருப்பு 26.68 டி.எம்.சி.",
-       "குடிநீருக்காக மட்டும் வினாடிக்கு 1,000 கன அடி நீர் திறப்பு"
+       "கலெக்டர் பிரசன்னா ராமசாமி முகாமைத் தொடங்கி வைத்தார்",
+       "மாநகராட்சி ஊழியர்களுடன் காய்ச்சல் ஒழிப்பு உறுதிமொழி",
+       "கரூர் பண்டரிநாதன் சன்னதி தெருவில் கொசு ஒழிப்பு பணி பார்வை"
       ]
      },
      {
-      "title": "குடிநீர் விநியோகம்",
+      "title": "விழிப்புணர்வு",
       "lines": [
-       "கூட்டு குடிநீர் திட்டத்திற்கு மாயனூர் அருகே நீரேற்று",
-       "திண்டுக்கல், கரூர் மாநகராட்சி, பல பேரூராட்சிகளுக்கு",
-       "வரும் நாட்களில் கடுமையான குடிநீர் பிரச்னை ஏற்படும் அபாயம்"
-      ]
-     },
-     {
-      "title": "காவிரி நிலவரம்",
-      "lines": [
-       "தண்ணீர் மிகக் குறைவால் காவிரி ஆறு வறண்டு காணப்படுகிறது",
-       "மேட்டூர், அமராவதி, பவானி சாகர் அணை நீரும் இங்கு",
-       "பொதுப்பணித்துறை அதிகாரிகள் இந்த நிலையை தெரிவித்துள்ளனர்"
+       "பொதுமக்களுக்கு காய்ச்சல் விழிப்புணர்வு துண்டு பிரசுரங்கள்",
+       "மேயர் கவிதா, ஆணையாளர் பிரித்திவிராஜ் பங்கேற்பு",
+       "மாநகராட்சி பணியாளர்களும் நிகழ்ச்சியில் பங்கேற்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மாயனூர் கதவணையில் தற்போது 19.28 மில்லியன் கன அடி நீர் மட்டுமே உள்ளது. இதனால் கரூர், திண்டுக்கல் மாவட்டங்களில் குடிநீர் தட்டுப்பாடு ஏற்படும் அபாயம் உள்ளது. மாயனூர் கதவணையின் மொத்த கொள்ளளவு 1.05 டி.எம்.சி. ஆகும். அக்டோபர் 22ஆம் தேதி முதல் மேட்டூர் அணையில் இருந்து பாசனத்துக்கான நீர் திறப்பு படிப்படியாக நிறுத்தப்பட்டது. டிசம்பர் 18ஆம் தேதி காலை 6 மணி நிலவரப்படி மாயனூருக்கு வினாடிக்கு 386 கன அடி நீர் மட்டுமே வந்தது. அந்த நீர் முழுவதும் காவிரி ஆற்றில் திறக்கப்பட்டுள்ளது. மேட்டூர் அணையின் நீர்மட்டம் 62.63 அடியாகவும், நீர் இருப்பு 26.68 டி.எம்.சி.யாகவும் உள்ளது. குடிநீர் தேவைக்காக மட்டும் வினாடிக்கு 1,000 கன அடி நீர் திறக்கப்படுகிறது. மாயனூர் அருகே உள்ள நீரேற்று நிலையம் மூலம் கரூர் மாநகராட்சி, திண்டுக்கல் பகுதிகளுக்கு குடிநீர் வழங்கப்படுகிறது. பொதுப்பணித்துறை அதிகாரிகள் இந்த நிலையை தெரிவித்துள்ளனர். உங்கள் பகுதி குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚰 மாயனூர் கதவணையில் குறைந்த நீர் இருப்பு: குடிநீர் தட்டுப்பாடு அபாயம்\n📢 உங்கள் பகுதி குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nமாயனூர் கதவணையில் 19.28 மில்லியன் கன அடி நீர் மட்டுமே தேக்கி வைக்கப்பட்டுள்ளது. கதவணையின் மொத்த கொள்ளளவு 1.05 டி.எம்.சி. ஆகும். மேட்டூர், அமராவதி, பவானி சாகர் அணைகள் மற்றும் நொய்யல் ஆற்றில் இருந்து வரும் நீர் இங்கு சேமிக்கப்படுகிறது.\nஅக்டோபர் 22ஆம் தேதி முதல் மேட்டூர் அணையில் பாசனத்துக்கான நீர் திறப்பு படிப்படியாக நிறுத்தப்பட்டது. டிசம்பர் 18 காலை 6 மணி நிலவரப்படி மாயனூருக்கு வினாடிக்கு 386 கன அடி நீர் மட்டுமே வந்தது; அது முழுவதும் காவிரி ஆற்றில் திறக்கப்பட்டது.\nமேட்டூர் அணையின் நீர்மட்டம் 62.63 அடி; நீர் இருப்பு 26.68 டி.எம்.சி. குடிநீருக்காக மட்டும் வினாடிக்கு 1,000 கன அடி நீர் திறக்கப்படுகிறது.\nமாயனூர் அருகே உள்ள நீரேற்று நிலையம் மூலம் திண்டுக்கல் மாவட்டத்தின் சில பகுதிகள், கரூர் மாநகராட்சி, பல பேரூராட்சிகள் மற்றும் கிராம ஊராட்சிகளுக்கு குடிநீர் வழங்கப்படுகிறது. நீர் மிகக் குறைவாக இருப்பதால் ஆறு வறண்டு காணப்படுகிறது. வரும் நாட்களில் கடுமையான குடிநீர் பிரச்னை ஏற்படும் அபாயம் உள்ளதாக பொதுப்பணித்துறை அதிகாரிகள் தெரிவித்துள்ளனர்.\n\nMayanur barrage low water, drinking water risk | Karur news\n📍 மாயனூர், கரூர் மாவட்டம் | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #குடிநீர் #கரூர்",
-   "prompts": "A Public Works Department engineer in a pale shirt stands on the concrete deck of the Mayanur barrage across the Cauvery river, looking down at the low water level. The barrage has a row of steel gates and concrete pillars, and only a thin stream of water flows through the middle of a wide, pale sandy riverbed with cracked dry patches along the banks. Green paddy fields and a few palm trees line the far bank under a bright morning sun and a clear deep-blue sky with a few clouds. The engineer is seen from behind and far away, small against the big concrete structure, with a rust-coloured steel gate and white railing in the clean foreground. Vivid natural colours: green fields, warm golden sand, blue sky. Calm, serious mood, captured with a professional DSLR, 35 mm lens at eye level, the barrage large and centred in the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the steel sluice gates of the Mayanur barrage, their rusted metal frames and grey concrete pillars standing above a shallow trickle of water, with the dry, cracked sand of the Cauvery riverbed visible beyond. Bright warm sunlight creates strong light and shadow on the textured concrete and metal, with a deep-blue sky above. A few green reeds and dry bushes sit at the edge of the sand. No people in sharp focus, a blurred figure from behind far in the background. Crisp detail and rich colours: rust orange, pale gold sand, green vegetation. Calm, sombre mood, professional DSLR, 35 mm lens, the gate structure large and centred. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/low-water-storage-in-barabanki-water-scarcity-in-karur-dindigul-at-risk/4407779",
-   "published": "2026-12-19T07:02:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 1,050 ('மாயனூரில் காவிரியாற்றின் குறுக்கே, 1.05 டி.எம்.சி., (1,050 ம')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "கரூர் மாநகராட்சி அலுவலகத்தில் காய்ச்சல் தடுப்பு, தீவிர கொசு ஒழிப்பு மருத்துவ முகாம் நடைபெற்றது. இந்த முகாமை கலெக்டர் பிரசன்னா ராமசாமி தொடங்கி வைத்தார். மாநகராட்சி ஊழியர்களுடன் அவர் காய்ச்சல் ஒழிப்பு குறித்து உறுதிமொழி எடுத்துக்கொண்டார். பின்னர் கரூர் பண்டரிநாதன் சன்னதி தெருவில் நடைபெற்ற கொசு ஒழிப்புப் பணியை கலெக்டர் நேரில் பார்வையிட்டார். பொதுமக்களுக்கு காய்ச்சல் விழிப்புணர்வு துண்டு பிரசுரங்களையும் அவர் வழங்கினார். நிகழ்ச்சியில் கரூர் மாநகராட்சி மேயர் கவிதா, ஆணையாளர் பிரித்திவிராஜ் மற்றும் மாநகராட்சி பணியாளர்கள் பங்கேற்றனர். இந்த தகவல் தேவைப்படும் உங்கள் உறவினர்களுக்கு இதை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🦟 கரூர் மாநகராட்சியில் காய்ச்சல் தடுப்பு, தீவிர கொசு ஒழிப்பு மருத்துவ முகாம்\n📢 இந்த தகவல் தேவைப்படும் உங்கள் உறவினர்களுக்கு இதை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சி அலுவலகத்தில் காய்ச்சல் தடுப்பு மற்றும் தீவிர கொசு ஒழிப்பு மருத்துவ முகாம் நடைபெற்றது.\nமருத்துவ முகாமை கலெக்டர் பிரசன்னா ராமசாமி தொடங்கி வைத்தார். மாநகராட்சி ஊழியர்களுடன் காய்ச்சல் ஒழிப்பு குறித்து அவர் உறுதிமொழி எடுத்துக்கொண்டார்.\nபின்னர், கரூர் பண்டரிநாதன் சன்னதி தெருவில் கொசு ஒழிப்பு பணியை கலெக்டர் நேரில் பார்வையிட்டு, பொதுமக்களுக்கு காய்ச்சல் விழிப்புணர்வு துண்டு பிரசுரங்களை வழங்கினார்.\nநிகழ்ச்சியில் மேயர் கவிதா, ஆணையாளர் பிரித்திவிராஜ் மற்றும் மாநகராட்சி பணியாளர்கள் பங்கேற்றனர்.\n\nKarur Corporation fever and mosquito control camp | Karur news\n📍 கரூர் மாநகராட்சி, கரூர் மாவட்டம் | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #மாநகராட்சி",
+   "prompts": "A row of Karur Corporation staff in uniform stand together in front of the Karur Corporation office building while a senior official raises a hand in a pledge, with a medical camp table set up under a shaded tent and a bright morning sun over the two-storey government building with its tiled roof and white pillars. Seen from slightly behind and at a distance, the staff wear crisp white shirts and dark trousers, a few in green sarees, and a cluster of folding chairs and a banner-free camp table sit in front. The overall scene has a clean, orderly, public-service mood with vivid greens from potted plants at the entrance and warm natural light with a clear deep-blue sky. Shot as a professional DSLR image, 35 mm, eye level, with the main group large and centred and a clean simple foreground. No readable text, no signboards, no recognisable faces. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA narrow residential street in Karur town with painted houses in cream and pale yellow walls, a few parked two-wheelers, and a corporation worker in a green uniform carrying a fogging machine on his back as a thin white mist rises from the nozzle near a roadside drain. Women in colourful cotton sarees stand at their doorways holding paper leaflets, and a line of residents seen from behind waits to receive them. Golden-hour light from the side creates strong shadows on the road, with rich colours of teal doors and red-and-yellow painted walls, a clear sky with a few clouds, and a friendly community mood. Shot as a professional DSLR image, 35 mm, slightly high angle, main subject large and in the centre, clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/fever-camp/4407777",
+   "published": "2026-12-19T07:00:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261219/9671fd5667fc203f.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261219/8467d04eb78e8626.jpg#ai"
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797663941/karur360/lvkp6yzgkbafoeiqqwbm.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797663947/karur360/qmcuhhni6crbfrzgsmkx.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கரூர் மாவட்டத்தில் கோரை புல் விலை உயர்வு: ஒரு கட்டு ரூ.1,600-க்கு விற்பனை",
+   "english_headline": "Korai grass prices rise in Karur district as water shortage cuts crop; one bundle sold at Rs 1,600",
+   "category": "Weather & Agriculture",
+   "location": "Vangal, Nerur and river-irrigated areas, Karur district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விவசாயம்",
+    "loc": "கரூர் மாவட்டம்",
+    "hl1": "கோரை புல் விலை உயர்வு",
+    "hl2": "ஒரு கட்டு ரூ.1,600",
+    "slides": [
+     {
+      "title": "எங்கு பாதிப்பு?",
+      "lines": [
+       "அமராவதி, காவிரி ஆற்றுப் பாசனப் பகுதிகளில் கோரை சாகுபடி",
+       "வாங்கல், நெரூர், வேலாயுதம்பாளையம் உள்ளிட்ட பகுதிகள்",
+       "மொத்தம் <b>3,706 ஏக்கர்</b> பரப்பில் கோரை சாகுபடி"
+      ]
+     },
+     {
+      "title": "ஏன் விலை உயர்வு?",
+      "lines": [
+       "அமராவதி, மேட்டூர் அணைகளில் இருந்து போதிய நீர் திறப்பு இல்லை",
+       "விளைச்சல் குறைந்து சந்தைக்கு வரத்து சரிந்தது",
+       "வரத்து குறைவால் விலை கணிசமாக உயர்ந்தது"
+      ]
+     },
+     {
+      "title": "விலை நிலவரம்",
+      "lines": [
+       "6 மாதங்களுக்கு முன் ஒரு கட்டு <b>ரூ.1,250</b>",
+       "இப்போது ஒரு கட்டு <b>ரூ.1,600</b> வரை",
+       "16 இன்ச், 6 முடி கொண்ட ஒரு கட்டு"
+      ]
+     },
+     {
+      "title": "கோரை புல் பயன்",
+      "lines": [
+       "பாய், திரைச்சீலை தயாரிக்க முக்கிய மூலப்பொருள்",
+       "கான்கிரீட் கட்டுமானப் பணிகளுக்கும் பயன்படுகிறது",
+       "பாய் தொழிலில் ஆயிரக்கணக்கானோருக்கு வேலைவாய்ப்பு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூர் மாவட்டத்தில் கோரை புல் ஒரு கட்டு ரூ.1,600 வரை விற்கப்படுகிறது. அமராவதி, காவிரி ஆற்றுப் பாசனப் பகுதிகளில் கோரை சாகுபடி பாதிக்கப்பட்டுள்ளது. வாங்கல், நெரூர், வேலாயுதம்பாளையம் உள்ளிட்ட பல பகுதிகளில் மொத்தம் 3,706 ஏக்கர் பரப்பில் கோரை பயிரிடப்படுகிறது. அமராவதி, மேட்டூர் அணைகளில் இருந்து போதிய நீர் திறக்கப்படாததால் விளைச்சல் குறைந்துள்ளது. வரத்து குறைந்ததால் சந்தையில் விலை கணிசமாக உயர்ந்துள்ளது. 6 மாதங்களுக்கு முன் ஒரு கட்டு ரூ.1,250-க்கு விற்கப்பட்டது. பாய், திரைச்சீலை தயாரிக்க கோரை புல் முக்கிய மூலப்பொருளாகப் பயன்படுகிறது. பாய் தொழிலில் ஆயிரக்கணக்கான தொழிலாளர்கள் வேலைவாய்ப்பு பெற்று வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 கோரை புல் விலை உயர்வு: ஒரு கட்டு ரூ.1,600 வரை விற்பனை\n📦 வரத்து குறைந்ததால் சந்தையில் கோரை புல் விலை கணிசமாக உயர்ந்துள்ளது.\n💰 6 மாதங்களுக்கு முன் ஒரு கட்டு (16 இன்ச், 6 முடி) ரூ.1,250-க்கு விற்கப்பட்டது; தற்போது ரூ.1,600 வரை விற்கப்படுகிறது.\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தில் அமராவதி, காவிரி ஆற்றுப் பாசனப் பகுதிகளில் கோரை சாகுபடி பாதிக்கப்பட்டுள்ளதால் விலை உயர்ந்துள்ளது. வாங்கல், நெரூர், வேலாயுதம்பாளையம் உள்ளிட்ட பகுதிகளில் 3,706 ஏக்கர் பரப்பில் கோரை பயிரிடப்படுகிறது.\n🚰 அமராவதி, மேட்டூர் அணைகளில் இருந்து போதிய நீர் திறக்கப்படாததால் விளைச்சல் குறைந்துள்ளது.\n\n🧵 கோரை புல் மூலம் பாய், திரைச்சீலை தயாரிக்கப்படுகிறது; கான்கிரீட் கட்டுமானப் பணிகளுக்கும் பயன்படுகிறது.\n👷 கோரை பாய் தொழிலில் ஆயிரக்கணக்கான தொழிலாளர்கள் நேரடியாகவும் மறைமுகமாகவும் வேலைவாய்ப்பு பெற்று வருகின்றனர்.\nKorai grass prices rise in Karur due to water shortage | Karur news\n📍 கரூர் மாவட்டம் (வாங்கல், நெரூர் பகுதிகள்) | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Nerur #கோரைப்புல் #KarurNews",
+   "prompts": "A Karur farmer in a cotton shirt and veshti stands among rows of harvested korai grass in a flat river-irrigated field at Nerur, lifting a tied bundle of long pale-green korai stalks with both hands while a second farmer behind him cuts more stalks with a sickle. The field is a wide dry plot with cracked soil at the edges and a dry, empty irrigation channel running across the background, a sign of the water shortage. Two or three other workers, seen from behind and far away, stack more bundles in neat heaps on the ground. Bright morning sun and warm golden light fall across the scene under a clear deep-blue sky with a few light clouds. Colours are rich but natural: the vivid green of the korai stalks, the bright white and mustard-yellow of the farmers' cloth, and the warm brown of the soil. The mood is calm and steady, showing hard work and the struggle of the crop. Shot on a professional DSLR, 35 mm lens, at eye level, with the main farmer and his bundle large and in the centre and a clean simple foreground of stalks. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a tied bundle of korai grass resting on the dry earth of a Karur paddy field, showing six long pale-green and golden korai stalks bound tightly together near the middle with a strip of plant fibre. The bundle is about 16 inches long and fills the centre of the frame, with its fine stalk tips and rough texture clearly visible. Behind it, out of focus, a few more harvested bundles are stacked on the ground, and beyond them a row of green korai plants stands in a damp strip of field near a faint irrigation channel. Bright morning sunlight and warm golden light give strong light and shadow, high dynamic range and crisp detail, under a clear deep-blue sky. Colours are vivid but natural: the lime-green and golden stalks against the warm brown soil. The mood is calm and respectful, with no people in focus. Shot on a professional DSLR, 35 mm lens, slightly high angle, the bundle large and in the centre with a clean foreground of soil and stalks. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/coriander-hay-price-hike-garlic-sold-for-rs-1600/4407792",
+   "published": "2026-12-19T07:09:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797663956/karur360/xqtxxej2rqnyucqzwdxi.jpg#ai",
+    "https://res.cloudinary.com/ylttdiiu/image/upload/v1797663959/karur360/y7rmz6ncpdk2ctlffrdp.jpg#ai"
    ]
   }
  ]
