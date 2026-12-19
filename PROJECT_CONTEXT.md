@@ -88,6 +88,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `b13f4ba` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
+| 2026-12-19 | `616e7f2` | stories shared / Instagram pause |
+| 2026-12-19 | `4204d1d` | stories shared / Instagram pause |
+| 2026-12-19 | `e7763dd` | stories shared / Instagram pause |
+| 2026-12-19 | `0d47077` | stories shared / Instagram pause |
+| 2026-12-19 | `fc193b0` | stories shared / Instagram pause |
+| 2026-12-19 | `b366d6c` | stories shared / Instagram pause |
+| 2026-12-19 | `c9db4a7` | stories shared / Instagram pause |
+| 2026-12-19 | `2f4440d` | stories shared / Instagram pause |
 | 2026-12-19 | `b796450` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
 | 2026-12-19 | `5b4331e` | stories shared / Instagram pause |
 | 2026-12-19 | `b9768e3` | stories shared / Instagram pause |
@@ -109,13 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `f6beb23` | Design audit: Tamil vowel signs no longer count as a cut line (strip text kept its size); a zoomed long headline keeps its margins |
 | 2026-12-19 | `6c25bca` | stories shared / Instagram pause |
 | 2026-12-19 | `84fb7ff` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
-| 2026-12-19 | `4192244` | autofix: corrected held news |
-| 2026-12-19 | `6895a3c` | stories shared / Instagram pause |
-| 2026-12-19 | `f8ed6a5` | stories shared / Instagram pause |
-| 2026-12-19 | `821a3f1` | stories shared / Instagram pause |
-| 2026-12-19 | `1e44aac` | stories shared / Instagram pause |
-| 2026-12-19 | `3832bb6` | powercut: notices written |
-| 2026-12-19 | `3bf9282` | stories shared / Instagram pause |
-| 2026-12-19 | `28d399c` | stories shared / Instagram pause |
-| 2026-12-19 | `764e6c5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
