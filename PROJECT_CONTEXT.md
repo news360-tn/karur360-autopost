@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `84fb7ff` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
+| 2026-12-19 | `4192244` | autofix: corrected held news |
+| 2026-12-19 | `6895a3c` | stories shared / Instagram pause |
+| 2026-12-19 | `f8ed6a5` | stories shared / Instagram pause |
+| 2026-12-19 | `821a3f1` | stories shared / Instagram pause |
+| 2026-12-19 | `1e44aac` | stories shared / Instagram pause |
+| 2026-12-19 | `3832bb6` | powercut: notices written |
+| 2026-12-19 | `3bf9282` | stories shared / Instagram pause |
+| 2026-12-19 | `28d399c` | stories shared / Instagram pause |
+| 2026-12-19 | `764e6c5` | stories shared / Instagram pause |
+| 2026-12-19 | `bad110c` | stories shared / Instagram pause |
 | 2026-12-19 | `cc89a4b` | Photo Card: more room under the card, strip line fits in 3 lines (no ...) |
 | 2026-12-19 | `1cc2edd` | stories shared / Instagram pause |
 | 2026-12-19 | `d5d41ff` | autofix: corrected held news |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `b907f15` | stories shared / Instagram pause |
 | 2026-12-19 | `b518231` | facebook RN-681 |
 | 2026-12-19 | `4c6a79f` | posted RN-681 |
-| 2026-12-19 | `3a14453` | stories shared / Instagram pause |
-| 2026-12-19 | `82ec56f` | pick: written and posted |
-| 2026-12-19 | `3727406` | pick: picked news saved |
-| 2026-12-19 | `10a821f` | stories shared / Instagram pause |
-| 2026-12-19 | `14fc603` | pick: picked news saved |
-| 2026-12-19 | `fb49cbc` | pick: list sent |
-| 2026-12-19 | `954cff7` | stories shared / Instagram pause |
-| 2026-12-19 | `7b91f4e` | stories shared / Instagram pause |
-| 2026-12-19 | `bb96eb1` | autofix: corrected held news |
-| 2026-12-19 | `54759b2` | stories shared / Instagram pause |
-| 2026-12-19 | `53a197c` | tests check: install playwright so the reel design tests can import the renderer |
 <!-- recent-changes:end -->
