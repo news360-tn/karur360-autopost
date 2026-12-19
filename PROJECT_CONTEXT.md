@@ -88,6 +88,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `8cdf812` | Photo Card: taller card with a wider white strip and a bigger photo, headline/captions lower; style lookup safe on pages without reel_style() |
+| 2026-12-19 | `22feb61` | stories shared / Instagram pause |
+| 2026-12-19 | `9a09527` | stories shared / Instagram pause |
+| 2026-12-19 | `a6c2237` | powercut: notices written |
+| 2026-12-19 | `0907754` | stories shared / Instagram pause |
 | 2026-12-19 | `fc08725` | Reels: 6th design Photo Card (PC) - picture in a tilted white card on red, no text over the picture, yellow headline, text shadow |
 | 2026-12-19 | `dd54eaa` | stories shared / Instagram pause |
 | 2026-12-19 | `ee07b4d` | autofix: corrected held news |
@@ -113,9 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `bcfca83` | powercut: notices written |
 | 2026-12-19 | `69ac0c2` | Reels: remove the page footer picture strip - the top-right logo is the only page mark |
 | 2026-12-19 | `d8144d4` | stories shared / Instagram pause |
-| 2026-12-19 | `9e4967f` | stories shared / Instagram pause |
-| 2026-12-19 | `24826d3` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
-| 2026-12-19 | `9460e5e` | autofix: corrected held news |
-| 2026-12-19 | `0d20c72` | stories shared / Instagram pause |
-| 2026-12-19 | `df42cb5` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
 <!-- recent-changes:end -->
