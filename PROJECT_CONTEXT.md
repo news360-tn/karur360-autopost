@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `c52c7d5` | tests: news mood test skips without playwright (GitHub test machine), like the other reel4 tests |
+| 2026-12-19 | `525f01f` | facebook RN-671 |
+| 2026-12-19 | `a9e91aa` | posted RN-671 |
 | 2026-12-19 | `7346893` | Posting: watchdog file fetched with retries (GitHub SSL timeouts made runs red); direct upload waits 6/24/72 h after refusals in a row (Trichy ProcessingFailedError every 6 h); tests follow the banner switch and the new request form |
 | 2026-12-19 | `9a7e75e` | stories shared / Instagram pause |
 | 2026-12-19 | `23b9a89` | powercut: notices written |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `899f5ed` | stories shared / Instagram pause |
 | 2026-12-19 | `30e7088` | stories shared / Instagram pause |
 | 2026-12-19 | `a8de848` | powercut: notices written |
-| 2026-12-19 | `45dfaec` | stories shared / Instagram pause |
-| 2026-12-19 | `5eefce9` | autofix: corrected held news |
-| 2026-12-19 | `5e17cfd` | facebook RN-669 |
 <!-- recent-changes:end -->
