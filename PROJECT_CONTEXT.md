@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `c780127` | Power-cut design H on: natural picture, red badge, yellow headline, white time box, red ticker of the areas |
+| 2026-12-19 | `f3347a1` | stories shared / Instagram pause |
 | 2026-12-19 | `c5e7077` | Reels: TV news ticker with this news's own details (A, B, C); power-cut design H ready but off until the owner checks it |
 | 2026-12-19 | `e24d194` | stories shared / Instagram pause |
 | 2026-12-19 | `90fd94d` | stories shared / Instagram pause |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `c81360b` | powercut: notices written |
 | 2026-12-19 | `e01e40b` | stories shared / Instagram pause |
 | 2026-12-19 | `f0ab85e` | stories shared / Instagram pause |
-| 2026-12-19 | `6cf6838` | pick: written and posted |
-| 2026-12-19 | `69ce1c8` | pick: picked news saved |
 <!-- recent-changes:end -->
