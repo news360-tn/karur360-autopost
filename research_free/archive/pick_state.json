@@ -128,7 +128,8 @@
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T04:35:12.642830+05:30"
+   "picked_at": "2026-12-21T04:35:12.642830+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C076da1a": {
    "id": "C076da1a",
@@ -143,7 +144,8 @@
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T04:35:12.642832+05:30"
+   "picked_at": "2026-12-21T04:35:12.642832+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C118b0b0": {
    "id": "C118b0b0",
@@ -157,7 +159,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T00:33:38.057801+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-21T04:35:12.642829+05:30"
+   "picked_at": "2026-12-21T04:35:12.642829+05:30",
+   "refused": "not filed: all free models failed: no free model answered: None"
   },
   "Cdcc15fa": {
    "id": "Cdcc15fa",
@@ -174,7 +177,8 @@
    ],
    "listed_at": "2026-12-21T03:27:16.170928+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T04:35:12.642827+05:30"
+   "picked_at": "2026-12-21T04:35:12.642827+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22038 tokens, model takes 4096 "
   },
   "C6a1d004": {
    "id": "C6a1d004",
@@ -191,7 +195,8 @@
    ],
    "listed_at": "2026-12-21T03:27:16.170928+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T04:35:12.642823+05:30"
+   "picked_at": "2026-12-21T04:35:12.642823+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22200 tokens, model takes 4096 "
   }
  },
  "rounds": {
@@ -822,7 +827,14 @@
     "C6a1d004",
     "Cdcc15fa",
     "Cf10e73f"
-   ]
+   ],
+   "refused": {
+    "C076da1a": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Cf10e73f": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C118b0b0": "not filed: all free models failed: no free model answered: None",
+    "Cdcc15fa": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22038 tokens, model takes 4096 ",
+    "C6a1d004": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22200 tokens, model takes 4096 "
+   }
   }
  },
  "retry": {},
