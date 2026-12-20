@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-19 | `85c1a78` | Reel music: never the same track for every news; power cut keeps its approved sound |
-| 2026-12-19 | `6ac76d5` | stories shared / Instagram pause |
-| 2026-12-19 | `5606e41` | pick: written and posted |
-| 2026-12-19 | `c4df89e` | pick: picked news saved |
-| 2026-12-19 | `d45c080` | pick: list sent |
-| 2026-12-19 | `0d5d561` | stories shared / Instagram pause |
-| 2026-12-19 | `10331b8` | powercut: notices written |
-| 2026-12-19 | `91b4076` | stories shared / Instagram pause |
-| 2026-12-19 | `16e83a4` | stories shared / Instagram pause |
-| 2026-12-19 | `d4cc3d4` | stories shared / Instagram pause |
-| 2026-12-19 | `b13f4ba` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
-| 2026-12-19 | `616e7f2` | stories shared / Instagram pause |
-| 2026-12-19 | `4204d1d` | stories shared / Instagram pause |
-| 2026-12-19 | `e7763dd` | stories shared / Instagram pause |
-| 2026-12-19 | `0d47077` | stories shared / Instagram pause |
-| 2026-12-19 | `fc193b0` | stories shared / Instagram pause |
-| 2026-12-19 | `b366d6c` | stories shared / Instagram pause |
-| 2026-12-19 | `c9db4a7` | stories shared / Instagram pause |
-| 2026-12-19 | `2f4440d` | stories shared / Instagram pause |
-| 2026-12-19 | `b796450` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
-| 2026-12-19 | `5b4331e` | stories shared / Instagram pause |
-| 2026-12-19 | `b9768e3` | stories shared / Instagram pause |
-| 2026-12-19 | `c729836` | stories shared / Instagram pause |
-| 2026-12-19 | `46a7562` | stories shared / Instagram pause |
-| 2026-12-19 | `241d4b0` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
-| 2026-12-19 | `b363fea` | autofix: corrected held news |
-| 2026-12-19 | `c780127` | Power-cut design H on: natural picture, red badge, yellow headline, white time box, red ticker of the areas |
-| 2026-12-19 | `f3347a1` | stories shared / Instagram pause |
-| 2026-12-19 | `c5e7077` | Reels: TV news ticker with this news's own details (A, B, C); power-cut design H ready but off until the owner checks it |
-| 2026-12-19 | `e24d194` | stories shared / Instagram pause |
+| 2026-12-20 | `612d09e` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
+| 2026-12-20 | `321470c` | stories shared / Instagram pause |
+| 2026-12-20 | `e4866a4` | stories shared / Instagram pause |
+| 2026-12-20 | `6179ec6` | stories shared / Instagram pause |
+| 2026-12-20 | `a84ace7` | powercut: notices written |
+| 2026-12-20 | `a3cde86` | stories shared / Instagram pause |
+| 2026-12-20 | `84a68f6` | stories shared / Instagram pause |
+| 2026-12-20 | `4bceb9e` | stories shared / Instagram pause |
+| 2026-12-20 | `23b4cbe` | stories shared / Instagram pause |
+| 2026-12-20 | `78947b2` | powercut: notices written |
+| 2026-12-20 | `eb7f3c5` | stories shared / Instagram pause |
+| 2026-12-20 | `c0f6912` | autofix: corrected held news |
+| 2026-12-20 | `68c1e78` | stories shared / Instagram pause |
+| 2026-12-20 | `fb43807` | powercut: notices written |
+| 2026-12-20 | `ae82572` | stories shared / Instagram pause |
+| 2026-12-20 | `fa7dca3` | stories shared / Instagram pause |
+| 2026-12-20 | `bb1e7d8` | stories shared / Instagram pause |
+| 2026-12-20 | `7dd7c8f` | stories shared / Instagram pause |
+| 2026-12-20 | `fe065cc` | stories shared / Instagram pause |
+| 2026-12-20 | `d37f051` | powercut: notices written |
+| 2026-12-20 | `35f680d` | autofix: corrected held news |
+| 2026-12-20 | `642e3ce` | stories shared / Instagram pause |
+| 2026-12-20 | `6ef6f84` | stories shared / Instagram pause |
+| 2026-12-20 | `4257a0e` | stories shared / Instagram pause |
+| 2026-12-20 | `dd56250` | stories shared / Instagram pause |
+| 2026-12-20 | `dfea0c4` | pick: written and posted |
+| 2026-12-20 | `d80460f` | pick: picked news saved |
+| 2026-12-20 | `a9530a9` | pick: list sent |
+| 2026-12-20 | `f1f6f4c` | stories shared / Instagram pause |
+| 2026-12-20 | `eede395` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
