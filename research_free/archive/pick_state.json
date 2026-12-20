@@ -128,7 +128,8 @@
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T00:36:48.908418+05:30"
+   "picked_at": "2026-12-21T00:36:48.908418+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 "
   },
   "C076da1a": {
    "id": "C076da1a",
@@ -143,7 +144,8 @@
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T00:36:48.908420+05:30"
+   "picked_at": "2026-12-21T00:36:48.908420+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21523 tokens, model takes 4096 "
   },
   "C118b0b0": {
    "id": "C118b0b0",
@@ -156,7 +158,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:33:38.057801+05:30",
-   "picked_at": "2026-12-21T00:36:48.908415+05:30"
+   "picked_at": "2026-12-21T00:36:48.908415+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   }
  },
  "rounds": {
@@ -757,7 +760,12 @@
     "C076da1a",
     "C118b0b0",
     "Cf10e73f"
-   ]
+   ],
+   "refused": {
+    "C076da1a": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21523 tokens, model takes 4096 ",
+    "Cf10e73f": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 ",
+    "C118b0b0": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   }
   }
  },
  "retry": {},
