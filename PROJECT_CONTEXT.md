@@ -88,6 +88,22 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `8ea4693` | Reels 40-45 s (script 60-66 words, at most 46 s; older long scripts cut, the caption keeps every fact; power cut unchanged), TV-style 3-6 word headline rule, 4 more upbeat info tracks |
+| 2026-12-20 | `9a808e2` | stories shared / Instagram pause |
+| 2026-12-20 | `3c1bcc2` | stories shared / Instagram pause |
+| 2026-12-20 | `473adad` | stories shared / Instagram pause |
+| 2026-12-20 | `f032926` | powercut: notices written |
+| 2026-12-20 | `e37e67f` | stories shared / Instagram pause |
+| 2026-12-20 | `fa46091` | goldrate posted |
+| 2026-12-20 | `42d8894` | stories shared / Instagram pause |
+| 2026-12-20 | `e8d6584` | stories shared / Instagram pause |
+| 2026-12-20 | `f0a66fb` | stories shared / Instagram pause |
+| 2026-12-20 | `7099a49` | autofix: corrected held news |
+| 2026-12-20 | `e90df02` | stories shared / Instagram pause |
+| 2026-12-20 | `eac9089` | stories shared / Instagram pause |
+| 2026-12-20 | `e6c33f9` | powercut: notices written |
+| 2026-12-20 | `a8c0b11` | stories shared / Instagram pause |
+| 2026-12-20 | `d2f5297` | stories shared / Instagram pause |
 | 2026-12-20 | `81ff82d` | Reels: 'build' headline way in on every other news (key word lands in 0.5 s, headline 3-4 s), stamp sound; music heard all through (two gappy calm tracks out, quiet starts trimmed) |
 | 2026-12-20 | `289bb29` | stories shared / Instagram pause |
 | 2026-12-20 | `5995acf` | stories shared / Instagram pause |
@@ -102,20 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `846ce46` | Reels: never the same design twice in a row |
 | 2026-12-20 | `1ad02a7` | stories shared / Instagram pause |
 | 2026-12-20 | `dca030d` | pick: written and posted |
-| 2026-12-20 | `3403aad` | pick: picked news saved |
-| 2026-12-20 | `086fe9d` | pick: picked news saved |
-| 2026-12-20 | `5f1cf55` | pick: list sent |
-| 2026-12-20 | `612d09e` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
-| 2026-12-20 | `321470c` | stories shared / Instagram pause |
-| 2026-12-20 | `e4866a4` | stories shared / Instagram pause |
-| 2026-12-20 | `6179ec6` | stories shared / Instagram pause |
-| 2026-12-20 | `a84ace7` | powercut: notices written |
-| 2026-12-20 | `a3cde86` | stories shared / Instagram pause |
-| 2026-12-20 | `84a68f6` | stories shared / Instagram pause |
-| 2026-12-20 | `4bceb9e` | stories shared / Instagram pause |
-| 2026-12-20 | `23b4cbe` | stories shared / Instagram pause |
-| 2026-12-20 | `78947b2` | powercut: notices written |
-| 2026-12-20 | `eb7f3c5` | stories shared / Instagram pause |
-| 2026-12-20 | `c0f6912` | autofix: corrected held news |
-| 2026-12-20 | `68c1e78` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
