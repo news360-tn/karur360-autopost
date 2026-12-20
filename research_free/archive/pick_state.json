@@ -155,7 +155,8 @@
    "power_cut": false,
    "listed_at": "2026-12-21T00:33:38.057801+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-21T03:29:42.306628+05:30"
+   "picked_at": "2026-12-21T03:29:42.306628+05:30",
+   "refused": "not filed: all free models failed: no free model answered: None"
   },
   "Cdcc15fa": {
    "id": "Cdcc15fa",
@@ -171,7 +172,8 @@
     "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/20/%E0%AE%9A%E0%AF%8A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%9A%E0%AF%8D%E0%AE%A9%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%AF%E0%AF%88-%E0%AE%95%E0%AF%8A%E0%AE%A9%E0%AF%8D%E0%AE%B1-%E0%AE%AE%E0%AE%95%E0%AE%A9%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81"
    ],
    "listed_at": "2026-12-21T03:27:16.170928+05:30",
-   "picked_at": "2026-12-21T03:29:42.306626+05:30"
+   "picked_at": "2026-12-21T03:29:42.306626+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C6a1d004": {
    "id": "C6a1d004",
@@ -187,7 +189,8 @@
     "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/20/%E0%AE%B0%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%95%E0%AE%9F%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF-%E0%AE%B5%E0%AE%B0%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F-%E0%AE%95%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BE-%E0%AE%9A%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%B2%E0%AF%87%E0%AE%9F%E0%AF%8D-%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%8D%E0%AE%95%E0%AE%BE-%E0%AE%AA%E0%AE%B1%E0%AE%BF%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D-%E0%AE%B5%E0%AE%9F%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BF%E0%AE%B2-%E0%AE%87%E0%AE%B3%E0%AF%88%E0%AE%9E%E0%AE%BE%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%87%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81"
    ],
    "listed_at": "2026-12-21T03:27:16.170928+05:30",
-   "picked_at": "2026-12-21T03:29:42.306623+05:30"
+   "picked_at": "2026-12-21T03:29:42.306623+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22300 tokens, model takes 4096 "
   }
  },
  "rounds": {
@@ -798,7 +801,12 @@
     "C118b0b0",
     "C6a1d004",
     "Cdcc15fa"
-   ]
+   ],
+   "refused": {
+    "C118b0b0": "not filed: all free models failed: no free model answered: None",
+    "Cdcc15fa": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C6a1d004": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22300 tokens, model takes 4096 "
+   }
   }
  },
  "retry": {},
