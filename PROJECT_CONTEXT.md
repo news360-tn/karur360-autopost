@@ -88,6 +88,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `846ce46` | Reels: never the same design twice in a row |
+| 2026-12-20 | `1ad02a7` | stories shared / Instagram pause |
+| 2026-12-20 | `dca030d` | pick: written and posted |
+| 2026-12-20 | `3403aad` | pick: picked news saved |
+| 2026-12-20 | `086fe9d` | pick: picked news saved |
+| 2026-12-20 | `5f1cf55` | pick: list sent |
 | 2026-12-20 | `612d09e` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
 | 2026-12-20 | `321470c` | stories shared / Instagram pause |
 | 2026-12-20 | `e4866a4` | stories shared / Instagram pause |
@@ -112,10 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `642e3ce` | stories shared / Instagram pause |
 | 2026-12-20 | `6ef6f84` | stories shared / Instagram pause |
 | 2026-12-20 | `4257a0e` | stories shared / Instagram pause |
-| 2026-12-20 | `dd56250` | stories shared / Instagram pause |
-| 2026-12-20 | `dfea0c4` | pick: written and posted |
-| 2026-12-20 | `d80460f` | pick: picked news saved |
-| 2026-12-20 | `a9530a9` | pick: list sent |
-| 2026-12-20 | `f1f6f4c` | stories shared / Instagram pause |
-| 2026-12-20 | `eede395` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
