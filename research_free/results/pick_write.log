@@ -1,8 +1,8 @@
-writing [N]: சொத்துப் பிரச்னையில் தந்தையை கொன்ற மகன் கைது
-writing [N]: ரயிலில் கடத்தி வரப்பட்ட கஞ்சா சாக்லேட், குட்கா பறிமுதல்: வடம
+writing [N]: போக்குவரத்துக்கு இடையூறு
+writing [N]: பயன்பாட்டுக்கு வராத சிக்னல்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -29,28 +29,42 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~21523 tokens, model takes 8000 - not sent
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21535 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+writing [N]: ரயிலில் கடத்தி வரப்பட்ட கஞ்சா சாக்லேட், குட்கா பறிமுதல்: வடம
+writing [N]: சொத்துப் பிரச்னையில் தந்தையை கொன்ற மகன் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22200 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22200 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22038 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22038 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 writing [N]: தந்தை அடித்துக்கொலை ‘பாசக்கார’ மகன் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-ok gemini/gemini-3-flash-preview (16s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script leaves out the headline's key number(s) 2, 23 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  caption needs 5 hashtags (Instagram max), has 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22300 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22300 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
@@ -58,18 +72,24 @@ pick round: only the picked links are written (research_free/pick.py)
 manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/20/ரயிலில்-கடத்தி-வரப்பட்ட-கஞ்சா-சாக்லேட்-குட்கா-பறிமுதல்-வடமாநில-இளைஞா்கள்-இருவா்-கைது
 manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/20/சொத்துப்-பிரச்னையில்-தந்தையை-கொன்ற-மகன்-கைது
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/father-beaten-to-death-by-affectionate-son-arrested/4408948
-candidate filter: collected=3
-to write: 3 Karur district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Karur; time left 79 min
+manual link added: https://pukaarpetti.dailythanthi.com/transportation/news-69491
+manual link added: https://pukaarpetti.dailythanthi.com/transportation/news-69492
+candidate filter: collected=5
+to write: 5 Karur district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Karur; time left 79 min
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/transportation/news-694
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/transportation/news-694
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+NOT filed (N) போக்குவரத்துக்கு இடையூறு: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
+NOT filed (N) பயன்பாட்டுக்கு வராத சிக்னல்: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-NOT filed (N) சொத்துப் பிரச்னையில் தந்தையை கொன்ற மகன் கைது: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+NOT filed (N) ரயிலில் கடத்தி வரப்பட்ட கஞ்சா சாக்லேட், குட்கா பறி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22200 tokens, model takes 4096 
+NOT filed (N) சொத்துப் பிரச்னையில் தந்தையை கொன்ற மகன் கைது: all free models failed: no free model answered: groq allam-2-7b: prompt ~22038 tokens, model takes 4096 
 NOT filed (N) தந்தை அடித்துக்கொலை ‘பாசக்கார’ மகன் கைது: all free models failed: no free model answered: None
-NOT filed (N) ரயிலில் கடத்தி வரப்பட்ட கஞ்சா சாக்லேட், குட்கா பறி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22300 tokens, model takes 4096 
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min
-filed: 0 Karur district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 0}, time left 79 min
+filed: 0 Karur district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":1} 
+All News sheet: {"ok":true,"added":0,"updated":5} 
 stories: 0
