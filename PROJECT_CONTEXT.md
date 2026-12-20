@@ -88,6 +88,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `b683ec4` | Power cut: every area of the notice, always - a written story that leaves out an area (voice or caption, also in the autofix rewrite) is replaced by the notice's own draft; the 40-45 s cut never touches a power cut |
+| 2026-12-20 | `0121cb4` | stories shared / Instagram pause |
+| 2026-12-20 | `9b5bdbd` | powercut: notices written |
+| 2026-12-20 | `5070a62` | stories shared / Instagram pause |
+| 2026-12-20 | `a1fda6c` | powercut: notices written |
+| 2026-12-20 | `1591cf8` | stories shared / Instagram pause |
+| 2026-12-20 | `eb77df7` | stories shared / Instagram pause |
+| 2026-12-20 | `b440990` | stories shared / Instagram pause |
+| 2026-12-20 | `9c38cb4` | autofix: corrected held news |
+| 2026-12-20 | `40eaf3e` | stories shared / Instagram pause |
 | 2026-12-20 | `8ea4693` | Reels 40-45 s (script 60-66 words, at most 46 s; older long scripts cut, the caption keeps every fact; power cut unchanged), TV-style 3-6 word headline rule, 4 more upbeat info tracks |
 | 2026-12-20 | `9a808e2` | stories shared / Instagram pause |
 | 2026-12-20 | `3c1bcc2` | stories shared / Instagram pause |
@@ -108,14 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `289bb29` | stories shared / Instagram pause |
 | 2026-12-20 | `5995acf` | stories shared / Instagram pause |
 | 2026-12-20 | `25b09b5` | stories shared / Instagram pause |
-| 2026-12-20 | `79326f9` | stories shared / Instagram pause |
-| 2026-12-20 | `af97ecd` | powercut: notices written |
-| 2026-12-20 | `e13bc30` | stories shared / Instagram pause |
-| 2026-12-20 | `79f9803` | autofix: corrected held news |
-| 2026-12-20 | `eaebdcf` | stories shared / Instagram pause |
-| 2026-12-20 | `de9bcc0` | facebook RN-683 |
-| 2026-12-20 | `3af2201` | posted RN-683 |
-| 2026-12-20 | `846ce46` | Reels: never the same design twice in a row |
-| 2026-12-20 | `1ad02a7` | stories shared / Instagram pause |
-| 2026-12-20 | `dca030d` | pick: written and posted |
 <!-- recent-changes:end -->
