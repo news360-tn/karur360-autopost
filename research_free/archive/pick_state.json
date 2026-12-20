@@ -127,7 +127,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
-   "picked_at": "2026-12-20T21:25:24.909014+05:30"
+   "picked_at": "2026-12-20T21:25:24.909014+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C076da1a": {
    "id": "C076da1a",
@@ -141,7 +142,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
-   "picked_at": "2026-12-20T21:25:24.909017+05:30"
+   "picked_at": "2026-12-20T21:25:24.909017+05:30",
+   "refused": "not filed: all free models failed: no free model answered: None"
   }
  },
  "rounds": {
@@ -732,7 +734,11 @@
    "written": [
     "C076da1a",
     "Cf10e73f"
-   ]
+   ],
+   "refused": {
+    "C076da1a": "not filed: all free models failed: no free model answered: None",
+    "Cf10e73f": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   }
   }
  },
  "retry": {},
