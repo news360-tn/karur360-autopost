@@ -38,7 +38,8 @@
    "score": 7.0,
    "power_cut": false,
    "listed_at": "2026-12-20T08:34:03.241815+05:30",
-   "picked_at": "2026-12-20T16:34:48.560241+05:30"
+   "picked_at": "2026-12-20T16:34:48.560241+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C3b45a99": {
    "id": "C3b45a99",
@@ -51,7 +52,8 @@
    "score": 7.0,
    "power_cut": false,
    "listed_at": "2026-12-20T08:34:03.241815+05:30",
-   "picked_at": "2026-12-20T16:34:48.560245+05:30"
+   "picked_at": "2026-12-20T16:34:48.560245+05:30",
+   "posted": true
   },
   "C65c00b2": {
    "id": "C65c00b2",
@@ -64,7 +66,8 @@
    "score": 4.0,
    "power_cut": false,
    "listed_at": "2026-12-20T08:34:03.241815+05:30",
-   "picked_at": "2026-12-20T16:34:48.560248+05:30"
+   "picked_at": "2026-12-20T16:34:48.560248+05:30",
+   "posted": true
   },
   "C9b5e572": {
    "id": "C9b5e572",
@@ -752,7 +755,10 @@
     "C0a4093a",
     "C3b45a99",
     "C65c00b2"
-   ]
+   ],
+   "refused": {
+    "C0a4093a": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   }
   }
  },
  "retry": {
