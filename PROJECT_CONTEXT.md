@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `81ff82d` | Reels: 'build' headline way in on every other news (key word lands in 0.5 s, headline 3-4 s), stamp sound; music heard all through (two gappy calm tracks out, quiet starts trimmed) |
+| 2026-12-20 | `289bb29` | stories shared / Instagram pause |
+| 2026-12-20 | `5995acf` | stories shared / Instagram pause |
+| 2026-12-20 | `25b09b5` | stories shared / Instagram pause |
+| 2026-12-20 | `79326f9` | stories shared / Instagram pause |
+| 2026-12-20 | `af97ecd` | powercut: notices written |
+| 2026-12-20 | `e13bc30` | stories shared / Instagram pause |
+| 2026-12-20 | `79f9803` | autofix: corrected held news |
+| 2026-12-20 | `eaebdcf` | stories shared / Instagram pause |
+| 2026-12-20 | `de9bcc0` | facebook RN-683 |
+| 2026-12-20 | `3af2201` | posted RN-683 |
 | 2026-12-20 | `846ce46` | Reels: never the same design twice in a row |
 | 2026-12-20 | `1ad02a7` | stories shared / Instagram pause |
 | 2026-12-20 | `dca030d` | pick: written and posted |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `eb7f3c5` | stories shared / Instagram pause |
 | 2026-12-20 | `c0f6912` | autofix: corrected held news |
 | 2026-12-20 | `68c1e78` | stories shared / Instagram pause |
-| 2026-12-20 | `fb43807` | powercut: notices written |
-| 2026-12-20 | `ae82572` | stories shared / Instagram pause |
-| 2026-12-20 | `fa7dca3` | stories shared / Instagram pause |
-| 2026-12-20 | `bb1e7d8` | stories shared / Instagram pause |
-| 2026-12-20 | `7dd7c8f` | stories shared / Instagram pause |
-| 2026-12-20 | `fe065cc` | stories shared / Instagram pause |
-| 2026-12-20 | `d37f051` | powercut: notices written |
-| 2026-12-20 | `35f680d` | autofix: corrected held news |
-| 2026-12-20 | `642e3ce` | stories shared / Instagram pause |
-| 2026-12-20 | `6ef6f84` | stories shared / Instagram pause |
-| 2026-12-20 | `4257a0e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
