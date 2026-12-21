@@ -114,7 +114,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-21T07:06:11.413311+05:30"
   },
   "C076da1a": {
    "id": "C076da1a",
@@ -128,7 +129,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-20T21:22:24.576810+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-21T07:06:11.413313+05:30"
   },
   "C118b0b0": {
    "id": "C118b0b0",
@@ -141,7 +143,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:33:38.057801+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-21T07:06:11.413308+05:30"
   },
   "Cdcc15fa": {
    "id": "Cdcc15fa",
@@ -157,7 +160,8 @@
     "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/20/%E0%AE%9A%E0%AF%8A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%9A%E0%AF%8D%E0%AE%A9%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%AF%E0%AF%88-%E0%AE%95%E0%AF%8A%E0%AE%A9%E0%AF%8D%E0%AE%B1-%E0%AE%AE%E0%AE%95%E0%AE%A9%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81"
    ],
    "listed_at": "2026-12-21T03:27:16.170928+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "picked_at": "2026-12-21T07:06:11.413306+05:30"
   },
   "C6a1d004": {
    "id": "C6a1d004",
@@ -173,7 +177,8 @@
     "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/20/%E0%AE%B0%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%95%E0%AE%9F%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF-%E0%AE%B5%E0%AE%B0%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F-%E0%AE%95%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BE-%E0%AE%9A%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%B2%E0%AF%87%E0%AE%9F%E0%AF%8D-%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%8D%E0%AE%95%E0%AE%BE-%E0%AE%AA%E0%AE%B1%E0%AE%BF%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D-%E0%AE%B5%E0%AE%9F%E0%AE%AE%E0%AE%BE%E0%AE%A8%E0%AE%BF%E0%AE%B2-%E0%AE%87%E0%AE%B3%E0%AF%88%E0%AE%9E%E0%AE%BE%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%87%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81"
    ],
    "listed_at": "2026-12-21T03:27:16.170928+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "picked_at": "2026-12-21T07:06:11.413303+05:30"
   }
  },
  "rounds": {
@@ -790,8 +795,24 @@
    ],
    "sent": false,
    "deadline": "2026-12-21T08:04:42.001751+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 5 of 8 by insights",
+    "ids": [
+     "C6a1d004",
+     "Cdcc15fa",
+     "C118b0b0",
+     "Cf10e73f",
+     "C076da1a"
+    ],
+    "at": "2026-12-21T07:06:11.413289+05:30"
+   },
+   "written": [
+    "C076da1a",
+    "C118b0b0",
+    "C6a1d004",
+    "Cdcc15fa",
+    "Cf10e73f"
+   ]
   }
  },
  "retry": {},
