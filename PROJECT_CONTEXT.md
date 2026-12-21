@@ -88,6 +88,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `4791b63` | Topic mix: drop politics completely, boost crime / accident / civic / weather, keep a minimum for the weak topics |
 | 2026-12-21 | `5a06718` | autofix: rewrite() finds the hold itself (main keeps calling rewrite(row, now)) |
 | 2026-12-21 | `081385c` | Lost-news fixes: free writer chain survives a timeout / one bad answer / all-paused (no more 'no free model answered: None'); autofix also rewrites location, english_in_voice and guilt-word holds; pick rounds keep a reserve for picked news refused after writing |
 | 2026-12-21 | `1757d89` | stories shared / Instagram pause |
@@ -117,5 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `52f48b0` | stories shared / Instagram pause |
 | 2026-12-21 | `dbbf7c4` | powercut: notices written |
 | 2026-12-21 | `e0611d3` | stories shared / Instagram pause |
-| 2026-12-21 | `edc364f` | Reels: only designs A, B, C, D, E stay; Photo Card (PC) and Studio (ST) removed from code, config, rotation and tests |
 <!-- recent-changes:end -->
