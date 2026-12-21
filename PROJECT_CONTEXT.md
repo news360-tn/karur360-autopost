@@ -88,6 +88,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `5bb8d84` | Power cut voice (owner 21 Dec 09:00): '<district> <main area> பகுதியில் <day> மின்தடை.', then the time, reason, substations and areas; '🕘 <time>: a, b' lists are read (RN-1374 kept the writer's voice); a main area is always picked |
+| 2026-12-21 | `53e04a4` | stories shared / Instagram pause |
+| 2026-12-21 | `279bbb7` | autofix: corrected held news |
+| 2026-12-21 | `c780358` | stories shared / Instagram pause |
+| 2026-12-21 | `a56aa54` | powercut: notices written |
+| 2026-12-21 | `2b0e202` | stories shared / Instagram pause |
+| 2026-12-21 | `d4883af` | stories shared / Instagram pause |
+| 2026-12-21 | `a3d6792` | facebook RN-695 |
+| 2026-12-21 | `a311f93` | posted RN-695 |
+| 2026-12-21 | `33e49b4` | stories shared / Instagram pause |
+| 2026-12-21 | `989bc15` | facebook RN-694 |
+| 2026-12-21 | `ba947e6` | posted RN-694 |
+| 2026-12-21 | `bd83f51` | pick: written and posted |
+| 2026-12-21 | `50d51f3` | pick: picked news saved |
+| 2026-12-21 | `6128863` | stories shared / Instagram pause |
+| 2026-12-21 | `8826fb9` | pick: picked news saved |
+| 2026-12-21 | `b40f9ab` | pick: list sent |
 | 2026-12-21 | `401b22c` | Power cut voice (owner 21 Dec): '<main area> பகுதியில் நாளை, டிசம்பர் N அன்று, <time> மின்தடை.', reason, then substation by substation every area; no bracket part spoken; '🔋 <substation>:' lines read; a notice with several times shows none in the headline |
 | 2026-12-21 | `2331e2f` | stories shared / Instagram pause |
 | 2026-12-21 | `45c7ae2` | stories shared / Instagram pause |
@@ -101,21 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `809c05b` | powercut: notices written |
 | 2026-12-21 | `1e191de` | stories shared / Instagram pause |
 | 2026-12-21 | `c2696dc` | powercut: notices written |
-| 2026-12-21 | `8c1eba1` | autofix: corrected held news |
-| 2026-12-21 | `6fb79ad` | stories shared / Instagram pause |
-| 2026-12-21 | `5fc051c` | stories shared / Instagram pause |
-| 2026-12-21 | `47dd2bb` | stories shared / Instagram pause |
-| 2026-12-21 | `cb096ff` | stories shared / Instagram pause |
-| 2026-12-21 | `7bd1356` | stories shared / Instagram pause |
-| 2026-12-21 | `1957bfb` | stories shared / Instagram pause |
-| 2026-12-21 | `ddb81a4` | stories shared / Instagram pause |
-| 2026-12-21 | `34f9ecc` | stories shared / Instagram pause |
-| 2026-12-21 | `a3347ce` | stories shared / Instagram pause |
-| 2026-12-21 | `f1910ad` | autofix: corrected held news |
-| 2026-12-21 | `ccc0ebc` | stories shared / Instagram pause |
-| 2026-12-21 | `df4b8a5` | stories shared / Instagram pause |
-| 2026-12-21 | `ed291e7` | stories shared / Instagram pause |
-| 2026-12-21 | `fc4aa0f` | stories shared / Instagram pause |
-| 2026-12-21 | `8f58ecf` | pick: written and posted |
-| 2026-12-21 | `3922e7c` | pick: picked news saved |
 <!-- recent-changes:end -->
