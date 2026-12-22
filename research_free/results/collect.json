@@ -3,24 +3,25 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/woman-suffers-from-rare-lung-disease-carries-oxygen-cylinder/4409833",
-  "manual link added (reserve): https://www.dinakaran.com/district/karur-221226-1",
-  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-benediction-of-ranganatha-swami-in-the-garb-of-vaikuntha-narayana/4409837",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/grant-for-home-garden-official-calls/4409838",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/ministers-victory-house-ceremony-at-medical-college-students-patients-hit-hard/4409836",
-  "manual link added: https://www.dinakaran.com/district/karur/karur-221226-2",
+  "manual link added (reserve): https://www.dinakaran.com/district/karur/karur-221226-3",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/krittigai-special-puja-at-prakasamalai-temple/4409831",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/5-ambulance-drivers-carry-missing-child/4410104",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-benediction-of-ranganatha-swami-in-the-garb-of-vaikuntha-narayana/4409837",
+  "manual link added: https://www.dinakaran.com/district/karur-221226-1",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/woman-suffers-from-rare-lung-disease-carries-oxygen-cylinder/4409833",
   "candidate filter: collected=6",
   "to write: 6 Karur district candidates (max 3 stories)",
   "round: top 3 of 6 candidates",
   "candidates waiting: 6 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/district/karur/karur-221226-2",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinakaran.com/district/karur-221226-1",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "carousel news (low-interest): wide picture for 'Karur Ranganathar temple Vaikunta Ekadas'",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":3}"
@@ -32,237 +33,240 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22984 tokens, model takes 4096 - not sent",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
-  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
-  "ok anthropic/claude-haiku-5-5",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22413 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22890 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22270 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3225 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3528 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22301 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2893 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3011 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3795 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3142 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3097 tokens, model takes 4096 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3351 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-20b (2s)",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "அரவக்குறிச்சியில் வீட்டு தோட்டம் அமைக்க மானியம்: விண்ணப்பிக்கலாம்",
-   "english_headline": "Aravakurichi: subsidy for home gardens announced, apply through the horticulture office or the official portal",
-   "category": "Government & Services",
-   "location": "Aravakurichi taluk, Karur district",
+   "tamil_headline": "புலியூர் அருகே இதய நோயால் பாதித்த இளம்பெண் கலெக்டரிடம் மனு",
+   "english_headline": "Young woman with heart and lung illness seeks government aid, submits petition at Karur collectorate",
+   "category": "Health",
+   "location": "Puliyur near Puravipalayam, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசு மானியம்",
-    "loc": "அரவக்குறிச்சி",
-    "hl1": "அரவக்குறிச்சியில் தோட்டத்துக்கு மானியம்",
-    "hl2": "காய்கறி விதை 75% மானியம்",
-    "slides": [
-     {
-      "title": "என்ன திட்டம்?",
-      "lines": [
-       "மாநில தோட்டக்கலை வளர்ச்சி திட்டத்தின் கீழ் மானிய விதைகள்",
-       "வெற்றி இல்லத்தரசி வீட்டு தோட்டம் திட்டம்",
-       "மாடி, காலியிடங்களில் சத்தான காய்கறிகள் விளைவிக்கலாம்"
-      ]
-     },
-     {
-      "title": "மாடித்தோட்ட தளைகள்",
-      "lines": [
-       "ஒரு தளை விலை <b>ரூ.1,450</b>",
-       "அரசு மானியம் <b>50%</b> (ரூ.725)",
-       "பயனாளிகள் <b>ரூ.725</b> செலுத்தி பெறலாம்"
-      ]
-     },
-     {
-      "title": "காய்கறி விதை",
-      "lines": [
-       "ஒரு தொகுப்பின் விலை <b>ரூ.60</b>",
-       "அரசு மானியம் <b>75%</b> (ரூ.45)",
-       "பயனாளிகள் <b>ரூ.15</b> செலுத்தி பெறலாம்"
-      ]
-     },
-     {
-      "title": "எப்படி",
-      "lines": [
-       "tnhorticulture.tn.gov.in/kit/public தளத்தில்",
-       "அல்லது அரவக்குறிச்சி வட்டார தோட்டக்கலை உதவி இயக்குனர்",
-       "அரவக்குறிச்சி வட்டார மக்கள், இல்லத்தரசிகள் பயன்பெறலாம்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "அரவக்குறிச்சி வட்டாரத்தில் வீட்டு தோட்டம் அமைக்க மானியம் வழங்கப்படுகிறது. மாநில தோட்டக்கலை வளர்ச்சி திட்டத்தின் கீழ் மானிய விலையில் விதைகள் வழங்கப்படுகின்றன. வெற்றி இல்லத்தரசி வீட்டு தோட்டம் திட்டத்தில் மாடித்தோட்ட தளைகளுக்கு 50 சதவீதம் மானியம். ஒரு தளையின் விலை ரூ.1,450; பயனாளிகள் ரூ.725 செலுத்தினால் போதும். காய்கறி விதை தொகுப்புக்கு 75 சதவீத மானியம். ஒரு தொகுப்பின் விலை ரூ.60; பயனாளிகள் ரூ.15 செலுத்தினால் போதும். விண்ணப்பிக்க tnhorticulture.tn.gov.in/kit/public தளத்தில் பதிவு செய்யலாம். அல்லது அரவக்குறிச்சி வட்டார தோட்டக்கலை உதவி இயக்குனர் அலுவலகத்தை நேரில் அணுகலாம். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌱 அரவக்குறிச்சியில் வீட்டு தோட்டம் அமைக்க மானியம்: விண்ணப்பிக்கலாம்\nℹ️ மக்கள் கவனத்திற்கு: அரவக்குறிச்சி வட்டாரத்தைச் சேர்ந்தவர்கள் மற்றும் இல்லத்தரசிகள் tnhorticulture.tn.gov.in/kit/public தளத்தில் அல்லது அரவக்குறிச்சி வட்டார தோட்டக்கலை உதவி இயக்குனர் அலுவலகத்தில் நேரில் விண்ணப்பிக்கலாம்.\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n📢 இந்த வாய்ப்பு தேவைப்படுவோருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nஅரவக்குறிச்சி வட்டார தோட்டக்கலைத் துறை உதவி இயக்குனர் கிருத்திகா வெளியிட்ட அறிக்கையின்படி, மாநில தோட்டக்கலை வளர்ச்சி திட்டத்தின் கீழ் வீட்டு தோட்டம் அமைக்க மானிய விலையில் விதைகள் வழங்கப்பட்டு வருகின்றன.\nவெற்றி இல்லத்தரசி வீட்டு தோட்டம் திட்டத்தின் கீழ், வீட்டின் மாடி மற்றும் காலியிடங்களில் குடும்பத்துக்குத் தேவையான சத்தான, நச்சுத்தன்மை அற்ற காய்கறிகளை வளர்க்கலாம்.\n🪴 மாடித்தோட்ட தளைகளுக்கு 50 சதவீதம் மானியம். தளை ஒன்றின் விலை ரூ.1,450; அரசு மானியம் ரூ.725; பயனாளிகள் ரூ.725 செலுத்தி பெறலாம்.\n🥬 காய்கறி விதை தொகுப்புக்கு 75 சதவீதம் மானியம். தொகுப்பின் விலை ரூ.60; அரசு மானியம் ரூ.45; பயனாளிகள் ரூ.15 செலுத்தி பெறலாம்.\nதக்காளி, மிளகாய், வெண்டை, கத்தரி, கொத்தவரை, கீரை ஆகிய ஆறு வகை காய்கறி விதைகள் தொகுப்பில் உள்ளன.\nதொகுப்பில் செடி வளர்ப்பு பைகள், தென்னை நார் கழிவு கட்டிகள், வேப்ப எண்ணெய், அசோஸ்பைரில்லம், பாஸ்போ பாக்டீரியா, ட்ரைக்கோடெர்மா விரிடி, மண்புழு உரம் ஆகியவை அடங்கும்.\n\nAravakurichi home garden subsidy, apply now | Karur news\n📍 அரவக்குறிச்சி, கரூர் மாவட்டம் | 22 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #KarurNews #கரூர்",
-   "prompts": "A group of Tamil women in colourful cotton sarees and a man in a white shirt stand in a queue at the counter of a government horticulture office in Aravakurichi taluk, Karur district. The building is a single-storey government block with a tiled roof, a small front verandah and a plain cream wall. Behind the counter, stacked green grow-bags and small packets of vegetable seeds sit on a wooden table, with fresh tomatoes and chillies in a woven basket beside them. The people are seen from behind or far away, and the main subject, the seed and grow-bag counter, is large and centred. Bright morning sun falls across the verandah, with a clear deep-blue sky and a few clouds, and vivid natural colours: the saree reds and yellows, the green bags, the warm cream walls. Calm, orderly, helpful mood. Shot on a professional DSLR, 35 mm lens, eye level, clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of neatly arranged green grow-bags filled with dark coir-rich soil and small green seedlings, placed on a rooftop of a house in Aravakurichi, Karur district, beside a stack of small vegetable seed packets on a wooden table. Fresh red tomatoes, green chillies and leafy greens sit in a basket in the foreground. Bright morning sunlight from the side creates crisp shadows and rich greens, with vivid natural colours and high detail. No people in frame, only the hands of a woman in a green saree arranging a grow-bag at the edge, seen from behind. Clear deep-blue sky above the terrace wall. Calm, hopeful mood. Shot on a professional DSLR, 35 mm lens, slightly high angle, main subject large and centred. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/grant-for-home-garden-official-calls/4409838",
-   "published": "2026-12-22T05:20:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has English words (gov, in, kit, public) - the voice cannot read them; write them in Tamil letters; reel_script must have no English letters (write English words and abbreviations in Tamil script); known issue english_in_voice: voice script has English words the voice skips (gov, in, kit, public) - rewrite so it does not happen again",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 3 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/f7eb194996dc7d00.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/688461035ba04ed8.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கரூர் மருத்துவக் கல்லூரியில் அமைச்சர் விழாவால் மாணவர்கள், நோயாளிகள் பாதிப்பு",
-   "english_headline": "Minister's event at Karur Government Medical College hits students and patients; 20+ cars and 500+ two-wheelers parked around the hospital",
-   "category": "Government & Services",
-   "location": "Karur Government Medical College, Gandhigramam, Karur district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "பொதுமக்கள் பாதிப்பு",
-    "loc": "காந்திகிராமம், கரூர்",
-    "hl1": "கரூர் மருத்துவக் விழாவால் பாதிப்பு",
-    "hl2": "ஆம்புலன்ஸ்கள் தாமதம்",
+    "cat": "மருத்துவ உதவி",
+    "loc": "புலியூர், கரூர்",
+    "hl1": "புலியூர் அருகே இளம்பெண் கோரி மனு",
+    "hl2": "மாத்திரைக்கு ரூ. 20 ஆயிரம்",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "அமைச்சர் விஜயலட்சுமி பங்கேற்ற 'வெற்றி வீடு' விழா",
-       "கல்லூரி கூட்டரங்கில் நடைபெற்றது",
-       "மாணவர்களும், நோயாளிகளும் பாதிக்கப்பட்டனர்"
+       "புரவிபாளையத்தைச் சேர்ந்த சரண்யா, கலெக்டரிடம் மனு",
+       "ஆக்சிஜன் சிலிண்டருடன் வந்து மனு அளித்ததால் பரபரப்பு",
+       "அரசு நிதியுதவி கேட்டுள்ளார்"
       ]
      },
      {
-      "title": "எப்படி பாதிப்பு?",
+      "title": "நோய் நிலை",
       "lines": [
-       "20க்கும் மேற்பட்ட கார்கள், 500க்கும் மேற்பட்ட டூவிலர்கள்",
-       "ஆம்புலன்ஸ்கள் நுழைவாயில் வழியாக வர முடியவில்லை",
-       "பக்கவாட்டு வழியாக சுற்றி வந்ததால் தாமதம்"
+       "கடந்த ஒன்றரை ஆண்டுகளாக நுரையீரல் பாதிப்பு",
+       "நுரையீரல் பாதிப்பால் இதயமும்",
+       "சில மாதங்களாக ஆக்சிஜன் சிலிண்டர் உதவியுடன் வாழ்கிறார்"
       ]
      },
      {
-      "title": "அதிகாரிகள் கூறியது",
+      "title": "மருத்துவச் செலவு",
       "lines": [
-       "ஒலிபெருக்கிச் சத்தத்தால் மருத்துவமனையின் அமைதி பாதிப்பு",
-       "மாலை <b>3 மணிக்கு</b> வகுப்பு நேரத்தில் நிகழ்ச்சி",
-       "இனி வளாகத்தில் அரசு நிகழ்ச்சிகளைத் தவிர்க்க வேண்டும்"
+       "மாத்திரைக்கு மாதம் <b>ரூ. 20 ஆயிரம்</b> செலவு",
+       "ஊசிக்கு ஆயிரக்கணக்கில் செலவு",
+       "குடும்ப சூழ்நிலையால் சிகிச்சை பெற முடியவில்லை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் அரசு மருத்துவக் கல்லூரி வளாகத்தில் நடந்த அரசு விழாவால் மாணவர்களும், நோயாளிகளும் பாதிக்கப்பட்டனர். டிசம்பர் 21ஆம் தேதி மருத்துவக் கல்லூரி கூட்டரங்கில் 'வெற்றி வீடு' திட்ட நிகழ்ச்சி நடைபெற்றது. பால்வளத்துறை அமைச்சர் விஜயலட்சுமி பங்கேற்றார். 677 பயனாளிகள், பொதுமக்கள், கட்சி நிர்வாகிகள் கலந்துகொண்டனர். 20க்கும் மேற்பட்ட கார்களும், 500க்கும் மேற்பட்ட டூவிலர்களும் மருத்துவமனை வளாகத்தைச் சுற்றி நிறுத்தப்பட்டன. இதனால் ஆம்புலன்ஸ்களும் நோயாளிகளும் நுழைவாயில் வழியாக வர முடியவில்லை. ஒலிபெருக்கிச் சத்தத்தால் மருத்துவமனையின் அமைதி பாதிக்கப்பட்டது. மாலை 3 மணிக்கு கல்லூரி நேரத்தில் நிகழ்ச்சி நடந்ததால் மாணவர்களின் வகுப்புகளும் சிகிச்சைப் பணிகளும் பாதிக்கப்பட்டன. இனி வளாகத்தில் அரசு நிகழ்ச்சிகளைத் தவிர்க்க வேண்டும் என அதிகாரிகள் கூறினர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏥 கரூர் மருத்துவக் கல்லூரியில் அரசு விழாவால் மாணவர்கள், நோயாளிகள் பாதிப்பு\n🎓 மாலை 3 மணிக்கு கல்லூரி நடக்கும் நேரத்தில் நிகழ்ச்சி நடத்தப்பட்டதால் மாணவர்களின் கல்வி, டாக்டர்களின் சிகிச்சைப் பணிகளுக்கு இடையூறு ஏற்பட்டது.\nℹ️ இனிவரும் காலங்களில் மருத்துவக் கல்லூரி வளாகத்துக்குள் அரசு நிகழ்ச்சிகளை நடத்துவதைத் தவிர்க்க வேண்டும் என அதிகாரிகள் கூறினர்.\n📢 மாணவர்களின் பெற்றோருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nகரூர் அரசு மருத்துவக் கல்லூரி கூட்டரங்கில் பால்வளத்துறை அமைச்சர் விஜயலட்சுமி பங்கேற்ற 'வெற்றி வீடு' திட்ட நிகழ்ச்சி நடைபெற்றது. வீடு கட்டும் பணி ஆணை உள்ளிட்ட நலத்திட்ட உதவிகள் வழங்கப்பட்டன. 677 பயனாளிகள், பொதுமக்கள், கட்சி நிர்வாகிகள், அரசு அதிகாரிகள் கலந்துகொண்டனர்.\n🚗 20க்கும் மேற்பட்ட கார்கள், 500க்கும் மேற்பட்ட டூவிலர்கள் மருத்துவமனை வளாகத்தைச் சுற்றி நிறுத்தப்பட்டன.\n🚑 இதனால் அவசர சிகிச்சைக்கு வந்த ஆம்புலன்ஸ்களும், நோயாளிகளும் நுழைவாயில் வழியாக வர முடியாமல், பக்கவாட்டு வழியாக சுற்றி வர நேரிட்டு தாமதம் ஏற்பட்டது.\n🔊 ஒலிபெருக்கிச் சத்தத்தாலும் திரளான மக்களின் நடமாட்டத்தாலும் மருத்துவமனையின் அமைதி பாதிக்கப்பட்டது.\n\n📍 மருத்துவமனையில் 880 படுக்கை வசதி உள்ளது; தினமும் ஆயிரத்துக்கும் மேற்பட்ட உள், புற நோயாளிகள் வந்து செல்கின்றனர். கூட்டரங்கில் 750 பேர் அமரலாம்.\nKaruri Government Medical College function disrupts patients | Karur news\n📍 காந்திகிராமம், கரூர் | 22 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Gandhigramam #KarurNews #கரூர்",
-   "prompts": "A row of parked two-wheelers and cars crowds the approach road outside the Karur Government Medical College hospital block in Gandhigramam, blocking the view of the main gate. Hundreds of motorbikes, mostly in red, black and blue, stand tightly parked along the kerb in bright mid-afternoon sun, with a few white cars nosed in between them. On the far side a white ambulance waits at a sideways turn, and a pair of backs of hospital staff in white coats and students in Tamil Nadu school-style uniform walk at a distance along the pavement. Green trees, a pale cream two-storey hospital wall and a clear deep-blue sky with a few clouds frame the scene. Shot from eye level on a professional DSLR with a 35 mm lens, the parked vehicles fill the centre of the frame with a clean foreground of tarmac, vivid, natural colours and crisp detail. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close, detailed view of a hospital side gate in Karur Government Medical College where an ambulance has to swing wide around a line of parked cars and bikes. The ambulance's white body and red stripe are slightly visible at the edge, a pair of hands holds a metal loudspeaker stand near a tree, and thick rows of two-wheeler handlebars and mirrors fill the foreground in warm golden-hour light. Dappled shadows fall across the road and cream walls, with vivid greens of the tree leaves and red-and-yellow tones of a nearby parked bus. The clean, central composition is shot on a 35 mm lens at eye level, with the main vehicles large and sharp against a clear blue sky. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Karur Government Medical College hospital block at Gandhigramam from a different angle, shot slightly high from across the road. The auditorium building with its large entrance and a stage canopy is visible at a distance, while a dense crowd of men in shirts and veshti and women in bright sarees sits and stands in the open space outside, seen from behind and far away. Rows of parked cars and motorbikes line the compound boundary, a white ambulance is at the edge, and a few students in uniform walk on a path beside the building. Bright morning sun, a clear sky with a few clouds, green trees and a pale cream hospital facade, rendered in vivid, natural colours with a 35 mm DSLR look. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/ministers-victory-house-ceremony-at-medical-college-students-patients-hit-hard/4409836",
-   "published": "2026-12-22T05:19:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "புலியூர் அருகே இளம்பெண் ஒருவர் ஆக்சிஜன் சிலிண்டருடன் கலெக்டரிடம் மனு கொடுத்தார். புரவிபாளையத்தைச் சேர்ந்த சரண்யா பெண். கடந்த ஒன்றரை ஆண்டுகளாக நுரையீரல் பாதிப்பால் அவதிப்பட்டு வருகிறார். அதனால் இதயமும் பாதிக்கப்பட்டதாகக் கூறப்படுகிறது. சில மாதங்களாக ஆக்சிஜன் சிலிண்டர் உதவியுடன் வாழ்ந்து வருகிறார். மாத்திரைக்கு மாதம் ரூ. 20 ஆயிரம் செலவாகிறது. ஊசிக்கும் ஆயிரக்கணக்கில் செலவு செய்ய வேண்டியுள்ளது. குடும்ப சூழ்நிலையால் அவரால் சிகிச்சை பெற முடியவில்லை. அரசு நிதியுதவி வழங்க வேண்டும் என அவர் கலெக்டரிடம் கோரிக்கை வைத்தார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏥 புலியூர் அருகே இளம்பெண் மருத்துவ உதவி கோரி கலெக்டரிடம் மனு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் புலியூர் அருகே புரவிபாளையத்தைச் சேர்ந்த சரண்யா, கடந்த ஒன்றரை ஆண்டுகளாக நுரையீரல் பாதிப்பு காரணமாக சிகிச்சை பெற்று வருவதாகக் கூறப்படுகிறது. நுரையீரல் பாதிப்பால் இதயமும் பாதிக்கப்பட்டதாகத் தெரிகிறது. சில மாதங்களாக ஆக்சிஜன் சிலிண்டர் உதவியுடன் வாழ்ந்து வருகிறார்.\n💊 மாத்திரைக்கு மாதம் ரூ. 20 ஆயிரமும், ஊசிக்கு ஆயிரக்கணக்கிலும் செலவு செய்ய வேண்டியுள்ளது.\n🙏 குடும்ப சூழ்நிலை காரணமாக சிகிச்சை பெற முடியாததால், அரசு நிதியுதவி வழங்கக் கோரி ஆக்சிஜன் சிலிண்டருடன் வந்து கலெக்டரிடம் மனு கொடுத்தார்.\n\nKaruR woman with heart and lung illness seeks aid at collectorate | Karur news\n📍 புலியூர், கரூர் மாவட்டம் | 22 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Puliyur #KarurNews #கரூர்",
+   "prompts": "A young woman in a saree, clutching an oxygen cylinder, stands before the Karur collectorate building, holding a petition for government aid. The collectorate is a modest government office with a plain façade and a small flag pole. The woman, her face turned away from the camera, is the sole person in focus, while a few officials in khaki uniforms stand behind her, listening. No vehicles are visible. The scene shows the oxygen cylinder in her hands and the folded petition on a nearby desk. Time, light and weather are unknown, but the image is shot in natural daylight with a clear sky. The mood is calm and respectful, with muted tones. The photo is taken with a professional DSLR, 35 mm lens, eye‑level angle, the woman large and central, presented in both square and tall 9:16 crop. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of the oxygen cylinder and the petition lies on a wooden desk inside the collectorate office. The cylinder, a silver metal container, is partially open, its valve visible. The petition, a folded piece of paper, is held in the woman's hand, its edges crisp. The collectorate building’s interior is plain, with a small sign above the desk indicating “Collectorate.” No vehicles are present. Time, light and weather are unknown, but the image captures the subtle glow of the overhead light. The mood is subdued, with soft shadows and a slightly muted colour palette. The shot is taken with a DSLR, 35 mm lens, eye‑level, the cylinder and petition large and centered, shown in square and tall crop. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the Karur collectorate building from a slightly elevated angle shows the main entrance with a wooden door and a small flag pole. Inside, the young woman stands beside a desk, holding her oxygen cylinder and petition, while a district collector in khaki stands behind her, listening. The building’s façade is simple, with a whitewashed wall and a modest roof. No vehicles are visible. Time, light and weather are unknown, but the image uses natural daylight with a clear sky. The mood is calm and respectful, with natural colours and gentle contrast. The photo is captured with a DSLR, 35 mm lens, eye‑level, the building and people large and centered, presented in both square and tall 9:16 crop. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinakaran.com/district/karur-221226-1",
+   "published": "2026-12-22T06:04:32+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/a948b08364f07494.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/5216137c49c2360b.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/05720f07179116c6.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/34e6a60197cbf1bf.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/3268dc0b07e5d28d.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/464ab52d1fe4ffcd.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "மாயனூரில் மக்கள் தொகை கணக்கெடுப்பு பயிற்சி: டிசம்பர் 23 வரை நடைபெறுகிறது",
-   "english_headline": "Population census 2027 second-phase training ongoing at Mayanur government training institute until 23 December",
-   "category": "Government & Services",
-   "location": "Mayanur, Krishnarayapuram taluk, Karur district",
+   "tamil_headline": "கரூர் ரங்கநாதர் கோவிலில் வைகுண்ட ஏகாதசி திருவிழா: டிசம்பர் 30 வரை அலங்கார உற்சவம்",
+   "english_headline": "Karur Ranganathar temple Vaikunta Ekadasi festival: alankaram utsavam continues till 30 Dec",
+   "category": "Temples & Events",
+   "location": "Karur town, Karur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசு அறிவிப்பு",
-    "loc": "மாயனூர், கிருஷ்ணராயபுரம்",
-    "hl1": "மாயனூரில் மக்கள் தொகை பயிற்சி",
-    "hl2": "டிசம். 16 முதல் 23 வரை",
+    "cat": "கோவில் திருவிழா",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் வைகுண்ட ஏகாதசி திருவிழா",
+    "hl2": "டிசம்பர் 30 வரை உற்சவம்",
     "slides": [
      {
-      "title": "எங்கே, எப்போது?",
+      "title": "திருவிழா எப்போது?",
       "lines": [
-       "மாயனூர் மாவட்ட அரசு கல்வி, பயிற்சி நிறுவனம்",
-       "டிசம்பர் <b>16</b> முதல் <b>23.12.2026</b> வரை பயிற்சி",
-       "கிருஷ்ணராயபுரம் வட்டத்தில் நடைபெறுகிறது"
+       "வைகுண்ட ஏகாதசி திருவிழா <b>டிசம்பர் 10</b> தொடங்கியது",
+       "சொர்க்கவாசல் திறப்பு அதிகாலை <b>4 மணிக்கு</b> நடந்தது",
+       "தொடர்ந்து ராப்பத்து உற்சவம் நடைபெறுகிறது"
       ]
      },
      {
-      "title": "யாருக்குப்",
+      "title": "அலங்காரங்கள்",
       "lines": [
-       "டிசம்பர் 16 முதல் 18 வரை <b>100</b> ஆசிரியர்களுக்கு",
-       "டிசம்பர் 21 முதல் 23 வரை <b>91</b> ஆசிரியர்களுக்கு",
-       "இரண்டாம் கட்ட பயிற்சி வகுப்பு"
+       "வைகுண்ட நாராயணன் அலங்காரத்தில் சுவாமி அருள்பாலித்தார்",
+       "வெண்ணெய்த்தாழி கிருஷ்ணன், ராமாவதாரம் அலங்காரங்கள்",
+       "வேணுகோபாலகிருஷ்ணன், வாமனாவதாரம், ராஜதர்பார்"
       ]
      },
      {
-      "title": "அடுத்தது என்ன?",
+      "title": "இனி நடப்பவை",
       "lines": [
-       "கணக்கெடுப்புப் பணிகள் <b>ஜனவரி 25</b> முதல் தொடக்கம்",
-       "பிப்ரவரி <b>28</b> வரை நடைபெற உள்ளது",
-       "மக்கள் தொகை கணக்கெடுப்பு 2027"
+       "<b>டிசம்பர் 27</b>: குதிரை வாகனத்தில் வேடுபறி உற்சவம்",
+       "<b>டிசம்பர் 28</b>: ஆண்டாள் திருக்கோலம்",
+       "<b>டிசம்பர் 29</b>: ஆழ்வார் மோட்சம்"
+      ]
+     },
+     {
+      "title": "நிறைவு",
+      "lines": [
+       "<b>டிசம்பர் 30</b> ஊஞ்சல் உற்சவத்துடன் திருவிழா நிறைவு",
+       "அபய பிரதான ரங்கநாதர் சுவாமி கோவில், கரூர்",
+       "பக்தர்கள் திரளாக வருகை தர அழைப்பு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "மாயனூரில் மக்கள் தொகை கணக்கெடுப்பு பயிற்சி வகுப்புகள் டிசம்பர் 23 வரை நடைபெறுகின்றன. மாயனூர் மாவட்ட அரசு கல்வி மற்றும் பயிற்சி நிறுவனத்தில் இரண்டாம் கட்ட பயிற்சி நடைபெறுகிறது. டிசம்பர் 16 முதல் 18ஆம் தேதி வரை 100 ஆசிரியர்களுக்கும், டிசம்பர் 21 முதல் 23ஆம் தேதி வரை 91 ஆசிரியர்களுக்கும் பயிற்சி வழங்கப்படுகிறது. கிருஷ்ணராயபுரம் தாசில்தார் வெங்கடேசன் பயிற்சியைத் தொடங்கி வைத்தார். மக்கள் தொகை கணக்கெடுப்பு 2027 இரண்டாம் கட்டப் பணிகள் ஜனவரி 25ஆம் தேதி தொடங்கி பிப்ரவரி 28ஆம் தேதி வரை நடைபெற உள்ளன. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🧑‍🏫 மாயனூரில் மக்கள் தொகை கணக்கெடுப்பு பயிற்சி: டிசம்பர் 23 வரை\n🗓️ நாள்: டிசம்பர் 16 முதல் 23, 2026 வரை பயிற்சி; ஜனவரி 25 முதல் பிப்ரவரி 28 வரை கணக்கெடுப்பு\n📍 இடம்: மாயனூர் மாவட்ட அரசு கல்வி மற்றும் பயிற்சி நிறுவனம்\n\n📰 முழு விவரம்:\nகிருஷ்ணராயபுரம் வட்டத்தில் மக்கள் தொகை கணக்கெடுப்பு 2027 இரண்டாம் கட்ட பயிற்சி வகுப்பு, மாயனூர் மாவட்ட அரசு கல்வி மற்றும் பயிற்சி நிறுவனத்தில் டிசம்பர் 16, 2026 முதல் 23, 2026 வரை நடைபெற்று வருகிறது.\nபயிற்சியை கிருஷ்ணராயபுரம் தாசில்தார் வெங்கடேசன் தொடங்கி வைத்தார்.\nடிசம்பர் 16 முதல் 18 வரை 100 ஆசிரியர்களுக்கும், டிசம்பர் 21 முதல் 23 வரை 91 ஆசிரியர்களுக்கும் பயிற்சி வழங்கப்படுகிறது.\nதலைமையிடத்து துணை தாசில்தார் திலகவதி மற்றும் வருவாய்த்துறை பணியாளர்கள் உடனிருந்தனர்.\nமக்கள் தொகை கணக்கெடுப்பு 2027 இரண்டாம் கட்டப் பணிகள் ஜனவரி 25 முதல் தொடங்கப்பட்டு பிப்ரவரி 28 வரை நடைபெற உள்ளன.\n\nMayanur population census 2027 training | Karur news\n📍 மாயனூர், கிருஷ்ணராயபுரம், கரூர் மாவட்டம் | 22 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
-   "prompts": "Inside a government training hall at the Mayanur district government education and training institute in Krishnarayapuram taluk, Karur district, a group of about a hundred teachers sit in rows of plastic chairs and wooden benches facing a front table with a microphone and a projector screen, seen from the back of the hall at eye level. Most of them wear cotton sarees in bright colours and white or light blue shirts with trousers, with a few men in shirts and veshti. Two or three officials, including a tahsildar and a deputy tahsildar with revenue department staff in government attire, sit at the front table with papers and a census booklet in front of them. Tubelight and soft daylight from tall windows fall across the hall, with clean white walls, ceiling fans and a simple tiled floor. The scene is bright, warm and lively, with crisp detail and natural colour, framed in a 35 mm professional DSLR shot with the officials large and centred. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a table in the same government training hall at the Mayanur institute, showing a neatly stacked pile of census training manuals, blank census forms, a ballpoint pen set and a steel water jug with glasses on a white tablecloth, with the blurred back of a seated teacher in a colourful saree at the edge of the frame. Bright natural light from a nearby window gives crisp highlights and soft shadows, the paper and the table textures sharp, and the background a warm, muted blur of cream walls and green chairs. Colours are vivid but natural, the mood is calm, orderly and official, shot with a professional DSLR at 35 mm, eye level, the main objects large and centred in a clean simple frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/district/karur/karur-221226-2",
-   "published": "2026-12-22T06:03:59+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('கரூர் மாவட்டம் கிருஷ்ணராயபுரம் வட்டத்தில் மக்கள் தொகை கணக்கெ'); 12 ('மேற்படி பயிற்சி 16.12.2026 முதல் 18.12.2026 வரை 100 ஆசிரியர்')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "கரூரில் அபய பிரதான ரங்கநாதர் சுவாமி கோவிலில் வைகுண்ட ஏகாதசி திருவிழா விமரிசையாக நடைபெறுகிறது. திருவிழா டிசம்பர் 10ஆம் தேதி தொடங்கியது. டிசம்பர் 20ஆம் தேதி அதிகாலை 4 மணிக்கு சொர்க்கவாசல் திறப்பு நிகழ்ச்சி நடைபெற்றது. அதைத் தொடர்ந்து ராப்பத்து உற்சவம் தொடங்கியது. இரண்டாம் நாள் உற்சவத்தில் வைகுண்ட நாராயணன் அவதார அலங்காரத்தில் சுவாமி பக்தர்களுக்கு அருள்பாலித்தார். வெண்ணெய்த்தாழி கிருஷ்ணன், ராமாவதாரம், வேணுகோபாலகிருஷ்ணன், வாமனாவதாரம், ராஜதர்பார் அலங்காரங்களில் சுவாமி காட்சியளிக்கிறார். டிசம்பர் 27ஆம் தேதி குதிரை வாகனத்தில் வேடுபறி உற்சவம் நடைபெறும். டிசம்பர் 28ஆம் தேதி ஆண்டாள் திருக்கோலமும், 29ஆம் தேதி ஆழ்வார் மோட்சமும் நடைபெறும். டிசம்பர் 30ஆம் தேதி ஊஞ்சல் உற்சவத்துடன் திருவிழா நிறைவடைகிறது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🙏 கரூரில் வைகுண்ட ஏகாதசி திருவிழா: டிசம்பர் 30 வரை உற்சவம்\n🗓️ டிசம்பர் 21ஆம் தேதி: வெண்ணெய்த்தாழி கிருஷ்ணன் அலங்காரம்\n🗓️ டிசம்பர் 23ஆம் தேதி: ராமாவதாரம்\n🗓️ டிசம்பர் 24ஆம் தேதி: வேணுகோபாலகிருஷ்ணன்\n🗓️ டிசம்பர் 25ஆம் தேதி: வாமனாவதாரம்\n🗓️ டிசம்பர் 26ஆம் தேதி: ராஜதர்பார் அலங்காரம்\n🗓️ டிசம்பர் 27ஆம் தேதி: குதிரை வாகனத்தில் வேடுபறி உற்சவம்\n🗓️ டிசம்பர் 28ஆம் தேதி: ஆண்டாள் திருக்கோலம்\n🗓️ டிசம்பர் 29ஆம் தேதி: ஆழ்வார் மோட்சம்\n🗓️ டிசம்பர் 30ஆம் தேதி: ஊஞ்சல் உற்சவத்துடன் திருவிழா நிறைவு\n\n📰 முழு விவரம்:\nகரூர், அபய பிரதான ரங்கநாதர் சுவாமி கோவிலில் வைகுண்ட ஏகாதசி திருவிழா டிசம்பர் 10ஆம் தேதி தொடங்கி விமரிசையாக நடைபெற்று வருகிறது. டிசம்பர் 20ஆம் தேதி அதிகாலை 4 மணிக்கு சொர்க்கவாசல் திறப்பு நடைபெற்றது. தொடர்ந்து ராப்பத்து உற்சவம் தொடங்கியது.\nஇரண்டாம் நாள் உற்சவத்தில் வைகுண்ட நாராயணன் அவதார அலங்காரத்தில் சுவாமி பக்தர்களுக்கு அருள்பாலித்தார்.\n\nKarur Vaikunta Ekadasi festival at Ranganathar temple | Karur news\n📍 கரூர், கரூர் மாவட்டம் | 22 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர் #Ranganathar",
+   "prompts": "A decorated utsavar deity of Lord Ranganathar, dressed in gold ornaments and silk for the Vaikunta Narayanan alankaram, is carried on a flower-decorated palanquin through the inner prakaram of the Abaya Pradhana Ranganathar temple in Karur town. In the centre, the deity is large and clearly shown, lit by rows of brass oil lamps and warm golden-hour light falling through the temple pillars. Behind and around the palanquin, devotees in traditional dhotis and sarees, some with folded hands, are seen from behind and at a distance, along with temple priests in white veshti. Red, orange and yellow marigold garlands, green banana leaves and brightly painted pillars add rich, vivid colours. The mood is devotional and festive, with crisp detail and strong light and shadow, shot at eye level with a 35 mm lens and a clean foreground of stone floor. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-benediction-of-ranganatha-swami-in-the-garb-of-vaikuntha-narayana/4409837",
+   "published": "2026-12-22T05:20:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 82 words; need 49-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "carousel news - free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/7c93d2e89472e6bf.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/d0ff6c88e0c2735c.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/a505664c0c5912ef.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "கரூர் கலெக்டர் அலுவலகத்தில் ஆக்சிஜன் சிலிண்டருடன் உதவி கேட்டு மனு",
+   "english_headline": "Woman with rare lung disease brings oxygen cylinder to Karur Collectorate, seeks government aid",
+   "category": "Government & Services",
+   "location": "Karur Collectorate, Karur district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசு உதவி கோரிக்கை",
+    "loc": "கரூர் கலெக்டர் அலுவலகம்",
+    "hl1": "கரூர் கலெக்டர் அலுவலகத்தில் மனு",
+    "hl2": "ஆக்சிஜன் சிலிண்டருடன் வந்த",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "புலியூரைச் சேர்ந்த சரண்யா, டிசம்பர் 21 குறைதீர்",
+       "அரிய வகை நுரையீரல் பாதிப்புக்கு உயர் சிகிச்சை கேட்டு உதவி",
+       "ஆக்சிஜன் சிலிண்டருடன் கணவருடன் வந்தார்"
+      ]
+     },
+     {
+      "title": "செலவு விவரம்",
+      "lines": [
+       "ஒன்றரை ஆண்டுகளாக இந்த நோய் உள்ளது",
+       "மாதம் <b>20,000 ரூபாய்</b> வரை மருத்துவச் செலவு",
+       "சிலிண்டர் நிரப்ப 10 நாளுக்கு <b>350 ரூபாய்</b> செலவாகிறது"
+      ]
+     },
+     {
+      "title": "கோரிக்கை",
+      "lines": [
+       "சிறப்பு ஊசிக்கு ஆண்டுக்கு <b>20 லட்சம் ரூபாய்</b> வரை ஆகும்",
+       "முதல்வரின் விரிவான மருத்துவ காப்பீட்டு திட்டத்தில் உதவி",
+       "அரசு நடவடிக்கைக்காக காத்திருக்கிறார்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூர் கலெக்டர் அலுவலகத்தில் ஆக்சிஜன் சிலிண்டருடன் வந்து உதவி கேட்ட பெண். புலியூரைச் சேர்ந்த சரண்யா, டிசம்பர் 21ஆம் தேதி குறைதீர் கூட்டத்தில் மனு அளித்தார். அரிய வகை நுரையீரல் நோய்க்கு உயர் சிகிச்சை பெற அரசு நிதியுதவி கேட்டுள்ளார். ஒன்றரை ஆண்டுகளாக இந்த நோய் உள்ளது. மாதம் 20,000 ரூபாய் வரை மருத்துவச் செலவாகிறது. சிறப்பு ஊசிக்கு ஆண்டுக்கு 20 லட்சம் ரூபாய் வரை ஆகும் என தெரிவிக்கப்பட்டது. முதல்வரின் விரிவான மருத்துவ காப்பீட்டு திட்டத்தின் கீழ் உதவி வழங்க அவர் கோரியுள்ளார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🫁 கரூர் கலெக்டர் அலுவலகத்தில் ஆக்சிஜன் சிலிண்டருடன் வந்து உதவி கேட்ட பெண்\n\n📰 முழு விவரம்:\nகரூர் கலெக்டர் அலுவலகத்தில் டிசம்பர் 21 நடந்த பொதுமக்கள் குறைதீர் கூட்டத்தில், புலியூரைச் சேர்ந்த சரண்யா, அரிய வகை நுரையீரல் பாதிப்புக்கு உயர் சிகிச்சை பெற அரசு நிதியுதவி கேட்டு மனு அளித்தார்.\nஒன்றரை ஆண்டுகளாக நுரையீரல் தமனி உயர் ரத்த அழுத்தம் என்ற அரிய வகை நோய் உள்ளது. இதனால் இதயம் வீங்கியிருப்பதாக மருத்துவர்கள் தெரிவித்துள்ளனர்.\nஇதுவரை மாத்திரை மூலம் சிகிச்சை பெற்று வந்தார்; மாதம் 20,000 ரூபாய் வரை செலவாகிறது. வீட்டில் ஆக்சிஜன் சிலிண்டர் பயன்படுத்துகிறார்; 10 நாளுக்கு ஒருமுறை சிலிண்டர் நிரப்ப 350 ரூபாய் ஆகிறது.\nகணவர் அருள்முருகன் ஆட்டோ ஓட்டுநர். உடல்நிலையைக் கட்டுக்குள் வைக்க உதவும் சிறப்பு ஊசிக்கு ஆண்டுக்கு 20 லட்சம் ரூபாய் வரை ஆகும் என தெரிவிக்கப்பட்டது.\nஆட்டோவில் வந்த சரண்யா, ஆக்சிஜன் குழாய் பொருத்தியபடி நடந்து சென்றார்; கணவர் ஆக்சிஜன் சிலிண்டரைச் சுமந்து வந்தார். இளம் வயதில் கணவருடன் வந்ததைக் கண்டு பலரும் கண் கலங்கினர்.\n\nKaruR woman seeks aid for rare lung disease | Karur news\n📍 கரூர் கலெக்டர் அலுவலகம், கரூர் மாவட்டம் | 22 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A young Tamil woman in a cotton saree walks slowly across the compound of the Karur Collectorate, a government office building with a long verandah and tiled roof, while her husband in a plain shirt and trousers carries an oxygen cylinder in both hands beside her. A thin oxygen tube runs from her nose to the cylinder, and an auto-rickshaw is parked at the edge of the compound behind them. People waiting at the grievance meeting stand at a distance in the verandah, some watching quietly. Bright morning sun falls on the pale yellow building walls and green potted plants, casting clear shadows across the ground. Her saree is a rich colour, deep maroon with a golden border, adding warmth. The mood is calm and respectful, softer daylight with clear, sharp detail. Shot with a professional DSLR, 35 mm lens, eye level, the couple large and centred in the frame from behind and in side profile, with a clean simple foreground of paved ground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an oxygen cylinder held in the hands of a man in a plain shirt, its grey metal body and regulator gauge sharp and clearly visible, with a thin clear oxygen tube running upward. Behind the cylinder, slightly blurred, a young woman in a saree walks beside him. The background shows the government office verandah with pale walls, a wooden pillar and a few people waiting quietly at the grievance meeting. Soft natural daylight with a calm, sad tone, muted but rich colours, strong detail on the metal and the man's hands. Professional DSLR, 35 mm lens, slightly high angle, the cylinder large and in the centre of the frame, with a clean foreground of paved ground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/woman-suffers-from-rare-lung-disease-carries-oxygen-cylinder/4409833",
+   "published": "2026-12-22T05:17:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The draft gives the petition date as டிசம்பர் 21 (December 21), but the article only says the grievance meeting was held 'நேற்று' (yesterday) with no date stated, so the date is an invented detail.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/382fb717fc970244.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261222/7e5f86db615c94bd.jpg#ai"
    ]
   }
  ]
