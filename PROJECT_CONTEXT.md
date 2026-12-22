@@ -88,6 +88,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-22 | `7278e01` | pick: picked news saved |
+| 2026-12-22 | `2152b7d` | Power cut night hold off (night posts get the most views); caption search line on line 2 (owner 22 Dec) |
+| 2026-12-22 | `b4fbee2` | stories shared / Instagram pause |
+| 2026-12-22 | `df234d6` | stories shared / Instagram pause |
+| 2026-12-22 | `1b6c11e` | pick: picked news saved |
+| 2026-12-22 | `a1a7857` | pick: list sent |
+| 2026-12-22 | `2eb8258` | stories shared / Instagram pause |
+| 2026-12-22 | `ef82da5` | stories shared / Instagram pause |
 | 2026-12-22 | `fdd0231` | Caption search line: + town, district and topic keywords; kept when the story has English names (owner 22 Dec) |
 | 2026-12-22 | `c7f5109` | stories shared / Instagram pause |
 | 2026-12-22 | `0becd28` | powercut: notices written |
@@ -110,12 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `3dd4ddc` | stories shared / Instagram pause |
 | 2026-12-22 | `7ce8ab9` | stories shared / Instagram pause |
 | 2026-12-22 | `df0b53b` | stories shared / Instagram pause |
-| 2026-12-22 | `7995e76` | stories shared / Instagram pause |
-| 2026-12-22 | `22729e8` | stories shared / Instagram pause |
-| 2026-12-22 | `4d85e30` | stories shared / Instagram pause |
-| 2026-12-22 | `78a3fc1` | powercut: notices written |
-| 2026-12-22 | `ab617de` | stories shared / Instagram pause |
-| 2026-12-22 | `9df009b` | stories shared / Instagram pause |
-| 2026-12-22 | `bc8768a` | stories shared / Instagram pause |
-| 2026-12-22 | `2b0f72e` | autofix: corrected held news |
 <!-- recent-changes:end -->
