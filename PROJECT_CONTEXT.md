@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `7d97569` | First comment only on sensitive news, every line with its mark, DM line for update or removal requests; Tamil links shown as words |
+| 2026-12-23 | `95d6430` | stories shared / Instagram pause |
+| 2026-12-23 | `f5d57fd` | stories shared / Instagram pause |
+| 2026-12-23 | `7c76b23` | autofix: corrected held news |
+| 2026-12-23 | `539a284` | stories shared / Instagram pause |
+| 2026-12-23 | `8911d3b` | stories shared / Instagram pause |
+| 2026-12-23 | `e49f915` | powercut: notices written |
+| 2026-12-23 | `ba56851` | autofix: corrected held news |
+| 2026-12-23 | `f5aa007` | stories shared / Instagram pause |
+| 2026-12-23 | `663f7f1` | powercut: notices written |
+| 2026-12-23 | `406fd08` | stories shared / Instagram pause |
+| 2026-12-23 | `db7b27c` | stories shared / Instagram pause |
 | 2026-12-23 | `eb2feba` | Fix doubled words, old-print letters and two spelling slips on screen and voice; keep SI in Tamil on screen; fix the kilogram reading; keep caption length and hashtag count in insights |
 | 2026-12-23 | `54c85be` | stories shared / Instagram pause |
 | 2026-12-23 | `0024c47` | stories shared / Instagram pause |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-23 | `6bac670` | stories shared / Instagram pause |
 | 2026-12-23 | `7a62b1a` | stories shared / Instagram pause |
 | 2026-12-23 | `1a90dc4` | stories shared / Instagram pause |
-| 2026-12-23 | `9b9dbe3` | facebook RN-729 |
-| 2026-12-23 | `dc28486` | posted RN-729 |
-| 2026-12-23 | `f411f88` | stories shared / Instagram pause |
-| 2026-12-23 | `a8e7c45` | autofix: corrected held news |
-| 2026-12-23 | `4f147fc` | stories shared / Instagram pause |
-| 2026-12-23 | `919e0ca` | powercut: notices written |
-| 2026-12-23 | `de4d2ec` | stories shared / Instagram pause |
-| 2026-12-23 | `1d28ad0` | goldrate posted |
-| 2026-12-23 | `d832b6d` | stories shared / Instagram pause |
-| 2026-12-23 | `4ec90a6` | stories shared / Instagram pause |
-| 2026-12-23 | `a5d64e7` | stories shared / Instagram pause |
-| 2026-12-23 | `90bfa58` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
