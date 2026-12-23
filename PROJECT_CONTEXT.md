@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `e266ff4` | Spell தூய்மை correctly on screen, caption and voice |
+| 2026-12-23 | `7823559` | powercut: notices written |
+| 2026-12-23 | `294c50e` | stories shared / Instagram pause |
 | 2026-12-23 | `7d97569` | First comment only on sensitive news, every line with its mark, DM line for update or removal requests; Tamil links shown as words |
 | 2026-12-23 | `95d6430` | stories shared / Instagram pause |
 | 2026-12-23 | `f5d57fd` | stories shared / Instagram pause |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-23 | `314e08e` | stories shared / Instagram pause |
 | 2026-12-23 | `a4815a7` | powercut: notices written |
 | 2026-12-23 | `ff637af` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
-| 2026-12-23 | `6bac670` | stories shared / Instagram pause |
-| 2026-12-23 | `7a62b1a` | stories shared / Instagram pause |
-| 2026-12-23 | `1a90dc4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
