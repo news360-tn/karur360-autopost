@@ -63,7 +63,8 @@
    "category": "பொது",
    "score": 2.7,
    "power_cut": false,
-   "listed_at": "2026-12-23T08:27:20.712466+05:30"
+   "listed_at": "2026-12-23T08:27:20.712466+05:30",
+   "picked_at": "2026-12-23T19:56:01.693761+05:30"
   },
   "Cd0a89b7": {
    "id": "Cd0a89b7",
@@ -75,7 +76,8 @@
    "category": "குற்றம்",
    "score": 2.7,
    "power_cut": false,
-   "listed_at": "2026-12-23T08:27:20.712466+05:30"
+   "listed_at": "2026-12-23T08:27:20.712466+05:30",
+   "picked_at": "2026-12-23T19:56:01.693763+05:30"
   },
   "C3a3ab2c": {
    "id": "C3a3ab2c",
@@ -99,7 +101,8 @@
    "category": "ரயில்",
    "score": 5.7,
    "power_cut": false,
-   "listed_at": "2026-12-23T19:54:13.403935+05:30"
+   "listed_at": "2026-12-23T19:54:13.403935+05:30",
+   "picked_at": "2026-12-23T19:56:01.693759+05:30"
   }
  },
  "rounds": {
@@ -723,8 +726,25 @@
    ],
    "sent": false,
    "deadline": "2026-12-23T20:54:13.403935+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 6 by insights",
+    "ids": [
+     "C515409a",
+     "C5b84d44",
+     "Cd0a89b7"
+    ],
+    "topics": {
+     "C515409a": "other",
+     "C5b84d44": "other",
+     "Cd0a89b7": "other"
+    },
+    "at": "2026-12-23T19:56:01.693747+05:30"
+   },
+   "written": [
+    "C515409a",
+    "C5b84d44",
+    "Cd0a89b7"
+   ]
   }
  },
  "retry": {},
