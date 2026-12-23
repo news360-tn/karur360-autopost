@@ -64,7 +64,8 @@
    "score": 2.7,
    "power_cut": false,
    "listed_at": "2026-12-23T08:27:20.712466+05:30",
-   "picked_at": "2026-12-23T19:56:01.693761+05:30"
+   "picked_at": "2026-12-23T19:56:01.693761+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "Cd0a89b7": {
    "id": "Cd0a89b7",
@@ -77,7 +78,8 @@
    "score": 2.7,
    "power_cut": false,
    "listed_at": "2026-12-23T08:27:20.712466+05:30",
-   "picked_at": "2026-12-23T19:56:01.693763+05:30"
+   "picked_at": "2026-12-23T19:56:01.693763+05:30",
+   "posted": true
   },
   "C3a3ab2c": {
    "id": "C3a3ab2c",
@@ -89,7 +91,8 @@
    "category": "பொது",
    "score": 2.4299999999999997,
    "power_cut": false,
-   "listed_at": "2026-12-23T08:27:20.712466+05:30"
+   "listed_at": "2026-12-23T08:27:20.712466+05:30",
+   "posted": true
   },
   "C515409a": {
    "id": "C515409a",
@@ -102,7 +105,8 @@
    "score": 5.7,
    "power_cut": false,
    "listed_at": "2026-12-23T19:54:13.403935+05:30",
-   "picked_at": "2026-12-23T19:56:01.693759+05:30"
+   "picked_at": "2026-12-23T19:56:01.693759+05:30",
+   "posted": true
   }
  },
  "rounds": {
@@ -744,7 +748,10 @@
     "C515409a",
     "C5b84d44",
     "Cd0a89b7"
-   ]
+   ],
+   "refused": {
+    "C5b84d44": "not filed: duplicate after write"
+   }
   }
  },
  "retry": {},
