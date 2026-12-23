@@ -25,7 +25,8 @@
    "category": "விலை",
    "score": 7.4,
    "power_cut": false,
-   "listed_at": "2026-12-23T08:27:20.712466+05:30"
+   "listed_at": "2026-12-23T08:27:20.712466+05:30",
+   "picked_at": "2026-12-23T20:35:27.552119+05:30"
   },
   "Cabcc32b": {
    "id": "Cabcc32b",
@@ -37,7 +38,8 @@
    "category": "பொது",
    "score": 6.4,
    "power_cut": false,
-   "listed_at": "2026-12-23T08:27:20.712466+05:30"
+   "listed_at": "2026-12-23T08:27:20.712466+05:30",
+   "picked_at": "2026-12-23T20:35:27.552123+05:30"
   },
   "C3384e4c": {
    "id": "C3384e4c",
@@ -675,8 +677,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-23T21:33:47.996155+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 2 by insights",
+    "ids": [
+     "Cbafca07",
+     "Cabcc32b"
+    ],
+    "topics": {
+     "Cbafca07": "poultry_agri",
+     "Cabcc32b": "sports_culture"
+    },
+    "at": "2026-12-23T20:35:27.552105+05:30"
+   },
+   "written": [
+    "Cabcc32b",
+    "Cbafca07"
+   ]
   }
  },
  "retry": {},
