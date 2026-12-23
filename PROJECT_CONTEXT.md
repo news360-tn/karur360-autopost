@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `588c3fd` | Give the condolence chip to an illness story only when it reports a death |
-| 2026-12-22 | `4aa822b` | stories shared / Instagram pause |
-| 2026-12-23 | `523027f` | Keep the picture turns and the place card on news reels that carry the news chip |
-| 2026-12-23 | `50f685c` | Remove the old design-rotation records |
-| 2026-12-22 | `71f5477` | stories shared / Instagram pause |
-| 2026-12-23 | `12f407f` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
-| 2026-12-22 | `d7ff078` | pick: written and posted |
-| 2026-12-22 | `9a7fd26` | pick: list sent |
-| 2026-12-22 | `8300ff6` | stories shared / Instagram pause |
-| 2026-12-22 | `d55102d` | stories shared / Instagram pause |
-| 2026-12-22 | `37dca5f` | facebook RN-720 |
-| 2026-12-22 | `b903386` | posted RN-720 |
-| 2026-12-22 | `c405c37` | stories shared / Instagram pause |
-| 2026-12-22 | `dee1708` | stories shared / Instagram pause |
-| 2026-12-22 | `cc52c3c` | stories shared / Instagram pause |
-| 2026-12-22 | `fc2526e` | stories shared / Instagram pause |
-| 2026-12-22 | `8d0ef25` | Heartbeat |
-| 2026-12-22 | `b0f9d1b` | stories shared / Instagram pause |
-| 2026-12-22 | `e3e89b8` | stories shared / Instagram pause |
-| 2026-12-22 | `e57a7b8` | stories shared / Instagram pause |
-| 2026-12-22 | `7edc67b` | Power-cut hook: keep the district HQ city when its areas belong to the cut (two towns at most) |
-| 2026-12-22 | `68110d1` | stories shared / Instagram pause |
-| 2026-12-22 | `31cc22d` | stories shared / Instagram pause |
-| 2026-12-22 | `fbf9e24` | Power-cut hook: another district's town is never matched by its short alias |
-| 2026-12-22 | `32161ad` | stories shared / Instagram pause |
-| 2026-12-22 | `4d2deb5` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
-| 2026-12-22 | `232348c` | stories shared / Instagram pause |
-| 2026-12-22 | `73c53e1` | stories shared / Instagram pause |
-| 2026-12-22 | `fa3ba93` | stories shared / Instagram pause |
-| 2026-12-22 | `11cc408` | stories shared / Instagram pause |
+| 2026-12-23 | `ff637af` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
+| 2026-12-23 | `6bac670` | stories shared / Instagram pause |
+| 2026-12-23 | `7a62b1a` | stories shared / Instagram pause |
+| 2026-12-23 | `1a90dc4` | stories shared / Instagram pause |
+| 2026-12-23 | `9b9dbe3` | facebook RN-729 |
+| 2026-12-23 | `dc28486` | posted RN-729 |
+| 2026-12-23 | `f411f88` | stories shared / Instagram pause |
+| 2026-12-23 | `a8e7c45` | autofix: corrected held news |
+| 2026-12-23 | `4f147fc` | stories shared / Instagram pause |
+| 2026-12-23 | `919e0ca` | powercut: notices written |
+| 2026-12-23 | `de4d2ec` | stories shared / Instagram pause |
+| 2026-12-23 | `1d28ad0` | goldrate posted |
+| 2026-12-23 | `d832b6d` | stories shared / Instagram pause |
+| 2026-12-23 | `4ec90a6` | stories shared / Instagram pause |
+| 2026-12-23 | `a5d64e7` | stories shared / Instagram pause |
+| 2026-12-23 | `90bfa58` | stories shared / Instagram pause |
+| 2026-12-23 | `7b9282f` | stories shared / Instagram pause |
+| 2026-12-23 | `288b10a` | stories shared / Instagram pause |
+| 2026-12-23 | `945df15` | stories shared / Instagram pause |
+| 2026-12-23 | `c2a9ec6` | powercut: notices written |
+| 2026-12-23 | `bd7b878` | autofix: corrected held news |
+| 2026-12-23 | `9bc546f` | stories shared / Instagram pause |
+| 2026-12-23 | `dc991c8` | stories shared / Instagram pause |
+| 2026-12-23 | `82ee0c1` | stories shared / Instagram pause |
+| 2026-12-23 | `fb6d1ce` | powercut: notices written |
+| 2026-12-23 | `8c46dfb` | stories shared / Instagram pause |
+| 2026-12-23 | `5b5e0b0` | autofix: corrected held news |
+| 2026-12-23 | `46ec9c7` | facebook RN-728 |
+| 2026-12-23 | `d497c70` | posted RN-728 |
+| 2026-12-23 | `992e0a3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
