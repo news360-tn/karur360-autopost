@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `e266ff4` | Spell தூய்மை correctly on screen, caption and voice |
-| 2026-12-23 | `7823559` | powercut: notices written |
-| 2026-12-23 | `294c50e` | stories shared / Instagram pause |
-| 2026-12-23 | `7d97569` | First comment only on sensitive news, every line with its mark, DM line for update or removal requests; Tamil links shown as words |
-| 2026-12-23 | `95d6430` | stories shared / Instagram pause |
-| 2026-12-23 | `f5d57fd` | stories shared / Instagram pause |
-| 2026-12-23 | `7c76b23` | autofix: corrected held news |
-| 2026-12-23 | `539a284` | stories shared / Instagram pause |
-| 2026-12-23 | `8911d3b` | stories shared / Instagram pause |
-| 2026-12-23 | `e49f915` | powercut: notices written |
-| 2026-12-23 | `ba56851` | autofix: corrected held news |
-| 2026-12-23 | `f5aa007` | stories shared / Instagram pause |
-| 2026-12-23 | `663f7f1` | powercut: notices written |
-| 2026-12-23 | `406fd08` | stories shared / Instagram pause |
-| 2026-12-23 | `db7b27c` | stories shared / Instagram pause |
-| 2026-12-23 | `eb2feba` | Fix doubled words, old-print letters and two spelling slips on screen and voice; keep SI in Tamil on screen; fix the kilogram reading; keep caption length and hashtag count in insights |
-| 2026-12-23 | `54c85be` | stories shared / Instagram pause |
-| 2026-12-23 | `0024c47` | stories shared / Instagram pause |
-| 2026-12-23 | `cffee68` | stories shared / Instagram pause |
-| 2026-12-23 | `0412285` | stories shared / Instagram pause |
-| 2026-12-23 | `b1ff14b` | powercut: notices written |
-| 2026-12-23 | `b62c267` | stories shared / Instagram pause |
-| 2026-12-23 | `35d5e87` | stories shared / Instagram pause |
-| 2026-12-23 | `23c17b7` | autofix: corrected held news |
-| 2026-12-23 | `079a4b1` | stories shared / Instagram pause |
-| 2026-12-23 | `9d8cc26` | stories shared / Instagram pause |
-| 2026-12-23 | `ce31329` | stories shared / Instagram pause |
-| 2026-12-23 | `314e08e` | stories shared / Instagram pause |
-| 2026-12-23 | `a4815a7` | powercut: notices written |
-| 2026-12-23 | `ff637af` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
+| 2026-12-23 | `c3b4b46` | Power cut: the posting-time fact check keeps the town headline and today's day word |
+| 2026-12-23 | `aa7f565` | stories shared / Instagram pause |
+| 2026-12-23 | `3d18b8e` | powercut: notices written |
+| 2026-12-23 | `f5d6c7b` | stories shared / Instagram pause |
+| 2026-12-23 | `fd904a0` | autofix: corrected held news |
+| 2026-12-23 | `609671a` | stories shared / Instagram pause |
+| 2026-12-23 | `ddcc8ee` | stories shared / Instagram pause |
+| 2026-12-23 | `e5cd5bc` | stories shared / Instagram pause |
+| 2026-12-23 | `69e9c90` | powercut: notices written |
+| 2026-12-23 | `a2134d0` | stories shared / Instagram pause |
+| 2026-12-23 | `adf7e2e` | stories shared / Instagram pause |
+| 2026-12-23 | `c20ca90` | stories shared / Instagram pause |
+| 2026-12-23 | `84dd1ae` | stories shared / Instagram pause |
+| 2026-12-23 | `293bd9c` | stories shared / Instagram pause |
+| 2026-12-23 | `8ef9055` | stories shared / Instagram pause |
+| 2026-12-23 | `5f7605b` | powercut: notices written |
+| 2026-12-23 | `6b00ecd` | autofix: corrected held news |
+| 2026-12-23 | `7008c78` | stories shared / Instagram pause |
+| 2026-12-23 | `bd735b8` | stories shared / Instagram pause |
+| 2026-12-23 | `9ebbe9b` | stories shared / Instagram pause |
+| 2026-12-23 | `ea7a912` | stories shared / Instagram pause |
+| 2026-12-23 | `3213fd4` | stories shared / Instagram pause |
+| 2026-12-23 | `328b4f2` | stories shared / Instagram pause |
+| 2026-12-23 | `21cae08` | powercut: notices written |
+| 2026-12-23 | `cb31b51` | stories shared / Instagram pause |
+| 2026-12-23 | `c377e0c` | stories shared / Instagram pause |
+| 2026-12-23 | `6037608` | stories shared / Instagram pause |
+| 2026-12-23 | `27a3ecf` | autofix: corrected held news |
+| 2026-12-23 | `7b1e3eb` | stories shared / Instagram pause |
+| 2026-12-23 | `94927a8` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
