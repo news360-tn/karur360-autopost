@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `3c3a774` | Reel header: the place and the kind of news are the big words, the page name a small one on the date line; the logo back to its earlier size |
+| 2026-12-24 | `ef25a9b` | stories shared / Instagram pause |
+| 2026-12-24 | `9c2fde4` | stories shared / Instagram pause |
+| 2026-12-24 | `d507e1a` | autofix: corrected held news |
+| 2026-12-24 | `9dedfb2` | stories shared / Instagram pause |
+| 2026-12-24 | `c1f7de8` | stories shared / Instagram pause |
+| 2026-12-24 | `961719d` | stories shared / Instagram pause |
+| 2026-12-24 | `126a756` | powercut: notices written |
+| 2026-12-24 | `b96d7fa` | stories shared / Instagram pause |
+| 2026-12-24 | `7003000` | stories shared / Instagram pause |
+| 2026-12-24 | `78c80a4` | stories shared / Instagram pause |
+| 2026-12-24 | `2604c80` | stories shared / Instagram pause |
 | 2026-12-24 | `acad88b` | Reels: a light sweep over the headline, chip and page name, the ticker drawn in, power-cut lightning and area names one by one; a condolence stays quiet |
 | 2026-12-24 | `7b6a174` | stories shared / Instagram pause |
 | 2026-12-24 | `c20ca1c` | stories shared / Instagram pause |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `22301b6` | stories shared / Instagram pause |
 | 2026-12-24 | `ea5d28f` | facebook RN-745 |
 | 2026-12-24 | `2db6e66` | posted RN-745 |
-| 2026-12-24 | `14a1a32` | stories shared / Instagram pause |
-| 2026-12-24 | `5dc9358` | pick: written and posted |
-| 2026-12-24 | `a5cd6a7` | pick: picked news saved |
-| 2026-12-24 | `fffe7d8` | pick: picked news saved |
-| 2026-12-24 | `79521d2` | pick: list sent |
-| 2026-12-24 | `66ed4c6` | autofix: corrected held news |
-| 2026-12-24 | `11cd6fe` | stories shared / Instagram pause |
-| 2026-12-24 | `48c6a9d` | stories shared / Instagram pause |
-| 2026-12-24 | `945b5c1` | stories shared / Instagram pause |
-| 2026-12-24 | `89feec0` | powercut: notices written |
-| 2026-12-24 | `4c65c75` | stories shared / Instagram pause |
-| 2026-12-24 | `60e44c5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
