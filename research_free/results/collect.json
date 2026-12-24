@@ -3,26 +3,30 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/betel-leaves-cost-less-due-to-lack-of-auspicious-event/4411164",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/grants-in-aid-for-various-projects-in-horticulture-sector-collector/4411171",
-  "candidate filter: collected=2",
-  "to write: 2 Karur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Karur; time left 79 min",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/suffering-from-monkey-infestation/4412083",
+  "manual link added (reserve): https://www.dinakaran.com/district/karur/karur-241226-3",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/mass-communication-camp-delivery-of-welfare-assistance/4412086",
+  "manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/24/காா்-பேட்டரி-திருடியவா்-கைது",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/roadside-transformer-near-goods-vehicle-catches-fire/4412090",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/students-celebrate-their-half-yearly-exams/4412077",
+  "candidate filter: collected=6",
+  "to write: 6 Karur district candidates (max 3 stories)",
+  "round: top 3 of 6 candidates",
+  "candidates waiting: 6 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
-  "filed: 2 Karur district stories (target 2), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
+  "candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "filed: 3 Karur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
+  "All News sheet: {\"ok\":true,\"added\":6,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
@@ -30,164 +34,223 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~22615 tokens, model takes 8000 - not sent",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~22590 tokens, model takes 8000 - not sent",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok gemini/gemini-3.6-flash (22s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~23517 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4005 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3518 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3020 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3206 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5"
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3258 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 413: {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01m7a2srr1e1bt7f",
+  "too large for groq/allam-2-7b - skipped for 30 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர்: தோட்டக்கலை திட்டங்களில் விவசாயிகளுக்கு மானியம், கலெக்டர் அறிவிப்பு",
-   "english_headline": "Karur: Farmers get subsidy under horticulture schemes, says Collector Prasanna Ramasamy",
-   "category": "Government & Services",
-   "location": "Karur district",
-   "importance": "Medium",
-   "scope": "district",
+   "tamil_headline": "கரூர் மாவட்டத்தில் அரையாண்டு தேர்வு நிறைவு: ஜனவரி 3 வரை விடுமுறை",
+   "english_headline": "Karur district students celebrate half-yearly exam end; holiday till 3 January",
+   "category": "Education",
+   "location": "Karur district (Karur city and schools across the district)",
+   "importance": "High",
+   "scope": "",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மானியம் அறிவிப்பு",
+    "cat": "பள்ளி விடுமுறை",
     "loc": "கரூர் மாவட்டம்",
-    "hl1": "கரூர் விவசாயிகளுக்கு மானியம் அறிவிப்பு",
-    "hl2": "தோட்டக்கலை திட்டங்களில்",
+    "hl1": "அரையாண்டு தேர்வு நிறைவு",
+    "hl2": "ஜனவரி 3 வரை விடுமுறை",
     "slides": [
      {
-      "title": "எந்தத் திட்டங்கள்?",
+      "title": "தேர்வு எப்போது?",
       "lines": [
-       "மாநில தோட்டக்கலை வளர்ச்சி திட்டம்",
-       "பனை பாதுகாப்பு இயக்கம்",
-       "தமிழ்நாடு மண்வள பாதுகாப்பு இயக்கம்"
+       "தமிழகம் முழுவதும் <b>டிசம்பர் 14</b> முதல் அரையாண்டு தேர்வு",
+       "அரசு, அரசு உதவிபெறும் பள்ளிகளில் டிசம்பர் 23 தேர்வு நிறைவு",
+       "1 முதல் பிளஸ் 2 வரை மாணவர்களுக்குத் தேர்வு"
       ]
      },
      {
-      "title": "தென்னை, வெற்றிலை",
+      "title": "விடுமுறை",
       "lines": [
-       "தென்னை டானிக் மானிய விலையில் வழங்கப்படுகிறது",
-       "வெற்றிலை சாகுபடிக்கு இடுபொருட்கள் மானியத்தில்",
-       "தென்னங்கன்றுகளும் வழங்கப்படுகின்றன"
-      ]
-     },
-     {
-      "title": "காய்கறி, பனை",
-      "lines": [
-       "தர்பூசணி விதைகள் மானியத்தில்",
-       "மல்லிகை, ரோஜா சாகுபடிக்கு மானியம்",
-       "பனை விதைகள், பனங்கன்றுகள் மானியத்தில்"
-      ]
-     },
-     {
-      "title": "மண்புழு உரம்",
-      "lines": [
-       "குழு விவசாயிகளுக்கு <b>50,000 ரூபாய்</b> மானியம்",
-       "நிரந்தர மண்புழு உர உற்பத்தி கூடாரம் அமைக்க",
-       "தோட்டக்கலை இணையதளம் அல்லது அலுவலகத்தில் விண்ணப்பிக்கலாம்"
+       "இன்று முதல் <b>ஜனவரி 3</b> வரை விடுமுறை",
+       "அனைத்துப் பள்ளிகளுக்கும் பள்ளிக்கல்வித் துறை அறிவிப்பு",
+       "தேர்வு முடிந்து மாணவர்கள் உற்சாகத்துடன் வீடு திரும்பினர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் விவசாயிகளுக்கு தோட்டக்கலை திட்டங்களில் மானியம் வழங்கப்படுகிறது. கலெக்டர் பிரசன்னா ராமசாமி இதை அறிவித்துள்ளார். மாநில தோட்டக்கலை வளர்ச்சி திட்டம், பனை பாதுகாப்பு இயக்கம், மண்வள பாதுகாப்பு இயக்கம் ஆகியவற்றின் கீழ் இந்த மானியம் வழங்கப்படுகிறது. தென்னை டானிக், வெற்றிலை இடுபொருட்கள், தர்பூசணி விதைகள், தென்னங்கன்றுகள் மானிய விலையில் கிடைக்கும். பனை விதைகள், பனங்கன்றுகளும் மானியத்தில் வழங்கப்படுகின்றன. இயற்கை விவசாய குழுக்களில் உள்ள விவசாயிகளுக்கு மண்புழு உர கூடாரம் அமைக்க 50,000 ரூபாய் மானியம் வழங்கப்படுகிறது. தோட்டக்கலை துறை இணையதளத்தில் அல்லது வட்டார தோட்டக்கலை உதவி இயக்குநர் அலுவலகத்தில் விண்ணப்பிக்கலாம். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌱 கரூர் விவசாயிகளுக்கு தோட்டக்கலை திட்டங்களில் மானியம்\nℹ️ மக்கள் கவனத்திற்கு: தோட்டக்கலை துறை இணையதளத்தில் விண்ணப்பிக்கலாம் அல்லது வட்டார தோட்டக்கலை உதவி இயக்குநர் அலுவலகத்தை நேரில் அணுகலாம்.\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n📢 பயன்பெறக்கூடிய உங்கள் உறவினர்களுக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nமாநில தோட்டக்கலை வளர்ச்சி திட்டம், பனை பாதுகாப்பு இயக்கம், தமிழ்நாடு மண்வள பாதுகாப்பு இயக்கம் ஆகிய திட்டங்களின் கீழ் விவசாயிகளுக்கு மானியம் வழங்கப்படுவதாக கலெக்டர் பிரசன்னா ராமசாமி தெரிவித்துள்ளார்.\nதென்னை மரங்களின் உற்பத்தி திறனை மேம்படுத்த, தமிழ்நாடு வேளாண் பல்கலைக்கழகத்திலிருந்து பெறப்பட்ட தென்னை டானிக் மானிய விலையில் வழங்கப்படுகிறது. வெற்றிலை சாகுபடியை ஊக்குவிக்க இடுபொருட்கள் மானியத்தில் வழங்கப்படுகின்றன.\nதர்பூசணி சாகுபடியை ஊக்குவிக்க பரப்பு விரிவாக்க திட்டத்தில் தர்பூசணி விதைகள் மானியத்தில் வழங்கப்படுகின்றன. மல்லிகை, ரோஜா சாகுபடியை அதிகரிக்கவும் மானியம் வழங்கப்படுகிறது.\nதென்னை சாகுபடி பரப்பை அதிகரிக்க தென்னங்கன்றுகள் வழங்கப்படுகின்றன. தென்னந்தோப்புகளில் ஊடுபயிர் சாகுபடிக்கு வாழை, காய்கறி குழித்தட்டு நாற்றுகளும் வழங்கப்படுகின்றன. ரூகோஸ் சுருள் வெள்ளை ஈக்களைக் கட்டுப்படுத்த மஞ்சள் ஒட்டுப் பொறி, ஒட்டுண்ணிகள், இரைவிழுங்கிகள் மானியத்தில் வழங்கப்படுகின்றன.\nபனை விதைகள், பனங்கன்றுகள் மானியத்தில் வழங்கப்படுகின்றன. மண்வள பாதுகாப்பு இயக்கத்தின் கீழ் பயிர்களுக்கு நீரில் கரையும் உரங்கள் வழங்கப்படுகின்றன.\nஇயற்கை முறையில் விவசாயம் செய்யும் விவசாய குழுக்களில் உள்ள விவசாயிகளுக்கு மட்டும், நிரந்தர மண்புழு உர உற்பத்தி கூடாரம் அமைக்க ஓர் அலகுக்கு 50 சதவீத மானியமாக 50,000 ரூபாய் வழங்கப்படுகிறது. இயற்கை இடுபொருள் உற்பத்தி மையம் அமைக்கவும் இதே குழு விவசாயிகளுக்கு மானியம் உண்டு.\n\nKarur farmers horticulture subsidy | Karur news\n📍 கரூர் மாவட்டம் | 23 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
-   "prompts": "A group of farmers in cotton shirts and veshti stand among green coconut palms and banana plants on a farm in Karur district, while a government horticulture officer in a light shirt hands out a packet of subsidised coconut tonic and seedling trays from a small table set up between the trees. Behind them stretch rows of tall coconut trunks with fronds, young banana plants with broad green leaves, and a patch of watermelon vines on the red soil. The morning light is bright and warm, with a clear deep-blue sky and a few soft clouds. The colours are vivid and natural: the green fronds, the yellow-and-orange seedling trays, and the bright saree of a woman in the background. The farmers are seen from behind or in profile and far enough to keep them anonymous. Shot as a professional DSLR photo, 35 mm, eye level, with the main group large and centred and a clean foreground of soil and leaves. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a coconut trunk wrapped with a bright yellow sticky trap and young coconut saplings in black polybags on the ground, with a farmer's hand in a cotton sleeve adjusting the trap. Behind, slightly out of focus, rows of green coconut palms and banana plants catch the warm golden sunlight. Clear blue sky and crisp green foliage give the scene a vivid, natural look. Shot as a professional DSLR photo, 35 mm, slightly above eye level, with the yellow trap and saplings large and centred and a clean foreground of dry leaves. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/grants-in-aid-for-various-projects-in-horticulture-sector-collector/4411171",
-   "published": "2026-12-23T07:55:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "கரூர் மாவட்டத்தில் மாணவர்களுக்கு அரையாண்டு தேர்வு முடிந்து விடுமுறை தொடங்கியது. தமிழகம் முழுவதும் 1 முதல் பிளஸ் 2 வரை மாணவர்களுக்கு டிசம்பர் 14ஆம் தேதி தேர்வுகள் தொடங்கின. அரசு மற்றும் அரசு உதவிபெறும் பள்ளிகளில் டிசம்பர் 23ஆம் தேதி கடைசி தேர்வு நிறைவடைந்தது. இன்று முதல் ஜனவரி 3ஆம் தேதி வரை அனைத்துப் பள்ளிகளுக்கும் விடுமுறை என பள்ளிக்கல்வித் துறை அறிவித்துள்ளது. தேர்வு முடிந்ததும் மாணவர்கள் மகிழ்ச்சியுடன் பள்ளிகளிலிருந்து வெளியேறினர். உங்கள் பகுதி பெற்றோர் குழுவில் இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🎒 கரூர் மாவட்டத்தில் அரையாண்டு தேர்வு நிறைவு: ஜனவரி 3 வரை விடுமுறை\n📢 உங்கள் பகுதி பெற்றோர் குழுவில் இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nதமிழகம் முழுவதும் 1 முதல் பிளஸ் 2 வரை பயிலும் மாணவர்களுக்கு டிசம்பர் 14ஆம் தேதி அரையாண்டு தேர்வுகள் தொடங்கின. அரசு மற்றும் அரசு உதவிபெறும் பள்ளிகளில் டிசம்பர் 23 தேர்வு நிறைவடைந்தது.\nஇதையடுத்து இன்று முதல் ஜனவரி 3ஆம் தேதி வரை அனைத்துப் பள்ளிகளுக்கும் விடுமுறை என பள்ளிக்கல்வித் துறை அறிவித்துள்ளது.\nகரூர் மாவட்டத்தில் உள்ள பல்வேறு பள்ளிகளிலும் தேர்வு முடிந்து வெளியே வந்த மாணவர்கள், நண்பர்களுடன் மகிழ்ச்சியைப் பகிர்ந்துகொண்டு, விடுமுறையைக் கொண்டாட ஆர்வத்துடன் வீடுகளுக்குத் திரும்பினர்.\n\nKarur half-yearly exam holiday till 3 January | Karur news\n📍 கரூர் மாவட்டம் | 24 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A group of happy school students in Tamil Nadu uniform, white shirts and blue or green skirts and trousers, run out through the gate of a government school in Karur city after their last half-yearly exam, school bags slung on their shoulders and exam pads held up in the air. Seen from behind and slightly to the side, the group of boys and girls laughs and jostles together in the centre of the frame. Behind them stands the two-storey school block with its painted yellow and green walls, a tall neem tree and a few parked two-wheelers near the gate. Bright afternoon sun with a clear deep-blue sky and a few white clouds gives warm golden light and crisp shadows. Vivid natural colours of the uniforms and the painted walls, a joyful mood, shot on a professional DSLR at 35 mm, eye level, main group large and centred with a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a school student's hands holding a bundle of finished exam answer papers and a pencil box, with a blue school bag and a bicycle handlebar blurred in the background at the gate of a government school in Karur. The student is seen from behind in a white shirt and blue skirt, and a few tamarind leaves and a green painted gate post frame the scene. Bright sunlight from the side creates rich highlights and soft shadows, vivid colours with a happy, relieved mood, shot on a professional DSLR at 35 mm, slightly high angle, the papers and pencil box large and centred in a clean foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/students-celebrate-their-half-yearly-exams/4412077",
+   "published": "2026-12-24T06:52:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides must have 3 or 4 items; slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261223/7f747525e845dcde.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261223/fbfab21502d0b1cd.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261224/ca8d46efe6feae0b.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261224/cef4f720387402c9.jpg#ai"
    ]
   },
   {
-   "tamil_headline": "கரூர் மாவட்டத்தில் வெற்றிலை விலை குறைவு: சுப நிகழ்ச்சிகள் இல்லாததால் விவசாயிகள் அதிர்ச்சி",
-   "english_headline": "Betel leaf prices fall in Karur district as there are no auspicious events in Margazhi month; farmers in shock",
-   "category": "Business & Prices",
-   "location": "Lalapet, Mahilipatti, Kulithalai, Pugalur, Velayuthampalayam and other betel-growing areas, Karur district",
+   "tamil_headline": "கரூர் வடக்கு பிரதட்சன சாலையில் சரக்கு வாகனம் தீப்பிடித்து பரபரப்பு",
+   "english_headline": "Goods vehicle catches fire near roadside transformer on Karur's North Prathatchana Road; no casualties",
+   "category": "Crime & Safety",
+   "location": "North Prathatchana Road, Karur Corporation area, Karur district",
    "importance": "Medium",
-   "scope": "district",
+   "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "வெற்றிலை விலை",
-    "loc": "கரூர் மாவட்டம்",
-    "hl1": "கரூரில் வெற்றிலை விலை குறைவு",
-    "hl2": "சுப நிகழ்ச்சிகள் இல்லை",
+    "cat": "தீ விபத்து",
+    "loc": "வடக்கு பிரதட்சன சாலை, கரூர்",
+    "hl1": "கரூரில் சரக்கு தீப்பிடித்து பரபரப்பு",
+    "hl2": "உயிர்சேதம் இல்லை",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "சுப நிகழ்ச்சிகள் இல்லாததால் வெற்றிலை விலை குறைந்துள்ளது",
-       "லாலாப்பேட்டை, குளித்தலை, புகழூர் உள்ளிட்ட பகுதிகளில்",
-       "கார்த்திகை மாத துவக்கம் முதல் கடும் பனிப்பொழிவு உள்ளது"
+       "கரூர் வடக்கு பிரதட்சன சாலையில் சரக்கு வாகனம் தீப்பிடித்தது",
+       "சாலையோர டிரான்ஸ்பார்மர் அருகே நிறுத்தியிருந்த வாகனம்",
+       "தனியார் கூரியர் நிறுவனத்திற்கு சொந்தமான வாகனம்"
       ]
      },
      {
-      "title": "உற்பத்தி குறைவு",
+      "title": "எப்போது?",
       "lines": [
-       "பனிப்பொழிவால் வெற்றிலை உற்பத்தி குறைந்துள்ளது",
-       "மார்கழி மாதத்தில் திருமணம் போன்ற சுப நிகழ்ச்சிகள் இல்லை",
-       "இரண்டு மாதங்களுக்கு முன் இருந்த விலை இப்போது இல்லை"
+       "டிசம்பர் 22 இரவு <b>11 மணியளவில்</b>",
+       "திடீரென வாகனம் தீப்பிடித்து எரிந்தது",
+       "அவ்வழியாக சென்ற வாகன ஓட்டிகள் அச்சமடைந்தனர்"
       ]
      },
      {
-      "title": "புதிய விலை",
+      "title": "தீயணைப்பு",
       "lines": [
-       "104 கவுளி இளம்பயிர்: ரூ.6,000 இலிருந்து ரூ.5,000",
-       "கற்பூர வெற்றிலை இளம்பயிர்: ரூ.4,000 இலிருந்து ரூ.2,500",
-       "வெற்றிலை முதியம் பயிர்: ரூ.3,000 இலிருந்து ரூ.2,500"
+       "கரூர் தீயணைப்பு வீரர்கள் விரைந்து வந்தனர்",
+       "நுரைநீர் கலந்த தண்ணீரை பீய்ச்சி தீயை அணைத்தனர்",
+       "<b>உயிர்சேதமோ</b> பெரிய பாதிப்போ இல்லை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் மாவட்டத்தில் வெற்றிலை விலை குறைந்துள்ளது. சுப நிகழ்ச்சிகள் இல்லாததால் விலை சரிந்துள்ளதாக விவசாயிகள் தெரிவித்தனர். கார்த்திகை மாத துவக்கம் முதல் கடும் பனிப்பொழிவு நிலவுவதால் உற்பத்தி குறைந்துள்ளது. மார்கழி மாதத்தில் திருமணம் போன்ற சுப நிகழ்ச்சிகள் இல்லை. இரண்டு மாதங்களுக்கு முன் இருந்த விலை தற்போது இல்லை. கடந்த வார இறுதியில் 104 கவுளி இளம்பயிர் ரூ.6,000 இலிருந்து ரூ.5,000 ஆகவும், கற்பூர வெற்றிலை இளம்பயிர் ரூ.4,000 இலிருந்து ரூ.2,500 ஆகவும் குறைந்துள்ளது. வெற்றிலை முதியம் பயிர் ரூ.3,000 இலிருந்து ரூ.2,500 ஆகவும், கற்பூர வெற்றிலை முதியம் பயிர் ரூ.2,000 இலிருந்து ரூ.1,500 ஆகவும் விலை குறைந்துள்ளது. வெற்றிலை விவசாயிகள் அதிர்ச்சியில் உள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🍃 கரூர் மாவட்டத்தில் சுப நிகழ்ச்சிகள் இல்லாததால் வெற்றிலை விலை குறைவு\n💰 கடந்த வார இறுதியில் விலை:\n\n📰 முழு விவரம்:\nலாலாப்பேட்டை, மகிளிப்பட்டி, சிந்தலவாடி, கருப்பத்தூர், வதியம், மணத்தட்டை, குளித்தலை, மருதூர், புகழூர், வேலாயுதம்பாளையம் ஆகிய பகுதிகளில் வெற்றிலை விவசாயம் நடக்கிறது.\nகாவிரியாற்றை நம்பி சாகுபடி நடக்கிறது. இந்த ஆண்டு காவிரியில் தண்ணீர் திறக்கப்பட்டதால் சாகுபடி அதிகமாக இருந்தது.\nகார்த்திகை மாத துவக்கம் முதல் கரூர் மாவட்டத்தில் கடும் பனிப்பொழிவு உள்ளதால் வெற்றிலை உற்பத்தி குறைந்துள்ளது.\nமார்கழி மாதத்தில் திருமணம் போன்ற சுப நிகழ்ச்சிகள் இல்லாததால் விலை குறைந்துள்ளது. இதனால் வெற்றிலை விவசாயிகள் அதிர்ச்சியில் உள்ளனர்.\n\n• 104 கவுளி வெற்றிலை இளம்பயிர்: ரூ.6,000 → ரூ.5,000\n• கற்பூர வெற்றிலை இளம்பயிர்: ரூ.4,000 → ரூ.2,500\n• வெற்றிலை முதியம் பயிர்: ரூ.3,000 → ரூ.2,500\n• கற்பூர வெற்றிலை முதியம் பயிர்: ரூ.2,000 → ரூ.1,500\nBetel leaf prices fall in Karur district | Karur news\n📍 கரூர் மாவட்டம் | 23 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
-   "prompts": "A Tamil farmer, seen from behind, stands in a lush green betel leaf garden in Karur district, gently holding a bunch of fresh, glossy green betel leaves. The betel vines climb on wooden poles and bamboo frames, with dense rows of heart-shaped leaves stretching into the distance across rich agricultural soil. Near the edge of the field, a few other farmers in shirts and veshti are sorting leaves, and a small water channel from a branch canal of the Cauvery river runs alongside. Early winter morning light with a faint, soft mist hangs over the field, and dew glistens on the leaves. The colours are vivid and natural: deep emerald greens, warm brown soil and a clear pale-blue sky. The mood is thoughtful and calm, showing worry about falling prices. Shot on a professional DSLR, 35 mm, eye level, the farmer large and central with the vine rows leading into the background. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of freshly picked green betel leaves, neatly bundled and laid out on a rough wooden crate or a woven palm-mat platform in a Karur market. Droplets of cold morning dew sit on the glossy leaves, catching soft natural light. The leaves' vivid green and their stems tied with thin straw or fibre are the main focus, with a blurred background of a few hands and a bit of a dull concrete floor. The light is cool and gentle, with a subtle golden tone from early sun. Colours are rich and natural: fresh greens, earthy brown wood and a pale sky glimpse. The mood is calm and somewhat sombre, reflecting the shock of falling prices. Shot on a professional DSLR, 35 mm, slightly high angle, the bundle of betel leaves large and centred in the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/betel-leaves-cost-less-due-to-lack-of-auspicious-event/4411164",
-   "published": "2026-12-23T07:51:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 81 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
+   "reel_script": "கரூர் வடக்கு பிரதட்சன சாலையில் சரக்கு வாகனம் திடீரென தீப்பிடித்து எரிந்தது. சாலையோர டிரான்ஸ்பார்மர் அருகே நிறுத்தியிருந்த தனியார் கூரியர் நிறுவனத்தின் வாகனம் இது. டிசம்பர் 22ஆம் தேதி இரவு சுமார் 11 மணியளவில் தீ விபத்து ஏற்பட்டது. மின் டிரான்ஸ்பார்மர் அருகிலேயே தீ ஏற்பட்டதால் அவ்வழியாக சென்ற வாகன ஓட்டிகள் அச்சமடைந்தனர். இதனால் அப்பகுதியில் பரபரப்பு நிலவியது. தகவலறிந்து வந்த கரூர் தீயணைப்பு வீரர்கள், நுரைநீர் கலந்த தண்ணீரை பீய்ச்சியடித்து தீயை உடனடியாக அணைத்தனர். நல்வாய்ப்பாக, இந்த தீ விபத்தில் உயிர்சேதமோ பெரிய பாதிப்போ ஏற்படவில்லை. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🔥 கரூர் வடக்கு பிரதட்சன சாலையில் சரக்கு வாகனம் தீப்பிடித்து பரபரப்பு\n📍 இடம்: வடக்கு பிரதட்சன சாலை, கரூர் மாநகராட்சி\n🕘 நேரம்: டிசம்பர் 22 இரவு சுமார் 11 மணி\n\n📰 முழு விவரம்:\nகரூர் மாநகராட்சிக்கு உட்பட்ட வடக்கு பிரதட்சன சாலையில், தனியார் கூரியர் நிறுவனத்திற்கு சொந்தமான சரக்கு வாகனம் சாலையோர டிரான்ஸ்பார்மர் அருகே நிறுத்தப்பட்டிருந்தது.\nடிசம்பர் 22 இரவு சுமார் 11 மணியளவில் அந்த வாகனம் திடீரென தீப்பிடித்து எரிந்தது.\nமின் டிரான்ஸ்பார்மர் அருகிலேயே தீ ஏற்பட்டதால் அவ்வழியாக சென்ற வாகன ஓட்டிகள் அச்சமடைந்தனர்; அப்பகுதியில் பரபரப்பு நிலவியது.\nதகவலறிந்து வந்த கரூர் தீயணைப்பு வீரர்கள் நுரைநீர் கலந்த தண்ணீரை பீய்ச்சியடித்து தீயை அணைத்தனர்.\nநல்வாய்ப்பாக, இந்த தீ விபத்தில் உயிர்சேதமோ பெரிய அளவிலான பாதிப்போ ஏற்படவில்லை.\n\nKarur goods vehicle fire, North Prathatchana Road | Karur news\n📍 வடக்கு பிரதட்சன சாலை, கரூர் | 24 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurNews #கரூர்",
+   "prompts": "A Karur Fire and Rescue Services firefighter in uniform sprays foam-mixed water from a hose onto a small courier goods van parked on the roadside of North Prathatchana Road, black smoke still rising from its burnt cab. Behind it stands a tall concrete electricity pole with a TNEB transformer, which the crew keeps in the safe distance. The road is a plain city street in Karur town, with low shop fronts, a painted compound wall and a few neem trees along the pavement. Two firefighters in khaki-and-navy uniforms work the hose, seen from behind; a red fire engine is parked a few metres away and two passing two-wheeler riders slow down far off on the road. Dusk has turned to night, with the street lights glowing warm yellow and the sky a deep blue. The mood is urgent but calm, with bright orange flames shrinking, strong contrast between the warm light and dark shadows, and rich colours of the red fire engine and yellow lights. Shot as a professional DSLR photo, 35 mm, eye level, the van large and central in a clean frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close detail of the damaged courier goods vehicle on North Prathatchana Road: its scorched, blackened rear doors and blistered paint show the fire, while thick white foam and wet glistening patches lie on the road surface beneath it. Beside the van, a roadside concrete pole carries a TNEB transformer, its metal casing and cables visible but at a safe distance. A few parcel boxes and cardboard packets are scattered and charred near the rear wheels. The street is a city roadside in Karur town, with a painted wall and a dusty pavement edge. No people are in the close frame, only a firefighter's boot and the edge of a hose in the foreground. Night light from street lamps gives a warm amber glow that catches the wet surface and gives sharp highlights and deep shadows. Colours are natural and vivid: the black-and-orange scorch, the white foam, the green trees behind. Mood is sober and quiet, with no injuries shown. Shot on a professional DSLR, 35 mm, slightly high angle, the subject central and sharp. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/roadside-transformer-near-goods-vehicle-catches-fire/4412090",
+   "published": "2026-12-24T06:58:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261223/7a10d68208424e13.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261223/af31d3c5cd79f81e.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261224/7cea84d935f7aacf.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261224/50806cad120e8a3a.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "வேலாயுதம்பாளையம் அருகே கார் பேட்டரி திருட்டு: ஒருவர் கைது",
+   "english_headline": "Man arrested for stealing car battery near Velayudhampalayam",
+   "category": "Crime & Safety",
+   "location": "Velayudhampalayam, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "திருட்டு கைது",
+    "loc": "வேலாயுதம்பாளையம்",
+    "hl1": "வேலாயுதம்பாளையம் அருகே பேட்டரி திருட்டு",
+    "hl2": "ஒருவர் கைது",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "புகழூர் செம்படாபாளையத்தைச் சேர்ந்த விஸ்வநாத் தனது",
+       "செவ்வாய்க்கிழமை இரவு காரை வீட்டின் வெளியே நிறுத்தி",
+       "புதன்கிழமை காலை பேட்டரி காணவில்லை"
+      ]
+     },
+     {
+      "title": "எப்படிக்",
+      "lines": [
+       "வேலாயுதம்பாளையம் போலீசார் வழக்குப்பதிவு செய்தனர்",
+       "பகுதியில் உள்ள சிசிடிவி காட்சிகளை வைத்து விசாரணை நடத்தினர்",
+       "காவல் உதவி ஆய்வாளர் கதிரவன் விசாரணையை மேற்கொண்டார்"
+      ]
+     },
+     {
+      "title": "கைது நடவடிக்கை",
+      "lines": [
+       "பேட்டரி திருடியதாக மலைவீதியைச் சேர்ந்த பிரபு கைது",
+       "திருடப்பட்ட பேட்டரி பறிமுதல் செய்யப்பட்டது",
+       "கரூர் குற்றவியல் நீதிமன்றத்தில் ஆஜர்படுத்தி சிறையில்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "வேலாயுதம்பாளையம் அருகே காரின் பேட்டரியைத் திருடிய ஒருவரை போலீசார் கைது செய்தனர். புகழூர் செம்படாபாளையம் கடைவீதியைச் சேர்ந்த விஸ்வநாத், தனது காரை வீட்டின் வெளியே நிறுத்தி இருந்தார். புதன்கிழமை காலை பார்த்தபோது பேட்டரி காணவில்லை. அவர் வேலாயுதம்பாளையம் போலீசில் புகார் அளித்தார். போலீசார் வழக்குப்பதிவு செய்து, பகுதியில் உள்ள சிசிடிவி காட்சிகளை ஆய்வு செய்தனர். அதில் மலைவீதியைச் சேர்ந்த பிரபு, பேட்டரியைத் திருடியது தெரியவந்தது. போலீசார் அவரைக் கைது செய்து பேட்டரியைப் பறிமுதல் செய்தனர். அவர் கரூர் குற்றவியல் நீதிமன்றத்தில் ஆஜர்படுத்தப்பட்டு சிறையில் அடைக்கப்பட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 வேலாயுதம்பாளையம் அருகே கார் பேட்டரி திருடிய ஒருவர் போலீசாரால் கைது\n📢 உங்கள் பகுதி மக்கள் கவனமாக இருக்க இந்த தகவலை அவர்களுக்கு அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nபுகழூர் செம்படாபாளையம் கடைவீதியைச் சேர்ந்த விஸ்வநாத், தனியார் சர்க்கரை ஆலையில் பணியாற்றுகிறார். செவ்வாய்க்கிழமை இரவு தனது காரை வீட்டின் வெளியே நிறுத்திவிட்டு தூங்கச் சென்றார். புதன்கிழமை காலை பார்த்தபோது காரில் இருந்த பேட்டரி காணவில்லை என வேலாயுதம்பாளையம் போலீசில் புகார் அளித்தார்.\nகாவல் உதவி ஆய்வாளர் கதிரவன் வழக்குப்பதிவு செய்து, அந்தப் பகுதியில் பொருத்தப்பட்டிருந்த சிசிடிவி கேமராவில் பதிவான காட்சிகளை வைத்து விசாரணை நடத்தினார்.\nவிசாரணையில், வேலாயுதம்பாளையம் மலைவீதியைச் சேர்ந்த துணிக்கடையில் வேலை பார்க்கும் பிரபு பேட்டரியைத் திருடியது தெரியவந்ததாக போலீசார் தெரிவித்தனர். அவரைக் கைது செய்து பேட்டரியைப் பறிமுதல் செய்தனர். கரூர் குற்றவியல் நீதிமன்றத்தில் ஆஜர்படுத்தி சிறையில் அடைக்கப்பட்டார்.\n\nVelayudhampalayam car battery theft arrest | Karur news\n📍 வேலாயுதம்பாளையம், கரூர் மாவட்டம் | 24 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Velayudhampalayam #KarurNews #கரூர்",
+   "prompts": "A Tamil Nadu police sub-inspector in khaki uniform stands beside a parked car on a quiet residential street in Velayudhampalayam, Karur district, while a constable holds a recovered black car battery in front of the open bonnet. The street is lined with modest concrete houses with painted walls in cream and light green, a few potted plants, and a tall electric pole with a CCTV camera mounted on top. A middle-aged car owner in a white shirt and veshti stands at a distance, seen from behind. The scene is bright morning sun with a clear deep-blue sky and a few soft clouds, rich natural colours and crisp shadows, calm and serious in mood. Shot as a professional DSLR photo with a 35 mm lens at eye level, the car and police officer large and in the centre of the frame, a clean simple foreground of the road. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a recovered car battery placed on a plain wooden table or on a concrete step in front of a house gate, with a pair of police gloves and a folded khaki cap resting beside it. Behind, slightly out of focus, a parked car with its bonnet open and a green painted compound wall. Warm golden-hour sunlight falls across the battery casing, bringing out its texture and metal terminals, with deep shadows and vivid natural colours. The mood is calm and respectful. Shot as a professional DSLR photo with a 35 mm lens, the battery large and centred, a clean simple foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/24/காா்-பேட்டரி-திருடியவா்-கைது",
+   "published": "2026-12-24T05:34:36+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261224/55ac12e7db26680d.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261224/94856e184aa80801.jpg#ai"
    ]
   }
  ]
