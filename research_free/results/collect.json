@@ -9,27 +9,104 @@
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "NOT filed (N) ஐயப்ப சேவா சங்கத்தில் குத்து விளக்கு பூஜை: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 79 min",
-  "filed: 0 Karur district stories (target 1), reels only",
+  "carousel news (low-interest): wide picture for 'Karur Ayyappa Seva Sangam 40th anniversa'",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 79 min",
+  "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":0,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
-  "too large for groq/openai/gpt-oss-20b - skipped for 30 min"
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கரூரில் ஐயப்ப சேவா சங்க விழா: டிசம்பர் 26 இரவு சுவாமி திருவீதி உலா",
+   "english_headline": "Karur Ayyappa Seva Sangam 40th anniversary: street procession of deities tonight, Dec 27",
+   "category": "Temples & Events",
+   "location": "Karur city, Karur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Karur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கோவில் விழா",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் ஐயப்ப சேவா சங்க விழா",
+    "hl2": "டிசம்பர் 26 சுவாமி திருவீதி",
+    "slides": [
+     {
+      "title": "40-வது ஆண்டு விழா",
+      "lines": [
+       "கரூர் பசுபதீஸ்வரா ஐயப்ப சேவா சங்க விழா",
+       "டிசம்பர் <b>24</b>-ல் கொடியேற்றத்துடன் தொடங்கியது",
+       "பல்வேறு ஆன்மீக நிகழ்ச்சிகள் நடைபெறுகின்றன"
+      ]
+     },
+     {
+      "title": "விளக்கு பூஜை",
+      "lines": [
+       "டிசம்பர் 24 குத்து விளக்கு பூஜை நடந்தது",
+       "ஏராளமான <b>பெண்கள்</b> பங்கேற்று வழிபாடு",
+       "பக்தி கச்சேரி நிகழ்ச்சிகள் நடைபெற்றன"
+      ]
+     },
+     {
+      "title": "சீதா கல்யாணம்",
+      "lines": [
+       "டிசம்பர் 25 மதியம் சீதா கல்யாண உற்சவம் நடந்தது",
+       "பக்தர்கள் திரளாகக் கலந்துகொண்டனர்"
+      ]
+     },
+     {
+      "title": "டிசம்பர் 26 என்ன?",
+      "lines": [
+       "டிசம்பர் 26 (டிசம்பர் <b>27</b>) இரவு <b>7 மணி</b>க்கு திருவீதி உலா",
+       "சீதா, ராமர், லட்சுமணர், ஆஞ்சநேயர் வீதி உலா",
+       "பக்தர்கள் தரிசனம் செய்ய ஏற்பாடு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கரூரில் ஐயப்ப சேவா சங்க விழாவை முன்னிட்டு டிசம்பர் 26ஆம் தேதி இரவு சுவாமி திருவீதி உலா நடைபெறுகிறது. பசுபதீஸ்வரா ஐயப்ப சேவா சங்கத்தின் 40-வது ஆண்டு விழா கடந்த டிசம்பர் 24-ஆம் தேதி தொடங்கியது. விழாவில் டிசம்பர் 24ஆம் தேதி மகாலட்சுமி ஹோமமும், மாலையில் குத்து விளக்கு பூஜையும் சிறப்பாக நடைபெற்றது. இதில் ஏராளமான பெண்கள் கலந்துகொண்டனர். டிசம்பர் 25ஆம் தேதி மதியம் சீதா கல்யாண உற்சவம் விமரிசையாக நடந்தது. இன்று டிசம்பர் 27-ஆம் தேதி இரவு 7 மணிக்கு சீதா, ராமர், லட்சுமணர் மற்றும் ஆஞ்சநேயர் சுவாமிகளின் திருவீதி உலா நடைபெற உள்ளது. இதற்கான ஏற்பாடுகளை சங்க நிர்வாகிகள் செய்து வருகின்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🪔 கரூரில் ஐயப்ப சேவா சங்க விழா: டிசம்பர் 26 இரவு சுவாமி திருவீதி உலா\n🗓️ இன்று (டிசம்பர் 27): இரவு 7:00 மணிக்கு சீதா, ராமர், லட்சுமணர் மற்றும் ஆஞ்சநேயர் சுவாமிகளின் திருவீதி உலா நடைபெறுகிறது.\n\n📰 முழு விவரம்:\nகரூர் பசுபதீஸ்வரா ஐயப்ப சேவா சங்கத்தின் 40-வது ஆண்டு விழா கடந்த டிசம்பர் 24-ஆம் தேதி கொடியேற்றத்துடன் தொடங்கியது. விழாவின் ஒரு பகுதியாக நேற்று முன்தினம் (டிசம்பர் 25) காலை மகாலட்சுமி ஹோமமும், மாலையில் குத்து விளக்கு பூஜையும் நடைபெற்றது. இதில் ஏராளமான பெண்கள் பங்கேற்றனர். நேற்று (டிசம்பர் 26) மதியம் சீதா கல்யாண உற்சவம் விமரிசையாக நடைபெற்றது.\n\nKarur Ayyappa Seva Sangam 40th anniversary festival | Karur news\n📍 கரூர் நகரம், கரூர் மாவட்டம் | 27 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #AyyappaSevaSangam #கோவில் #KarurNews #கரூர்",
+   "prompts": "A grand religious procession in Karur city at night. A decorated chariot carrying deities of Rama, Sita, Lakshmana, and Hanuman. Devotees carrying lamps and offerings. Traditional Tamil Nadu street setting with festive lights, spiritual atmosphere, wide view. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/kuthu-lamp-puja-at-ayyappa-seva-sangha/4413801",
+   "published": "2026-12-26T07:11:00+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: reel_script has 81 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block); sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption needs 5 hashtags (Instagram max), has 6; caption misses facts of the article (put every one in 📰 முழு விவரம்): 9 ('நேற்று காலை, 9:00 மணிக்கு ஸ்ரீ ேஷா வச மஹாலட்சுமி ேஹாமம், மால'); 1 ('இன்று மதியம், 1:30 மணிக்கு சீதா கல்யாண உற்சவமும், நாளை இரவு,'); 30 ('இன்று மதியம், 1:30 மணிக்கு சீதா கல்யாண உற்சவமும், நாளை இரவு,')",
+   "note": "carousel news - free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 4 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261226/1fd7a15ee3778a51.jpg#ai"
+   ]
+  }
+ ]
 }
