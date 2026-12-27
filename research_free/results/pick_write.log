@@ -1,9 +1,8 @@
-writing [N]: பிரதம மந்திரி கல்வி உதவித்தொகை டிச., 31க்குள் விண்ணப்பிக்கலா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: தபால் ஆதார் சேவை மையத்தில் டிச. 29, 30ல் சிறப்பு முகாம்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: தடுமாறும் வாகன ஓட்டிகள்
+writing [N]: குப்பைத்தொட்டி வைக்க வேண்டும்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,7 +18,6 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: போலீசாருக்கு கவாத்து பயிற்சி: எஸ்.பி., ஆய்வு
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -30,253 +28,85 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~22671 tokens, model takes 8000 - not sent
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~22414 tokens, model takes 7000 - not sent
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22414 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22414 tokens, model takes 4096 - not sent
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'கரூர் ஆயுதப்படை மைதானத்தில் கவாத்து பயிற்சி' -> 'கரூர் ஆயுதப்படை கவாத்து பயிற்சி'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 85 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue meta_article: cards talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft gives the date as டிசம்பர் 26 (December 26), but the article only says 'நேற்று' (yesterday) with no date stated, so the date is an invented detail.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft gives the date as டிசம்பர் 26 (December 26), but the article only says 'நேற்று' (yesterday) with no date stated, so the date is an invented detail.
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'டிசம்பர் 31க்குள் விண்ணப்பிக்கவும்' -> 'டிசம்பர் 31க்குள்'
-claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
-  reel_script has English words (gov, in, scholarships, www) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 87 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (9, 1, 9); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue english_in_voice: voice script has English words the voice skips (gov, in, scholarships, www) - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21584s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'பள்ளி மாணவர்களுக்கு புதுப்பிப்பு' -> 'பள்ளி புதுப்பிப்பு'
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 72 words; need 54-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft states the training was held on December 26 (டிசம்பர் 26ஆம் தேதி), but the article only says 'நேற்று' (yesterday) with no date given; the date is invented.
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft states the training was held on December 26 (டிசம்பர் 26ஆம் தேதி), but the article only says 'நேற்று' (yesterday) with no date given; the date is invented.
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: '<b>டிசம்பர் 31</b> கடைசி நாள்' -> '<b>டிசம்பர் 31</b> கடைசி'
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  reel_script has 89 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script has numbers without their meaning (9, 1, 9); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21576s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'கரூர் தபால் ஆதார் மையங்களில் சிறப்பு முகாம்' -> 'கரூர் தபால் ஆதார் சிறப்பு முகாம்'
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21576s, gemini/gemini-3.5-flash 21576s, gemini/gemini-3-flash-preview 21576s, groq/openai/gpt-oss-120b 1776s, groq/qwen/qwen3.8-27b 1776s, groq/allam-2-7b 1783s) - tried again in the next round
-viral: voice send line, caption - கரூர் மாவட்டம் தபால் ஆதார் மையங்களில் டிசம்பர் 29, 30ல் சிறப்பு முகாம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The date 'டிசம்பர் 26' (December 26) appears in the reel_script, slides_spec and caption, but the article only says 'நேற்று' (yesterday) with no date; the date is not stated in the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The date 'டிசம்பர் 26' (December 26) appears in the reel_script, slides_spec and caption, but the article only says 'நேற்று' (yesterday) with no date; the date is not stated in the article.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21574s, gemini/gemini-3.5-flash 21575s, gemini/gemini-3-flash-preview 21575s, groq/openai/gpt-oss-120b 1775s, groq/qwen/qwen3.8-27b 1775s, groq/openai/gpt-oss-20b 1775s) - tried again in the next round
-viral: caption - கரூர் ஆயுதப்படை மைதானத்தில் போலீசாருக்கு கவாத்து பயிற்சி: எஸ்.பி. ஆய்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'டிசம்பர் 31க்குள் விண்ணப்பிக்கலாம்' -> 'டிசம்பர் 31க்குள்'
-claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  reel_script has English words (gov, in, scholarships, www) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.5-flash-lite (4s)
+ok gemini/gemini-3.5-flash-lite (4s)
+ok gemini/gemini-3.5-flash-lite (3s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 1 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.5-flash-lite (4s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 2 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.5-flash-lite (2s)
+ok gemini/gemini-3.5-flash-lite (2s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+proofread by gemini/gemini-3.5-flash-lite: 0 problems
+viral: caption - சின்ன ஆண்டாங்கோவில் பாரி நகர் எதிரே குப்பைக் கிடங்காக மாறும் சாலை: குப்பைத் தொட்
+ok gemini/gemini-3.5-flash-lite (5s)
+proofread rejected (1 problems)
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script has numbers without their meaning (9, 1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue english_in_voice: voice script has English words the voice skips (gov, in, scholarships, www) - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21570s, gemini/gemini-3.5-flash 21570s, gemini/gemini-3-flash-preview 21570s, groq/openai/gpt-oss-120b 1770s, groq/qwen/qwen3.8-27b 1771s, groq/openai/gpt-oss-20b 1771s) - tried again in the next round
-viral: caption - கரூர் மாவட்டத்தில் பிரதம மந்திரி கல்வி உதவித்தொகைக்கு டிசம்பர் 31க்குள் விண்ணப்ப
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+viral: voice send line, caption - குளித்தலை கடம்பர் கோவில் பள்ளி அருகே வேகத்தடை: வர்ணம் அழிந்ததால் வாகன ஓட்டிகள் அ
+ok gemini/gemini-3.5-flash-lite (6s)
 picture library: the private copy is used
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-library check: tn_cattle_milk_01.jpg 10, tn_welfare_02.jpg 10
-ok anthropic/claude-haiku-5-5
-opening check: th_government_1.jpg 85, th_government_4.jpg 65, th_government_2.jpg 90, th_government_3.jpg 85
-image match: False The image shows a close-up of a person using a fingerprint scanner, likely for document or identity verification, but th
-image match: True The image shows an Aadhaar fingerprint scanning device and related paperwork, which aligns with an Aadhaar enrollment or
-image match: False the image shows a classroom or office setting with children sitting on a bench and adults standing, which does not depic
-image match: True The image shows a post office Aadhaar center with people waiting on benches and staff assisting citizens at computer ter
-images made: 3 for 'Special Aadhaar camp at 38 post office A'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1646","first":"RN-799"}
+ok gemini/gemini-3.5-flash-lite (6s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: tn_bike_accident_01.jpg 10, tn_garbage_01.jpg 95, tn_petition_grievance_01.jpg 10
+library check, gemini-3.5-flash-lite: RuntimeError 503
+opening check: th_temple_1.jpg 0, th_temple_2.jpg 0, th_temple_3.jpg 0, th_temple_4.jpg 0
+image match: False The image shows a large pile of garbage with a 'no dumping' sign, but there is only one person walking nearby, not a gro
+image match: True The image shows a large pile of garbage accumulated next to a 'no dumping' sign on a street, with residents present, ali
+image match: False The image shows a street in a residential area with construction debris piled up, but there are no visible dustbins, 'no
+image match: True The image depicts a residential street with a large pile of garbage, which aligns with the reported issue of waste accum
+images made: 3 for 'Residents demand dustbins at Chinnandank'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2038","first":"RN-803"}
 posting job started at once
-viral: caption - கரூர் மாவட்டத்தில் பிரதம மந்திரி கல்வி உதவித்தொகைக்கு டிசம்பர் 31க்குள் விண்ணப்ப
-writing [N]: மண்டல அளவில் ஓவியப்போட்டி மாணவர்கள் 250 பேர் பங்கேற்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21527s, gemini/gemini-3.5-flash 21527s, gemini/ge
-library check: tn_humanity_01.jpg 0, tn_scholarship_loan_01.jpg 0
-image match: False The image shows a group of school students walking in a school courtyard, but it does not depict or mention any specific
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: False The image shows students walking near a school building, which does not depict a scholarship application process or news
-image match: True The image shows a person filling out a scholarship application form ('Schola' shpfiin Application') on a desk, which dir
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: '<b>250</b> மாணவர்கள் பங்கேற்பு' -> '<b>250</b> மாணவர்கள்'
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21500s, gemini/gemini-3.5-fla
-image match: False The image shows a government or public building with scooters parked outside and people walking, but there is no specifi
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says 'மாணவர்கள்' (students) came from the districts and 'எட்டு கல்லூரி மாணவர்களும்' (eight college students) — article says eight college students (மாணவ, மாணவியர்) including both genders; gender-specific wording narrows the facts but this is minor
-  reel_script says 'ஓய்வுபெற்ற டி.இ.ஓ. உதயகுமார் பரிசுகள் வழங்கினார்' (retired DEO Udayakumar gave prizes) — article says he and Jayakumar Vellaiyan (Namakkal district president of Tamil Nadu Traders' Federation) jointly gave cups, medals and certificates; the second giver is omitted from the reel and the slides
-  slides_spec 'பரிசுகள்' slide says Udayakumar alone gave prizes, misrepresenting the article which names two presenters
-  reel_script says 'முதல் மூன்று இடங்களைப் பெற்றவர்களுக்குக் கோப்பை வழங்கப்பட்டது' — article says cups for top three and certificates/medals for all participants; the reel omits that all participants received certificates and medals (this part is in slides only)
-  reel_script omits the key organizers: the event was organized by the Namakkal district silambam senior teachers' welfare association and Sarvam Kalvi Trust, and the reel's 'சார்பில்' line is present, but the chief guest Vignesh Mayilsamy (presiding) and association leaders are not mentioned — minor omission
-  reel_script's first sentence says 'நாமக்கல்லில்... 250 மாணவர்கள் பங்கேற்றனர்' while the article says 250 students of both genders; the reel's reference to 'மாணவர்கள்' as all students is a slight gender narrowing rather than a fact error
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says 'மாணவர்கள்' (students) came from the districts and 'எட்டு கல்லூரி மாணவர்களும்' (eight college students) — article says eight college students (மாணவ, மாணவியர்) including both genders; gender-specific wording narrows the facts but this is minor
-  fact-check: reel_script says 'ஓய்வுபெற்ற டி.இ.ஓ. உதயகுமார் பரிசுகள் வழங்கினார்' (retired DEO Udayakumar gave prizes) — article says he and Jayakumar Vellaiyan (Namakkal district president of Tamil Nadu Traders' Federation) jointly gave cups, medals and certificates; the second giver is omitted from the reel and the slides
-  fact-check: slides_spec 'பரிசுகள்' slide says Udayakumar alone gave prizes, misrepresenting the article which names two presenters
-  fact-check: reel_script says 'முதல் மூன்று இடங்களைப் பெற்றவர்களுக்குக் கோப்பை வழங்கப்பட்டது' — article says cups for top three and certificates/medals for all participants; the reel omits that all participants received certificates and medals (this part is in slides only)
-  fact-check: reel_script omits the key organizers: the event was organized by the Namakkal district silambam senior teachers' welfare association and Sarvam Kalvi Trust, and the reel's 'சார்பில்' line is present, but the chief guest Vignesh Mayilsamy (presiding) and association leaders are not mentioned — minor omission
-  fact-check: reel_script's first sentence says 'நாமக்கல்லில்... 250 மாணவர்கள் பங்கேற்றனர்' while the article says 250 students of both genders; the reel's reference to 'மாணவர்கள்' as all students is a slight gender narrowing rather than a fact error
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21496s, gemini/gemini-3.5-flash 21496s, gemini/gemini-3-flash-preview 21497s, groq/openai/gpt-oss-120b 1697s, groq/qwen/qwen3.8-27b 1697s, groq/allam-2-7b 1704s) - tried again in the next round
-viral: caption - நாமக்கல்லில் மண்டல அளவில் ஓவியப்போட்டி: 250 மாணவர்கள் பங்கேற்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: True The image shows the front of the 'DISTRICT COLLECTATE' building (District Collectorate), which is the government office 
-images made: 3 for 'Karur district: apply for the Prime Mini'
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1647","first":"RN-800"}
-library check: tn_police_general_01.jpg 85, tn_training_01.jpg 0
-image match: True The image depicts police personnel in uniform undergoing drill training on an open ground, matching the described event 
-image match: False The photo does not match the news story context regarding Karur district SP inspecting drill training, as there is no sp
-image match: True The image shows an armed police drill training on an open ground, aligning with the news story context.
-image match: False The image shows a large parade ground with a large building and a group marching, but there is no specific visual eviden
-image match: True The image shows a large group of armed police officers undergoing drill training on an open ground, which matches the de
-images made: 3 for 'Karur district: SP inspects drill traini'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1648","first":"RN-801"}
-writing [N]: மது போதையில் தவறி விழுந்த டிரைவர் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21442s, gemini/gemini-3.5-flash 21442s, gemini/ge
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'வெள்ளியணையில் மது போதையில் விழுந்து உயிரிழப்பு' -> 'வெள்ளியணையில் மது விழுந்து உயிரிழப்பு'
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 49 ('திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை கோடக்காரன்பட்டி பகுதியை ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 49 ('திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை கோடக்காரன்பட்டி பகுதியை ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலத்தில் மது; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21421s, gemini/gemini-3.5-flash 21421s, gemini/gemini-3-flash-preview 21421s, groq/openai/gpt-oss-120b 1621s, groq/qwen/qwen3.8-27b 1621s, groq/allam-2-7b 1629s) - tried again in the next round
-viral: voice send line, caption - வெள்ளியணை அருகே உப்பிடமங்கலத்தில் மது போதையில் விழுந்து டிரைவர் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-library check: tn_death_condolence_01.jpg 40
-image match: False the image shows two people loading a stretcher into an ambulance on a road, which does not depict a person falling while
-image match: False The image shows an ambulance loading a stretcher on a rural road with bystanders, which does not depict a specific news 
-image match: False The image shows a shoe and a padlock near a roadside drainage grate, which does not depict a specific news event about a
-image match: False The image shows a single child's shoe and a toy handlebar on a dirt path with people walking in the background, which do
-image match: False The image shows people standing by a road with a yellow jeep and palm trees, not a news event about a driver dying after
-image match: False The photo shows a jeep on a road lined with palm trees, with people walking on the side, but it does not depict a specif
-images made: 3 for 'Driver dies after falling while drunk ne'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1649","first":"RN-802"}
+library check: tn_school_01.jpg 35, tn_seed_shop_01.jpg 10
+opening check: th_temple_1.jpg 25, th_temple_2.jpg 30, th_temple_3.jpg 20, th_temple_4.jpg 35
+image match: False The image shows a dark road with crosswalk markings at night and a motorcycle in the distance, but there is no school, s
+image match: False The image shows a dark asphalt road with worn double white lines and streetlights in the distance, but it does not speci
+image match: False The image shows a generic close-up of cracked, faded road paint on asphalt. It does not contain any identifiable landmar
+image match: False The image shows a cracked and faded road marking on asphalt, but there is no specific visual evidence linking it to Kada
+image match: False The image shows motorcyclists on a well-lit road with a clear speed breaker (marked with black and white paint) and no s
+image match: True The image shows a school building labeled 'KADAMBAR KOVIL SNOICIMAL' (Kadambar Kovil School) in Kulithalai with motorist
+images made: 3 for 'Speed breaker paint faded near Kadambar '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2039","first":"RN-804"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sister-in-law-lodges-complaint/4414601
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/frequent-accidents-on-link-road-chinna-andankovil-road-after-completion-of-bridge/4414608
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drunk-driver-killed-in-accident/4414600
-manual link added: https://www.dinamalar.com/news/kalvimalar-news/250-students-participate-in-zonal-level-drawing-competition/84795
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/patrol-training-for-police--study/4414599
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/special-camp-at-postal-aadhaar-seva-kendra-on-29th-and-30th-december/4414602
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/the-prime-ministers-scholarship-can-be-applied-for-by-december-31/4414597
-candidate filter: collected=7
-to write: 7 Karur district candidates (max 4 stories)
-round: top 4 of 7 candidates
-candidates waiting: 7 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/sewage/news-69668
+manual link added (reserve): https://pukaarpetti.dailythanthi.com/road/news-69666
+manual link added: https://pukaarpetti.dailythanthi.com/garbage/news-69671
+manual link added: https://pukaarpetti.dailythanthi.com/road/news-69683
+candidate filter: collected=5
+to write: 5 Karur district candidates (max 2 stories)
+round: top 2 of 5 candidates
+candidates waiting: 5 Karur; time left 79 min
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69683
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/garbage/news-69671
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/250-students-
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 14})
-NOT filed (N) மண்டல அளவில் ஓவியப்போட்டி மாணவர்கள் 250 பேர் பங்கே: not Karur district news (the story's first lines name another place and no Karur place)
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 20})
-candidate loop ended: left 2, tried={'N': 5}, done={'N': 4}, time left 75 min
-filed: 4 Karur district stories (target 4), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 76 min
+filed: 2 Karur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":4} 
-stories: 4
+All News sheet: {"ok":true,"added":4,"updated":1} 
+stories: 2
