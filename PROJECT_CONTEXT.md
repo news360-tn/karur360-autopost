@@ -89,6 +89,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-27 | `d9b42eb` | Rasipalan and gold rate: not on Madurai, Ranipet, Kallakurichi yet |
+| 2026-12-27 | `492ccb4` | stories shared / Instagram pause |
+| 2026-12-27 | `52b8701` | autofix: corrected held news |
+| 2026-12-27 | `b043a78` | stories shared / Instagram pause |
+| 2026-12-27 | `b72f9c0` | stories shared / Instagram pause |
+| 2026-12-27 | `679430a` | powercut: notices written |
+| 2026-12-27 | `189fa0b` | stories shared / Instagram pause |
+| 2026-12-27 | `1a855a4` | autofix: corrected held news |
+| 2026-12-27 | `b49c777` | stories shared / Instagram pause |
+| 2026-12-27 | `e816263` | stories shared / Instagram pause |
 | 2026-12-27 | `190c381` | Free models write and repair the news, the paid one is only the backup |
 | 2026-12-27 | `d46279a` | Rasipalan and gold rate: two collaborations of 5 pages, none on Rasipuram 360 |
 | 2026-12-27 | `7451c55` | powercut: notices written |
@@ -109,14 +119,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-27 | `768ccf4` | stories shared / Instagram pause |
 | 2026-12-27 | `3ceefc0` | facebook RN-800 |
 | 2026-12-27 | `ef8ea04` | posted RN-800 |
-| 2026-12-27 | `180bb70` | stories shared / Instagram pause |
-| 2026-12-27 | `b3d77c6` | stories shared / Instagram pause |
-| 2026-12-27 | `55cc90f` | stories shared / Instagram pause |
-| 2026-12-27 | `2b1abad` | powercut: notices written |
-| 2026-12-27 | `2221397` | stories shared / Instagram pause |
-| 2026-12-27 | `156b35e` | autofix: corrected held news |
-| 2026-12-27 | `b654737` | stories shared / Instagram pause |
-| 2026-12-27 | `9146119` | stories shared / Instagram pause |
-| 2026-12-27 | `dfb7b04` | stories shared / Instagram pause |
-| 2026-12-27 | `d8ff15c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
