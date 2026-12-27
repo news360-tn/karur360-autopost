@@ -12,7 +12,8 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 4
+   "writer_retries": 4,
+   "picked_at": "2026-12-27T22:40:45.735949+05:30"
   },
   "Ce3ec731": {
    "id": "Ce3ec731",
@@ -109,7 +110,8 @@
    "score": 5.4,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-27T22:37:57.259197+05:30"
+   "listed_at": "2026-12-27T22:37:57.259197+05:30",
+   "picked_at": "2026-12-27T22:40:45.735953+05:30"
   }
  },
  "rounds": {
@@ -824,8 +826,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-27T23:37:57.259197+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 9 by insights",
+    "ids": [
+     "Cc1de33d",
+     "Cda6d603"
+    ],
+    "topics": {
+     "Cc1de33d": "accident",
+     "Cda6d603": "education"
+    },
+    "at": "2026-12-27T22:40:45.735934+05:30"
+   },
+   "written": [
+    "Cc1de33d",
+    "Cda6d603"
+   ]
   }
  },
  "retry": {},
