@@ -12,7 +12,8 @@
    "score": 12.8,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-27T15:00:01.941248+05:30"
   },
   "Caca1967": {
    "id": "Caca1967",
@@ -51,7 +52,8 @@
    "score": 9.7,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-27T15:00:01.941256+05:30"
   },
   "Cc82b8cc": {
    "id": "Cc82b8cc",
@@ -77,7 +79,8 @@
    "score": 6.9,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-27T15:00:01.941251+05:30"
   },
   "C8a13bef": {
    "id": "C8a13bef",
@@ -90,7 +93,8 @@
    "score": 6.7,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-27T15:00:01.941253+05:30"
   },
   "C5be5a2f": {
    "id": "C5be5a2f",
@@ -911,8 +915,28 @@
    ],
    "sent": false,
    "deadline": "2026-12-27T15:58:41.783726+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 4 of 17 by insights",
+    "ids": [
+     "Cd479dc2",
+     "C7876129",
+     "C8a13bef",
+     "C844d87d"
+    ],
+    "topics": {
+     "Cd479dc2": "crime",
+     "C7876129": "civic",
+     "C8a13bef": "other",
+     "C844d87d": "other"
+    },
+    "at": "2026-12-27T15:00:01.941232+05:30"
+   },
+   "written": [
+    "C7876129",
+    "C844d87d",
+    "C8a13bef",
+    "Cd479dc2"
+   ]
   }
  },
  "retry": {},
