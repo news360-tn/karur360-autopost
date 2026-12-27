@@ -89,34 +89,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-27 | `457af7e` | Fewer paid AI calls for power cuts, same checks |
-| 2026-12-27 | `5e7339e` | autofix: corrected held news |
-| 2026-12-27 | `08ee3b9` | stories shared / Instagram pause |
-| 2026-12-27 | `666b394` | stories shared / Instagram pause |
-| 2026-12-27 | `4de2603` | stories shared / Instagram pause |
-| 2026-12-27 | `c258da1` | stories shared / Instagram pause |
-| 2026-12-27 | `8affdcc` | facebook RN-795 |
-| 2026-12-27 | `1db1a62` | posted RN-795 |
-| 2026-12-27 | `94e2e7d` | powercut: notices written |
-| 2026-12-27 | `5f1fa7f` | pick: written and posted |
-| 2026-12-27 | `1326e74` | pick: picked news saved |
-| 2026-12-27 | `5641b40` | stories shared / Instagram pause |
-| 2026-12-27 | `a0dc31c` | pick: picked news saved |
-| 2026-12-27 | `1e898fc` | pick: list sent |
-| 2026-12-27 | `b1a6058` | stories shared / Instagram pause |
-| 2026-12-27 | `2e42bdc` | stories shared / Instagram pause |
-| 2026-12-27 | `6b20931` | stories shared / Instagram pause |
-| 2026-12-27 | `224a3be` | stories shared / Instagram pause |
-| 2026-12-27 | `e9f788f` | powercut: notices written |
-| 2026-12-27 | `f277ad3` | stories shared / Instagram pause |
-| 2026-12-27 | `64ee4c8` | autofix: corrected held news |
-| 2026-12-27 | `1ab665c` | stories shared / Instagram pause |
-| 2026-12-27 | `c54e35d` | stories shared / Instagram pause |
-| 2026-12-27 | `1997119` | stories shared / Instagram pause |
-| 2026-12-27 | `f2d155d` | facebook RN-794 |
-| 2026-12-27 | `87985c8` | posted RN-794 |
-| 2026-12-27 | `e6894fa` | stories shared / Instagram pause |
-| 2026-12-27 | `857e379` | stories shared / Instagram pause |
-| 2026-12-27 | `d76f829` | powercut: notices written |
-| 2026-12-27 | `e28c9f2` | stories shared / Instagram pause |
+| 2026-12-27 | `190c381` | Free models write and repair the news, the paid one is only the backup |
+| 2026-12-27 | `d46279a` | Rasipalan and gold rate: two collaborations of 5 pages, none on Rasipuram 360 |
+| 2026-12-27 | `7451c55` | powercut: notices written |
+| 2026-12-27 | `e56294e` | stories shared / Instagram pause |
+| 2026-12-27 | `a9f986c` | stories shared / Instagram pause |
+| 2026-12-27 | `aa30f31` | stories shared / Instagram pause |
+| 2026-12-27 | `e5b5d7e` | powercut: notices written |
+| 2026-12-27 | `08def81` | stories shared / Instagram pause |
+| 2026-12-27 | `fd28f05` | stories shared / Instagram pause |
+| 2026-12-27 | `731ea52` | news carousel posted |
+| 2026-12-27 | `7aad099` | stories shared / Instagram pause |
+| 2026-12-27 | `884634c` | stories shared / Instagram pause |
+| 2026-12-27 | `723da53` | autofix: corrected held news |
+| 2026-12-27 | `5cc2290` | stories shared / Instagram pause |
+| 2026-12-27 | `01d6d0e` | stories shared / Instagram pause |
+| 2026-12-27 | `8f4077a` | powercut: notices written |
+| 2026-12-27 | `b90ecb1` | stories shared / Instagram pause |
+| 2026-12-27 | `768ccf4` | stories shared / Instagram pause |
+| 2026-12-27 | `3ceefc0` | facebook RN-800 |
+| 2026-12-27 | `ef8ea04` | posted RN-800 |
+| 2026-12-27 | `180bb70` | stories shared / Instagram pause |
+| 2026-12-27 | `b3d77c6` | stories shared / Instagram pause |
+| 2026-12-27 | `55cc90f` | stories shared / Instagram pause |
+| 2026-12-27 | `2b1abad` | powercut: notices written |
+| 2026-12-27 | `2221397` | stories shared / Instagram pause |
+| 2026-12-27 | `156b35e` | autofix: corrected held news |
+| 2026-12-27 | `b654737` | stories shared / Instagram pause |
+| 2026-12-27 | `9146119` | stories shared / Instagram pause |
+| 2026-12-27 | `dfb7b04` | stories shared / Instagram pause |
+| 2026-12-27 | `d8ff15c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
