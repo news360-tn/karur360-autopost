@@ -1,6 +1,20 @@
-writing [N]: மண்டல அளவில் ஓவியப்போட்டி மாணவர்கள் 250 பேர் பங்கேற்பு
+writing [N]: கழிவுநீர் கால்வாய் அமைக்கப்படுமா?
+writing [N]: கிடப்பில் போடப்பட்ட தார்சாலை பணி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+writing [N]: வர்த்தக ஒப்பந்தத்துக்கு பின் ஜெர்மனியில் ஜவுளி கண்காட்சி: கர
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,124 +25,126 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: பாலம் பணி முடிந்தும் கிடப்பில் இணைப்பு சாலை சின்னஆண்டாங்கோவி
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  In the slides_spec, the claim 'கடந்த 15 நாட்களாக பணிகள் மந்தம்' (work has been slow for 15 days) is incorrect; the article states the construction work was slow from the beginning, and the connection road work has been abandoned for 15 days.
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  fact-check: In the slides_spec, the claim 'கடந்த 15 நாட்களாக பணிகள் மந்தம்' (work has been slow for 15 days) is incorrect; the article states the construction work was slow from the beginning, and the connection road work has been abandoned for 15 days.
-ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3-flash-preview (8s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (8s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  numbers not found in the article: 3000
+ok gemini/gemini-3-flash-preview (8s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption needs 5 hashtags (Instagram max), has 6
+  copied sentences: the caption repeats 16 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3,000 ('பல்வேறு நாடுகளை சேர்ந்த, 3,000க்கும் மேற்பட்ட ஏற்றுமதியாளர்க')
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slide claims 'சர்வதேச சந்தையில் கரூர் ஜவுளிக்கு கடும் போட்டி' (tough competition for Karur textiles in the international market), but the article states that due to the tax reduction, Karur exporters can now compete equally (சமமாக போட்டியிட்டு) with other countries, which contradicts the claim of 'tough competition'.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The slide claims 'சர்வதேச சந்தையில் கரூர் ஜவுளிக்கு கடும் போட்டி' (tough competition for Karur textiles in the international market), but the article states that due to the tax reduction, Karur exporters can now compete equally (சமமாக போட்டியிட்டு) with other countries, which contradicts the claim of 'tough competition'.
+ok gemini/gemini-3.1-flash-lite (3s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The slide 'சுகாதார சீர்கேட்டை தடுக்க மக்கள் வலியுறுத்தல்' mentions 'health hazard' (சுகாதார சீர்கேடு), which is not mentioned in the article.
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  fact-check: The slide 'சுகாதார சீர்கேட்டை தடுக்க மக்கள் வலியுறுத்தல்' mentions 'health hazard' (சுகாதார சீர்கேடு), which is not mentioned in the article.
+ok gemini/gemini-3.1-flash-lite (1s)
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4030, cached 0, cache write 0, out 814)
+ok gemini/gemini-3.1-flash-lite (25s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - காதப்பாறையில் கிடப்பில் போடப்பட்ட தார்சாலை பணி: பல மாதங்களாக மக்கள் அவதி
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (1 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - சின்ன ஆண்டாங்கோவில் சாலையில் பாலம் பணி முடிந்தும் இணைப்பு சாலை அமைக்காததால் விபத
-ok gemini/gemini-3.1-flash-lite (2s)
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: caption - ஜெர்மனி ஜவுளி கண்காட்சியில் கரூர் ஏற்றுமதியாளர்கள்: 68 பேர் பங்கேற்பு, புதிய ஆர்
 picture library: the private copy is used
-library check: nothing fits
-ok gemini/gemini-3-flash-preview (13s)
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 6, 8
-ok gemini/gemini-3.1-flash-lite (4s)
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 3 problems
-  reel_script leaves out the headline's key number(s) 6 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script leaves out the headline's key number(s) 6 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  numbers not found in the article: 6
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  hl2 is 38 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - காதப்பாறை அருகே கழிவுநீர் கால்வாய் வசதி இல்லை: சாலையில் ஓடும் கழிவுநீரால் மக்கள்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script leaves out the headline's key number(s) 6 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  numbers not found in the article: 6
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
-  reel_script leaves out the headline's key number(s) 6 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 47 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
-opening check: th_accident_1.jpg 85, th_accident_2.jpg 70, th_accident_3.jpg 65, th_accident_4.jpg 70, th_accident_5.jpg 75, th_accident_6.jpg 76, th_accident_7.jpg 75, th_accident_8.jpg 75
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 3 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
+library check: lib_road_laying_1.jpg 85
+opening check: th_road_1.jpg 85, th_road_2.jpg 85, th_road_3.jpg 45, th_road_4.jpg 42
 imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-image match: False The image shows a close-up of a damaged road or pothole with a motorcycle in the background, but there are no people or 
-image match: True The image clearly shows a severe road defect (a large pothole/crashed asphalt near a bridge/approach structure) which re
-image match: True The image clearly shows a massive bridge structure with a visible bottleneck, pile of construction materials/earth, and 
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
-  reel_script leaves out the headline's key number(s) 6 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
-images made: 3 for 'Incomplete approach road at Chinna Andan'
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
-  reel_script leaves out the headline's key number(s) 6 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2241","first":"RN-805"}
+image match: False The image shows a pile of construction gravel and a puddle with ripples on a dirt or sand surface, not an abandoned tar 
+image match: False The photo shows a small puddle and scattered gravel on dirt, which does not depict an abandoned tar road or the specific
+image match: False The image shows people walking on a road with gravel/stones piled up for road work, but there is no visible stagnant wat
+image match: False The image shows a road that has been freshly tarred or has gravel laid down for paving, rather than an abandoned tar roa
+images made: 3 for 'Tar road work abandoned for months in Ka'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0038","first":"RN-807"}
 posting job started at once
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3697, cached 0, cache write 0, out 1702)
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 2 problems
-  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 6
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 1493, cached 0, cache write 22571, out 2490)
-hl2 shortened at a natural break: '<b>250</b> மாணவர்கள் பங்கேற்பு' -> '<b>250</b> மாணவர்கள்'
-claude rewrite anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 8
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 3967, cached 0, cache write 0, out 472)
-claude repair not done: the repair changed nothing
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - நாமக்கல்லில் மண்டல அளவிலான ஓவியப்போட்டி: 250 மாணவர்கள் பங்கேற்பு
-ok gemini/gemini-3.1-flash-lite (2s)
-library check: tn_school_01.jpg 25, tn_sports_01.jpg 30
-opening check: th_education_1.jpg 82, th_education_2.jpg 80, th_education_3.jpg 80, th_education_4.jpg 35
-image match: True The image shows a student participating in a painting competition, holding a paintbrush and painting on paper, alongside
-image match: False The image shows a large indoor auditorium or assembly hall filled with students sitting on the floor facing a stage, whi
-image match: False The image shows a large indoor gathering with a banner related to a cultural or institutional event, not a Zonal paintin
-images made: 3 for 'Zonal painting competition in Namakkal d'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2243","first":"RN-806"}
+library check: lib_textile_transport_1.jpg 75, tn_books_expo_01.jpg 65, tn_export_port_01.jpg 40, tn_textile_01.jpg 85
+opening check: th_business_1.jpg 25, th_business_2.jpg 15, th_business_3.jpg 85, th_business_4.jpg 30
+image match: True The image shows folded textiles, which relates to the Karur textile exporters participating in a trade fair as mentioned
+image match: True The image shows a large textile manufacturing facility with textile goods piled high and a group of people inspecting th
+images made: 3 for 'Karur textile exporters to participate i'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0038","first":"RN-808"}
+library check: lib_open_drain_1.jpg 95, tn_garbage_02.jpg 40, tn_sewage_01.jpg 90
+opening check: th_road_2.jpg 85, th_road_3.jpg 20, th_road_4.jpg 25
+images made: 3 for 'Lack of permanent drainage in Arugampala'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0039","first":"RN-809"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/stray-dog-bites-15-people-in-a-single-day/4414607
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/bhajan-of-gita-govindam-at-ayyappa-seva-sangha/4414595
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sister-in-law-lodges-complaint/4414601
-manual link added (reserve): https://pukaarpetti.dailythanthi.com/sewage/news-69668
-manual link added (reserve): https://pukaarpetti.dailythanthi.com/road/news-69666
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/frequent-accidents-on-link-road-chinna-andankovil-road-after-completion-of-bridge/4414608
-manual link added: https://www.dinamalar.com/news/kalvimalar-news/250-students-participate-in-zonal-level-drawing-competition/84795
-candidate filter: collected=5
-to write: 5 Karur district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/250-students-
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'pollinations': 3})
+manual link added: https://pukaarpetti.dailythanthi.com/road/news-69666
+manual link added: https://pukaarpetti.dailythanthi.com/sewage/news-69668
+manual link added: https://www.dinamalar.com/news/business-general-news/textile-expo-in-germany-after-trade-agreement-new-opportunity-for-karur-industry/4415157
+candidate filter: collected=6
+to write: 6 Karur district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Karur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/business-general-news/textile
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/sewage/news-69668
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69666
+auto images: 1 of 1 stories ({'pollinations': 4})
 posting job started at once
 auto images: 1 of 1 stories ({'pollinations': 6})
-candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 77 min
-filed: 2 Karur district stories (target 2), reels only
+auto images: 1 of 1 stories ({'pollinations': 6})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 76 min
+filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":5} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":3} 
+stories: 3
