@@ -13,7 +13,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 3,
-   "picked_at": "2026-12-27T15:00:01.941248+05:30"
+   "picked_at": "2026-12-27T15:00:01.941248+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "Caca1967": {
    "id": "Caca1967",
@@ -26,7 +27,8 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "refused": "not filed: all free models failed: no free model answered: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"c"
   },
   "Cc1de33d": {
    "id": "Cc1de33d",
@@ -39,7 +41,8 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21423s, g"
   },
   "C844d87d": {
    "id": "C844d87d",
@@ -53,7 +56,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 3,
-   "picked_at": "2026-12-27T15:00:01.941256+05:30"
+   "picked_at": "2026-12-27T15:00:01.941256+05:30",
+   "posted": true
   },
   "Cc82b8cc": {
    "id": "Cc82b8cc",
@@ -80,7 +84,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 3,
-   "picked_at": "2026-12-27T15:00:01.941251+05:30"
+   "picked_at": "2026-12-27T15:00:01.941251+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22979 tokens, model takes 4096 "
   },
   "C8a13bef": {
    "id": "C8a13bef",
@@ -94,7 +99,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 3,
-   "picked_at": "2026-12-27T15:00:01.941253+05:30"
+   "picked_at": "2026-12-27T15:00:01.941253+05:30",
+   "posted": true
   },
   "C5be5a2f": {
    "id": "C5be5a2f",
@@ -181,7 +187,8 @@
    "score": 6.7,
    "power_cut": false,
    "listed_at": "2026-12-27T08:33:34.765108+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22371 tokens, model takes 4096 "
   },
   "Cf19d8cd": {
    "id": "Cf19d8cd",
@@ -936,7 +943,11 @@
     "C844d87d",
     "C8a13bef",
     "Cd479dc2"
-   ]
+   ],
+   "refused": {
+    "C7876129": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22979 tokens, model takes 4096 ",
+    "Cd479dc2": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   }
   }
  },
  "retry": {},
