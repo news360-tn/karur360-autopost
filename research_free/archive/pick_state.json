@@ -1,5 +1,5 @@
 {
- "last_end": "2026-12-27T08:33:34.765108+05:30",
+ "last_end": "2026-12-27T12:33:31.276368+05:30",
  "pool": {
   "Cd479dc2": {
    "id": "Cd479dc2",
@@ -12,9 +12,7 @@
    "score": 12.8,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432311+05:30",
-   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 "
+   "writer_retries": 2
   },
   "Caca1967": {
    "id": "Caca1967",
@@ -27,9 +25,7 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432316+05:30",
-   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   "writer_retries": 2
   },
   "Cc1de33d": {
    "id": "Cc1de33d",
@@ -42,8 +38,7 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, g"
+   "writer_retries": 2
   },
   "C844d87d": {
    "id": "C844d87d",
@@ -56,9 +51,7 @@
    "score": 9.7,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432319+05:30",
-   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215"
+   "writer_retries": 2
   },
   "Cc82b8cc": {
    "id": "Cc82b8cc",
@@ -71,8 +64,7 @@
    "score": 7.41,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22694 tokens, model takes 4096 "
+   "writer_retries": 2
   },
   "C7876129": {
    "id": "C7876129",
@@ -85,9 +77,7 @@
    "score": 6.9,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432314+05:30",
-   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g"
+   "writer_retries": 2
   },
   "C8a13bef": {
    "id": "C8a13bef",
@@ -100,9 +90,7 @@
    "score": 6.7,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432317+05:30",
-   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   "writer_retries": 2
   },
   "C5be5a2f": {
    "id": "C5be5a2f",
@@ -189,7 +177,7 @@
    "score": 6.7,
    "power_cut": false,
    "listed_at": "2026-12-27T08:33:34.765108+05:30",
-   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21593s, g"
+   "writer_retries": 1
   },
   "Cf19d8cd": {
    "id": "Cf19d8cd",
@@ -205,27 +193,6 @@
   }
  },
  "rounds": {
-  "2026-12-25_04": {
-   "window": [
-    "2026-12-25T01:47:37.055132+05:30",
-    "2026-12-25T04:33:40.199553+05:30"
-   ],
-   "ids": [
-    "C0bf2c96",
-    "C45d4747",
-    "C2bb1c4d",
-    "C57662cb"
-   ],
-   "sent": false,
-   "deadline": "2026-12-25T05:33:40.199553+05:30",
-   "decided": {
-    "how": "automatic: top 6 of 0 by insights",
-    "ids": [],
-    "topics": {},
-    "at": "2026-12-25T04:35:19.157233+05:30"
-   },
-   "written": []
-  },
   "2026-12-25_08": {
    "window": [
     "2026-12-25T04:33:40.199553+05:30",
@@ -897,38 +864,37 @@
     "C7876129": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g",
     "Cd479dc2": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 "
    }
+  },
+  "2026-12-27_12": {
+   "window": [
+    "2026-12-27T08:33:34.765108+05:30",
+    "2026-12-27T12:33:31.276368+05:30"
+   ],
+   "ids": [
+    "Cd479dc2",
+    "Caca1967",
+    "Cc1de33d",
+    "C844d87d",
+    "Cc82b8cc",
+    "C7876129",
+    "C8a13bef",
+    "C5be5a2f",
+    "Cc6e9443",
+    "Cebae256",
+    "Ce3ec731",
+    "Cfe68b24",
+    "C6d3044c",
+    "Cbc7721a",
+    "Cf19d8cd"
+   ],
+   "sent": false,
+   "deadline": "2026-12-27T13:33:31.276368+05:30",
+   "decided": null,
+   "written": []
   }
  },
  "retry": {},
  "seen": {
-  "G858e1d5b2e": "2026-12-25T00:33 D",
-  "Gb3499f8af9": "2026-12-25T00:33 D",
-  "Gb87d166942": "2026-12-25T00:33 D",
-  "G71ebc13273": "2026-12-25T00:33 D",
-  "G332941c119": "2026-12-25T00:33 D",
-  "Gf44924f331": "2026-12-25T00:33 D",
-  "G9dbc862e8d": "2026-12-25T00:33 D",
-  "G9038be94d9": "2026-12-25T00:33 D",
-  "G8fe0f8be1e": "2026-12-25T00:33 D",
-  "Gc074b39e80": "2026-12-25T00:33 D",
-  "Gb6541528da": "2026-12-25T00:33 D",
-  "Gbcd14a0c9b": "2026-12-25T00:33 D",
-  "G4887f293b4": "2026-12-25T00:33 D",
-  "Ga2b5cad6a4": "2026-12-25T00:33 D",
-  "Gef9175dec6": "2026-12-25T00:33 D",
-  "G0e222b5fd8": "2026-12-25T00:33 D",
-  "C7182a21": "2026-12-25T00:33 already posted",
-  "C043d61e": "2026-12-25T00:33 already posted",
-  "Ca1f967e": "2026-12-25T00:33 already posted",
-  "Cbfee7c7": "2026-12-25T00:33 not Karur district",
-  "C990e81d": "2026-12-25T00:33 politics (dropped)",
-  "C1aba0e0": "2026-12-25T00:33 politics (dropped)",
-  "C29d01d4": "2026-12-25T00:33 not Karur district",
-  "C95afde3": "2026-12-25T00:33 not Karur district",
-  "Ceffe3ac": "2026-12-25T00:33 not Karur district",
-  "C929f3ac": "2026-12-25T00:33 not Karur district",
-  "Cf73795b": "2026-12-25T00:33 not Karur district",
-  "C897f2a7": "2026-12-25T00:33 politics (dropped)",
   "G0360e43ae7": "2026-12-25T01:47 D",
   "G0ac5665eb6": "2026-12-25T01:47 D",
   "Gf50cc96104": "2026-12-25T01:47 D",
@@ -1459,6 +1425,19 @@
   "C9ca1a14": "2026-12-27T08:33 politics (dropped)",
   "Cf255af5": "2026-12-27T08:33 not Karur district",
   "C0bb9c17": "2026-12-27T08:33 not Karur district",
-  "Cb58936e": "2026-12-27T08:33 not Karur district"
+  "Cb58936e": "2026-12-27T08:33 not Karur district",
+  "G6d8d405975": "2026-12-27T12:33 D",
+  "G6b9766681b": "2026-12-27T12:33 D",
+  "Gf79a01c7d5": "2026-12-27T12:33 D",
+  "G98699eb1bf": "2026-12-27T12:33 D",
+  "G97af002a96": "2026-12-27T12:33 D",
+  "G03b87cd68e": "2026-12-27T12:33 D",
+  "Gb8ac23df2d": "2026-12-27T12:33 D",
+  "G18bd8097fd": "2026-12-27T12:33 D",
+  "Gbcd14a0c9b": "2026-12-27T12:33 D",
+  "C59b77e7": "2026-12-27T12:33 not Karur district",
+  "Cd35919e": "2026-12-27T12:33 not Karur district",
+  "C3c78c5f": "2026-12-27T12:33 politics (dropped)",
+  "Cf765881": "2026-12-27T12:33 not Karur district"
  }
 }
