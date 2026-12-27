@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-26 | `dcb6a53` | Rasipalan and gold reels: bigger words, the panchangam times side by side, the gold rates on screen from the first frame |
-| 2026-12-26 | `26f6a88` | stories shared / Instagram pause |
-| 2026-12-26 | `47a392f` | powercut: notices written |
-| 2026-12-26 | `6bb6baa` | facebook RN-783 |
-| 2026-12-26 | `59b7bc6` | posted RN-783 |
-| 2026-12-26 | `b505d80` | stories shared / Instagram pause |
-| 2026-12-26 | `81e2587` | stories shared / Instagram pause |
-| 2026-12-26 | `de5604e` | autofix: corrected held news |
-| 2026-12-26 | `d89b2ff` | facebook RN-785 |
-| 2026-12-26 | `8f82c68` | posted RN-785 |
-| 2026-12-26 | `71d0507` | First comment and end card: 'news video link' instead of 'Reel link' |
-| 2026-12-26 | `25f5b3d` | Rasipalan: whole sentences only, one lucky list for cover, voice and caption, cards inside the mat, long names fit; Pudukottai notice page address |
-| 2026-12-26 | `6e73856` | stories shared / Instagram pause |
-| 2026-12-26 | `254eb3e` | End card: no condolence line on the release or bail of an accused person |
-| 2026-12-26 | `e660381` | powercut: notices written |
-| 2026-12-26 | `79c475a` | stories shared / Instagram pause |
-| 2026-12-26 | `9ec8bc1` | facebook RN-784 |
-| 2026-12-26 | `4397594` | posted RN-784 |
-| 2026-12-26 | `5295007` | Picture library: the picking job has the key of the private copy too |
-| 2026-12-26 | `f518f87` | stories shared / Instagram pause |
-| 2026-12-26 | `5524409` | pick: written and posted |
-| 2026-12-26 | `0ed8f8c` | pick: picked news saved |
-| 2026-12-26 | `8acf8c0` | stories shared / Instagram pause |
-| 2026-12-26 | `04e54b9` | stories shared / Instagram pause |
-| 2026-12-26 | `2036f57` | pick: picked news saved |
-| 2026-12-26 | `3758744` | pick: list sent |
-| 2026-12-26 | `ad617ee` | stories shared / Instagram pause |
-| 2026-12-26 | `4f5b7ae` | stories shared / Instagram pause |
-| 2026-12-26 | `731eea0` | autofix: corrected held news |
-| 2026-12-26 | `b2456a5` | stories shared / Instagram pause |
+| 2026-12-27 | `457af7e` | Fewer paid AI calls for power cuts, same checks |
+| 2026-12-27 | `5e7339e` | autofix: corrected held news |
+| 2026-12-27 | `08ee3b9` | stories shared / Instagram pause |
+| 2026-12-27 | `666b394` | stories shared / Instagram pause |
+| 2026-12-27 | `4de2603` | stories shared / Instagram pause |
+| 2026-12-27 | `c258da1` | stories shared / Instagram pause |
+| 2026-12-27 | `8affdcc` | facebook RN-795 |
+| 2026-12-27 | `1db1a62` | posted RN-795 |
+| 2026-12-27 | `94e2e7d` | powercut: notices written |
+| 2026-12-27 | `5f1fa7f` | pick: written and posted |
+| 2026-12-27 | `1326e74` | pick: picked news saved |
+| 2026-12-27 | `5641b40` | stories shared / Instagram pause |
+| 2026-12-27 | `a0dc31c` | pick: picked news saved |
+| 2026-12-27 | `1e898fc` | pick: list sent |
+| 2026-12-27 | `b1a6058` | stories shared / Instagram pause |
+| 2026-12-27 | `2e42bdc` | stories shared / Instagram pause |
+| 2026-12-27 | `6b20931` | stories shared / Instagram pause |
+| 2026-12-27 | `224a3be` | stories shared / Instagram pause |
+| 2026-12-27 | `e9f788f` | powercut: notices written |
+| 2026-12-27 | `f277ad3` | stories shared / Instagram pause |
+| 2026-12-27 | `64ee4c8` | autofix: corrected held news |
+| 2026-12-27 | `1ab665c` | stories shared / Instagram pause |
+| 2026-12-27 | `c54e35d` | stories shared / Instagram pause |
+| 2026-12-27 | `1997119` | stories shared / Instagram pause |
+| 2026-12-27 | `f2d155d` | facebook RN-794 |
+| 2026-12-27 | `87985c8` | posted RN-794 |
+| 2026-12-27 | `e6894fa` | stories shared / Instagram pause |
+| 2026-12-27 | `857e379` | stories shared / Instagram pause |
+| 2026-12-27 | `d76f829` | powercut: notices written |
+| 2026-12-27 | `e28c9f2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
