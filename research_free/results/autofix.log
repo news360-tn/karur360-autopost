@@ -1,13 +1,6 @@
-17:13:12 3 held news to fix: ['RN-800', 'RN-801', 'RN-802']
+17:58:11 2 held news to fix: ['RN-801', 'RN-802']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (34s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  reel_script has numbers without their meaning (9, 1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('2026-27ம் ஆண்டிற்கு, 2025-26ல் 100 சதவீதம் தேர்ச்சி பெற்று த')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -25,98 +18,66 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22611 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22611 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
-  reel_script has English words (gov, in, scholarships) - the voice cannot read them; write them in Tamil letters
-  slide 3 line 1 longer than 60 characters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 86 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (9, 1, 9); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue english_in_voice: voice script has English words the voice skips (gov, in, scholarships) - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'டிசம்பர் 31க்குள் விண்ணப்பிக்கலாம்' -> 'டிசம்பர் 31க்குள்'
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (9, 1, 9); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  source/outlet name or link appears: www.
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'டிசம்பர் 31க்குள் விண்ணப்பிக்கலாம்' -> 'டிசம்பர் 31க்குள்'
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  reel_script has English words (gov, in, scholarships) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has numbers without their meaning (9, 1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue english_in_voice: voice script has English words the voice skips (gov, in, scholarships) - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3118 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3118 tokens, model takes 4096 - not sent
-viral: caption - கரூரில் பள்ளி மாணவர்களுக்கு PM கல்வி உதவித்தொகை: டிசம்பர் 31க்குள் விண்ணப்பிக்கல
-viral: caption - கரூரில் பள்ளி மாணவர்களுக்கு PM கல்வி உதவித்தொகை: டிசம்பர் 31க்குள் விண்ணப்பிக்கல
-17:14:17 RN-800 FIXED - posts with the corrected text: கரூரில் பள்ளி மாணவர்களுக்கு PM கல்வி உதவித்தொகை: டிசம்பர் 31க்குள் விண்ணப்பிக்கல
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21570s, gemini/gemini-3.5-flash 21570s, gemini/ge
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+too large for groq/allam-2-7b - skipped for 30 min
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
 ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'கரூர் ஆயுதப்படை மைதானத்தில் கவாத்து பயிற்சி' -> 'கரூர் ஆயுதப்படை கவாத்து பயிற்சி'
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft states the drill took place on December 26 (டிசம்பர் 26ஆம் தேதி), but the article gives no date; it only says 'நேற்று' (yesterday), so the date is an invented detail.
+  The caption repeats the invented date 'டிசம்பர் 26' in the body text, so the same unsupported date appears there too.
+  The slides say 'போலீசார் பலரும் உடனிருந்தனர்' (many police were present), but the article only says 'போலீசார்' without any quantifier, so 'பலரும்' is an added claim.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft states the drill took place on December 26 (டிசம்பர் 26ஆம் தேதி), but the article gives no date; it only says 'நேற்று' (yesterday), so the date is an invented detail.
+  fact-check: The caption repeats the invented date 'டிசம்பர் 26' in the body text, so the same unsupported date appears there too.
+  fact-check: The slides say 'போலீசார் பலரும் உடனிருந்தனர்' (many police were present), but the article only says 'போலீசார்' without any quantifier, so 'பலரும்' is an added claim.
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21564s, gemini/gemini-3.5-fla
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21585s, gemini/gemini-3.5-fla
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft states the training took place on December 26 (டிசம்பர் 26), but the article only says 'நேற்று' (yesterday) without giving a date; the date is invented.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft states the training took place on December 26 (டிசம்பர் 26), but the article only says 'நேற்று' (yesterday) without giving a date; the date is invented.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21556s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft states the training was held on 'டிசம்பர் 26' (December 26), but the article only says 'நேற்று காலை' (yesterday morning) with no date; this date is not in the article.
+  The draft states the training took place on December 26 (டிசம்பர் 26), but the article only says 'நேற்று காலை' (yesterday morning) with no specific date.
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft states the training was held on 'டிசம்பர் 26' (December 26), but the article only says 'நேற்று காலை' (yesterday morning) with no date; this date is not in the article.
+  fact-check: The draft states the training took place on December 26 (டிசம்பர் 26), but the article only says 'நேற்று காலை' (yesterday morning) with no specific date.
 ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'கரூர் ஆயுதப்படை போலீசாருக்கு கவாத்து பயிற்சி' -> 'கரூர் ஆயுதப்படை கவாத்து பயிற்சி'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21549s, gemini/gemini-3.5-fla
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21577s, gemini/gemini-3.5-fla
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The draft states the training took place on 26 December (டிசம்பர் 26), but the article only says 'நேற்று' (yesterday) with no date given; the date is not in the article.
+  The reel_script, slides_spec and caption state the training took place on 'டிசம்பர் 26' (December 26), but the article only says 'நேற்று காலை' (yesterday morning) with no date; the date is not in the article.
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft states the training took place on 26 December (டிசம்பர் 26), but the article only says 'நேற்று' (yesterday) with no date given; the date is not in the article.
+  fact-check: The reel_script, slides_spec and caption state the training took place on 'டிசம்பர் 26' (December 26), but the article only says 'நேற்று காலை' (yesterday morning) with no date; the date is not in the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21548s, gemini/gemini-3.5-flash 21548s, gemini/gemini-3-flash-preview 21548s, groq/openai/gpt-oss-120b 1748s, groq/qwen/qwen3.8-27b 1748s, groq/openai/gpt-oss-20b 1749s) - tried again in the next round
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21576s, gemini/gemini-3.5-flash 21576s, gemini/gemini-3-flash-preview 21576s, groq/openai/gpt-oss-120b 1777s, groq/qwen/qwen3.8-27b 1777s, groq/allam-2-7b 1783s) - tried again in the next round
 viral: caption - கரூர் ஆயுதப்படை மைதானத்தில் போலீசாருக்கு கவாத்து பயிற்சி: எஸ்.பி. ஆய்வு
-17:14:41 RN-801 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The draft states the training took place on 26 December (டிசம்பர் 26), but the article only says 'நேற்று' (yesterday) with no date given
+17:58:37 RN-801 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - fact-check: The reel_script, slides_spec and caption state the training took place on 'டிசம்பர் 26' (December 26), but the article only says 'நேற்று காலை' (yest
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21546s, gemini/gemini-3.5-flash 21546s, gemini/ge
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21573s, gemini/gemini-3.5-flash 21573s, gemini/ge
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
   place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 49 ('திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை கோடக்காரன்பட்டி பகுதியை ')
 ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'டிரைவர் சிகிச்சை பலனின்றி உயிரிழப்பு' -> 'டிரைவர் பலனின்றி உயிரிழப்பு'
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
+  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 49 ('திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை கோடக்காரன்பட்டி பகுதியை ')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்; வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதி): in 'X அருகே Y' / 'X அடுத்த Y' X must be the BIGGER, well-known town and Y the smaller village - swap them, e.g. 'பெரிய ஊர் அருகே சிறிய கிராமத்தில்'
+  month 'அக்டோபர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
   caption misses facts of the article (put every one in 📰 முழு விவரம்): 49 ('திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை கோடக்காரன்பட்டி பகுதியை ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2730 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2730 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21553s, gemini/gemini-3.5-flash 21553s, gemini/gemini-3-flash-preview 21553s, groq/openai/gpt-oss-120b 1753s, groq/qwen/qwen3.8-27b 1753s, groq/allam-2-7b 1760s) - tried again in the next round
 viral: voice send line, caption - வெள்ளியணை அருகே மது போதையில் தவறி விழுந்த டிரைவர் உயிரிழப்பு
-17:15:02 RN-802 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்
+17:59:00 RN-802 NOT fixed (try 2 of 2 ): still held: held: fact-check problems - place order is wrong (வெள்ளியணை அருகே உப்பிடமங்கலம் பகுதியில்
