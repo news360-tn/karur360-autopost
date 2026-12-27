@@ -108,7 +108,8 @@
    "category": "பொது",
    "score": 9.9,
    "power_cut": false,
-   "listed_at": "2026-12-27T20:33:38.419291+05:30"
+   "listed_at": "2026-12-27T20:33:38.419291+05:30",
+   "picked_at": "2026-12-27T20:36:26.612438+05:30"
   },
   "Cca03849": {
    "id": "Cca03849",
@@ -120,7 +121,8 @@
    "category": "பொது",
    "score": 5.7,
    "power_cut": false,
-   "listed_at": "2026-12-27T20:33:38.419291+05:30"
+   "listed_at": "2026-12-27T20:33:38.419291+05:30",
+   "picked_at": "2026-12-27T20:36:26.612439+05:30"
   }
  },
  "rounds": {
@@ -825,8 +827,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-27T21:33:38.419291+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 10 by insights",
+    "ids": [
+     "Cf04f1ca",
+     "Cca03849"
+    ],
+    "topics": {
+     "Cf04f1ca": "civic",
+     "Cca03849": "other"
+    },
+    "at": "2026-12-27T20:36:26.612429+05:30"
+   },
+   "written": [
+    "Cca03849",
+    "Cf04f1ca"
+   ]
   }
  },
  "retry": {},
