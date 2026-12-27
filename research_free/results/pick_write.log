@@ -1,126 +1,105 @@
-writing [N]: மாயமான முதியவர் உடல் கிணற்றில் மீட்பு
+writing [N]: கரூரிலிருந்து காட்டுப்புத்தூா் வரை அரசுப் பேருந்து வழித்தடம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: மது போதையில் தவறி விழுந்த டிரைவர் பலி
-writing [N]: தோகைமலை வாரச்சந்தையில் கரூர் எஸ்.பி., திடீர் ஆய்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+writing [N]: மாயமான முதியவர் உடல் கிணற்றில் மீட்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+writing [N]: தோகைமலை வாரச்சந்தையில் கரூர் எஸ்.பி., திடீர் ஆய்வு
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~22788 tokens, model takes 7000 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22788 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22788 tokens, model takes 4096 - not sent
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~22788 tokens, model takes 8000 - not sent
-free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~22788 tokens, model takes 8000 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22631 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22631 tokens, model takes 4096 - not sent
 ::error title=Claude backup cannot write::anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. - the news is kept for the next round; no more Claude calls in this run
 claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: கரூரிலிருந்து காட்டுப்புத்தூா் வரை அரசுப் பேருந்து வழித்தடம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, gemini/gemini-3.5-flash 21598s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+claude rewrite failed: anthropic 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+writing [N]: மது போதையில் தவறி விழுந்த டிரைவர் பலி
 writing [N]: போக்சோ வழக்குகளில் உதவ ஆதரவு நபர் பணி ஜன., 13க்குள் விண்ணப்ப
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22463 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22463 tokens, model takes 4096 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 skip groq/allam-2-7b: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 - not sent
 free models unavailable: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+ok gemini/gemini-3-flash-preview (8s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 82 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
 writing [N]: பாலம் பணி முடிந்தும் கிடப்பில் இணைப்பு சாலை சின்னஆண்டாங்கோவி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, gemini/gemini-3.5-flash 21594s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 writing [N]: நவீன தொழில்நுட்பம் குறித்த பயிற்சி முகாம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.6-flash 21593s, gemini/gemini-3.5-flash 21593s, gemini/ge
-Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-writing [N]: கல்யாண பசுபதீஸ்வரர் கோவில் சாலையில் தேங்கிய கழிவு நீர்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22694 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22694 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~22914 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~22914 tokens, model takes 4096 - not sent
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 87 words; need 52-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21589s, gemini/gemini-3.6-flash 21588s, gem
+skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~22371 tokens, model takes 8000 - not sent
+free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~22371 tokens, model takes 8000 - not sent
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sewage-water-stagnated-on-kalyana-pashupateshwarar-temple-road/4414596
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/training-camp-on-modern-technology/4414613
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/frequent-accidents-on-link-road-chinna-andankovil-road-after-completion-of-bridge/4414608
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drunk-driver-killed-in-accident/4414600
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/collector-calls-forsupport-personto-assist-in-pocso-cases-by-jan-13/4414594
 manual link added: https://www.dinamani.com/all-editions/edition-trichy/trichy/2026/Dec/26/%E0%AE%95%E0%AE%B0%E0%AF%82%E0%AE%B0%E0%AE%BF%E0%AE%B2%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81-%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%BE%E0%AF%8D-%E0%AE%B5%E0%AE%B0%E0%AF%88-%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81-%E0%AE%B5%E0%AE%B4%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%9F%E0%AE%AE%E0%AF%8D-%E0%AE%A8%E0%AF%80%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/drunk-driver-killed-in-accident/4414600
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/karur--surprise-inspection-at-thokaimalai-weekly-market/4414598
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/missing-mans-body-found-in-well/4414603
-candidate filter: collected=8
-to write: 8 Karur district candidates (max 5 stories)
-round: top 5 of 8 candidates
-candidates waiting: 8 Karur; time left 79 min
+candidate filter: collected=7
+to write: 7 Karur district candidates (max 4 stories)
+round: top 4 of 7 candidates
+candidates waiting: 7 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-NOT filed (N) தோகைமலை வாரச்சந்தையில் கரூர் எஸ்.பி., திடீர் ஆய்வு: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/trichy/
-NOT filed (N) மது போதையில் தவறி விழுந்த டிரைவர் பலி: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
+NOT filed (N) தோகைமலை வாரச்சந்தையில் கரூர் எஸ்.பி., திடீர் ஆய்வு: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-NOT filed (N) கரூரிலிருந்து காட்டுப்புத்தூா் வரை அரசுப் பேருந்து: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g
+NOT filed (N) மாயமான முதியவர் உடல் கிணற்றில் மீட்பு: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+NOT filed (N) மது போதையில் தவறி விழுந்த டிரைவர் பலி: all free models failed: no free model answered: groq allam-2-7b: prompt ~22463 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 NOT filed (N) போக்சோ வழக்குகளில் உதவ ஆதரவு நபர் பணி ஜன., 13க்குள: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-NOT filed (N) பாலம் பணி முடிந்தும் கிடப்பில் இணைப்பு சாலை சின்னஆ: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, g
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-NOT filed (N) நவீன தொழில்நுட்பம் குறித்த பயிற்சி முகாம்: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21593s, g
-NOT filed (N) கல்யாண பசுபதீஸ்வரர் கோவில் சாலையில் தேங்கிய கழிவு : all free models failed: no free model answered: groq allam-2-7b: prompt ~22694 tokens, model takes 4096 
-NOT filed (N) மாயமான முதியவர் உடல் கிணற்றில் மீட்பு: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215
-candidate loop ended: left 0, tried={'N': 8}, done={'N': 0}, time left 79 min
-filed: 0 Karur district stories (target 5), reels only
+NOT filed (N) பாலம் பணி முடிந்தும் கிடப்பில் இணைப்பு சாலை சின்னஆ: all free models failed: no free model answered: groq allam-2-7b: prompt ~22914 tokens, model takes 4096 
+NOT filed (N) நவீன தொழில்நுட்பம் குறித்த பயிற்சி முகாம்: all free models failed: no free model answered: groq openai/gpt-oss-20b: prompt ~22371 tokens, model tak
+NOT filed (N) கரூரிலிருந்து காட்டுப்புத்தூா் வரை அரசுப் பேருந்து: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
+candidate loop ended: left 0, tried={'N': 7}, done={'N': 0}, time left 79 min
+filed: 0 Karur district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":7} 
+All News sheet: {"ok":true,"added":0,"updated":7} 
 stories: 0
