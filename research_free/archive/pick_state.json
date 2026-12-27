@@ -13,7 +13,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-27T12:34:39.995075+05:30"
+   "picked_at": "2026-12-27T12:34:39.995075+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 "
   },
   "Caca1967": {
    "id": "Caca1967",
@@ -26,7 +27,8 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22463 tokens, model takes 4096 "
   },
   "Cc1de33d": {
    "id": "Cc1de33d",
@@ -39,7 +41,8 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 2
+   "writer_retries": 2,
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22914 tokens, model takes 4096 "
   },
   "C844d87d": {
    "id": "C844d87d",
@@ -53,7 +56,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-27T12:34:39.995082+05:30"
+   "picked_at": "2026-12-27T12:34:39.995082+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "Cc82b8cc": {
    "id": "Cc82b8cc",
@@ -80,7 +84,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-27T12:34:39.995078+05:30"
+   "picked_at": "2026-12-27T12:34:39.995078+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C8a13bef": {
    "id": "C8a13bef",
@@ -94,7 +99,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-27T12:34:39.995080+05:30"
+   "picked_at": "2026-12-27T12:34:39.995080+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C5be5a2f": {
    "id": "C5be5a2f",
@@ -181,7 +187,8 @@
    "score": 6.7,
    "power_cut": false,
    "listed_at": "2026-12-27T08:33:34.765108+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b: prompt ~22371 tokens, model tak"
   },
   "Cf19d8cd": {
    "id": "Cf19d8cd",
@@ -914,7 +921,13 @@
     "C844d87d",
     "C8a13bef",
     "Cd479dc2"
-   ]
+   ],
+   "refused": {
+    "C844d87d": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C8a13bef": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C7876129": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques",
+    "Cd479dc2": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 "
+   }
   }
  },
  "retry": {},
