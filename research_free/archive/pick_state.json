@@ -38,7 +38,8 @@
    "score": 6.7,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-27T16:45:18.836771+05:30"
   },
   "Cebae256": {
    "id": "Cebae256",
@@ -51,7 +52,8 @@
    "score": 5.7,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-27T16:45:18.836769+05:30"
   },
   "Ce3ec731": {
    "id": "Ce3ec731",
@@ -124,7 +126,8 @@
    "score": 5.7,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-27T14:58:41.783726+05:30"
+   "listed_at": "2026-12-27T14:58:41.783726+05:30",
+   "picked_at": "2026-12-27T16:45:18.836773+05:30"
   },
   "Cda6d603": {
    "id": "Cda6d603",
@@ -137,7 +140,8 @@
    "score": 5.4,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-27T16:43:31.558585+05:30"
+   "listed_at": "2026-12-27T16:43:31.558585+05:30",
+   "picked_at": "2026-12-27T16:45:18.836767+05:30"
   }
  },
  "rounds": {
@@ -835,8 +839,28 @@
    ],
    "sent": false,
    "deadline": "2026-12-27T17:43:31.558585+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 4 of 11 by insights",
+    "ids": [
+     "Cda6d603",
+     "Cebae256",
+     "C5be5a2f",
+     "C30bf617"
+    ],
+    "topics": {
+     "Cda6d603": "education",
+     "Cebae256": "other",
+     "C5be5a2f": "other",
+     "C30bf617": "other"
+    },
+    "at": "2026-12-27T16:45:18.836755+05:30"
+   },
+   "written": [
+    "C30bf617",
+    "C5be5a2f",
+    "Cda6d603",
+    "Cebae256"
+   ]
   }
  },
  "retry": {},
