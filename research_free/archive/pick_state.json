@@ -13,7 +13,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432311+05:30"
+   "picked_at": "2026-12-27T08:34:40.432311+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 "
   },
   "Caca1967": {
    "id": "Caca1967",
@@ -27,7 +28,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432316+05:30"
+   "picked_at": "2026-12-27T08:34:40.432316+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "Cc1de33d": {
    "id": "Cc1de33d",
@@ -40,7 +42,8 @@
    "score": 11.100000000000001,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21594s, g"
   },
   "C844d87d": {
    "id": "C844d87d",
@@ -54,7 +57,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432319+05:30"
+   "picked_at": "2026-12-27T08:34:40.432319+05:30",
+   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215"
   },
   "Cc82b8cc": {
    "id": "Cc82b8cc",
@@ -67,7 +71,8 @@
    "score": 7.41,
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22694 tokens, model takes 4096 "
   },
   "C7876129": {
    "id": "C7876129",
@@ -81,7 +86,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432314+05:30"
+   "picked_at": "2026-12-27T08:34:40.432314+05:30",
+   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g"
   },
   "C8a13bef": {
    "id": "C8a13bef",
@@ -95,7 +101,8 @@
    "power_cut": false,
    "listed_at": "2026-12-27T07:26:21.268041+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-27T08:34:40.432317+05:30"
+   "picked_at": "2026-12-27T08:34:40.432317+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C5be5a2f": {
    "id": "C5be5a2f",
@@ -181,7 +188,8 @@
    "category": "பொது",
    "score": 6.7,
    "power_cut": false,
-   "listed_at": "2026-12-27T08:33:34.765108+05:30"
+   "listed_at": "2026-12-27T08:33:34.765108+05:30",
+   "refused": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21593s, g"
   },
   "Cf19d8cd": {
    "id": "Cf19d8cd",
@@ -881,7 +889,14 @@
     "C8a13bef",
     "Caca1967",
     "Cd479dc2"
-   ]
+   ],
+   "refused": {
+    "C844d87d": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3-flash-preview 215",
+    "C8a13bef": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Caca1967": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques",
+    "C7876129": "not filed: all free models failed: no free model answered: every model is paused (gemini/gemini-3.6-flash 21597s, g",
+    "Cd479dc2": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~23197 tokens, model takes 4096 "
+   }
   }
  },
  "retry": {},
