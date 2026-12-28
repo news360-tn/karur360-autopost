@@ -1,1 +1,37 @@
-22:48:45 0 held news to fix: []
+05:04:10 1 held news to fix: ['RN-836']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (30s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 (' மத்திய அரசின் ஒவ்வொரு அமைச்சகமும் மேற்கொண்டுள்ள, 10 சீர்தி')
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 shortened at a natural break: 'அண்ணாமலை புதிய கட்சித் தொடக்கம்' -> 'அண்ணாமலை கட்சித் தொடக்கம்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl2 shortened at a natural break: 'அண்ணாமலை புதிய கட்சித் தொடக்கம்' -> 'அண்ணாமலை கட்சித் தொடக்கம்'
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (4 problems)
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slide 3 title longer than 18 characters
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 (' மத்திய அரசின் ஒவ்வொரு அமைச்சகமும் மேற்கொண்டுள்ள, 10 சீர்தி')
+viral: caption - கரூரின் ஜவுளி ஏற்றுமதி ரூ.6,000 கோடி: அண்ணாமலை ஜனவரியில் புதிய கட்சித் தொடக்கம்
+05:05:17 RN-836 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
