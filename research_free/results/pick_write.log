@@ -1,0 +1,47 @@
+writing [N]: ‘முதல்வர் சிவக்குமாரை பொங்கல் விழாவுக்கு அழைப்பதில் விவசாயிக
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (32s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('பல ஆண்டுகளுக்கு முன், காவிரி டெல்டாவில், 35 லட்சம் ஏக்கரில் '); 90 ('அப்போது கர்நாடகாவில், 90 ஆயிரம் ஏக்கரில் சாகுபடி செய்யப்பட்ட'); 25 ('தற்போது, கர்நாடகாவில், 25 லட்சம் ஏக்கர் சாகுபடி நடக்கிறது.'); 10 ('தமிழகத்தில், 10 லட்சம் ஏக்கரை கூட தாண்ட முடியவில்லை.')
+  copied sentences: the caption repeats 14 words in a row of the article - tell the same facts in your own short sentences
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (5s)
+ok gemini/gemini-3.5-flash-lite (1s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 1 gemini/gemini-3.5-flash-lite: 2 -> 0 problems
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (3s)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.6-flash (47s)
+factcheck by gemini/gemini-3.6-flash: 1 problems
+  In reel_script, the word 'இதனால்' incorrectly connects the farmers' regret over inviting the Karnataka CM to the benefit of river interlinking, distorting the meaning of the statement.
+proofread rejected (1 problems)
+  fact-check: In reel_script, the word 'இதனால்' incorrectly connects the farmers' regret over inviting the Karnataka CM to the benefit of river interlinking, distorting the meaning of the statement.
+viral: caption - கரூரில் ஆட்சியரிடம் அய்யாக்கண்ணு மனு: பொங்கல் விழாவுக்கு கர்நாடக முதல்வரை அழைக்க
+ok gemini/gemini-3.6-flash (37s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261228-2040","first":"RN-835"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-regret-inviting-cm-shivakumar-for-pongal/4415738
+candidate filter: collected=1
+to write: 1 Karur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Karur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 0 of 1 stories ({})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min
+filed: 1 Karur district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
