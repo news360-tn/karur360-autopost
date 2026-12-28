@@ -3,15 +3,15 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-regret-inviting-cm-shivakumar-for-pongal/4415738",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/the-answers-of-the-hour/4416021",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/the-answers-o",
   "auto images: 0 of 1 stories ({})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -20,70 +20,66 @@
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
   "ok gemini/gemini-3.6-flash (32s)",
-  "fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing h",
-  "ok gemini/gemini-3.5-flash-lite (5s)",
-  "ok gemini/gemini-3.5-flash-lite (1s)",
-  "fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing h",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "ok gemini/gemini-3.6-flash (47s)",
-  "ok gemini/gemini-3.6-flash (37s)"
+  "ok gemini/gemini-3.1-flash-lite (1s)",
+  "ok gemini/gemini-3.1-flash-lite (1s)",
+  "ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4536, cached 0, cache write 0, out 760)",
+  "ok gemini/gemini-3.1-flash-lite (0s)",
+  "ok gemini/gemini-3.1-flash-lite (3s)",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 3 min",
+  "ok gemini/gemini-3.5-flash (53s)"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூரில் ஆட்சியரிடம் அய்யாக்கண்ணு மனு: பொங்கல் விழாவுக்கு கர்நாடக முதல்வரை அழைக்க விவசாயிகள் வருத்தம்",
-   "english_headline": "Farmers association leader Ayyakannu submits petition at Karur Collectorate over Krishnarayapuram canal issue, expresses regret over inviting Karnataka CM to Pongal fest",
-   "category": "Weather & Agriculture",
-   "location": "Krishnarayapuram, Karur district",
-   "importance": "Medium",
+   "tamil_headline": "கரூரில் ரூ.6,000 கோடியை எட்டிய வீட்டு உபயோக ஜவுளி ஏற்றுமதி: நெசவாளர்களுக்கு பாராட்டு",
+   "english_headline": "Karur district home textile exports reach ₹6,000 crore milestone",
+   "category": "Business & Prices",
+   "location": "Karur district",
+   "importance": "High",
    "scope": "district",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "விவசாயிகள் கோரிக்கை",
-    "loc": "கிருஷ்ணராயபுரம், கரூர்",
-    "hl1": "கரூரில் ஆட்சியரிடம் விவசாயிகள் மனு",
-    "hl2": "சிவக்குமாரை அழைக்க வருத்தம்",
+    "cat": "ஜவுளி ஏற்றுமதி",
+    "loc": "கரூர்",
+    "hl1": "கரூரில் ரூ.6,000 கோடி ஜவுளி ஏற்றுமதி",
+    "hl2": "வீட்டு உபயோக ஜவுளி சாதனை",
     "slides": [
      {
-      "title": "ஆட்சியரிடம் மனு",
+      "title": "ஏற்றுமதி சாதனை",
       "lines": [
-       "<b>கிருஷ்ணராயபுரத்தில்</b> வாய்க்கால் அருகே கழிப்பிடம்",
-       "ஆட்சியர் அலுவலகத்தில் அய்யாக்கண்ணு மனு அளித்தார்"
+       "கரூர் மாவட்ட வீட்டு உபயோக ஜவுளி ஏற்றுமதி",
+       "<b>ரூ.6,000 கோடியை</b> எட்டி சாதனை",
+       "வெளிநாட்டினர் விரும்பி வாங்கும் ஜவுளிகள்"
       ]
      },
      {
-      "title": "விவசாயிகள்",
+      "title": "உலகத் தரம்",
       "lines": [
-       "பொங்கல் விழாவுக்கு கர்நாடக <b>முதல்வர் சிவக்குமாரை</b>",
-       "விவசாயிகளுக்கு இது வருத்தம் அளிப்பதாகத் தகவல்"
+       "கரூர், திருப்பூர், காஞ்சிபுரம் நெசவாளர்கள் தயாரிப்பு",
+       "உலகத் தரம் வாய்ந்த ஜவுளிப் பொருட்கள்",
+       "நெசவாளர்களுக்கு ஊக்கம் அளிக்கக் கோரிக்கை"
       ]
      },
      {
-      "title": "நதிகள் இணைப்பு",
+      "title": "இளைஞர்களுக்கு",
       "lines": [
-       "தென்னிந்திய நதிகளை இணைக்க <b>300 டி.எம்.சி</b> தண்ணீர் தேவை",
-       "<b>30 லட்சம் ஏக்கரில்</b> சாகுபடி செய்ய முடியும் என பேச்சு"
-      ]
-     },
-     {
-      "title": "சாகுபடி நிலவரம்",
-      "lines": [
-       "முன்பு காவிரியாற்றில் <b>35 லட்சம் ஏக்கர்</b> சாகுபடி நடந்தது",
-       "தற்போது தமிழகத்தில் <b>10 லட்சம் ஏக்கர்</b> கூட இல்லை"
+       "மத்திய, மாநில அரசுகள் ஊக்குவிக்க வலியுறுத்தல்",
+       "இளைஞர்கள் ஜவுளி உற்பத்தியில் ஈடுபட வேண்டும்",
+       "மேலும் விவரங்களுக்கு Follow செய்யுங்கள்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கிருஷ்ணராயபுரத்தில் வாய்க்கால் அருகே கழிப்பிடத்தைத் தடுக்கக் கோரி ஆட்சியரிடம் விவசாயிகள் மனு அளித்தனர். தேசிய தென்னிந்திய நதிகள் இணைப்பு விவசாயிகள் சங்கத் தலைவர் அய்யாக்கண்ணு இக்கோரிக்கையை வைத்தார். மதுரை பொங்கல் விழாவுக்கு கர்நாடக முதல்வர் சிவக்குமாரை அழைப்பதற்கு விவசாயிகள் வருத்தம் தெரிவித்தனர். தென்னிந்திய நதிகளை இணைத்தால் 300 டி.எம்.சி தண்ணீர் மூலம் 30 லட்சம் ஏக்கரில் சாகுபடி சாத்தியம் என்றார். முன்பு டெல்டாவில் 35 லட்சம் ஏக்கரில் சாகுபடி நடந்ததாகத் தெரிவித்தார். தற்போது 10 லட்சம் ஏக்கரைத் தாண்டவில்லை என்றார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 கரூரில் ஆட்சியரிடம் விவசாயிகள் மனு: பொங்கல் விழாவுக்கு கர்நாடக முதல்வரை அழைக்க எதிர்ப்பு\n📍 இடம்: ஆட்சியரகம், கரூர் & கிருஷ்ணராயபுரம்\n🗓️ நாள்: 28 டிசம்பர் 2026\n👮 கோரிக்கை: வாய்க்கால் கழிப்பிடத் தடை & தென்னிந்திய நதிகள் இணைப்பு\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் கிருஷ்ணராயபுரத்தில் வாய்க்கால் அருகே கழிப்பிடம் கட்டுவதை நிறுத்தக் கோரி மாவட்ட ஆட்சியரிடம் அய்யாக்கண்ணு மனு அளித்தார். பல ஆண்டுகளுக்கு முன்பு காவிரி டெல்டாவில் 35 லட்சம் ஏக்கரிலும், கர்நாடகத்தில் 90 ஆயிரம் ஏக்கரிலும் சாகுபடி நடந்ததாகவும், தற்போது கர்நாடகத்தில் 25 லட்சம் ஏக்கரில் நடப்பதும், தமிழகத்தில் 10 லட்சம் ஏக்கரைத் தாண்டாத நிலையிலுள்ளதாகவும் அவர் கூறினார். மதுரை பொங்கல் விழாவுக்கு கர்நாடக முதல்வர் சிவக்குமாரை அழைப்பது விவசாயிகளுக்கு வருத்தம் அளிப்பதாகவும், தென்னிந்திய நதிகளை இணைத்தால் 300 டி.எம்.சி தண்ணீர் மூலம் 30 லட்சம் ஏக்கரில் சாகுபடி செய்ய முடியும் எனவும் தெரிவித்தார். துணைத்தலைவர் தட்சிணாமூர்த்தி உடனிருந்தார்.\n\nFarmers leader Ayyakannu submits petition at Karur Collectorate | Karur news\n📍 Krishnarayapuram, Karur | 28 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Krishnarayapuram #KarurNews #கரூர்",
-   "prompts": "A group of male farmers wearing traditional white cotton shirts and veshtis with green sashes submit a paper petition folder across a large wooden desk to an official inside the Karur District Collectorate hall. The official in a formal tucked-in shirt receives the paper document while seated behind a tidy desk. The scene takes place in the spacious, naturally lit interior of the Karur Collectorate building, featuring tiled walls, polished granite flooring, and large window openings. The farmers are photographed from a side-angle from behind, showing their backs and hands handing over the petition, preventing facial recognition. Sunlight streams through broad windows, creating crisp light and gentle shadows. The mood is respectful and serious, captured on a professional 35mm DSLR lens at eye level with vibrant natural tones of white cotton, green sashes, and warm mahogany office furniture clearly detailed in the centre frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA tight detail shot focused on hands placing a plain paper petition document folder onto a dark polished wooden table inside the government office hall. The hands of a farmer wearing a white sleeve and a green folded cloth over the shoulder are placing the folder down, while the hands of a government official in a light-coloured shirt reach forward to accept it. The background shows soft, blurred office elements including a desk organizer and neutral tiled wall. The bright indoor morning light illuminates the paper texture and polished desk surface with crisp clarity and vivid natural tones. Captured using a 35mm lens close up at a slightly high angle, keeping the paper folder and hands perfectly sharp and central in frame, emphasizing the act of grievance submission without displaying any readable text. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide shot of the exterior of the Karur District Collectorate building, showcasing its multi-storey painted architectural facade, shaded porch, and paved front courtyard. In the expansive foreground, a small group of farmers wearing white shirts, veshtis, and green shawls walk together across the courtyard away from the entrance hall towards parked two-wheelers and official cars under broad leafy trees. Bright morning sunlight illuminates the administrative complex under a clear deep-blue sky. The mood is peaceful and calm. Captured on a professional DSLR with a wide 35mm focal length at eye level, placing the government building in the background while the group of farmers is framed centrally from a respectful distance from behind. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/farmers-regret-inviting-cm-shivakumar-for-pongal/4415738",
-   "published": "2026-12-28T19:02:03+05:30",
-   "verification": "DRAFT (gemini/gemini-3.6-flash + repair gemini/gemini-3.5-flash-lite) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3.6-flash + repair gemini/gemini-3.5-flash-lite, 1 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூர் மாவட்டத்தில் வீட்டு உபயோக ஜவுளி ஏற்றுமதி 6,000 கோடி ரூபாயை எட்டியுள்ளது. தமிழகத்தில் கரூர், திருப்பூர் மற்றும் காஞ்சிபுரம் மாவட்ட நெசவாளர்கள் உற்பத்தி செய்யும் ஜவுளிகள் உலகத் தரம் வாய்ந்தவையாக உள்ளன. இந்த ஜவுளிப் பொருட்களை வெளிநாட்டினர் பலரும் விரும்பி வாங்கி வருகின்றனர். சாதனை படைத்துள்ள நெசவாளர்களை மத்திய மற்றும் மாநில அரசுகள் மேலும் ஊக்குவிக்க வேண்டும். இளைஞர்கள் பலரும் ஜவுளி உற்பத்தித் துறையில் ஆர்வத்துடன் ஈடுபட வேண்டும். இது நெசவாளர்களுக்குப் பெரும் ஊக்கத்தை அளிக்கும். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🧵 கரூரில் ரூ.6,000 கோடியை எட்டிய வீட்டு உபயோக ஜவுளி ஏற்றுமதி\n📍 இடம்: கரூர்\n🗓️ நாள்: 29 டிசம்பர் 2026\n\n📰 முழு விவரம்:\nகரூர் மாவட்டத்தின் வீட்டு உபயோக ஜவுளி ஏற்றுமதி 6,000 கோடி ரூபாயை எட்டியுள்ளது. தமிழகத்தில் கரூர், திருப்பூர் மற்றும் காஞ்சிபுரம் மாவட்ட நெசவாளர்கள் உற்பத்தி செய்யும் ஜவுளிப் பொருட்கள் உலகத் தரம் வாய்ந்தவையாகவும், வெளிநாட்டினர் விரும்பி வாங்குவதாகவும் உள்ளன. இத்தகைய நெசவாளர்களை மத்திய, மாநில அரசுகள் மேலும் ஊக்குவிக்க வேண்டும் என்றும், இளைஞர்கள் ஜவுளி உற்பத்தியில் ஈடுபட வேண்டும் என்றும் வலியுறுத்தப்பட்டுள்ளது.\n\nKarur district home textile exports reach 6000 crore rupees | Karur news\n📍 Karur | 29 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #KarurTextiles #BusinessNews #கரூர்",
+   "prompts": "Male and female weavers operate active power loom machines inside a home-textile export unit in Karur as colorful fabric rolls off the machines. The setting is the spacious interior of an export bed-linen factory in Karur district with high ceilings and long rows of weaving equipment. Two male weavers in cotton shirts and veshtis and two female workers in vibrant sarees are seen from behind, guiding woven cotton bed-sheets along the automated lines. Industrial power looms, massive rolls of vivid green, blue, and yellow home textiles, and stacked bales of fabric fill the room. Bright indoor lighting blends with soft morning sunlight streaming through side windows. The mood is rich, vivid, energetic, and industrious, showcasing colourful woven textures. Captured on a professional DSLR, 35mm lens at eye level, centering the weaving line clearly. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up photograph focuses on neatly stacked, folded export-grade cotton bed-sheets and towels inside a Karur textile export warehouse. The scene is set in the storage section of a home-textile unit in Karur district on wooden pallets. A factory worker wearing a simple shirt is visible from behind in the far background organizing inventory. Thick piles of vibrant orange, deep blue, white, and maroon home textiles, woven fabric edges, cardboard shipping boxes, and a hydraulic pallet jack are clearly detailed. Clean, warm interior lighting highlights the woven thread textures and patterns. Saturated, crisp colors create a polished tone reflecting high production quality. Shot on a professional DSLR, 50mm close-up perspective, placing the colorful stacked fabrics prominently in the center. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide photograph captures a Karur home-textile export factory floor showing multiple rows of running power looms producing woven fabrics. The location is a large-scale textile export manufacturing unit in Karur district with wide aisles and industrial skylights. Three weavers in South Indian attire stand at a distance along the central aisle, observing the loom machinery from behind. Multiple rows of steel power looms, overhead yarn spools, vibrant cotton fabric streams, and wooden transport crates fill the vast workspace. Bright morning sun shines through high windows under a clear sky. Colourful, bright daylight emphasizes saffron, teal, and magenta fabric hues with crisp clarity. Shot on a professional DSLR with a 24mm wide-angle lens from a slightly high camera angle, displaying the wide industrial workspace in the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/the-answers-of-the-hour/4416021",
+   "published": "2026-12-28T22:16:03+05:30",
+   "verification": "DRAFT (gemini/gemini-3.1-flash-lite) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 (' மத்திய அரசின் ஒவ்வொரு அமைச்சகமும் மேற்கொண்டுள்ள, 10 சீர்தி')",
+   "note": "free-model draft gemini/gemini-3.1-flash-lite, 1 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
