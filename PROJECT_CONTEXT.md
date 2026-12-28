@@ -92,6 +92,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-28 | `6a2c4a6` | Keep Instagram's last posts of the day for power cuts, new free picture model, poster sticker and date line fixed |
+| 2026-12-28 | `29cc43c` | autofix: corrected held news |
+| 2026-12-28 | `c4ea1fc` | stories shared / Instagram pause |
+| 2026-12-28 | `d41ea82` | stories shared / Instagram pause |
+| 2026-12-28 | `4d6bec9` | stories shared / Instagram pause |
+| 2026-12-28 | `54da725` | powercut: notices written |
 | 2026-12-28 | `cc20558` | 30 news a day: 15-20 reels, the rest posters whose look follows the news |
 | 2026-12-28 | `f5c8a0f` | stories shared / Instagram pause |
 | 2026-12-28 | `b65f94f` | stories shared / Instagram pause |
@@ -116,10 +122,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-28 | `b043c27` | facebook RN-828 |
 | 2026-12-28 | `8887985` | posted RN-828 |
 | 2026-12-28 | `9f23625` | stories shared / Instagram pause |
-| 2026-12-28 | `7cadebc` | powercut: notices written |
-| 2026-12-28 | `b5ea9c6` | stories shared / Instagram pause |
-| 2026-12-28 | `e0fed48` | facebook RN-825 |
-| 2026-12-28 | `d9a2b6c` | posted RN-825 |
-| 2026-12-28 | `f6d22ea` | pick: written and posted |
-| 2026-12-28 | `db99470` | pick: picked news saved |
 <!-- recent-changes:end -->
