@@ -1,49 +1,117 @@
-writing [N]: ராணுவ உதவியோடு கா்நாடக அணைகளில் இருந்து தண்ணீா் திறக்க நடவடி
+writing [N]: கோரைப்புற்களால் இடையூறு இன்று நடக்கிறது கல்விக் கடன் வழங்கும
+writing [N]: நொய்யல் ஆற்றின் கரையில் நாட்டு மரங்களை நட்டுப் பராமரிக்க வேண
+writing [N]: ஆர்ப்பாட்டம் இல்லாத  நிறைவான சங்கீதம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-ok gemini/gemini-3.6-flash (20s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script must tell how the story ENDED, as the article's last lines say ('அய்யாக்கண்ணு வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 46 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('அய்யாக்கண்ணு வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 41 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('அய்யாக்கண்ணு வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-hl2 shortened at a natural break: 'நீர் திறக்க ராணுவ உதவி கோரிக்கை' -> 'நீர் திறக்க உதவி கோரிக்கை'
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4381, cached 0, cache write 0, out 613)
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
-  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (2 problems)
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-viral: caption - கரூரில் விவசாயிகள் மனு: ராணுவ உதவியுடன் கர்நாடக அணைகளில் நீர் திறக்க பொ.அய்யாக்க
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.6-flash (14s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0245","first":"RN-837"}
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.6-flash (44s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  copied sentences: the caption repeats 16 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.5-flash (45s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The headline contains a typo 'கோரைப்புற்களால் இடையூறு' which is unrelated to the article content and seems to be a copy-paste error from the source headline.
+proofread rejected (1 problems)
+  fact-check: The headline contains a typo 'கோரைப்புற்களால் இடையூறு' which is unrelated to the article content and seems to be a copy-paste error from the source headline.
+viral: caption - கரூரில் டிசம்பர் 29 கல்விக் கடன் முகாம்: ஆட்சியர் அலுவலகத்தில் காலை 10 மணி முதல்
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  slide 1 line 2 longer than 60 characters
+viral: caption - பேரூரில் 5-ஆம் ஆண்டு நொய்யல் ஆரத்தி விழா: ஆற்றின் கரைகளில் நாட்டு மரங்கள் நட பேர
+ok gemini/gemini-3.6-flash (52s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 72 ('வயலின் வாசித்த ஸ்ரீனிவாசராவ் தோடி ராகத்தைத் தன் அனுபவமிக்க வ')
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 72 ('வயலின் வாசித்த ஸ்ரீனிவாசராவ் தோடி ராகத்தைத் தன் அனுபவமிக்க வ')
+viral: caption - நங்கநல்லூரில் சங்கீதா சுவாமிநாதனின் இசைக் கச்சேரி: தியாகராஜர் கீர்த்தனைகள் பாடி 
+ok gemini/gemini-3-flash-preview (8s)
+ok gemini/gemini-3-flash-preview (9s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0436","first":"RN-838"}
 posting job started at once
+writing [N]: கரூர் -திருச்சி பைபாஸ் சாலை குகை வழிப்பாதையில் குடிமகன்கள் ந
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0436","first":"RN-839"}
+ok gemini/gemini-3-flash-preview (9s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0436","first":"RN-840"}
+ok gemini/gemini-3-flash-preview (20s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must tell how the story ENDED, as the article's last lines say ('கரூர் -திருச்சி பைபாஸ் சாலை குகை வழிப்பாதையில் குடிமகன்கள் நடமாட்டம் - Dinakaran') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உப்பிடமங்கலம் ('29: கரூர் திருச்சி பைபாஸ் சாலை சீத்தப்பட்டி பிரிவு மேம்பால க')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl1 shortened at a natural break: 'சீத்தப்பட்டி குகைப்பாதையில் மக்கள் அச்சம்' -> 'சீத்தப்பட்டி மக்கள் அச்சம்'
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4649, cached 0, cache write 0, out 1620)
+claude repair 1 anthropic/claude-haiku-5-5: 3 -> 1 problems
+  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (4 problems)
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 26
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('29: கரூர் திருச்சி பைபாஸ் சாலை சீத்தப்பட்டி பிரிவு மேம்பால க')
+viral: caption - சீத்தப்பட்டி குகை வழிப்பாதையில் குடிமகன்கள் அட்டகாசம்: மக்கள் அச்சம்
+ok gemini/gemini-3-flash-preview (10s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261229-0437","first":"RN-841"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/28/ராணுவ-உதவியோடு-கா்நாடக-அணைகளில்-இருந்து-தண்ணீா்-திறக்க-நடவடிக்கை-எடுக்க-வேண்டும்-பொ-அய்யாக்கண்ணு-வலியுறுத்தல்
-candidate filter: collected=1
-to write: 1 Karur district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Karur; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
+manual link added: https://www.dinakaran.com/district/karur-291226-2
+manual link added: https://www.dinakaran.com/district/karur-291226-1
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/28/நொய்யல்-ஆற்றின்-கரையில்-நாட்டு-மரங்களை-நட்டுப்-பராமரிக்க-வேண்டும்-பேரூா்-ஆதீனம்-வலியுறுத்தல்
+manual link added: https://www.dinamani.com/religion/margazhi-urchavam/2026/Dec/28/music-that-is-fulfilling-without-any-clamor
+candidate filter: collected=4
+to write: 4 Karur district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Karur; time left 79 min
+try (N) manual=True: https://www.dinamani.com/religion/margazhi-urchavam/2026/Dec
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+try (N) manual=True: https://www.dinakaran.com/district/karur-291226-1
 auto images: 0 of 1 stories ({})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
-filed: 1 Karur district stories (target 1), reels only
+try (N) manual=True: https://www.dinakaran.com/district/karur-291226-2
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 4}, time left 77 min
+filed: 4 Karur district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":4,"updated":0} 
+stories: 4
