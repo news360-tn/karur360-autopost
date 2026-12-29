@@ -103,6 +103,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `59fd629` | A January date read in December is next year's: job camps and power cuts of January are no longer refused as over |
+| 2026-12-29 | `6184d7f` | autofix: corrected held news |
+| 2026-12-29 | `99edab8` | stories shared / Instagram pause |
+| 2026-12-29 | `4555097` | powercut: notices written |
+| 2026-12-29 | `18ebad4` | stories shared / Instagram pause |
 | 2026-12-29 | `86c0594` | Posters without a news picture get a suiting topic picture instead of the drawn scene (60 pictures, posters only) |
 | 2026-12-29 | `53909ab` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
 | 2026-12-29 | `d34e2a5` | stories shared / Instagram pause |
@@ -128,9 +133,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `f154a70` | stories shared / Instagram pause |
 | 2026-12-29 | `e215be5` | stories shared / Instagram pause |
 | 2026-12-29 | `7fc34b4` | stories shared / Instagram pause |
-| 2026-12-29 | `3546983` | powercut: notices written |
-| 2026-12-29 | `4d31cb9` | stories shared / Instagram pause |
-| 2026-12-29 | `fdaf3db` | stories shared / Instagram pause |
-| 2026-12-29 | `a6fe69e` | stories shared / Instagram pause |
-| 2026-12-29 | `edd5cbf` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
