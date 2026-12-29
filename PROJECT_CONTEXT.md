@@ -106,6 +106,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `3df9a03` | By-election, Prime Minister and court news that names our own town is local news again, not dropped as state-wide |
+| 2026-12-29 | `e3e9668` | stories shared / Instagram pause |
+| 2026-12-29 | `6bb9d01` | stories shared / Instagram pause |
+| 2026-12-29 | `46c8507` | stories shared / Instagram pause |
 | 2026-12-29 | `52c8fd1` | Every post is compared with its source article: right dates for evening uploads, no claim, office, case or other district the article does not give, day words and doubled dates put right, send lines that fit the news |
 | 2026-12-29 | `5a29e25` | stories shared / Instagram pause |
 | 2026-12-29 | `1fed596` | autofix: corrected held news |
@@ -132,8 +136,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `6184d7f` | autofix: corrected held news |
 | 2026-12-29 | `99edab8` | stories shared / Instagram pause |
 | 2026-12-29 | `4555097` | powercut: notices written |
-| 2026-12-29 | `18ebad4` | stories shared / Instagram pause |
-| 2026-12-29 | `86c0594` | Posters without a news picture get a suiting topic picture instead of the drawn scene (60 pictures, posters only) |
-| 2026-12-29 | `53909ab` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
-| 2026-12-29 | `d34e2a5` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
