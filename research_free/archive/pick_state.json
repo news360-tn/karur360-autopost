@@ -40,7 +40,8 @@
    "score": 10.7,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-30T00:33:59.307596+05:30"
+   "listed_at": "2026-12-30T00:33:59.307596+05:30",
+   "picked_at": "2026-12-30T00:36:12.972914+05:30"
   },
   "C5ddbfaf": {
    "id": "C5ddbfaf",
@@ -53,7 +54,8 @@
    "score": 7.3,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-30T00:33:59.307596+05:30"
+   "listed_at": "2026-12-30T00:33:59.307596+05:30",
+   "picked_at": "2026-12-30T00:36:12.972912+05:30"
   },
   "C3f64671": {
    "id": "C3f64671",
@@ -67,7 +69,8 @@
    "power_cut": false,
    "suicide": false,
    "late_listed": true,
-   "listed_at": "2026-12-30T00:33:59.307596+05:30"
+   "listed_at": "2026-12-30T00:33:59.307596+05:30",
+   "picked_at": "2026-12-30T00:36:12.972915+05:30"
   },
   "C6c993a0": {
    "id": "C6c993a0",
@@ -790,8 +793,25 @@
    ],
    "sent": false,
    "deadline": "2026-12-30T01:33:59.307596+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 5 of 3 by insights",
+    "ids": [
+     "C5ddbfaf",
+     "C653d78b",
+     "C3f64671"
+    ],
+    "topics": {
+     "C5ddbfaf": "weather",
+     "C653d78b": "other",
+     "C3f64671": "politics"
+    },
+    "at": "2026-12-30T00:36:12.972902+05:30"
+   },
+   "written": [
+    "C3f64671",
+    "C5ddbfaf",
+    "C653d78b"
+   ]
   }
  },
  "retry": {
