@@ -95,34 +95,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-28 | `6a2c4a6` | Keep Instagram's last posts of the day for power cuts, new free picture model, poster sticker and date line fixed |
-| 2026-12-28 | `29cc43c` | autofix: corrected held news |
-| 2026-12-28 | `c4ea1fc` | stories shared / Instagram pause |
-| 2026-12-28 | `d41ea82` | stories shared / Instagram pause |
-| 2026-12-28 | `4d6bec9` | stories shared / Instagram pause |
-| 2026-12-28 | `54da725` | powercut: notices written |
-| 2026-12-28 | `cc20558` | 30 news a day: 15-20 reels, the rest posters whose look follows the news |
-| 2026-12-28 | `f5c8a0f` | stories shared / Instagram pause |
-| 2026-12-28 | `b65f94f` | stories shared / Instagram pause |
-| 2026-12-28 | `ac17086` | stories shared / Instagram pause |
-| 2026-12-28 | `568f450` | stories shared / Instagram pause |
-| 2026-12-28 | `2b523a1` | stories shared / Instagram pause |
-| 2026-12-28 | `cbed5b2` | stories shared / Instagram pause |
-| 2026-12-28 | `340c325` | powercut: notices written |
-| 2026-12-28 | `c4253f1` | autofix: corrected held news |
-| 2026-12-28 | `90edf3e` | stories shared / Instagram pause |
-| 2026-12-28 | `2cdcff3` | stories shared / Instagram pause |
-| 2026-12-28 | `196535a` | stories shared / Instagram pause |
-| 2026-12-28 | `ba2bec2` | stories shared / Instagram pause |
-| 2026-12-28 | `a052e3a` | stories shared / Instagram pause |
-| 2026-12-28 | `89db8e7` | stories shared / Instagram pause |
-| 2026-12-28 | `1aee8f6` | powercut: notices written |
-| 2026-12-28 | `3a0f66e` | stories shared / Instagram pause |
-| 2026-12-28 | `4b41241` | stories shared / Instagram pause |
-| 2026-12-28 | `48e1e11` | stories shared / Instagram pause |
-| 2026-12-28 | `7883231` | autofix: corrected held news |
-| 2026-12-28 | `ae072a9` | stories shared / Instagram pause |
-| 2026-12-28 | `b043c27` | facebook RN-828 |
-| 2026-12-28 | `8887985` | posted RN-828 |
-| 2026-12-28 | `9f23625` | stories shared / Instagram pause |
+| 2026-12-29 | `66886f3` | Trichy and Karur pilot: news order and crime headlines; skip rate, picture check, fewer paid AI calls |
+| 2026-12-29 | `acf5744` | powercut: notices written |
+| 2026-12-29 | `852b536` | stories shared / Instagram pause |
+| 2026-12-29 | `60dfe7d` | stories shared / Instagram pause |
+| 2026-12-29 | `6e089eb` | autofix: corrected held news |
+| 2026-12-29 | `ce8b617` | facebook RN-843 |
+| 2026-12-29 | `df4aeeb` | posted RN-843 |
+| 2026-12-29 | `eedd6b0` | stories shared / Instagram pause |
+| 2026-12-29 | `9227fac` | stories shared / Instagram pause |
+| 2026-12-29 | `a7318c7` | stories shared / Instagram pause |
+| 2026-12-29 | `ce5f150` | powercut: notices written |
+| 2026-12-29 | `077e889` | stories shared / Instagram pause |
+| 2026-12-29 | `0909298` | stories shared / Instagram pause |
+| 2026-12-29 | `1125285` | stories shared / Instagram pause |
+| 2026-12-29 | `fdab200` | stories shared / Instagram pause |
+| 2026-12-29 | `c7dabd7` | stories shared / Instagram pause |
+| 2026-12-29 | `e4dee2d` | stories shared / Instagram pause |
+| 2026-12-29 | `533a2a5` | powercut: notices written |
+| 2026-12-29 | `c9852c5` | autofix: corrected held news |
+| 2026-12-29 | `bb252d2` | facebook RN-853 |
+| 2026-12-29 | `c992b8e` | posted RN-853 |
+| 2026-12-29 | `93f0519` | stories shared / Instagram pause |
+| 2026-12-29 | `b5b973e` | stories shared / Instagram pause |
+| 2026-12-29 | `fcebd81` | stories shared / Instagram pause |
+| 2026-12-29 | `4172414` | stories shared / Instagram pause |
+| 2026-12-29 | `500c9ba` | stories shared / Instagram pause |
+| 2026-12-29 | `d6ec254` | powercut: notices written |
+| 2026-12-29 | `d126f83` | stories shared / Instagram pause |
+| 2026-12-29 | `eeb6170` | stories shared / Instagram pause |
+| 2026-12-29 | `a7c92ee` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
