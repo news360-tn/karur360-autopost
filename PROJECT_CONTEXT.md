@@ -100,34 +100,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-29 | `39c47df` | One news score learned from all 7 pages, same-name towns of other districts, AI label on the video carousel |
-| 2026-12-29 | `6c575ee` | stories shared / Instagram pause |
-| 2026-12-29 | `d39c9fa` | stories shared / Instagram pause |
-| 2026-12-29 | `6f3e31b` | stories shared / Instagram pause |
-| 2026-12-29 | `a59d85d` | powercut: notices written |
-| 2026-12-29 | `9dfad0e` | stories shared / Instagram pause |
-| 2026-12-29 | `682742c` | stories shared / Instagram pause |
-| 2026-12-29 | `435aafc` | stories shared / Instagram pause |
-| 2026-12-29 | `4f4b3c2` | stories shared / Instagram pause |
-| 2026-12-29 | `49d3c9f` | stories shared / Instagram pause |
-| 2026-12-29 | `f3351b6` | autofix: corrected held news |
-| 2026-12-29 | `8c928b8` | posted RN-857 |
-| 2026-12-29 | `b5e01aa` | stories shared / Instagram pause |
-| 2026-12-29 | `f20e541` | powercut: notices written |
-| 2026-12-29 | `94c4f65` | stories shared / Instagram pause |
-| 2026-12-29 | `a580f55` | stories shared / Instagram pause |
-| 2026-12-29 | `fb9302b` | stories shared / Instagram pause |
-| 2026-12-29 | `f59dc66` | posted RN-852 |
-| 2026-12-29 | `626f139` | stories shared / Instagram pause |
-| 2026-12-29 | `d8b1fa2` | stories shared / Instagram pause |
-| 2026-12-29 | `8a9b944` | stories shared / Instagram pause |
-| 2026-12-29 | `4be7514` | powercut: notices written |
-| 2026-12-29 | `f696a4f` | stories shared / Instagram pause |
-| 2026-12-29 | `fb175e7` | stories shared / Instagram pause |
-| 2026-12-29 | `a3ad335` | autofix: corrected held news |
-| 2026-12-29 | `a7421e7` | stories shared / Instagram pause |
-| 2026-12-29 | `250d381` | stories shared / Instagram pause |
-| 2026-12-29 | `54829e9` | stories shared / Instagram pause |
-| 2026-12-29 | `86d7086` | stories shared / Instagram pause |
-| 2026-12-29 | `cbbbb5d` | powercut: notices written |
+| 2026-12-29 | `2de027b` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
+| 2026-12-29 | `8ca2320` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
+| 2026-12-29 | `74cc519` | Pictures: NVIDIA prompt cut to 800 characters, one timeout or a too-long prompt no longer switches the model off, plainer second try after its content filter |
+| 2026-12-29 | `f152177` | stories shared / Instagram pause |
+| 2026-12-29 | `1118fe1` | stories shared / Instagram pause |
+| 2026-12-29 | `f8b8104` | powercut: notices written |
+| 2026-12-29 | `3890db5` | stories shared / Instagram pause |
+| 2026-12-29 | `364669c` | stories shared / Instagram pause |
+| 2026-12-29 | `a8f03db` | autofix: corrected held news |
+| 2026-12-29 | `6fb92b1` | stories shared / Instagram pause |
+| 2026-12-29 | `cbf654f` | stories shared / Instagram pause |
+| 2026-12-29 | `d519a23` | stories shared / Instagram pause |
+| 2026-12-29 | `1cfebe3` | stories shared / Instagram pause |
+| 2026-12-29 | `da45405` | powercut: notices written |
+| 2026-12-29 | `f19609e` | stories shared / Instagram pause |
+| 2026-12-29 | `e03f685` | stories shared / Instagram pause |
+| 2026-12-29 | `2fc7bcb` | stories shared / Instagram pause |
+| 2026-12-29 | `77b577f` | stories shared / Instagram pause |
+| 2026-12-29 | `4d8c0d0` | stories shared / Instagram pause |
+| 2026-12-29 | `d6a6079` | autofix: corrected held news |
+| 2026-12-29 | `e2eac86` | stories shared / Instagram pause |
+| 2026-12-29 | `de44895` | powercut: notices written |
+| 2026-12-29 | `3e785bf` | stories shared / Instagram pause |
+| 2026-12-29 | `ad0bd2c` | stories shared / Instagram pause |
+| 2026-12-29 | `0803a4d` | stories shared / Instagram pause |
+| 2026-12-29 | `cfa301a` | stories shared / Instagram pause |
+| 2026-12-29 | `9b0c726` | stories shared / Instagram pause |
+| 2026-12-29 | `9dfc434` | stories shared / Instagram pause |
+| 2026-12-29 | `f5eaa2c` | powercut: notices written |
+| 2026-12-29 | `a9d23f1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
