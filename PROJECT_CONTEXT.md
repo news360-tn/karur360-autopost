@@ -103,6 +103,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `6a4759f` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
+| 2026-12-29 | `f8132ed` | stories shared / Instagram pause |
+| 2026-12-29 | `f838f19` | stories shared / Instagram pause |
+| 2026-12-29 | `ae760d7` | powercut: notices written |
 | 2026-12-29 | `5a0c157` | stories shared / Instagram pause |
 | 2026-12-29 | `1076435` | Poster design test: the drawing needs a browser, the test job has none |
 | 2026-12-29 | `917d9f3` | Posters: every news gets its own design - colours by subject, layout by kind of news and amount of text, never the look of the page's last posters; a name's initial stays with the name; a verb is not said twice |
@@ -129,8 +133,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `c404247` | pick: picked news saved |
 | 2026-12-29 | `795dbe9` | pick: list sent |
 | 2026-12-29 | `8614917` | stories shared / Instagram pause |
-| 2026-12-29 | `333495e` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
-| 2026-12-29 | `af69913` | stories shared / Instagram pause |
-| 2026-12-29 | `13a238c` | powercut: daily report |
-| 2026-12-29 | `8b00418` | powercut: notices written |
 <!-- recent-changes:end -->
