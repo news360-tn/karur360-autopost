@@ -102,6 +102,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `71f9975` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
+| 2026-12-29 | `c404247` | pick: picked news saved |
+| 2026-12-29 | `795dbe9` | pick: list sent |
+| 2026-12-29 | `8614917` | stories shared / Instagram pause |
 | 2026-12-29 | `333495e` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
 | 2026-12-29 | `af69913` | stories shared / Instagram pause |
 | 2026-12-29 | `13a238c` | powercut: daily report |
@@ -128,8 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `17a2470` | stories shared / Instagram pause |
 | 2026-12-29 | `840fa6d` | stories shared / Instagram pause |
 | 2026-12-29 | `695a108` | stories shared / Instagram pause |
-| 2026-12-29 | `8beb50b` | powercut: notices written |
-| 2026-12-29 | `0dab446` | stories shared / Instagram pause |
-| 2026-12-29 | `2de027b` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
-| 2026-12-29 | `8ca2320` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
 <!-- recent-changes:end -->
