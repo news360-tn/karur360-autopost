@@ -1,32 +1,45 @@
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-image match: False The image shows a woman standing in front of an Erode District Collectorate building holding a paper, but it only depict
-09:58:24 picture does not match the news, generating again: RN-851 1
-image match: False The image shows a woman standing in front of a building with a sign, but it does not depict the specific event of a moth
-09:58:29 picture does not match the news, generating again: RN-851 1
-09:58:33 automatic images queued: RN-851 1
-09:58:37 SKIP RN-836 held: location is only the district - the town from the article is missing
+image match: True The image shows an organized distribution of blankets outdoors in an urban area, aligning with a community service event
+10:02:39 automatic images queued: RN-852 1
+image match: False The sign says 'SARLAL TO REPATE', which is gibberish, and the people shown are not part of a specific news event related
+10:02:51 picture does not match the news, generating again: RN-855 1
+image match: False The image shows a crowd of people in front of a building with text that reads 'WARLL N RIBCATE; Pabiaurt Job Collectorat
+10:02:56 picture does not match the news, generating again: RN-855 1
+10:03:01 automatic images queued: RN-855 1
+opening check: th_water_1.jpg 78, th_water_3.jpg 40, th_water_4.jpg 88, th_water_2.jpg 82
+10:03:08 automatic images queued: RN-856 1
+10:03:12 SKIP RN-836 held: location is only the district - the town from the article is missing
 ::warning title=Held from posting RN-836::held: location is only the district - the town from the article is missing
-09:58:37 SKIP RN-839 not this district's news (its place is in another district: பேரூர், கோவை)
-09:58:37 SKIP RN-840 not this district's news (its place is in another district: 🎶 நங்கநல்லூரில் சங்கீதா சுவாமிநாதனின் கர்நாடக இசைக)
-09:58:37 SKIP RN-848 not this district's news (the headline names another district / town)
-09:58:37 SKIP RN-851 not this district's news (the headline names another district / town)
-09:58:37 story catch-up off (test run or post_stories false)
-09:58:37 Facebook catch-up karur: RN-847 still waits (less than 60 min since the last Facebook post (urgent news waits this long too))
-09:58:39   youtube upload: karur: waits (less than 90 min since the last upload)
-09:58:39 8 stories in the queue, ready to post: 3
-09:58:39   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'karur_link', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
-09:58:39    RN-836 review= 'Auto' images= 97 spec= 652 pages= ['karur'] links= '' '' age_h= 9.3 ready= False set_started= True
-09:58:39    RN-839 review= 'Auto' images= 97 spec= 758 pages= ['karur'] links= '' '' age_h= 5.4 ready= False set_started= True
-09:58:39    RN-840 review= 'Auto' images= 97 spec= 752 pages= ['karur'] links= '' '' age_h= 5.4 ready= False set_started= True
-09:58:39    RN-843 review= 'Auto' images= 289 spec= 672 pages= ['karur'] links= '' '' age_h= 1.3 ready= True set_started= True
-09:58:39    RN-846 review= 'Auto' images= 289 spec= 665 pages= ['karur'] links= '' '' age_h= 1.3 ready= True set_started= True
-09:58:39    RN-848 review= 'Auto' images= 289 spec= 631 pages= ['karur'] links= '' '' age_h= 1.3 ready= False set_started= True
-09:58:39    RN-850 review= 'Auto' images= 97 spec= 634 pages= ['karur'] links= '' '' age_h= 0.0 ready= True set_started= True
-09:58:39    RN-851 review= 'Auto' images= 97 spec= 674 pages= ['karur'] links= '' '' age_h= 0.0 ready= False set_started= True
-09:58:40 publishing quota karur: 24/50
-09:58:41 instagram duplicate check karur: 50 recent posts read
-09:58:41    RN-846 skipped: already on Instagram ['karur']
-09:58:41    RN-843 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
-09:58:41    RN-850 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
-09:58:41 nothing new to post now - the ready news is already on Instagram or waits for a limit
+10:03:12 SKIP RN-839 not this district's news (its place is in another district: பேரூர், கோவை)
+10:03:12 SKIP RN-840 not this district's news (its place is in another district: 🎶 நங்கநல்லூரில் சங்கீதா சுவாமிநாதனின் கர்நாடக இசைக)
+10:03:12 SKIP RN-848 not this district's news (the headline names another district / town)
+10:03:13 SKIP RN-851 not this district's news (the headline names another district / town)
+10:03:13 SKIP RN-855 held: location is only the district - the town from the article is missing
+::warning title=Held from posting RN-855::held: location is only the district - the town from the article is missing
+10:03:13 story catch-up off (test run or post_stories false)
+10:03:13 Facebook catch-up karur: RN-847 still waits (less than 60 min since the last Facebook post (urgent news waits this long too))
+10:03:14   youtube upload: karur: waits (less than 90 min since the last upload)
+10:03:14 13 stories in the queue, ready to post: 7
+10:03:14   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'karur_link', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
+10:03:14    RN-836 review= 'Auto' images= 97 spec= 652 pages= ['karur'] links= '' '' age_h= 9.4 ready= False set_started= True
+10:03:14    RN-839 review= 'Auto' images= 97 spec= 758 pages= ['karur'] links= '' '' age_h= 5.5 ready= False set_started= True
+10:03:14    RN-840 review= 'Auto' images= 97 spec= 752 pages= ['karur'] links= '' '' age_h= 5.5 ready= False set_started= True
+10:03:14    RN-843 review= 'Auto' images= 289 spec= 672 pages= ['karur'] links= '' '' age_h= 1.4 ready= True set_started= True
+10:03:14    RN-846 review= 'Auto' images= 289 spec= 665 pages= ['karur'] links= '' '' age_h= 1.4 ready= True set_started= True
+10:03:14    RN-848 review= 'Auto' images= 289 spec= 631 pages= ['karur'] links= '' '' age_h= 1.3 ready= False set_started= True
+10:03:14    RN-850 review= 'Auto' images= 97 spec= 634 pages= ['karur'] links= '' '' age_h= 0.1 ready= True set_started= True
+10:03:14    RN-851 review= 'Auto' images= 97 spec= 674 pages= ['karur'] links= '' '' age_h= 0.1 ready= False set_started= True
+10:03:14    RN-852 review= 'Auto' images= 97 spec= 556 pages= ['karur'] links= '' '' age_h= 0.1 ready= True set_started= True
+10:03:14    RN-853 review= 'Auto' images= 289 spec= 729 pages= ['karur'] links= '' '' age_h= 0.1 ready= True set_started= True
+10:03:14    RN-854 review= 'Auto' images= 289 spec= 556 pages= ['karur'] links= '' '' age_h= 0.1 ready= True set_started= True
+10:03:14    RN-855 review= 'Auto' images= 97 spec= 628 pages= ['karur'] links= '' '' age_h= 0.1 ready= False set_started= True
+10:03:14    RN-856 review= 'Auto' images= 97 spec= 642 pages= ['karur'] links= '' '' age_h= 0.0 ready= True set_started= True
+10:03:15 publishing quota karur: 24/50
+10:03:17 instagram duplicate check karur: 50 recent posts read
+10:03:17    RN-853 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
+10:03:17    RN-846 skipped: already on Instagram ['karur']
+10:03:17    RN-843 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
+10:03:17    RN-856 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
+10:03:17    RN-852 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
+10:03:17    RN-850 waits: time shape: 2 news already went out in the last hour (09:00-12:00 IST: at most 2 an hour) - it waits
