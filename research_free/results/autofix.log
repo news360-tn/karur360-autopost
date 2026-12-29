@@ -1,4 +1,4 @@
-10:10:07 1 held news to fix: ['RN-855']
+10:29:01 1 held news to fix: ['RN-855']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -16,7 +16,7 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (4s)
+ok gemini/gemini-3.1-flash-lite (2s)
 attempt 1 gemini/gemini-3.1-flash-lite: 6 problems
   reel_script has English words (gov, httpe, in, tnrd) - the voice cannot read them; write them in Tamil letters
   hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
@@ -24,69 +24,19 @@ attempt 1 gemini/gemini-3.1-flash-lite: 6 problems
   source/outlet name or link appears: http
   slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
   known issue english_in_voice: voice script has English words the voice skips (gov, httpe, in, tnrd) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (1s)
 hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
+repair 1 gemini/gemini-3.1-flash-lite: 6 -> 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (3s)
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The article does not specify a time limit of 'evening' (மாலைக்குள்) for the application correction, only that today is the last day.
-  The article provides the website as 'httpe//tnrd.to.gov.in', while the draft uses a different URL format.
-repair 1 gemini/gemini-3.1-flash-lite: 6 -> 2 problems
-  fact-check: The article does not specify a time limit of 'evening' (மாலைக்குள்) for the application correction, only that today is the last day.
-  fact-check: The article provides the website as 'httpe//tnrd.to.gov.in', while the draft uses a different URL format.
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 4 problems
-  reel_script has English words (gov, httpe, in, tnrd) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  source/outlet name or link appears: http
-  known issue english_in_voice: voice script has English words the voice skips (gov, httpe, in, tnrd) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
-attempt 2 gemini/gemini-3.1-flash-lite: 5 problems
-  reel_script has English words (gov, httpe, in, tnrd) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  source/outlet name or link appears: http
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue english_in_voice: voice script has English words the voice skips (gov, httpe, in, tnrd) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The website URL provided in the reel_script (tnrd.to.gov.in) is incorrect; the article specifies (tnrd.tn.gov.in) though it contains a typo in the source text, the draft's version is not the one provided.
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
-  fact-check: The website URL provided in the reel_script (tnrd.to.gov.in) is incorrect; the article specifies (tnrd.tn.gov.in) though it contains a typo in the source text, the draft's version is not the one provided.
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 4 problems
-  reel_script has English words (gov, httpe, in, tnrd) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  source/outlet name or link appears: http
-  known issue english_in_voice: voice script has English words the voice skips (gov, httpe, in, tnrd) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
-attempt 3 gemini/gemini-3.1-flash-lite: 5 problems
-  reel_script has English words (gov, httpe, in, tn) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  source/outlet name or link appears: http
-  known issue english_in_voice: voice script has English words the voice skips (gov, httpe, in, tn) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The reel_script and caption mention a deadline of 'evening' (மாலைக்குள்) for the corrections, which is not mentioned in the article.
-  The article provides the URL 'httpe//tnrd.to.gov.in', but the draft does not include this specific URL in the reel_script or caption.
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
-  fact-check: The reel_script and caption mention a deadline of 'evening' (மாலைக்குள்) for the corrections, which is not mentioned in the article.
-  fact-check: The article provides the URL 'httpe//tnrd.to.gov.in', but the draft does not include this specific URL in the reel_script or caption.
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: 'திருத்தம் செய்ய டிசம்பர் 29 கடைசி' -> 'திருத்தம் செய்ய 29 கடைசி'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 4 problems
-  reel_script has English words (gov, httpe, in, tnrd) - the voice cannot read them; write them in Tamil letters
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  source/outlet name or link appears: http
-  known issue english_in_voice: voice script has English words the voice skips (gov, httpe, in, tnrd) - rewrite so it does not happen again
-ok gemini/gemini-3.1-flash-lite (1s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: voice send line, caption - கரூர் ஊராட்சி செயலாளர் பணி: விண்ணப்பத்தில் திருத்தம் செய்ய இன்று (டிசம்பர் 29) க
-viral: caption - கரூர் ஊராட்சி செயலாளர் பணி: விண்ணப்பத்தில் திருத்தம் செய்ய இன்று (டிசம்பர் 29) க
-10:11:13 RN-855 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (3s)
+proofread rejected (1 problems)
+  slide 1 title longer than 18 characters
+viral: voice send line, caption - கரூர் ஊராட்சி செயலாளர் பணி: விண்ணப்பத்தில் திருத்தம் செய்ய டிசம்பர் 29 கடைசி நாள
+viral: caption - கரூர் ஊராட்சி செயலாளர் பணி: விண்ணப்பத்தில் திருத்தம் செய்ய டிசம்பர் 29 கடைசி நாள
+10:31:26 RN-855 FIXED - posts with the corrected text: கரூர் ஊராட்சி செயலாளர் பணி: விண்ணப்பத்தில் திருத்தம் செய்ய டிசம்பர் 29 கடைசி நாள
