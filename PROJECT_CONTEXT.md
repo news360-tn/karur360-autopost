@@ -106,6 +106,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `7bebc6c` | A readers' question and answer column is not news, and news about something sent to or from another state stays with the place it happened |
+| 2026-12-29 | `283c70c` | stories shared / Instagram pause |
+| 2026-12-29 | `91344fa` | stories shared / Instagram pause |
+| 2026-12-29 | `f9bfd1b` | posted RN-862 |
+| 2026-12-29 | `84f12f8` | pick: written and posted |
+| 2026-12-29 | `97dbc93` | pick: picked news saved |
+| 2026-12-29 | `c005e18` | stories shared / Instagram pause |
+| 2026-12-29 | `901d215` | pick: picked news saved |
+| 2026-12-29 | `57212da` | pick: list sent |
+| 2026-12-29 | `23a4fcc` | stories shared / Instagram pause |
+| 2026-12-29 | `a4f24c9` | stories shared / Instagram pause |
+| 2026-12-29 | `5686296` | stories shared / Instagram pause |
 | 2026-12-30 | `da224e4` | A place the paper prints in short (ப.வேலூர், கோவை) is the same place as its full name, and a story held for it is judged again |
 | 2026-12-29 | `57e856a` | stories shared / Instagram pause |
 | 2026-12-29 | `799cab1` | stories shared / Instagram pause |
@@ -124,16 +136,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `e425c47` | stories shared / Instagram pause |
 | 2026-12-29 | `4aa2f83` | stories shared / Instagram pause |
 | 2026-12-29 | `645bbc5` | stories shared / Instagram pause |
-| 2026-12-29 | `3df9a03` | By-election, Prime Minister and court news that names our own town is local news again, not dropped as state-wide |
-| 2026-12-29 | `e3e9668` | stories shared / Instagram pause |
-| 2026-12-29 | `6bb9d01` | stories shared / Instagram pause |
-| 2026-12-29 | `46c8507` | stories shared / Instagram pause |
-| 2026-12-29 | `52c8fd1` | Every post is compared with its source article: right dates for evening uploads, no claim, office, case or other district the article does not give, day words and doubled dates put right, send lines that fit the news |
-| 2026-12-29 | `5a29e25` | stories shared / Instagram pause |
-| 2026-12-29 | `1fed596` | autofix: corrected held news |
-| 2026-12-29 | `cdde986` | stories shared / Instagram pause |
-| 2026-12-29 | `f9363a6` | stories shared / Instagram pause |
-| 2026-12-29 | `bdcab72` | An event in another district is not ours because somebody's home is here; star lists and photo stories are not written, a person's name is not a town |
-| 2026-12-29 | `4ca6008` | stories shared / Instagram pause |
-| 2026-12-29 | `23d3ffe` | autofix: corrected held news |
 <!-- recent-changes:end -->
