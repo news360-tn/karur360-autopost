@@ -3,157 +3,91 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamani.com/religion/margazhi-urchavam/2026/Dec/28/ஆர்ப்பாட்டம்-இல்லாத-நிறைவான-சங்கீதம்",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/christmas-games-for-boys-and-girls/4416172",
-  "candidate filter: collected=2",
-  "to write: 2 Karur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "candidates waiting: 2 Karur; time left 79 min",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu",
-  "try (N) manual=True: https://www.dinamani.com/religion/margazhi-urchavam/2026/Dec",
-  "auto images: 0 of 1 stories ({})",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/constable-gets-life-term-for-killing-woman-labourer/4416852",
+  "candidate filter: collected=1",
+  "to write: 1 Karur district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Karur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/constable-get",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 0 of 1 stories ({})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
-  "filed: 2 Karur district stories (target 2), reels only",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min",
+  "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (12s)",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "ok gemini/gemini-3.1-flash-lite (1s)",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "ok gemini/gemini-3.6-flash (39s)",
+  "ok gemini/gemini-3.1-flash-lite (2s)",
   "ok gemini/gemini-3.1-flash-lite (0s)",
-  "ok gemini/gemini-3.1-flash-lite (2s)",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "ok gemini/gemini-3-flash-preview (14s)",
-  "ok gemini/gemini-3.1-flash-lite (1s)",
-  "ok gemini/gemini-3.1-flash-lite (1s)",
-  "ok gemini/gemini-3.1-flash-lite (2s)",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "switching away from gemini/gemini-3-flash-preview for 3 min",
-  "ok gemini/gemini-3.1-flash-lite (1s)",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "switching away from gemini/gemini-3-flash-preview for 3 min",
-  "ok gemini/gemini-3.1-flash-lite (2s)"
+  "fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing h",
+  "fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing h",
+  "ok groq/openai/gpt-oss-120b (4s)",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok gemini/gemini-3.6-flash (43s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite"
  ],
  "stories": [
   {
-   "tamil_headline": "அரவக்குறிச்சியில் கிறிஸ்துமஸ் விளையாட்டுப் போட்டிகள்: 45 பிரிவுகளில் மக்கள் பங்கேற்பு",
-   "english_headline": "Christmas and New Year sports competitions held in Aravakurichi; 100+ children participate in cultural events",
-   "category": "Temples & Events",
-   "location": "Aravakurichi town, Karur district",
+   "tamil_headline": "திருச்சி பெண் தொழிலாளி கொலை வழக்கு: காவலாளி குழந்தைவேலுக்கு ஆயுள் தண்டனை",
+   "english_headline": "Kulithalai woman murder case: Security guard Kulandhaivel sentenced to life imprisonment by Trichy court",
+   "category": "Crime & Safety",
+   "location": "உறையூர், திருச்சி",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "கிறிஸ்துமஸ் விழா",
-    "loc": "அரவக்குறிச்சி",
-    "hl1": "அரவக்குறிச்சியில் கிறிஸ்துமஸ் விளையாட்டு",
-    "hl2": "45 போட்டிகள்: பரிசுகள்",
+    "cat": "நீதிமன்றத் தீர்ப்பு",
+    "loc": "உறையூர், திருச்சி",
+    "hl1": "திருச்சி பெண் கொலை: ஆயுள் தண்டனை",
+    "hl2": "திருச்சி நீதிமன்றம் உத்தரவு",
     "slides": [
      {
-      "title": "எங்கு நடந்தது?",
+      "title": "என்ன வழக்கு?",
       "lines": [
-       "அரவக்குறிச்சி <b>வடக்கு தெருவில்</b> விளையாட்டுப் போட்டிகள்",
-       "கிறிஸ்துமஸ் மற்றும் புத்தாண்டை முன்னிட்டு ஏற்பாடு",
-       "அனைத்து சமூக மக்களும் ஆர்வத்துடன் பங்கேற்பு"
+       "குளித்தலையைச் சேர்ந்த அங்கம்மாள் கொலை வழக்கு",
+       "2022 பிப்ரவரி 10ல் திருச்சி உறையூரில் சம்பவம்",
+       "கட்டுமான நிறுவனக் கிடங்கில் கொலை செய்யப்பட்டு கிடந்தார்"
       ]
      },
      {
-      "title": "யார் பங்கேற்பு?",
+      "title": "போலீஸ் விசாரணை",
       "lines": [
-       "குழந்தைகள் முதல் பெரியவர்கள் வரை <b>45 போட்டிகள்</b>",
-       "வெற்றி பெற்றவர்களுக்குப் பரிசுகள் வழங்கப்பட்டன",
-       "ஒற்றுமையை வலியுறுத்தும் வகையில் நிகழ்ச்சி"
+       "உறையூர் போலீசார் வழக்குப்பதிவு செய்து விசாரணை",
+       "கடலூரைச் சேர்ந்த காவலாளி குழந்தைவேல் கைது",
+       "தகராறு காரணமாக கொலை செய்தது அம்பலம்"
       ]
      },
      {
-      "title": "கலை நிகழ்ச்சிகள்",
+      "title": "ஆயுள் தண்டனை",
       "lines": [
-       "<b>சி.எஸ்.ஐ. தோமா ஆலய</b> வளாகத்தில் கலை நிகழ்ச்சிகள்",
-       "<b>100-க்கும் மேற்பட்ட</b> சிறுவர், சிறுமியர் பங்கேற்பு",
-       "கிறிஸ்தவ பாடல்களுக்கு நடனமாடி மகிழ்ந்தனர்"
+       "திருச்சி மகிளா நீதிமன்றத்தில் வழக்கு விசாரணை",
+       "நீதிபதி சண்முகப்பிரியா தீர்ப்பு",
+       "குழந்தைவேலுக்கு ஆயுள் தண்டனை விதித்து உத்தரவு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அரவக்குறிச்சியில் கிறிஸ்துமஸ் மற்றும் புத்தாண்டை முன்னிட்டு 45 விளையாட்டுப் போட்டிகள் நடத்தப்பட்டன. அரவக்குறிச்சி வடக்கு தெருவில் நடைபெற்ற இந்தப் போட்டிகளில், கிறிஸ்தவர்கள் மட்டுமின்றி அனைத்து சமூக மக்களும் ஆர்வத்துடன் கலந்து கொண்டனர். குழந்தைகள் முதல் பெரியவர்கள் வரை பல்வேறு பிரிவுகளில் போட்டிகள் நடத்தப்பட்டு பரிசுகள் வழங்கப்பட்டன. இதேபோல், அரவக்குறிச்சி சி.எஸ்.ஐ. தோமா ஆலய வளாகத்தில் சிறுவர், சிறுமியருக்கான கலை நிகழ்ச்சிகள் நடைபெற்றன. இதில் 100-க்கும் மேற்பட்ட சிறுவர், சிறுமியர் கிறிஸ்தவ பாடல்களுக்கு நடனமாடி மகிழ்ந்தனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🎄 அரவக்குறிச்சியில் கிறிஸ்துமஸ் விளையாட்டுப் போட்டிகள்: 45 பிரிவுகளில் மக்கள் பங்கேற்பு\n📌 அரவக்குறிச்சியில் கிறிஸ்துமஸ் மற்றும் புத்தாண்டை முன்னிட்டு விளையாட்டுப் போட்டிகள் மற்றும் கலை நிகழ்ச்சிகள் உற்சாகமாக நடைபெற்றன.\n📍 இடம்: வடக்கு தெரு மற்றும் சி.எஸ்.ஐ. தோமா ஆலயம், அரவக்குறிச்சி\n🗓️ நாள்: 29 டிசம்பர் 2026\n\n📰 முழு விவரம்:\nஅரவக்குறிச்சி வடக்கு தெருவில் கிறிஸ்துமஸ் மற்றும் புத்தாண்டு விழாவை முன்னிட்டு விளையாட்டுப் போட்டிகள் நடத்தப்பட்டன. இதில் கிறிஸ்தவர்கள் மட்டுமின்றி அனைத்து சமூக மக்களும் சகோதரத்துவத்துடன் பங்கேற்றனர். குழந்தைகள் முதல் பெரியவர்கள் வரை அனைவருக்கும் 45 வகையான போட்டிகள் நடத்தப்பட்டு பரிசுகள் வழங்கப்பட்டன.\n\nதொடர்ந்து, அரவக்குறிச்சி சி.எஸ்.ஐ. தோமா ஆலய வளாகத்தில் சிறுவர், சிறுமியருக்கான கலை நிகழ்ச்சிகள் நடைபெற்றன. இதில் 100-க்கும் மேற்பட்ட சிறுவர், சிறுமியர் கலந்துகொண்டு கிறிஸ்தவ பாடல்களுக்கு நடனமாடி தங்களது திறமைகளை வெளிப்படுத்தினர்.\n🏆 நிகழ்வு: 45 விளையாட்டுப் போட்டிகள் மற்றும் கலை நிகழ்ச்சிகள்\nAravakurichi Christmas and New Year sports and cultural events | Karur news\n📍 Aravakurichi, Karur | 29 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Aravakurichi #Christmas2026 #KarurNews",
-   "prompts": "A wide-angle shot captures a group of children in colourful festive clothing dancing on a stage within the CSI St. Thomas Church premises in Aravakurichi. The scene is filled with vibrant decorations and the architectural backdrop of the church. Over 100 children are seen from behind or in motion, participating in the cultural event. The lighting is bright and warm, reflecting a joyful, celebratory mood. The frame is captured with a professional DSLR at eye level, ensuring the stage is the central focus. The image features vivid, natural colours of the children's outfits and the church walls, with crisp details throughout the scene. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail shot focuses on a collection of trophies and prizes neatly arranged on a wooden table, waiting to be awarded to the winners of the 45 sports competitions held in Aravakurichi. The background is slightly blurred, showing the festive atmosphere of the North Street event with people gathered in the distance. The shot highlights the metallic shine of the trophies and the colourful ribbons attached to them. The lighting is soft and clear, emphasizing the celebratory nature of the event. The frame is a clean, simple composition, capturing the essence of the competition without showing any readable text or specific branding. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot from a different angle shows the outdoor sports competition area on North Street in Aravakurichi, with participants of various ages engaged in activities. The scene includes local residents from all communities standing in groups, seen from behind or at a distance. The background features the typical streetscape of Aravakurichi with traditional houses and green trees. The lighting is bright, natural daylight, creating a lively and community-focused atmosphere. The image is captured with a 35mm lens, providing a high dynamic range and vivid, rich colours that highlight the festive spirit of the Christmas and New Year celebrations. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/christmas-games-for-boys-and-girls/4416172",
-   "published": "2026-12-29T05:48:00+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview + repair gemini/gemini-3.1-flash-lite) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3-flash-preview + repair gemini/gemini-3.1-flash-lite, 1 attempt(s), 0 validator problem(s)",
+   "reel_script": "திருச்சியில் பெண் தொழிலாளி கொலை வழக்கில் காவலாளிக்கு ஆயுள் தண்டனை விதிக்கப்பட்டது. கரூர் மாவட்டம் குளித்தலையைச் சேர்ந்த அங்கம்மாள், திருச்சி உறையூர் கட்டுமானக் கிடங்கில் வேலை பார்த்தார். 2022 பிப்ரவரி 10ஆம் தேதி அங்கம்மாள் கொலை செய்யப்பட்டு கிடந்தார். காவலாளி கடலூர் குழந்தைவேல் தகராறில் கொலை செய்தது விசாரணையில் தெரிந்தது. இதையடுத்து உறையூர் போலீசார் குழந்தைவேலை கைது செய்தனர். திருச்சி மகிளா நீதிமன்ற நீதிபதி சண்முகப்பிரியா தீர்ப்பளித்தார். குழந்தைவேலுக்கு ஆயுள் தண்டனை விதித்து உத்தரவிட்டார். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚖️ திருச்சி பெண் தொழிலாளி கொலை வழக்கு: காவலாளிக்கு ஆயுள் தண்டனை\n📍 இடம்: உறையூர், திருச்சி\n🗓️ நாள்: 28 டிசம்பர் 2026\n👮 நடவடிக்கை: குற்றவாளிக்கு ஆயுள் தண்டனை\n\n📰 முழு விவரம்:\nகரூர் மாவட்டம் குளித்தலையைச் சேர்ந்த அங்கம்மாள், திருச்சி உறையூரில் உள்ள தனியார் கட்டுமான நிறுவன கிடங்கில் வேலை பார்த்து வந்தார். 2022 பிப்ரவரி 10 அன்று அங்கம்மாள் கிடங்கில் கொலை செய்யப்பட்டு கிடந்தார்.\n\nஉறையூர் போலீசார் நடத்திய விசாரணையில், அதே கிடங்கில் காவலாளியாக வேலை பார்த்த கடலூரைச் சேர்ந்த குழந்தைவேல் தகராறு காரணமாக அங்கம்மாளை கொலை செய்தது தெரியவந்தது. இதையடுத்து போலீசார் குழந்தைவேலை கைது செய்தனர்.\nஇந்த வழக்கு விசாரணை திருச்சி மகிளா நீதிமன்றத்தில் நடந்தது. வழக்கை விசாரித்த நீதிபதி சண்முகப்பிரியா, அங்கம்மாளை கொலை செய்த குழந்தைவேலுக்கு ஆயுள் தண்டனை விதித்து உத்தரவிட்டார்.\nTrichy woman murder case: Security guard sentenced to life imprisonment in Trichy | Karur news\n📍 Urayur, Trichy | 28 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Kulithalai #KarurNews #கரூர்",
+   "prompts": "A white Tamil Nadu police jeep stands parked near the shaded entrance verandah of the court building following a high-profile murder case verdict. The court complex in Trichy features classic South Indian judicial architecture with wide arched doorways, weathered cream-yellow plaster walls, and stone-paved walkways. Two Tamil Nadu police personnel in neat khaki uniforms stand near the tall arched doorway, seen from behind as they observe the courtyard. A white police utility vehicle with a red-and-blue beacon light bar on the roof is parked on the clean paved driveway. Bright mid-morning daylight casts deep shadows under the verandah arches under a clear blue sky. Natural khaki tones, warm beige masonry, dynamic daylight contrast, calm, serious, and dignified mood. Professional DSLR, 35 mm lens, eye level, police jeep and central building arch positioned in the center with a clean, clutter-free foreground. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA thick brown legal case file folder tied with cloth binding rests neatly on a dark mahogany wooden desk inside a quiet corridor of the court building. The indoor court hallway features traditional high wooden shuttered windows and smooth white lime-washed walls. No people are present in this detail close-up shot. The heavy case file folder sits beside a simple brass paperweight and an official stamp pad on the dark polished wood surface, with no readable text, text labels, or written letters visible. Soft morning light streams through the tall wooden window frames, creating gentle linear shadows across the table. Rich brown mahogany wood tones, deep shadows, amber daylight highlights, calm, somber, and crisp legal atmosphere. Professional DSLR, 50 mm macro lens, eye-level framing, key object centered with ultra-sharp focus and a softly blurred interior background. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nAdvocates wearing black court robes walk across the open paved compound of the court complex surrounded by mature shade trees. The spacious courtyard reveals the grand multi-arched facade of the Trichy court building with its distinctive heritage government structure and high stone pillars. Three lawyers in black cloaks over crisp white shirts are seen from behind, walking away toward the main entrance corridor. A white police van and two dark two-wheelers are parked neatly under the spreading branches of a green banyan tree at the compound edge. Bright warm sunlight under a clear sky illuminates the open courtyard. Vivid greens, sharp blacks and whites, rich dynamic color contrast, respectful, balanced, and dignified tone. Professional DSLR, 24 mm wide-angle lens, slightly high eye level, wide scenic framing showing the grand building and court visitors in the center. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/constable-gets-life-term-for-killing-woman-labourer/4416852",
+   "published": "2026-12-29T20:48:03+05:30",
+   "verification": "DRAFT (gemini/gemini-3.6-flash + repair gemini/gemini-3.1-flash-lite) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3.6-flash + repair gemini/gemini-3.1-flash-lite, 1 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
-   "auto_images": true
-  },
-  {
-   "tamil_headline": "நங்கநல்லூரில் கரூரைச் சேர்ந்த இசைக்கலைஞர் சங்கீதா சுவாமிநாதனின் ஆத்மார்த்தமான கர்நாடக இசைக் கச்சேரி",
-   "english_headline": "Soulful Carnatic concert by Sangeetha Swaminathan, daughter of Karur Krishnamurthy, held in Nanganallur",
-   "category": "Temples & Events",
-   "location": "Nanganallur, Chennai",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Karur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "இசைக் கச்சேரி",
-    "loc": "நங்கநல்லூர், சென்னை",
-    "hl1": "நங்கநல்லூரில் சங்கீதாவின் கச்சேரி",
-    "hl2": "ஆத்மார்த்தமான இசை நிகழ்ச்சி",
-    "slides": [
-     {
-      "title": "யார் இவர்?",
-      "lines": [
-       "கரூர் கிருஷ்ணமூர்த்தியின் மகள் சங்கீதா சுவாமிநாதன்",
-       "பிரபல இசைக்கலைஞர் சுதா ரகுநாதனின் மாணவி",
-       "இயற்கையிலேயே இசை ஞானம் கொண்டவர்"
-      ]
-     },
-     {
-      "title": "எங்கே, எப்போது?",
-      "lines": [
-       "டிசம்பர் 27ஆம் தேதி ஞாயிற்றுக்கிழமை நடைபெற்றது",
-       "நங்கநல்லூர் ஸ்ரீ தியாகராஜ சங்கீத சமாஜ ஆதரவில் நிகழ்ச்சி",
-       "ஸ்ரீரஞ்சனி ஹாலில் ஆத்மார்த்தமாக அமைந்த கச்சேரி"
-      ]
-     },
-     {
-      "title": "சிறப்புப் பாடல்கள்",
-      "lines": [
-       "தியாகராஜ சுவாமிகளின் கீர்த்தனைகள்",
-       "பாரதியாரின் தேடி உன்னைச் சரணடைந்தேன் பாடல்",
-       "லால்குடி ஜெயராமனின் தில்லானாவுடன் நிறைவு"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "நங்கநல்லூரில் கரூரைச் சேர்ந்த இசைக்கலைஞர் சங்கீதா சுவாமிநாதனின் ஆத்மார்த்தமான கர்நாடக இசைக் கச்சேரி நடைபெற்றது. கரூர் கிருஷ்ணமூர்த்தியின் மகளான இவர், பிரபல இசைக்கலைஞர் சுதா ரகுநாதனின் மாணவி ஆவார். டிசம்பர் 27ஆம் தேதி ஞாயிற்றுக்கிழமை ஸ்ரீ தியாகராஜ சங்கீத சமாஜத்தின் ஆதரவில் இந்த நிகழ்ச்சி நடந்தது. தியாகராஜ சுவாமிகளின் கீர்த்தனைகள் மற்றும் பாரதியாரின் தேடி உன்னைச் சரணடைந்தேன் பாடல்களை சங்கீதா நேர்த்தியாகப் பாடினார். ஸ்ரீனிவாசராவ் வயலினிலும், நெய்வேலி ஸ்கந்தபிரசாத் மிருதங்கத்திலும், ராஜாராமன் கடத்திலும் பக்கவாத்தியம் வாசித்தனர். லால்குடி ஜெயராமனின் தில்லானாவுடன் நிகழ்ச்சி நிறைவடைந்தது. மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🎶 நங்கநல்லூரில் கரூரைச் சேர்ந்த சங்கீதா சுவாமிநாதனின் இசைக் கச்சேரி\n📌 கரூரைச் சேர்ந்த பிரபல இசைக்கலைஞர் கரூர் கிருஷ்ணமூர்த்தியின் மகள் சங்கீதா சுவாமிநாதனின் கர்நாடக இசைக் கச்சேரி நங்கநல்லூரில் நடைபெற்றது.\n🗓️ நாள்: 27 டிசம்பர் 2026\n📍 இடம்: ஸ்ரீரஞ்சனி ஹால், நங்கநல்லூர், சென்னை\n\n📰 முழு விவரம்:\nநங்கநல்லூரில் உள்ள ஸ்ரீ தியாகராஜ சங்கீத சமாஜத்தின் ஆதரவில், ஸ்ரீரஞ்சனி ஹாலில் டிசம்பர் 27ஆம் தேதி ஞாயிற்றுக்கிழமை அன்று சங்கீதா சுவாமிநாதனின் இசை நிகழ்ச்சி நடைபெற்றது. சுதா ரகுநாதனின் சிஷ்யையான இவர், தியாகராஜ சுவாமிகளின் 'சீதம்மா மாயம்மா', 'இ வசுதா நீவண்டி தெய்வமு' போன்ற கீர்த்தனைகளை ஆத்மார்த்தமாகப் பாடினார். கோடீஸ்வர ஐயர் மற்றும் பாரதியாரின் பாடல்களையும் நேர்த்தியாக வழங்கினார். ஸ்ரீனிவாசராவ் (வயலின்), நெய்வேலி ஸ்கந்தபிரசாத் (மிருதங்கம்), ராஜாராமன் (கடம்) ஆகியோர் பக்கவாத்தியம் வாசித்து நிகழ்ச்சியை மெருகேற்றினர். லால்குடி ஜெயராமனின் தில்லானாவுடன் கச்சேரி நிறைவுற்றது.\n\n🎤 கலைஞர்: சங்கீதா சுவாமிநாதன்\nSangeetha Swaminathan Carnatic concert Nanganallur | Karur news\n📍 Nanganallur, Chennai | 29 December 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Nanganallur #CarnaticMusic #KarurNews #கரூர்",
-   "prompts": "A female Carnatic vocalist, Sangeetha Swaminathan, performs on a decorated stage at the Sri Ranjani Hall in Nanganallur, her hands gesturing in a traditional mudra while she sings. The stage is set within a traditional music society hall, featuring ornate pillars and a backdrop of silk curtains. The vocalist is dressed in a vibrant, traditional silk saree, seen from a side profile to capture her expression and posture. Beside her, three male accompanists play the violin, mridangam, and ghatam, their instruments held in classic performance positions. The lighting is warm and focused on the performers, creating a serene and spiritual atmosphere. The image uses a professional DSLR with a 35mm lens, capturing the scene in vivid, rich colours with high dynamic range, keeping the performers large and centered in the frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail shot focuses on the rhythmic hands of the mridangam player as he strikes the leather surface of the instrument during the concert at Sri Ranjani Hall. The texture of the mridangam skin, the wooden body, and the intricate lacing are captured in crisp, sharp detail. In the slightly blurred background, the metallic gleam of the ghatam and the edge of the vocalist's silk saree provide a sense of context and depth. The lighting is soft and golden, highlighting the rhythmic intensity of the performance. The shot is taken at eye level, emphasizing the craftsmanship of the instruments and the skill of the musician, with natural, rich tones that convey the soulful mood of the Carnatic music event. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle shot captures the entire stage and the front rows of the audience at the Sri Ranjani Hall in Nanganallur during the concert. The vocalist and the three instrumentalists are positioned in the center of the stage, surrounded by traditional brass lamps and floral decorations. The audience, seen from behind, sits in rows on the floor, dressed in traditional attire like veshtis and sarees, creating a respectful and attentive atmosphere. The architecture of the hall features high ceilings and traditional wooden elements, reflecting the cultural heritage of the venue. The lighting is bright and even, casting soft shadows that add dimension to the hall. The composition is clean and symmetrical, shot from the back of the hall to provide a complete view of the event. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/religion/margazhi-urchavam/2026/Dec/28/ஆர்ப்பாட்டம்-இல்லாத-நிறைவான-சங்கீதம்",
-   "published": "2026-12-29T03:21:56+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview + proofread gemini/gemini-3.1-flash-lite) - NOT CLEAN, held from posting - problems: caption needs 5 hashtags (Instagram max), has 6; caption misses facts of the article (put every one in 📰 முழு விவரம்): 72 ('வயலின் வாசித்த ஸ்ரீனிவாசராவ் தோடி ராகத்தைத் தன் அனுபவமிக்க வ')",
-   "note": "free-model draft gemini/gemini-3-flash-preview + proofread gemini/gemini-3.1-flash-lite, 1 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "auto_images": true
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261229/f7304e33a02ca1f5.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261229/8e8c547a46bf0e1d.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261229/9612ca9ecdfccd81.jpg#ai"
+   ]
   }
  ]
 }
