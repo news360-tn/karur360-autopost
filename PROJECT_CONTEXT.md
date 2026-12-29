@@ -106,6 +106,24 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `da224e4` | A place the paper prints in short (ப.வேலூர், கோவை) is the same place as its full name, and a story held for it is judged again |
+| 2026-12-29 | `57e856a` | stories shared / Instagram pause |
+| 2026-12-29 | `799cab1` | stories shared / Instagram pause |
+| 2026-12-29 | `0633d48` | stories shared / Instagram pause |
+| 2026-12-29 | `45d4daa` | stories shared / Instagram pause |
+| 2026-12-29 | `9ddc75c` | stories shared / Instagram pause |
+| 2026-12-29 | `92cab17` | stories shared / Instagram pause |
+| 2026-12-29 | `1c3a030` | stories shared / Instagram pause |
+| 2026-12-29 | `c57c8d2` | stories shared / Instagram pause |
+| 2026-12-29 | `2e72176` | stories shared / Instagram pause |
+| 2026-12-29 | `b692d8d` | stories shared / Instagram pause |
+| 2026-12-29 | `42fe917` | stories shared / Instagram pause |
+| 2026-12-29 | `99f3cd9` | stories shared / Instagram pause |
+| 2026-12-29 | `d95ff18` | stories shared / Instagram pause |
+| 2026-12-29 | `67abf12` | stories shared / Instagram pause |
+| 2026-12-29 | `e425c47` | stories shared / Instagram pause |
+| 2026-12-29 | `4aa2f83` | stories shared / Instagram pause |
+| 2026-12-29 | `645bbc5` | stories shared / Instagram pause |
 | 2026-12-29 | `3df9a03` | By-election, Prime Minister and court news that names our own town is local news again, not dropped as state-wide |
 | 2026-12-29 | `e3e9668` | stories shared / Instagram pause |
 | 2026-12-29 | `6bb9d01` | stories shared / Instagram pause |
@@ -118,22 +136,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `bdcab72` | An event in another district is not ours because somebody's home is here; star lists and photo stories are not written, a person's name is not a town |
 | 2026-12-29 | `4ca6008` | stories shared / Instagram pause |
 | 2026-12-29 | `23d3ffe` | autofix: corrected held news |
-| 2026-12-29 | `5cb9e28` | stories shared / Instagram pause |
-| 2026-12-29 | `6a4759f` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
-| 2026-12-29 | `f8132ed` | stories shared / Instagram pause |
-| 2026-12-29 | `f838f19` | stories shared / Instagram pause |
-| 2026-12-29 | `ae760d7` | powercut: notices written |
-| 2026-12-29 | `5a0c157` | stories shared / Instagram pause |
-| 2026-12-29 | `1076435` | Poster design test: the drawing needs a browser, the test job has none |
-| 2026-12-29 | `917d9f3` | Posters: every news gets its own design - colours by subject, layout by kind of news and amount of text, never the look of the page's last posters; a name's initial stays with the name; a verb is not said twice |
-| 2026-12-29 | `474becc` | stories shared / Instagram pause |
-| 2026-12-29 | `1a89d91` | stories shared / Instagram pause |
-| 2026-12-29 | `2d940d4` | A date without a year is read near the day the news was published: a notice of last January is never taken for next January |
-| 2026-12-29 | `43d0cb0` | stories shared / Instagram pause |
-| 2026-12-29 | `d09cfff` | stories shared / Instagram pause |
-| 2026-12-29 | `22b1d3f` | stories shared / Instagram pause |
-| 2026-12-29 | `59fd629` | A January date read in December is next year's: job camps and power cuts of January are no longer refused as over |
-| 2026-12-29 | `6184d7f` | autofix: corrected held news |
-| 2026-12-29 | `99edab8` | stories shared / Instagram pause |
-| 2026-12-29 | `4555097` | powercut: notices written |
 <!-- recent-changes:end -->
