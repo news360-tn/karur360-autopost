@@ -1,58 +1,147 @@
-writing [N]: பெண் தொழிலாளி கொலை வழக்கு காவலாளிக்கு ஆயுள் தண்டனை
+writing [N]: கரூா் மாவட்டத்தில் ஓராண்டில் கள்ளச்சந்தையில் விற்க முயன்ற 68
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.6-flash (39s)
-attempt 1 gemini/gemini-3.6-flash: 4 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'குளித்தலை' is where the people in the news live / were going ('கரூர் மாவட்டம், குளித்தலையைச் சேர்ந்த'); the article says it happened at திருச்சி / திருச்சியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'குளித்தலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'குளித்தலை' is where the people in the news live / were going ('கரூர் மாவட்டம், குளித்தலையைச் சேர்ந்த'); the article says it happened at திருச்சி / திருச்சியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'குளித்தலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'குளித்தலை' is where the people in the news live / were going ('கரூர் மாவட்டம், குளித்தலையைச் சேர்ந்த'); the article says it happened at திருச்சி / திருச்சியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'குளித்தலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'குளித்தலை' is where the people in the news live / were going ('கரூர் மாவட்டம், குளித்தலையைச் சேர்ந்த'); the article says it happened at திருச்சி / திருச்சியில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'குளித்தலை' only as 'X-ஐச் சேர்ந்த' in the story
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 0 problems
-fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-ok groq/openai/gpt-oss-120b (4s)
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-viral: caption - திருச்சி பெண் தொழிலாளி கொலை வழக்கு: காவலாளி குழந்தைவேலுக்கு ஆயுள் தண்டனை
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (43s)
+writing [N]: செந்தில்பாலாஜியை பாராட்டி தள்ளிய பழனிசாமி ரசிகர் மன்ற தலைவர்
+writing [N]: கரூரில் போர்வை விலை உயர்வு குளிர் காலத்திலும் விற்பனை ‘டல்’
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+switching away from gemini/gemini-3.5-flash for 3 min
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  reel_script reads out phone / contact numbers (1800 599 5950) - keep every contact number in the caption only; in the voice say: 'தொடர்பு எண்கள், முழு விவரம் விவரப்பகுதியில் உள்ளன'
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 420 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை'); 170 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை'); 5 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை'); 27 ('அவா்களிடம் இருந்து 38,515 கிலோ யூரியா உரமும், 400 கிலோ டிஏபி'); 2 ('மேலும், நியாய விலைக் கடைகளில் பணியிலிருந்து கொண்டு முறைகேட்ட'); 20 ('மேலும், நியாய விலைக் கடைகளில் பணியிலிருந்து கொண்டு முறைகேட்ட')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 420 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை'); 5 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை'); 15 ('மேலும், நியாய விலைக் கடைகளில் பணியிலிருந்து கொண்டு முறைகேட்ட'); 16 ('மேலும், நியாய விலைக் கடைகளில் பணியிலிருந்து கொண்டு முறைகேட்ட')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 420 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை')
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  slide 2 title longer than 18 characters
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 420 ('கரூா் மாவட்டத்தில் நிகழாண்டில் கள்ளச்சந்தையில் ரேஷன் அரிசியை')
+viral: caption - கரூரில் ஓராண்டில் 68 டன் ரேஷன் அரிசி பறிமுதல்: 356 பேர் கைது
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.5-flash (29s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('தற்போது பெட்ரோலிய பொருட்களின் விலை உயர்வால், ‘ரெக்ரான்’ பஞ்ச')
+ok gemini/gemini-3-flash-preview (8s)
 picture library: the private copy is used
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('தற்போது பெட்ரோலிய பொருட்களின் விலை உயர்வால், ‘ரெக்ரான்’ பஞ்ச')
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_gavel_files_1.jpg 85, tn_goondas_jail_02.jpg 85, tn_murder_01.jpg 75
-opening check: th_court_1.jpg 95, th_court_2.jpg 90, th_court_3.jpg 80, th_court_4.jpg 85
-image match: True The image shows a courthouse-style hallway and legal items on a desk, which suits a court verdict story, and there are n
-image match: True The illustration depicts lawyers walking in front of a courthouse, which is appropriate for a court verdict story, and t
-images made: 3 for 'Kulithalai woman murder case: Security g'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261229-2104","first":"RN-860"}
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+library check: lib_arrest_escort_1.jpg 75, lib_handcuffs_table_1.jpg 70
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+viral: caption - கரூரில் மூலப்பொருட்கள் விலை உயர்வால் 'குயில்ட்' போர்வை விலை ரூ.700 ஆக உயர்வு: கு
+opening check: th_arrest_2.jpg 95, th_arrest_3.jpg 90, th_arrest_4.jpg 85, th_arrest_5.jpg 80, th_arrest_6.jpg 70, th_crime_1.jpg 85, th_crime_2.jpg 95, th_crime_3.jpg 85
+ok gemini/gemini-3-flash-preview (8s)
+image match: True The scene shows sacks of rice and gas cylinders related to a ration rice seizure, which suits the story. However, the te
+image match: refused - garbled letters on a board
+image match: True The scene displays sacks of rice and gas cylinders relevant to a ration rice seizure story, making it a suitable illustr
+image match: refused - garbled letters on a board
+image match: True The scene depicts a large warehouse/storage facility with stacked bags of rice/grain and parked vehicles, which well mat
+images made: 3 for '68 tons of ration rice seized in Karur d'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261230-0037","first":"RN-861"}
 posting job started at once
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0038","first":"RN-862"}
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (49s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 7
+  hl1 (the first headline on screen) must name the place 'கரூர்', e.g. 'கரூர்: ...' or 'கரூர்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (42 letters): 'கரூர்: செந்தில் பாலாஜியை புகழ்ந்த பழனிசாமி'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not state that Senthil Balaji is currently an 'அமைச்சர்' (Minister), it only mentions he was a minister in the past.
+  The slides_spec claims '3 தொகுதிகளில் திமுக வென்றதை' (DMK won in 3 constituencies), whereas the article says 'மூன்று பேரை தி.மு.க.,வில் வெற்றி பெற வைத்தார்' (helped 3 people win in DMK), which refers to candidates, not necessarily constituencies.
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The article does not state that Senthil Balaji is currently an 'அமைச்சர்' (Minister), it only mentions he was a minister in the past.
+  fact-check: The slides_spec claims '3 தொகுதிகளில் திமுக வென்றதை' (DMK won in 3 constituencies), whereas the article says 'மூன்று பேரை தி.மு.க.,வில் வெற்றி பெற வைத்தார்' (helped 3 people win in DMK), which refers to candidates, not necessarily constituencies.
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (42 letters): 'கரூர்: செந்தில் பாலாஜியை புகழ்ந்த பழனிசாமி'
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article states the DMK leader helped three people win, but the slide says '3 தொகுதிகளில் திமுக வென்றதை பழனிசாமி குறிப்பிட்டார்' (DMK won in 3 constituencies), which is a different fact.
+  The slide says 'திமுக நிர்வாகி செந்தில் பாலாஜியை மறைமுகமாகப் புகழ்ந்தார்' (DMK leader indirectly praised Senthil Balaji), but the article states Palaniswami (the AIADMK leader) praised Senthil Balaji.
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The article states the DMK leader helped three people win, but the slide says '3 தொகுதிகளில் திமுக வென்றதை பழனிசாமி குறிப்பிட்டார்' (DMK won in 3 constituencies), which is a different fact.
+  fact-check: The slide says 'திமுக நிர்வாகி செந்தில் பாலாஜியை மறைமுகமாகப் புகழ்ந்தார்' (DMK leader indirectly praised Senthil Balaji), but the article states Palaniswami (the AIADMK leader) praised Senthil Balaji.
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (3 problems)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption needs 5 hashtags (Instagram max), has 7
+  hl1 (the first headline on screen) must name the place 'கரூர்', e.g. 'கரூர்: ...' or 'கரூர்-இல் ...' - viewers share news of their own area
+viral: caption - செந்தில் பாலாஜியை புகழ்ந்த எடப்பாடி பழனிசாமி: 'ரசிகர் மன்ற தலைவர்' என சமூக வலைதள
+ok gemini/gemini-3-flash-preview (8s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261230-0040","first":"RN-863"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/constable-gets-life-term-for-killing-woman-labourer/4416852
-candidate filter: collected=1
-to write: 1 Karur district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/constable-get
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+manual link added: https://www.dinamalar.com/news/business-general-news/garment-prices-go-up-in-karur-dal-on-sale-even-in-winter/4416962
+manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/29/68-tonnes-of-rice-meant-for-black-market-sale-seized-in-karur-district-in-a-year
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/palaniswami-trolled-online-for-praising-senthil-balaji-calls-him-fan-club-leader/4416529
+candidate filter: collected=3
+to write: 3 Karur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Karur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
+try (N) manual=True: https://www.dinamalar.com/news/business-general-news/garment
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 76 min
-filed: 1 Karur district stories (target 1), reels only
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 75 min
+filed: 3 Karur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
