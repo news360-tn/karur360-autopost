@@ -1,0 +1,341 @@
+writing [N]: கரூா் மாவட்டத்தில் தாய், சேய் இறப்பை தடுக்க வேண்டும்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: ஆசிரியர் தேர்வு வாரியம் சார்பில் கரூரில் ஜன., 2, 3ல் டெட் தே
+writing [N]: மாவட்டத்தில் 39,287 ஹெக்டேரில் வேளாண் பயிர்: கலெக்டர் தகவல்
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 3 min
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 83 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'கரூரில் தாய் சேய் இறப்பைத் தடுக்க உத்தரவு'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The draft presents the Collector's suggestions and instructions as an 'adiri adi uttaravu' (drastic order), whereas the article describes them as guidelines and instructions given during a review meeting.
+  The caption includes a recommendation/advice to pregnant women ('கர்ப்பிணிகள் முறையான மருத்துவப் பரிசோதனைகளை மேற்கொண்டு ஆரோக்கியத்தைப் பேண அறிவுறுத்தப்படுகிறார்கள்') which is not mentioned in the article.
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  fact-check: The draft presents the Collector's suggestions and instructions as an 'adiri adi uttaravu' (drastic order), whereas the article describes them as guidelines and instructions given during a review meeting.
+  fact-check: The caption includes a recommendation/advice to pregnant women ('கர்ப்பிணிகள் முறையான மருத்துவப் பரிசோதனைகளை மேற்கொண்டு ஆரோக்கியத்தைப் பேண அறிவுறுத்தப்படுகிறார்கள்') which is not mentioned in the article.
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'கரூரில் தாய் சேய் இறப்பைத் தடுக்க உத்தரவு'
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck: 1 flag(s) dropped - the date is the article's own day word, or the checker itself says it is right
+  The caption mentions 'December 30, 2026' as the date of the event, which is correct based on the article's 'Wednesday' reference, but the caption footer includes a 'people's notice' (மக்கள் கவனத்திற்கு) advice about pregnancy check-ups which is not in the article.
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article states the Collector 'discussed' (விவாதிக்கப்பட்டது) and 'asked' (என்றாா்) for measures, but the draft frames these as an 'adiri adi utharavu' (drastic order/command), which is a misrepresentation of the meeting's nature.
+  The caption claims the Collector 'ordered' (உத்தரவிடப்பட்டுள்ளது) the departments to conduct awareness camps, whereas the article states he said they should take action (நடவடிக்கை மேற்கொள்ள வேண்டும் என்றாா்) through coordination, which is a suggestion/recommendation, not an order.
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  fact-check: The article states the Collector 'discussed' (விவாதிக்கப்பட்டது) and 'asked' (என்றாா்) for measures, but the draft frames these as an 'adiri adi utharavu' (drastic order/command), which is a misrepresentation of the meeting's nature.
+  fact-check: The caption claims the Collector 'ordered' (உத்தரவிடப்பட்டுள்ளது) the departments to conduct awareness camps, whereas the article states he said they should take action (நடவடிக்கை மேற்கொள்ள வேண்டும் என்றாா்) through coordination, which is a suggestion/recommendation, not an order.
+hl1 stays whole (41 letters): 'கரூரில் தாய் சேய் இறப்பைத் தடுக்க உத்தரவு'
+hl1 stays whole (41 letters): 'கரூரில் தாய் சேய் இறப்பைத் தடுக்க உத்தரவு'
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (41 letters): 'கரூரில் தாய் சேய் இறப்பைத் தடுக்க உத்தரவு'
+hl2 stays whole (32 letters): 'கலெக்டர் தலைமையில் சுகாதார ஆய்வு'
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: caption - கரூரில் தாய், சேய் உயிரிழப்பைத் தடுக்க கலெக்டர் அதிரடி உத்தரவு
+ok gemini/gemini-3-flash-preview (22s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  source/outlet name or link appears: www.
+  numbers not found in the article: 1650, 650
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('தமிழ்நாடு ஆசிரியர் தேர்வு வாரியத்தால், ஆசிரியர் தகுதி தேர்வு'); 92 ('கரூர் மாவட்டத்தில், ஜன., 2ல் வெண்ணைமலை சேரன் மெட்ரிக் மேல்நி'); 147 ('கரூர் மாவட்டத்தில், ஜன., 2ல் வெண்ணைமலை சேரன் மெட்ரிக் மேல்நி'); 92 ('ஜன., 3ல், வெண்ணைமலை சேரன் மெட்ரிக் மேல்நிலைப் பள்ளியில், 92 '); 249 ('ஜன., 3ல், வெண்ணைமலை சேரன் மெட்ரிக் மேல்நிலைப் பள்ளியில், 92 '); 257, ('ஜன., 3ல், வெண்ணைமலை சேரன் மெட்ரிக் மேல்நிலைப் பள்ளியில், 92 ')
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script writes ages as newspaper shorthand (சிறுதானியங்களும், 7,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5,639 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 373, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 9,377, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 522, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 444 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('தமிழ்நாடு ஆசிரியர் தேர்வு வாரியத்தால், ஆசிரியர் தகுதி தேர்வு'); 7 ('ஜன., 3ல், வெண்ணைமலை சேரன் மெட்ரிக் மேல்நிலைப் பள்ளியில், 92 ')
+ok gemini/gemini-3-flash-preview (8s)
+picture library: the private copy is used
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  reel_script writes ages as newspaper shorthand (சிறுதானியங்களும், 7,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('தமிழ்நாடு ஆசிரியர் தேர்வு வாரியத்தால், ஆசிரியர் தகுதி தேர்வு'); 7 ('ஜன., 3ல், வெண்ணைமலை சேரன் மெட்ரிக் மேல்நிலைப் பள்ளியில், 92 ')
+library check: nothing fits
+ok gemini/gemini-3.1-flash-lite (0s)
+repair not done: the repair changed nothing
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('தமிழ்நாடு ஆசிரியர் தேர்வு வாரியத்தால், ஆசிரியர் தகுதி தேர்வு'); 7 ('ஜன., 3ல், வெண்ணைமலை சேரன் மெட்ரிக் மேல்நிலைப் பள்ளியில், 92 ')
+viral: caption - கரூரில் ஜனவரி 2, 3ல் ஆசிரியர் தகுதித் தேர்வு: கலெக்டர் தகவல்
+image match: True The image depicts a formal meeting in a conference room, which is appropriate for a story about a government official is
+image match: True The scene depicts a government medical college hospital relevant to the news story, but the prominent text on the buildi
+image match: refused - garbled letters on a board
+ok gemini/gemini-3-flash-preview (7s)
+image match: True The scene depicts a government medical college hospital which suits the story context, but the large text on the buildin
+image match: refused - garbled letters on a board
+ok gemini/gemini-3-flash-preview (14s)
+attempt 2 gemini/gemini-3-flash-preview: 4 problems
+  reel_script writes ages as newspaper shorthand (சிறுதானியங்களும், 7,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 39000
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 249 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 741 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 5,639 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 373, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 9,377, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 522, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்')
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script writes ages as newspaper shorthand (சிறுதானியங்களும், 7,, நெல்லும், 8,, வகைகளும், 3,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+ok gemini/gemini-3.1-flash-lite (2s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script writes ages as newspaper shorthand (சிறுதானியங்களும், 7,, நெல்லும், 8,, வகைகளும், 3,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+ok gemini/gemini-3-flash-preview (10s)
+image match: True The scene shows a government administrative building (collectorate) which suits the context of a collector's orders. How
+image match: refused - garbled letters on a board
+ok gemini/gemini-3-flash-preview (13s)
+attempt 3 gemini/gemini-3-flash-preview: 2 problems
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3,847, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 249 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 741 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 5,639 ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 373, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்'); 9,377, ('நடப்பாண்டில் நவ., 2026 வரை நெல், 7,846 ஹெக்டேர், சிறுதானியங்')
+image match: True The scene is a government building, which is appropriate for the story, but the text on the building and the license pla
+image match: refused - garbled letters on a board
+images made: 3 for 'Karur Collector orders measures to preve'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0439","first":"RN-879"}
+posting job started at once
+writing [N]: பள்ளப்பட்டியில் தடை செய்யப்பட்ட பிளாஸ்டிக் பொருட்கள் பறிமுதல
+ok gemini/gemini-3.1-flash-lite (2s)
+library check: tn_council_tax_01.jpg 85, tn_exam_01.jpg 85
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  headline specifics: the headline uses the vague word 'பொருட்கள்' but the article names the specifics (கார்) - put the most striking one or two in tamil_headline (e.g. '250 கிராம் கஞ்சா, அரிவாள் பறிமுதல்', '26 யானைகள்', 'பொள்ளாச்சி பெண்கள் உட்பட 8 பேர் கைது'); for a scheme / civic work lead with what people gain ('குடிநீர் தட்டுப்பாடு தீரும்')
+  reel_script has 81 words; need 50-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+opening check: th_education_4.jpg 78, th_education_1.jpg 80, th_education_2.jpg 95, th_education_3.jpg 90
+image match: True The scene depicts teachers in Indian attire outside a school-like building holding a paper and pen, which suits an exam 
+image match: refused - garbled letters on a board
+ok gemini/gemini-3.1-flash-lite (36s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The caption includes a claim 'உரங்கள் தட்டுப்பாடின்றி கிடைக்க நடவடிக்கை எடுக்கப்பட்டுள்ளது' (measures taken to ensure fertilizer availability without shortage) which is not mentioned in the article.
+  The reel_script mentions 'தோட்டக்கலை பயிர்கள்' (horticulture crops) for the 20,699 hectares, whereas the article lists various categories (vegetables, fruits, spices, plantation crops, medicinal crops, flower crops) without explicitly labeling them as 'horticulture' (தோட்டக்கலை).
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The caption includes a claim 'உரங்கள் தட்டுப்பாடின்றி கிடைக்க நடவடிக்கை எடுக்கப்பட்டுள்ளது' (measures taken to ensure fertilizer availability without shortage) which is not mentioned in the article.
+  fact-check: The reel_script mentions 'தோட்டக்கலை பயிர்கள்' (horticulture crops) for the 20,699 hectares, whereas the article lists various categories (vegetables, fruits, spices, plantation crops, medicinal crops, flower crops) without explicitly labeling them as 'horticulture' (தோட்டக்கலை).
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The caption includes a claim that 'measures have been taken to ensure fertilizers are available without shortage', which is a recommendation or plan not stated as a fact in the article.
+  The reel_script and slides_spec refer to 4,973 'tons' of fertilizer, whereas the article specifies 4,973 'metric tons' (மெ.டன்).
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  fact-check: The caption includes a claim that 'measures have been taken to ensure fertilizers are available without shortage', which is a recommendation or plan not stated as a fact in the article.
+  fact-check: The reel_script and slides_spec refer to 4,973 'tons' of fertilizer, whereas the article specifies 4,973 'metric tons' (மெ.டன்).
+image match: True The scene depicts a person holding a document related to a teacher eligibility test, which fits the context of the news 
+image match: refused - garbled letters on a board
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4155, cached 0, cache write 0, out 584)
+claude repair not done: the repair changed nothing
+image match: True The scene depicts a school or college building with people gathered around a special bus, which fits an exam context, bu
+image match: refused - garbled letters on a board
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 1508, cached 0, cache write 24392, out 2761)
+claude rewrite anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 86 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 4155, cached 0, cache write 0, out 584)
+claude repair not done: the repair changed nothing
+image match: True The school building sign reads 'INSTC SPECIAL' which contains garbled text rather than proper words.
+image match: refused - garbled letters on a board
+images made: 3 for 'TET exam in Karur on Jan 2 and 3: Collec'
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - கரூர் மாவட்டத்தில் 39,287 ஹெக்டேரில் வேளாண் பயிர்கள் சாகுபடி: 4,973 மெ.டன் உரங்க
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0441","first":"RN-880"}
+writing [N]: சின்னதாராபுரம் பகுதியில் தொடர் பனிப்பொழிவு
+ok gemini/gemini-3-flash-preview (8s)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0441","first":"RN-881"}
+ok gemini/gemini-3-flash-preview (8s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('சின்னதாராபுரம் பகுதியில் தொடர் பனிப்பொழிவு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption needs 5 hashtags (Instagram max), has 6
+writing [N]: விபத்தில் வாலிபர் பலி போலீசார் விசாரணை
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('சின்னதாராபுரம் பகுதியில் தொடர் பனிப்பொழிவு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - பள்ளப்பட்டி பஸ் ஸ்டாண்டில் பிளாஸ்டிக் பைகள் பறிமுதல்: கடைகளுக்கு ரூ.1,000 அபராதம
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  reel_script has 88 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('ஈரோடு: ஈரோடு சூரம்பட்டி கம்பர் வீதியை சேர்ந்த செந்தில்குமார்')
+ok gemini/gemini-3-flash-preview (7s)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('ஈரோடு: ஈரோடு சூரம்பட்டி கம்பர் வீதியை சேர்ந்த செந்தில்குமார்')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 21 ('ஈரோடு: ஈரோடு சூரம்பட்டி கம்பர் வீதியை சேர்ந்த செந்தில்குமார்')
+ok gemini/gemini-3.1-flash-lite (3s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - திண்டல் அருகே பஸ் மீது பைக் உரசி விபத்து: வாலிபர் உயிரிழப்பு
+library check: lib_plastic_ban_raid_1.jpg 93, tn_garbage_02.jpg 40
+ok gemini/gemini-3-flash-preview (9s)
+image match: True The scene depicts municipal officials seizing banned plastic items at a bus stand, which matches the news story. However
+image match: refused - garbled letters on a board
+image match: True The scene depicts municipal officials inspecting a shop and holding banned plastic carry bags, which matches the news st
+image match: refused - garbled letters on a board
+image match: True The scene depicts an Indian bus stand with men walking, which suits the story about a bus stand in Tamil Nadu. The signa
+images made: 3 for 'Banned plastic items seized at Pallapatt'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0441","first":"RN-882"}
+writing [N]: போதை மாத்திரை கடத்தியதாக 3 பேர் கைது
+library check: tn_bike_accident_01.jpg 75, tn_death_condolence_01.jpg 65
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('இதையடுத்து, கரூர் சுக்காலியூரை சேர்ந்த கபில் குமார், 22; வெங'); 19 ('இதையடுத்து, கரூர் சுக்காலியூரை சேர்ந்த கபில் குமார், 22; வெங')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
+  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('இதையடுத்து, கரூர் சுக்காலியூரை சேர்ந்த கபில் குமார், 22; வெங'); 19 ('இதையடுத்து, கரூர் சுக்காலியூரை சேர்ந்த கபில் குமார், 22; வெங')
+  known issue accused_home_street: caption tells the home street of an accused person ('சாகித் தெருவைச் சேர்ந்த') - tell only the town or area the person is from (<ஊர் / பகுதி>யைச் சேர்ந்த), never the street or door number; the street where it happened may stay - rewrite so it does not happen again
+opening check: th_accident_3.jpg 70, th_accident_5.jpg 65, th_accident_6.jpg 95, th_accident_7.jpg 65, th_accident_8.jpg 60, th_accident_1.jpg 90, th_accident_2.jpg 80, th_accident_4.jpg 80
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('இதையடுத்து, கரூர் சுக்காலியூரை சேர்ந்த கபில் குமார், 22; வெங'); 19 ('இதையடுத்து, கரூர் சுக்காலியூரை சேர்ந்த கபில் குமார், 22; வெங')
+  known issue accused_home_street: caption tells the home street of an accused person ('சாகித் தெருவைச் சேர்ந்த') - tell only the town or area the person is from (<ஊர் / பகுதி>யைச் சேர்ந்த), never the street or door number; the street where it happened may stay - rewrite so it does not happen again
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: caption - கரூர் அருகே பஸ்சில் போதை மாத்திரை கடத்திய 3 பேர் கைது: 570 மாத்திரைகள் பறிமுதல்
+image match: True The image shows a broken motorcycle mirror and debris on a road, which directly fits the theme of a road accident story.
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - சின்னதாராபுரம் பகுதியில் கடும் பனிப்பொழிவு: விவசாயப் பணிகள் பாதிப்பு
+image match: True The scene shows a road accident investigation setting with a bus, police vehicle, motorcycle, and officers, which fits t
+image match: refused - garbled letters on a board
+image match: True The scene shows an Indian highway with a bus, a van, a motorcycle, and a police officer, which directly matches the road
+images made: 3 for '21-year-old youth dies in bike-bus colli'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0442","first":"RN-883"}
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+ok gemini/gemini-3-flash-preview (25s)
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3-flash-preview (14s)
+library check: lib_arrest_escort_1.jpg 85, lib_drug_tablets_1.jpg 95, lib_handcuffs_table_1.jpg 80
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+opening check: th_drugs_1.jpg 35, th_drugs_2.jpg 35, th_drugs_3.jpg 10, th_drugs_4.jpg 40
+image match: True The scene depicts police officers and a bus suitable for a news story about smuggling, but the bus sign contains garbled
+image match: refused - garbled letters on a board
+image match: True The scene depicts police officers inspecting a bus, which fits the context of the story. However, the text on the sign i
+image match: refused - garbled letters on a board
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (2s)
+image match: True The illustration depicts a bus and a police vehicle on a highway, which matches the news story subject of intercepting a
+images made: 3 for 'Three arrested near Karur for smuggling '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0443","first":"RN-884"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0443","first":"RN-885"}
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/preparation-for-pongal-nears/4418009
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/dog-trouble-in-market-area/4418000
+manual link added (reserve): https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/30/அமெரிக்காவை-கண்டித்து-கரூரில்-இடதுசாரிகள்-மனிதச்-சங்கிலி
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/3-charged-with-drug-trafficking-arrested/4418012
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/youth-killed-in-accident-police-on-the-lookout/4418014
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/continuous-snowfall-in-chinnadharapuram-area/4418004
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/plastic-items-banned-in-the-schoolhouse-seized/4418005
+manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/30/maternal-and-infant-deaths-must-be-prevented-in-karur-district
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/agricultural-crops-in-287-hectares-in-the-district-collector-information/4418007
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/teacher-selection-board-to-conduct-tet-exam-on-jan-2-3-in-karur/4418001
+candidate filter: collected=10
+to write: 10 Karur district candidates (max 7 stories)
+round: top 7 of 10 candidates
+candidates waiting: 10 Karur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 15})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 18})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 18})
+candidate loop ended: left 3, tried={'N': 7}, done={'N': 7}, time left 73 min
+filed: 7 Karur district stories (target 7), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":10,"updated":0} 
+stories: 7
