@@ -108,34 +108,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `7b66287` | A leader's name (எடப்பாடி பழனிசாமி) is not read as a town, so news about the leader is not refused as another district's |
-| 2026-12-29 | `e2cce5e` | stories shared / Instagram pause |
-| 2026-12-29 | `8c76408` | stories shared / Instagram pause |
-| 2026-12-30 | `7bebc6c` | A readers' question and answer column is not news, and news about something sent to or from another state stays with the place it happened |
-| 2026-12-29 | `283c70c` | stories shared / Instagram pause |
-| 2026-12-29 | `91344fa` | stories shared / Instagram pause |
-| 2026-12-29 | `f9bfd1b` | posted RN-862 |
-| 2026-12-29 | `84f12f8` | pick: written and posted |
-| 2026-12-29 | `97dbc93` | pick: picked news saved |
-| 2026-12-29 | `c005e18` | stories shared / Instagram pause |
-| 2026-12-29 | `901d215` | pick: picked news saved |
-| 2026-12-29 | `57212da` | pick: list sent |
-| 2026-12-29 | `23a4fcc` | stories shared / Instagram pause |
-| 2026-12-29 | `a4f24c9` | stories shared / Instagram pause |
-| 2026-12-29 | `5686296` | stories shared / Instagram pause |
-| 2026-12-30 | `da224e4` | A place the paper prints in short (ப.வேலூர், கோவை) is the same place as its full name, and a story held for it is judged again |
-| 2026-12-29 | `57e856a` | stories shared / Instagram pause |
-| 2026-12-29 | `799cab1` | stories shared / Instagram pause |
-| 2026-12-29 | `0633d48` | stories shared / Instagram pause |
-| 2026-12-29 | `45d4daa` | stories shared / Instagram pause |
-| 2026-12-29 | `9ddc75c` | stories shared / Instagram pause |
-| 2026-12-29 | `92cab17` | stories shared / Instagram pause |
-| 2026-12-29 | `1c3a030` | stories shared / Instagram pause |
-| 2026-12-29 | `c57c8d2` | stories shared / Instagram pause |
-| 2026-12-29 | `2e72176` | stories shared / Instagram pause |
-| 2026-12-29 | `b692d8d` | stories shared / Instagram pause |
-| 2026-12-29 | `42fe917` | stories shared / Instagram pause |
-| 2026-12-29 | `99f3cd9` | stories shared / Instagram pause |
-| 2026-12-29 | `d95ff18` | stories shared / Instagram pause |
-| 2026-12-29 | `67abf12` | stories shared / Instagram pause |
+| 2026-12-30 | `d13d1b5` | powercut: notices written |
+| 2026-12-30 | `7d51f66` | The same step of a running case from a second paper is not posted twice; towns of far districts are known on every page; child-protection news leaves out the neighbourhood |
+| 2026-12-30 | `587a945` | stories shared / Instagram pause |
+| 2026-12-30 | `ae8b99e` | stories shared / Instagram pause |
+| 2026-12-30 | `cf6b779` | stories shared / Instagram pause |
+| 2026-12-30 | `3159f25` | stories shared / Instagram pause |
+| 2026-12-30 | `3ba8caf` | stories shared / Instagram pause |
+| 2026-12-30 | `7817bd9` | stories shared / Instagram pause |
+| 2026-12-30 | `a41b164` | powercut: notices written |
+| 2026-12-30 | `3499287` | autofix: corrected held news |
+| 2026-12-30 | `38f6194` | stories shared / Instagram pause |
+| 2026-12-30 | `a8e9180` | stories shared / Instagram pause |
+| 2026-12-30 | `d14b602` | stories shared / Instagram pause |
+| 2026-12-30 | `fbfe3a0` | stories shared / Instagram pause |
+| 2026-12-30 | `d0240f1` | stories shared / Instagram pause |
+| 2026-12-30 | `b096a1b` | stories shared / Instagram pause |
+| 2026-12-30 | `508fd44` | powercut: notices written |
+| 2026-12-30 | `2b87aea` | stories shared / Instagram pause |
+| 2026-12-30 | `01d4865` | stories shared / Instagram pause |
+| 2026-12-30 | `c5cd9cb` | stories shared / Instagram pause |
+| 2026-12-30 | `6cdfb1e` | autofix: corrected held news |
+| 2026-12-30 | `be8bc6c` | stories shared / Instagram pause |
+| 2026-12-30 | `d1fa95a` | stories shared / Instagram pause |
+| 2026-12-30 | `fdbcf7c` | stories shared / Instagram pause |
+| 2026-12-30 | `eacde0f` | powercut: notices written |
+| 2026-12-30 | `13baa57` | stories shared / Instagram pause |
+| 2026-12-30 | `c5f6120` | stories shared / Instagram pause |
+| 2026-12-30 | `b482d88` | stories shared / Instagram pause |
+| 2026-12-30 | `164eefe` | posted RN-864 |
+| 2026-12-30 | `7176f80` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
