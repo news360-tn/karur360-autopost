@@ -3,15 +3,15 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.thanthitv.com/%E0%AE%9A%E0%AE%AE%E0%AF%80%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF-%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D/karur-temple-inam-land-dispute-escalates-significantly-crowds-gather-on-the-road",
+  "manual link added: https://www.polimernews.com/districtnews/illegal-dyeing-unit-tanks-demolished-and-removed-12964329",
   "candidate filter: collected=1",
   "to write: 1 Karur district candidates (max 1 stories)",
   "round: top 1 of 1 candidates",
   "candidates waiting: 1 Karur; time left 79 min",
-  "try (N) manual=True: https://www.thanthitv.com/%E0%AE%9A%E0%AE%AE%E0%AF%80%E0%AE%",
-  "auto images: 0 of 1 stories ({})",
+  "try (N) manual=True: https://www.polimernews.com/districtnews/illegal-dyeing-unit",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 74 min",
   "filed: 1 Karur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
@@ -19,66 +19,75 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3.6-flash (29s)",
-  "ok gemini/gemini-3.1-flash-lite (0s)",
+  "ok gemini/gemini-3.6-flash (31s)",
+  "fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "ok gemini/gemini-3.1-flash-lite (1s)",
+  "ok gemini/gemini-3.1-flash-lite (1s)",
+  "ok gemini/gemini-3.1-flash-lite (1s)",
+  "fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
   "ok gemini/gemini-3.1-flash-lite (2s)",
-  "ok gemini/gemini-3.1-flash-lite (4s)",
-  "ok gemini/gemini-3.6-flash (18s)"
+  "ok gemini/gemini-3.6-flash (52s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite"
  ],
  "stories": [
   {
-   "tamil_headline": "கரூர் வெங்கமேட்டில் கோயில் இனாம் நில விவகாரம்: 600-க்கும் மேற்பட்டோர் உண்ணாவிரதம்",
-   "english_headline": "Over 600 residents observe hunger strike in Venkamedu, Karur over temple inam land dispute",
+   "tamil_headline": "கரூரில் அமராவதி ஆற்றங்கரையில் இயங்கிய சட்டவிரோத சாயப்பட்டறை இடித்து அகற்றம்: உரிமையாளர் ஓட்டம்",
+   "english_headline": "Illegal dyeing unit operating near Amaravathi riverbank in Karur demolished by revenue team",
    "category": "Civic Issues",
-   "location": "Venkamedu, Karur district",
+   "location": "Sinnandankovil, Karur city, Karur district",
    "importance": "High",
    "scope": "local",
    "post_to": "Karur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போராட்டம்",
-    "loc": "வெங்கமேடு, கரூர்",
-    "hl1": "வெங்கமேட்டில் 600 பேர் உண்ணாவிரதம்",
-    "hl2": "கோயில் இனாம் நில விவகாரம்",
+    "cat": "அதிரடி நடவடிக்கை",
+    "loc": "சின்னாண்டான் கோவில், கரூர்",
+    "hl1": "கரூரில் சட்டவிரோத சாயப்பட்டறை இடிப்பு",
+    "hl2": "அமிலத் தொட்டிகள் அகற்றம்",
     "slides": [
      {
-      "title": "போராட்டம்",
+      "title": "எங்கு நடந்தது?",
       "lines": [
-       "கரூர் வெங்கமேடு பகுதியில் மக்கள் உண்ணாவிரதம்",
-       "கோயில் இனாம் நில விவகாரம் தொடர்பாக எதிர்ப்பு",
-       "600-க்கும் மேற்பட்டோர் திரளாகப் பங்கேற்பு"
+       "கரூர் <b>சின்னாண்டான் கோவில்</b> அமராவதி ஆற்றங்கரை",
+       "இரவு நேரத்தில் இயங்கிய சட்டவிரோத சாயப்பட்டறை",
+       "<b>டிசம்பர் 30</b> அன்று அதிகாரிகள் ஆய்வு"
       ]
      },
      {
-      "title": "எதிர்ப்பு",
+      "title": "அதிகாரிகள் ஆய்வு",
       "lines": [
-       "அறநிலையத்துறைக்கு எதிராக மக்கள் போராட்டம்",
-       "பத்திரப்பதிவுத்துறைக்கும் எதிராக எதிர்ப்பு",
-       "சாலையில் திரண்டு உண்ணாவிரதத்தில் ஈடுபட்டனர்"
+       "வருவாய் கோட்டாட்சியர் <b>கார்த்திகேயன்</b> தலைமையில் ஆய்வு",
+       "மாசுக்கட்டுப்பாட்டு வாரியம், மின்வாரியம் பங்கேற்பு",
+       "ஆற்றில் அமிலம் கலந்த தண்ணீர் கலப்பது உறுதி"
       ]
      },
      {
-      "title": "முக்கியக் காரணம்",
+      "title": "அதிரடி நடவடிக்கை",
       "lines": [
-       "கோயில் இனாம் நில விவகாரம் பூதாகரமாக வெடிப்பு",
-       "வெங்கமேட்டில் பொதுமக்கள் சாலையில் குவிந்தனர்",
-       "அரசுத் துறைகளுக்கு எதிராக மக்கள் திரண்டனர்"
+       "பொக்ளின் மூலம் <b>சாயம் போடும் தொட்டிகள்</b> இடிப்பு",
+       "பயன்படுத்திய அமிலங்கள் பறிமுதல், மின் இணைப்பு துண்டிப்பு",
+       "<b>எபின் கலர்ஸ்</b> உரிமையாளர் தலைமறைவு"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கரூர் வெங்கமேட்டில் கோயில் இனாம் நில விவகாரத்தால் 600-க்கும் மேற்பட்டோர் உண்ணாவிரதப் போராட்டத்தில் ஈடுபட்டனர். வெங்கமேடு பகுதியில் நிலம் தொடர்பான விவகாரம் பூதாகரமாக வெடித்துள்ள நிலையில், அப்பகுதியைச் சேர்ந்த பொதுமக்கள் திரளாகச் சாலையில் குவிந்து தங்களது எதிர்ப்பைப் பதிவு செய்தனர். அறநிலையத்துறை மற்றும் பத்திரப்பதிவுத்துறைக்கு எதிராக நடைபெற்ற இந்தப் போராட்டத்தில் 600-க்கும் மேற்பட்டோர் பங்கேற்றனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚡ கரூர் வெங்கமேட்டில் கோயில் இனாம் நில விவகாரம்: 600-க்கும் மேற்பட்டோர் உண்ணாவிரதம்\n📍 இடம்: வெங்கமேடு, கரூர்\n👮 எதிர்ப்பு: அறநிலையத்துறை மற்றும் பத்திரப்பதிவுத்துறைக்கு எதிராக\n\n📰 முழு விவரம்:\nகரூர் வெங்கமேடு பகுதியில் கோயில் இனாம் நில விவகாரம் தொடர்பாகப் பிரச்சினை பூதாகரமாக வெடித்துள்ளது. இதனையடுத்து, அறநிலையத்துறை மற்றும் பத்திரப்பதிவுத்துறைக்கு எதிராக பொதுமக்கள் திரண்டு போராட்டத்தில் ஈடுபட்டனர். இந்தப் போராட்டத்தில் 600-க்கும் மேற்பட்ட பொதுமக்கள் கலந்து கொண்டு சாலையில் அமர்ந்து உண்ணாவிரதம் இருந்தனர்.\n\n👥 பங்கேற்பு: 600-க்கும் மேற்பட்டோர்\nVenkamedu Karur temple land dispute hunger strike protest | Karur news\n📍 வெங்கமேடு, கரூர் | 30 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Venkamedu #போராட்டம் #KarurNews",
-   "prompts": "A large group of over six hundred local residents sit peacefully on a street in Venkamedu, Karur, conducting a hunger strike over a land dispute. The setting is a residential street in the Venkamedu area of Karur, flanked by two-storey painted houses and green banana plants under a clear sky. Hundreds of residents, including men in plain shirts and white veshtis and women in bright cotton sarees, are seated cross-legged on wide mats spread along the road. A few parked two-wheelers stand off to the roadside edges. Bright mid-morning sunlight illuminates the gathering with clear sky overhead. Vivid natural colors accentuate the bright sarees, yellow and blue painted house exteriors, and green foliage. Professional DSLR photograph, eye level, with the dense seated crowd filling the center frame, captured from a respectful distance from behind. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up photograph of several local residents seated on a woven striped cotton mat during the hunger strike in Venkamedu, Karur. The scene takes place on the concrete street surface beside the entrance of a local house. A few residents in traditional Tamil attire sit cross-legged, with stainless steel tumblers and plastic water bottles placed neatly on the mat near their feet. No readable text or logos are visible on any objects. Warm morning light falls softly on the texture of the cotton durrie and the smooth concrete pavement. Rich vivid colors bring out the bright saffron, indigo, and yellow saree fabrics against neutral grey pavement tones. Professional DSLR shot, slightly high angle focusing on the seated residents and water containers in the lower center frame. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle photograph showing the long stretch of the street in Venkamedu, Karur, filled with hundreds of residents observing the hunger strike. The wide view displays the Venkamedu neighborhood with concrete TNEB utility poles, residential house fronts, and tall coconut trees framing the avenue. Hundreds of men and women sit together along the length of the road under a canvas canopy. A parked autorickshaw and a couple of mopeds are visible at the far end of the street. Bright, warm sunshine creates crisp shadows on the asphalt road under a clear deep-blue sky. Dynamic vivid colors showcase vibrant sarees, green treetops, and blue-painted house walls. Professional DSLR camera, slightly elevated view showing the expansive gathering on the street with people seen from behind. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.thanthitv.com/%E0%AE%9A%E0%AE%AE%E0%AF%80%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF-%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D/karur-temple-inam-land-dispute-escalates-significantly-crowds-gather-on-the-road",
-   "published": "",
-   "verification": "DRAFT (gemini/gemini-3.6-flash + proofread gemini/gemini-3.1-flash-lite) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3.6-flash + proofread gemini/gemini-3.1-flash-lite, 1 attempt(s), 0 validator problem(s)",
+   "reel_script": "கரூரில் அமராவதி ஆற்றங்கரையில் செயல்பட்ட சட்டவிரோத சாயப்பட்டறையை அதிகாரிகள் இடித்து அகற்றினர். சின்னாண்டான் கோவில் பகுதியில் எபின் கலர்ஸ் என்ற சாயப்பட்டறை இரவு நேரத்தில் சட்டவிரோதமாக இயங்கியது. சுத்திகரிக்கப்படாத அமிலம் கலந்த தண்ணீர் ஆற்றில் கலப்பதாக வந்த புகாரால், வருவாய் கோட்டாட்சியர் கார்த்திகேயன் தலைமையில் அதிகாரிகள் ஆய்வு செய்தனர். பொக்ளின் இயந்திரம் மூலம் தொட்டிகள் இடிக்கப்பட்டு, மின் இணைப்பு துண்டிக்கப்பட்டது. உரிமையாளர் தலைமறைவாகிவிட்ட நிலையில், கழிவு நீர் கலப்பதைத் தடுக்க நடவடிக்கை எடுக்க பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கரூரில் அமராவதி ஆற்றங்கரையில் இயங்கிய சட்டவிரோத சாயப்பட்டறை இடித்து அகற்றம்!\n📍 இடம்: சின்னாண்டான் கோவில், கரூர்\n🗓️ நாள்: 30 டிசம்பர் 2026\n👮 நடவடிக்கை: சட்டவிரோத சாயத் தொட்டிகள் இடிப்பு, மின் இணைப்பு துண்டிப்பு\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nகரூர் மாநகரின் சின்னாண்டான் கோவில் பகுதியில் 'எபின் கலர்ஸ்' என்ற பெயரில் இரவு நேரங்களில் சட்டவிரோதமாக சாயப்பட்டறை செயல்பட்டு வந்தது. சுத்திகரிக்கப்படாத அமிலம் கலந்த கழிவு நீர் நேரடியாக அமராவதி ஆற்றில் கலப்பதாக மாவட்ட ஆட்சியருக்குத் தொடர்ந்து புகார்கள் வந்தன.\n\nஇதனடிப்படையில் டிசம்பர் 30 அன்று வருவாய் கோட்டாட்சியர் கார்த்திகேயன் தலைமையில் மாசுக்கட்டுப்பாட்டு வாரியம், வருவாய்த்துறை, மின்சார வாரியம், காவல்துறை மற்றும் மாநகராட்சி அதிகாரிகள் ஆய்வு மேற்கொண்டனர். ஆற்றில் கழிவு நீர் கலப்பது உறுதியானதைத் தொடர்ந்து, சாயம் போடப் பயன்படுத்தப்பட்ட தொட்டிகளைப் பொக்ளின் இயந்திரம் மூலம் இடித்து அகற்றினர். மேலும் அமிலங்கள் பறிமுதல் செய்யப்பட்டு மின் இணைப்பும் துண்டிக்கப்பட்டது. சாயப்பட்டறை உரிமையாளர் தலைமறைவாகிவிட்டார்.\nIllegal dyeing unit near Amaravathi river demolished in Karur | Karur news\n📍 Sinnandankovil, Karur | 30 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Karur360 #Karur #Sinnandankovil #CivicIssues #KarurNews",
+   "prompts": "A yellow excavator demolishes concrete dye vats inside an open industrial shed near the riverbank. The action takes place near the Amaravathi riverbank in the Sinnandankovil area of Karur, surrounded by lush green trees and sandy ground. A group of revenue officials, TNEB staff, and Tamil Nadu police officers in khaki uniforms stand at a safe distance in the foreground, viewed from behind as they observe the operation. A yellow JCB excavator arm breaks the brick and concrete chemical tanks, with plastic barrels and broken debris scattered on the ground. Bright daylight casts strong shadows under a clear deep-blue sky. Colors are vivid and sharp, highlighting the yellow machine, red brick debris, and green foliage. The camera is set at eye level with a 35 mm lens, keeping the central excavator and demolition site sharp and clear. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA detailed close-up shot focuses on seized plastic chemical barrels and broken concrete dye vats at the site. The scene is located at the illegal dyeing unit premises near the Amaravathi riverbank in Sinnandankovil, Karur. Police officers in khaki uniforms and TNEB officials stand nearby, seen from behind as one electrician disconnects wiring from a grey electricity meter box mounted on a concrete wall. Large blue and black plastic chemical drums filled with untreated dye liquid sit on stained ground beside crushed concrete vats. Bright morning sun illuminates the scene with warm light and sharp natural shadows. The mood is clean, clear, and informative, emphasizing colorful chemical containers and broken structure. Shot with a professional DSLR, 35 mm lens at eye level, filling the center frame with the seized barrels and damaged vats. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle perspective captures the riverbank landscape where the illegal dyeing unit was demolished. Located along the Amaravathi river in Sinnandankovil, Karur, the image shows the flowing river, green coconut palms, and the damaged open shed structure. Revenue officials, corporation workers, and police in khaki walk across the muddy terrain in small groups, seen from a distance with their backs to the camera. The yellow JCB excavator stands parked beside piles of broken concrete vats and gathered plastic chemical cans. Midday sunlight brightens the entire riverbank landscape with clear skies above. Rich, natural colors bring out the blue river water, green palm trees, and bright yellow machinery. Captured from a slightly elevated vantage point with a 35 mm lens, framing the demolished site and river environment cleanly. Photorealistic on-the-spot press photograph from Karur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.polimernews.com/districtnews/illegal-dyeing-unit-tanks-demolished-and-removed-12964329",
+   "published": "2026-12-30T16:06:24+05:30",
+   "verification": "DRAFT (gemini/gemini-3.1-flash-lite) - fact-check: no problems found",
+   "note": "free-model draft gemini/gemini-3.1-flash-lite, 1 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
-   "auto_images": true
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261230/61df5056ec04b70a.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261230/b38cb66a014d9145.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/karur360/20261230/cd11afcc3c2ed22b.jpg#ai"
+   ]
   }
  ]
 }
