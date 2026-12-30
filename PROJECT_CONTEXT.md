@@ -110,6 +110,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `10841ca` | One news of two papers goes out once: an automatically picked news is compared with the news already on the page; a misprinted total is refused |
+| 2026-12-30 | `5d3499f` | stories shared / Instagram pause |
+| 2026-12-30 | `df7be0c` | stories shared / Instagram pause |
+| 2026-12-30 | `fc66518` | stories shared / Instagram pause |
+| 2026-12-30 | `43f9325` | powercut: notices written |
+| 2026-12-30 | `c6a1dc5` | stories shared / Instagram pause |
+| 2026-12-30 | `e4fe2b1` | autofix: corrected held news |
+| 2026-12-30 | `dd804d1` | stories shared / Instagram pause |
+| 2026-12-30 | `449dda6` | stories shared / Instagram pause |
+| 2026-12-30 | `f9893e4` | stories shared / Instagram pause |
+| 2026-12-30 | `b4a4918` | powercut: notices written |
+| 2026-12-30 | `d4f196f` | stories shared / Instagram pause |
+| 2026-12-30 | `1165519` | facebook RN-873 |
+| 2026-12-30 | `97ab87f` | posted RN-873 |
+| 2026-12-30 | `0a30242` | stories shared / Instagram pause |
+| 2026-12-30 | `9ecd6ef` | stories shared / Instagram pause |
+| 2026-12-30 | `f3b78f5` | stories shared / Instagram pause |
 | 2026-12-30 | `14eca89` | Poster section, colours and topic picture also from words with a case ending (கோவிலில், ரயிலுக்கு); a poster picture of another faith or a wrong mood is refused |
 | 2026-12-30 | `4591403` | powercut: notices written |
 | 2026-12-30 | `f5c4876` | autofix: corrected held news |
@@ -123,21 +140,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `6c037b5` | posted RN-868 |
 | 2026-12-30 | `cf0f024` | stories shared / Instagram pause |
 | 2026-12-30 | `0717b74` | powercut: notices written |
-| 2026-12-30 | `5522a69` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age |
-| 2026-12-30 | `81f1593` | stories shared / Instagram pause |
-| 2026-12-30 | `b5b9b82` | stories shared / Instagram pause |
-| 2026-12-30 | `6b21b3d` | stories shared / Instagram pause |
-| 2026-12-30 | `34bcc99` | stories shared / Instagram pause |
-| 2026-12-30 | `259ebad` | autofix: corrected held news |
-| 2026-12-30 | `f302a97` | facebook RN-869 |
-| 2026-12-30 | `c30c7f3` | posted RN-869 |
-| 2026-12-30 | `f7485aa` | The writer always reads the newest queue; 'ரூ.6-ஆக' is no date in August |
-| 2026-12-30 | `013e844` | stories shared / Instagram pause |
-| 2026-12-30 | `41d2a78` | stories shared / Instagram pause |
-| 2026-12-30 | `2b39cdd` | powercut: notices written |
-| 2026-12-30 | `69478d0` | stories shared / Instagram pause |
-| 2026-12-30 | `cfb6be2` | goldrate posted |
-| 2026-12-30 | `7088021` | stories shared / Instagram pause |
-| 2026-12-30 | `a8b9781` | facebook RN-866 |
-| 2026-12-30 | `819fe98` | posted RN-866 |
 <!-- recent-changes:end -->
