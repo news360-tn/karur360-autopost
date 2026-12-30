@@ -108,34 +108,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `d13d1b5` | powercut: notices written |
-| 2026-12-30 | `7d51f66` | The same step of a running case from a second paper is not posted twice; towns of far districts are known on every page; child-protection news leaves out the neighbourhood |
-| 2026-12-30 | `587a945` | stories shared / Instagram pause |
-| 2026-12-30 | `ae8b99e` | stories shared / Instagram pause |
-| 2026-12-30 | `cf6b779` | stories shared / Instagram pause |
-| 2026-12-30 | `3159f25` | stories shared / Instagram pause |
-| 2026-12-30 | `3ba8caf` | stories shared / Instagram pause |
-| 2026-12-30 | `7817bd9` | stories shared / Instagram pause |
-| 2026-12-30 | `a41b164` | powercut: notices written |
-| 2026-12-30 | `3499287` | autofix: corrected held news |
-| 2026-12-30 | `38f6194` | stories shared / Instagram pause |
-| 2026-12-30 | `a8e9180` | stories shared / Instagram pause |
-| 2026-12-30 | `d14b602` | stories shared / Instagram pause |
-| 2026-12-30 | `fbfe3a0` | stories shared / Instagram pause |
-| 2026-12-30 | `d0240f1` | stories shared / Instagram pause |
-| 2026-12-30 | `b096a1b` | stories shared / Instagram pause |
-| 2026-12-30 | `508fd44` | powercut: notices written |
-| 2026-12-30 | `2b87aea` | stories shared / Instagram pause |
-| 2026-12-30 | `01d4865` | stories shared / Instagram pause |
-| 2026-12-30 | `c5cd9cb` | stories shared / Instagram pause |
-| 2026-12-30 | `6cdfb1e` | autofix: corrected held news |
-| 2026-12-30 | `be8bc6c` | stories shared / Instagram pause |
-| 2026-12-30 | `d1fa95a` | stories shared / Instagram pause |
-| 2026-12-30 | `fdbcf7c` | stories shared / Instagram pause |
-| 2026-12-30 | `eacde0f` | powercut: notices written |
-| 2026-12-30 | `13baa57` | stories shared / Instagram pause |
-| 2026-12-30 | `c5f6120` | stories shared / Instagram pause |
-| 2026-12-30 | `b482d88` | stories shared / Instagram pause |
-| 2026-12-30 | `164eefe` | posted RN-864 |
-| 2026-12-30 | `7176f80` | stories shared / Instagram pause |
+| 2026-12-30 | `f7485aa` | The writer always reads the newest queue; 'ரூ.6-ஆக' is no date in August |
+| 2026-12-30 | `013e844` | stories shared / Instagram pause |
+| 2026-12-30 | `41d2a78` | stories shared / Instagram pause |
+| 2026-12-30 | `2b39cdd` | powercut: notices written |
+| 2026-12-30 | `69478d0` | stories shared / Instagram pause |
+| 2026-12-30 | `cfb6be2` | goldrate posted |
+| 2026-12-30 | `7088021` | stories shared / Instagram pause |
+| 2026-12-30 | `a8b9781` | facebook RN-866 |
+| 2026-12-30 | `819fe98` | posted RN-866 |
+| 2026-12-30 | `fcdc960` | stories shared / Instagram pause |
+| 2026-12-30 | `f09f0b0` | stories shared / Instagram pause |
+| 2026-12-30 | `b5e1f1c` | stories shared / Instagram pause |
+| 2026-12-30 | `d020ae5` | powercut: notices written |
+| 2026-12-30 | `0887a3b` | stories shared / Instagram pause |
+| 2026-12-30 | `08b5236` | autofix: corrected held news |
+| 2026-12-30 | `fd2a9ba` | facebook RN-871 |
+| 2026-12-30 | `cc7bdae` | posted RN-871 |
+| 2026-12-30 | `7970f6e` | stories shared / Instagram pause |
+| 2026-12-30 | `59682e0` | stories shared / Instagram pause |
+| 2026-12-30 | `9057794` | stories shared / Instagram pause |
+| 2026-12-30 | `a79b25f` | stories shared / Instagram pause |
+| 2026-12-30 | `fa1997b` | facebook RN-872 |
+| 2026-12-30 | `5b38495` | posted RN-872 |
+| 2026-12-30 | `5a4f445` | powercut: notices written |
+| 2026-12-30 | `45320da` | stories shared / Instagram pause |
+| 2026-12-30 | `0541b97` | autofix: corrected held news |
+| 2026-12-30 | `5528276` | facebook RN-867 |
+| 2026-12-30 | `d99cc0a` | posted RN-867 |
+| 2026-12-30 | `4d518f5` | pick: written and posted |
+| 2026-12-30 | `f7103c4` | pick: picked news saved |
 <!-- recent-changes:end -->
