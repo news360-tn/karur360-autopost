@@ -115,6 +115,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `c5da69b` | Cinema news only when it happens in our district |
+| 2026-12-30 | `0c0eda6` | stories shared / Instagram pause |
+| 2026-12-30 | `b458615` | stories shared / Instagram pause |
+| 2026-12-30 | `299ac23` | powercut: notices written |
+| 2026-12-30 | `b351338` | powercut: notices written |
+| 2026-12-30 | `2effec9` | stories shared / Instagram pause |
+| 2026-12-30 | `6e1d9f6` | stories shared / Instagram pause |
+| 2026-12-30 | `b0dc32c` | stories shared / Instagram pause |
 | 2026-12-30 | `d5966a0` | Website: the backfill sends only posted news the site does not have, without news of another district |
 | 2026-12-30 | `7649a38` | autofix: corrected held news |
 | 2026-12-30 | `99c6d62` | stories shared / Instagram pause |
@@ -137,12 +145,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `cf0acf2` | pick: written and posted |
 | 2026-12-30 | `1c033b6` | pick: picked news saved |
 | 2026-12-30 | `074838a` | stories shared / Instagram pause |
-| 2026-12-30 | `7dabc2d` | pick: picked news saved |
-| 2026-12-30 | `0e61660` | pick: list sent |
-| 2026-12-30 | `40436a9` | stories shared / Instagram pause |
-| 2026-12-30 | `aaa2164` | stories shared / Instagram pause |
-| 2026-12-30 | `066a924` | powercut: notices written |
-| 2026-12-30 | `a5cad43` | stories shared / Instagram pause |
-| 2026-12-30 | `0286602` | stories shared / Instagram pause |
-| 2026-12-30 | `3fc5397` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
