@@ -114,6 +114,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `d5966a0` | Website: the backfill sends only posted news the site does not have, without news of another district |
+| 2026-12-30 | `7649a38` | autofix: corrected held news |
+| 2026-12-30 | `99c6d62` | stories shared / Instagram pause |
+| 2026-12-30 | `4627f09` | stories shared / Instagram pause |
+| 2026-12-30 | `634208f` | stories shared / Instagram pause |
+| 2026-12-30 | `c2120f4` | powercut: notices written |
+| 2026-12-30 | `3082427` | stories shared / Instagram pause |
+| 2026-12-30 | `7b709a3` | stories shared / Instagram pause |
 | 2026-12-30 | `f7c3563` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `9ec52dd` | stories shared / Instagram pause |
 | 2026-12-30 | `5b8da4d` | stories shared / Instagram pause |
@@ -136,12 +144,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `a5cad43` | stories shared / Instagram pause |
 | 2026-12-30 | `0286602` | stories shared / Instagram pause |
 | 2026-12-30 | `3fc5397` | stories shared / Instagram pause |
-| 2026-12-30 | `2f6d1ee` | autofix: corrected held news |
-| 2026-12-30 | `1131b73` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
-| 2026-12-30 | `19c1638` | stories shared / Instagram pause |
-| 2026-12-30 | `b834d8e` | stories shared / Instagram pause |
-| 2026-12-30 | `8514228` | stories shared / Instagram pause |
-| 2026-12-30 | `00c6591` | powercut: notices written |
-| 2026-12-30 | `d92495d` | stories shared / Instagram pause |
-| 2026-12-30 | `a5cb3a4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
