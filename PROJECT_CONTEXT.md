@@ -112,6 +112,27 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `1131b73` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
+| 2026-12-30 | `19c1638` | stories shared / Instagram pause |
+| 2026-12-30 | `b834d8e` | stories shared / Instagram pause |
+| 2026-12-30 | `8514228` | stories shared / Instagram pause |
+| 2026-12-30 | `00c6591` | powercut: notices written |
+| 2026-12-30 | `d92495d` | stories shared / Instagram pause |
+| 2026-12-30 | `a5cb3a4` | stories shared / Instagram pause |
+| 2026-12-30 | `361b7f2` | stories shared / Instagram pause |
+| 2026-12-30 | `56d1b81` | stories shared / Instagram pause |
+| 2026-12-30 | `3b59137` | posted RN-876 |
+| 2026-12-30 | `1e5c1e9` | stories shared / Instagram pause |
+| 2026-12-30 | `c9f95a1` | pick: written and posted |
+| 2026-12-30 | `a18619e` | pick: picked news saved |
+| 2026-12-30 | `8696901` | pick: picked news saved |
+| 2026-12-30 | `7fe453a` | pick: list sent |
+| 2026-12-30 | `0234bc0` | stories shared / Instagram pause |
+| 2026-12-30 | `375e24c` | stories shared / Instagram pause |
+| 2026-12-30 | `b3e1181` | powercut: notices written |
+| 2026-12-30 | `b7a4806` | autofix: corrected held news |
+| 2026-12-30 | `4308c9e` | stories shared / Instagram pause |
+| 2026-12-30 | `1e93291` | stories shared / Instagram pause |
 | 2026-12-30 | `a8a9d57` | A town of ours that is another district's by the story's place line (Athur, Chengalpattu) is refused before posting |
 | 2026-12-30 | `b078016` | stories shared / Instagram pause |
 | 2026-12-30 | `27b6fef` | stories shared / Instagram pause |
@@ -121,25 +142,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `5709b7b` | stories shared / Instagram pause |
 | 2026-12-30 | `f0c1b9a` | stories shared / Instagram pause |
 | 2026-12-30 | `a7d8181` | autofix: corrected held news |
-| 2026-12-30 | `6ba616b` | stories shared / Instagram pause |
-| 2026-12-30 | `0c584b7` | stories shared / Instagram pause |
-| 2026-12-30 | `242f601` | stories shared / Instagram pause |
-| 2026-12-30 | `15ec1fe` | powercut: notices written |
-| 2026-12-30 | `b8551c3` | stories shared / Instagram pause |
-| 2026-12-30 | `b1fbc4b` | stories shared / Instagram pause |
-| 2026-12-30 | `66d944b` | stories shared / Instagram pause |
-| 2026-12-30 | `5289e91` | stories shared / Instagram pause |
-| 2026-12-30 | `ba090ae` | stories shared / Instagram pause |
-| 2026-12-30 | `f719453` | stories shared / Instagram pause |
-| 2026-12-30 | `df3115e` | powercut: notices written |
-| 2026-12-30 | `d4d767a` | autofix: corrected held news |
-| 2026-12-30 | `c94da39` | stories shared / Instagram pause |
-| 2026-12-30 | `b9a096a` | stories shared / Instagram pause |
-| 2026-12-30 | `5d1299c` | stories shared / Instagram pause |
-| 2026-12-30 | `52ca559` | stories shared / Instagram pause |
-| 2026-12-30 | `f9f5774` | stories shared / Instagram pause |
-| 2026-12-30 | `09207b5` | stories shared / Instagram pause |
-| 2026-12-30 | `69911c9` | powercut: notices written |
-| 2026-12-30 | `c7f7e3f` | stories shared / Instagram pause |
-| 2026-12-30 | `98c2ca1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
