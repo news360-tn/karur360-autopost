@@ -108,6 +108,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `5522a69` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age |
+| 2026-12-30 | `81f1593` | stories shared / Instagram pause |
+| 2026-12-30 | `b5b9b82` | stories shared / Instagram pause |
+| 2026-12-30 | `6b21b3d` | stories shared / Instagram pause |
+| 2026-12-30 | `34bcc99` | stories shared / Instagram pause |
+| 2026-12-30 | `259ebad` | autofix: corrected held news |
+| 2026-12-30 | `f302a97` | facebook RN-869 |
+| 2026-12-30 | `c30c7f3` | posted RN-869 |
 | 2026-12-30 | `f7485aa` | The writer always reads the newest queue; 'ரூ.6-ஆக' is no date in August |
 | 2026-12-30 | `013e844` | stories shared / Instagram pause |
 | 2026-12-30 | `41d2a78` | stories shared / Instagram pause |
@@ -130,12 +138,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `9057794` | stories shared / Instagram pause |
 | 2026-12-30 | `a79b25f` | stories shared / Instagram pause |
 | 2026-12-30 | `fa1997b` | facebook RN-872 |
-| 2026-12-30 | `5b38495` | posted RN-872 |
-| 2026-12-30 | `5a4f445` | powercut: notices written |
-| 2026-12-30 | `45320da` | stories shared / Instagram pause |
-| 2026-12-30 | `0541b97` | autofix: corrected held news |
-| 2026-12-30 | `5528276` | facebook RN-867 |
-| 2026-12-30 | `d99cc0a` | posted RN-867 |
-| 2026-12-30 | `4d518f5` | pick: written and posted |
-| 2026-12-30 | `f7103c4` | pick: picked news saved |
 <!-- recent-changes:end -->
