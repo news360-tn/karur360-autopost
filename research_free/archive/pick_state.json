@@ -45,7 +45,8 @@
    "score": 8.7,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T00:34:16.299356+05:30"
+   "listed_at": "2027-01-01T00:34:16.299356+05:30",
+   "picked_at": "2027-01-01T00:37:54.815093+05:30"
   },
   "C1acab4b": {
    "id": "C1acab4b",
@@ -58,7 +59,8 @@
    "score": 6.7,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T00:34:16.299356+05:30"
+   "listed_at": "2027-01-01T00:34:16.299356+05:30",
+   "picked_at": "2027-01-01T00:37:54.815106+05:30"
   },
   "Ca158423": {
    "id": "Ca158423",
@@ -71,7 +73,8 @@
    "score": 2.7,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T00:34:16.299356+05:30"
+   "listed_at": "2027-01-01T00:34:16.299356+05:30",
+   "picked_at": "2027-01-01T00:37:54.815108+05:30"
   }
  },
  "rounds": {
@@ -700,8 +703,26 @@
    ],
    "sent": false,
    "deadline": "2027-01-01T01:34:16.299356+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 3 by insights",
+    "ids": [
+     "C81e0f19",
+     "C1acab4b",
+     "Ca158423"
+    ],
+    "topics": {
+     "C81e0f19": "other",
+     "C1acab4b": "other",
+     "Ca158423": "other"
+    },
+    "at": "2027-01-01T00:37:54.815010+05:30",
+    "crime": 1
+   },
+   "written": [
+    "C1acab4b",
+    "C81e0f19",
+    "Ca158423"
+   ]
   }
  },
  "retry": {},
