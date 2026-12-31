@@ -116,34 +116,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-30 | `c5da69b` | Cinema news only when it happens in our district |
-| 2026-12-30 | `0c0eda6` | stories shared / Instagram pause |
-| 2026-12-30 | `b458615` | stories shared / Instagram pause |
-| 2026-12-30 | `299ac23` | powercut: notices written |
-| 2026-12-30 | `b351338` | powercut: notices written |
-| 2026-12-30 | `2effec9` | stories shared / Instagram pause |
-| 2026-12-30 | `6e1d9f6` | stories shared / Instagram pause |
-| 2026-12-30 | `b0dc32c` | stories shared / Instagram pause |
-| 2026-12-30 | `d5966a0` | Website: the backfill sends only posted news the site does not have, without news of another district |
-| 2026-12-30 | `7649a38` | autofix: corrected held news |
-| 2026-12-30 | `99c6d62` | stories shared / Instagram pause |
-| 2026-12-30 | `4627f09` | stories shared / Instagram pause |
-| 2026-12-30 | `634208f` | stories shared / Instagram pause |
-| 2026-12-30 | `c2120f4` | powercut: notices written |
-| 2026-12-30 | `3082427` | stories shared / Instagram pause |
-| 2026-12-30 | `7b709a3` | stories shared / Instagram pause |
-| 2026-12-30 | `f7c3563` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
-| 2026-12-30 | `9ec52dd` | stories shared / Instagram pause |
-| 2026-12-30 | `5b8da4d` | stories shared / Instagram pause |
-| 2026-12-30 | `84ec165` | stories shared / Instagram pause |
-| 2026-12-30 | `3118d0d` | stories shared / Instagram pause |
-| 2026-12-30 | `cdf1326` | powercut: notices written |
-| 2026-12-30 | `dcc5133` | stories shared / Instagram pause |
-| 2026-12-30 | `cfd5feb` | autofix: corrected held news |
-| 2026-12-30 | `9937be0` | facebook RN-877 |
-| 2026-12-30 | `4ea01df` | posted RN-877 |
-| 2026-12-30 | `90360ec` | stories shared / Instagram pause |
-| 2026-12-30 | `cf0acf2` | pick: written and posted |
-| 2026-12-30 | `1c033b6` | pick: picked news saved |
-| 2026-12-30 | `074838a` | stories shared / Instagram pause |
+| 2026-12-31 | `860ace5` | A thief's home town does not make a theft our news; the day in a dateline is read |
+| 2026-12-31 | `3533915` | stories shared / Instagram pause |
+| 2026-12-31 | `dd00569` | stories shared / Instagram pause |
+| 2026-12-31 | `544a08d` | autofix: corrected held news |
+| 2026-12-31 | `88c47a1` | stories shared / Instagram pause |
+| 2026-12-31 | `a03c997` | powercut: notices written |
+| 2026-12-31 | `831d221` | stories shared / Instagram pause |
+| 2026-12-31 | `db80ad1` | stories shared / Instagram pause |
+| 2026-12-31 | `fc9af3e` | stories shared / Instagram pause |
+| 2026-12-31 | `0657e47` | facebook RN-893 |
+| 2026-12-31 | `1b92f33` | posted RN-893 |
+| 2026-12-31 | `4c9ab03` | stories shared / Instagram pause |
+| 2026-12-31 | `00aa658` | stories shared / Instagram pause |
+| 2026-12-31 | `c772aac` | powercut: notices written |
+| 2026-12-31 | `e081e12` | stories shared / Instagram pause |
+| 2026-12-31 | `fbacf2e` | stories shared / Instagram pause |
+| 2026-12-31 | `da2484f` | autofix: corrected held news |
+| 2026-12-31 | `4109e22` | posted RN-891 |
+| 2026-12-31 | `0cad8c8` | stories shared / Instagram pause |
+| 2026-12-31 | `8205dfa` | stories shared / Instagram pause |
+| 2026-12-31 | `da816f0` | stories shared / Instagram pause |
+| 2026-12-31 | `09bd904` | goldrate posted |
+| 2026-12-31 | `9142c26` | stories shared / Instagram pause |
+| 2026-12-31 | `219ddae` | powercut: notices written |
+| 2026-12-31 | `885c3fb` | stories shared / Instagram pause |
+| 2026-12-31 | `a3b4953` | stories shared / Instagram pause |
+| 2026-12-31 | `172d0f5` | stories shared / Instagram pause |
+| 2026-12-31 | `d697737` | stories shared / Instagram pause |
+| 2026-12-31 | `4b9d35f` | stories shared / Instagram pause |
+| 2026-12-31 | `76f8770` | powercut: notices written |
 <!-- recent-changes:end -->
