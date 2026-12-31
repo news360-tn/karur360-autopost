@@ -117,6 +117,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `ecfd468` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
+| 2026-12-31 | `a3c1d56` | stories shared / Instagram pause |
+| 2026-12-31 | `f56595e` | stories shared / Instagram pause |
+| 2026-12-31 | `9109108` | powercut: notices written |
+| 2026-12-31 | `c1bfc38` | stories shared / Instagram pause |
+| 2026-12-31 | `7ab0e7c` | stories shared / Instagram pause |
+| 2026-12-31 | `9b364b0` | autofix: corrected held news |
+| 2026-12-31 | `bc9fb53` | stories shared / Instagram pause |
 | 2026-12-31 | `6246e07` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `32d172d` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `14ebd1c` | stories shared / Instagram pause |
@@ -139,12 +147,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `3533915` | stories shared / Instagram pause |
 | 2026-12-31 | `dd00569` | stories shared / Instagram pause |
 | 2026-12-31 | `544a08d` | autofix: corrected held news |
-| 2026-12-31 | `88c47a1` | stories shared / Instagram pause |
-| 2026-12-31 | `a03c997` | powercut: notices written |
-| 2026-12-31 | `831d221` | stories shared / Instagram pause |
-| 2026-12-31 | `db80ad1` | stories shared / Instagram pause |
-| 2026-12-31 | `fc9af3e` | stories shared / Instagram pause |
-| 2026-12-31 | `0657e47` | facebook RN-893 |
-| 2026-12-31 | `1b92f33` | posted RN-893 |
-| 2026-12-31 | `4c9ab03` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
