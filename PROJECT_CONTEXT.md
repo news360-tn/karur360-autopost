@@ -119,6 +119,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `327bc89` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
+| 2026-12-31 | `bcc1fe3` | stories shared / Instagram pause |
+| 2026-12-31 | `06066c8` | pick: written and posted |
+| 2026-12-31 | `c310f2c` | pick: picked news saved |
+| 2026-12-31 | `3755189` | stories shared / Instagram pause |
+| 2026-12-31 | `6b37e51` | pick: picked news saved |
+| 2026-12-31 | `d8bd1d2` | pick: list sent |
+| 2026-12-31 | `b25a905` | link messages |
+| 2026-12-31 | `6431dec` | stories shared / Instagram pause |
 | 2026-12-31 | `ecfd468` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
 | 2026-12-31 | `a3c1d56` | stories shared / Instagram pause |
 | 2026-12-31 | `f56595e` | stories shared / Instagram pause |
@@ -140,13 +149,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `bd28302` | stories shared / Instagram pause |
 | 2026-12-31 | `3a7f65f` | stories shared / Instagram pause |
 | 2026-12-31 | `553dfbd` | stories shared / Instagram pause |
-| 2026-12-31 | `ef44add` | powercut: notices written |
-| 2026-12-31 | `84697cd` | stories shared / Instagram pause |
-| 2026-12-31 | `ae20199` | posted RN-894 |
-| 2026-12-31 | `9864687` | stories shared / Instagram pause |
-| 2026-12-31 | `606dc60` | stories shared / Instagram pause |
-| 2026-12-31 | `860ace5` | A thief's home town does not make a theft our news; the day in a dateline is read |
-| 2026-12-31 | `3533915` | stories shared / Instagram pause |
-| 2026-12-31 | `dd00569` | stories shared / Instagram pause |
-| 2026-12-31 | `544a08d` | autofix: corrected held news |
 <!-- recent-changes:end -->
