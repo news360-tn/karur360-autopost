@@ -1,73 +1,40 @@
-writing [N]: மேகபாலீஸ்வரர் கோவிலில் தேய்பிறை அஷ்டமி பூஜை
-writing [N]: டாஸ்மாக் கடை முன் ஆர்ப்பாட்டம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+writing [N]: காவிரி-குண்டாறு திட்டப் பிரிவு அலுவலகங்கள் மூடல்? - விவசாயிக
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (20s)
-attempt 1 gemini/gemini-3.5-flash: 3 problems
-  reel_script has 74 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.6-flash (25s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  copied sentences: the caption repeats 21 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (5s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (3s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (4s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - நன்செய் புகழூர் மேகபாலீஸ்வரர் கோவிலில் தேய்பிறை அஷ்டமி பூஜை: 18 வகை திரவியங்களால
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (2 problems)
-  reel_script has 75 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - கரூரில் டாஸ்மாக் ஊழியர்கள் ஆர்ப்பாட்டம்: 16 ஆண்டு பணிக்கு பதவி உயர்வு உட்பட பல்வ
-ok gemini/gemini-3-flash-preview (8s)
-ok gemini/gemini-3-flash-preview (8s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: tn_liquor_02.jpg 20, tn_petition_grievance_01.jpg 15, tn_protest_01.jpg 75
-library check, gemini-3.5-flash-lite: RuntimeError 503
-opening check: th_protest_3.jpg 82, th_protest_4.jpg 78
-image match: True The scene depicts an industrial gate area where a protest might take place, fitting the context of the news story about 
-image match: True The scene depicts a group of men gathered outdoors, which fits a protest or union gathering. There are no large banners 
-images made: 3 for 'Tasmac employees union stage protest in '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-893"}
-posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-894"}
+ok gemini/gemini-3.6-flash (22s)
+attempt 1 gemini/gemini-3.6-flash: 5 problems
+  month 'அக்டோபர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 2 line 1 longer than 60 characters
+  reel_script must tell how the story ENDED, as the article's last lines say ('- விவசாயிகள் அச்சம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('சுமார் 7 கி.மீ.க்கு கால்​வாய் வெட்​டும் பணி மேற்​கொள்​ளப்​பட'); 29 ('இவற்றை ஒப்​படைப்​ப​தற்கு 3 மாதம் அவகாசம் வாங்​கித் தரு​மாறும')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 5 -> 5 problems
+  slide 2 line 1 longer than 60 characters
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('- விவசாயிகள் அச்சம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  hl1 (the first headline on screen) must name the place 'புதுக்கோட்டை', e.g. 'புதுக்கோட்டை: ...' or 'புதுக்கோட்டை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): கரூர் ('இவற்றை நீட்​டிப்பு செய்​யாததால் பிரிவு அலு​வல​கங்​கள் மூடப்​'); 1 ('சுமார் 7 கி.மீ.க்கு கால்​வாய் வெட்​டும் பணி மேற்​கொள்​ளப்​பட')
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('- விவசாயிகள் அச்சம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): கரூர் ('இவற்றை நீட்​டிப்பு செய்​யாததால் பிரிவு அலு​வல​கங்​கள் மூடப்​'); 1 ('சுமார் 7 கி.மீ.க்கு கால்​வாய் வெட்​டும் பணி மேற்​கொள்​ளப்​பட')
+ok gemini/gemini-3.1-flash-lite (58s)
+proofread by gemini/gemini-3.1-flash-lite: 2 problems
+viral: caption - காவிரி-குண்டாறு திட்டப் பிரிவு அலுவலகங்கள் மூடல்? - விவசாயிகள் அச்சம்
+ok gemini/gemini-3.6-flash (49s)
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/demonstration-in-front-of-tasmac-store/4418006
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/theipirai-ashtami-puja-at-megapaleeswarar-temple/4418011
-candidate filter: collected=2
-to write: 2 Karur district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Karur district stories (target 2), reels only
+manual link added: https://www.hindutamil.in/news/tamilnadu/closure-of-cauvery-gundaru-project-division-offices-farmers-concerned
+candidate filter: collected=1
+to write: 1 Karur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Karur; time left 79 min
+try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/closure-of-cauvery-
+NOT filed (N) காவிரி-குண்டாறு திட்டப் பிரிவு அலுவலகங்கள் மூடல்? : not Karur district news (the story's first lines name another place and no Karur place)
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 77 min
+filed: 0 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":0,"updated":2} 
-stories: 2
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 0
