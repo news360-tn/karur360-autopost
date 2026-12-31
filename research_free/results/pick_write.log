@@ -1,220 +1,73 @@
-writing [N]: கள் இறக்க அனுமதி வழங்க வலியுறுத்தல்
+writing [N]: மேகபாலீஸ்வரர் கோவிலில் தேய்பிறை அஷ்டமி பூஜை
+writing [N]: டாஸ்மாக் கடை முன் ஆர்ப்பாட்டம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-writing [N]: கோரிக்கையை வலியுறுத்தி டாஸ்மாக் பணியாளர்கள் கருப்புச்சட்டை அ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-writing [N]: மா.கம்யூ., கட்சி சார்பில் மனித சங்கிலி போராட்டம்
+ok gemini/gemini-3.5-flash (20s)
+attempt 1 gemini/gemini-3.5-flash: 3 problems
+  reel_script has 74 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.6-flash (25s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  copied sentences: the caption repeats 21 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (5s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (3s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (4s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - நன்செய் புகழூர் மேகபாலீஸ்வரர் கோவிலில் தேய்பிறை அஷ்டமி பூஜை: 18 வகை திரவியங்களால
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption needs 5 hashtags (Instagram max), has 6
-ok gemini/gemini-3.1-flash-lite (0s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - கரூரில் கியூபாவுக்கு ஆதரவாக மனித சங்கிலி போராட்டம்: அமெரிக்காவைக் கண்டித்து முழக
-ok gemini/gemini-3-flash-preview (9s)
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (2 problems)
+  reel_script has 75 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - கரூரில் டாஸ்மாக் ஊழியர்கள் ஆர்ப்பாட்டம்: 16 ஆண்டு பணிக்கு பதவி உயர்வு உட்பட பல்வ
+ok gemini/gemini-3-flash-preview (8s)
+ok gemini/gemini-3-flash-preview (8s)
 picture library: the private copy is used
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_protest_crowd_1.jpg 45, tn_protest_01.jpg 35
-opening check: th_protest_1.jpg 82, th_protest_2.jpg 35, th_protest_3.jpg 80, th_protest_4.jpg 20
-ok gemini/gemini-3.6-flash (43s)
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  copied sentences: the caption repeats 22 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (31 letters): 'கருப்பு சட்டை அணிந்து போராட்டம்'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
-hl2 stays whole (31 letters): 'கருப்பு சட்டை அணிந்து போராட்டம்'
-ok gemini/gemini-3.5-flash (47s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('கள் இறக்க அனுமதி வழங்க வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): குளித்தலை ('முறையாக கணக்கெடுப்பு நடத்தி நியாயமான இழப்பீடுத் தொகையை வழங்க')
-ok gemini/gemini-3.1-flash-lite (2s)
-hl2 stays whole (31 letters): 'கருப்பு சட்டை அணிந்து போராட்டம்'
-proofread rejected (1 problems)
-  slide 2 title longer than 18 characters
-viral: caption - கரூரில் 16 ஆண்டுகள் பணிபுரிந்தோருக்கு பதவி உயர்வு கோரி டாஸ்மாக் ஊழியர்கள் கருப்ப
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 47 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('கள் இறக்க அனுமதி வழங்க வலியுறுத்தல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-image match: True The image illustrates a human chain protest handshake fittingly without any large unreadable banners or distorted elemen
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - கரூரில் விவசாயிகள் குறைதீர்க்கும் கூட்டம்: கள் இறக்க அனுமதி வழங்க ஆட்சியரிடம் வல
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-switching away from gemini/gemini-3-flash-preview for 3 min
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3-flash-preview (8s)
-image match: True The scene depicts a protest with red flags, which matches the story, but the text on the signs and the bus is garbled an
-image match: refused - garbled letters on a board
-image match: True The illustration matches a political protest march with people holding red flags on a street in India, but the signs and
-image match: refused - garbled letters on a board
-images made: 3 for 'CPI(M) holds human chain protest in Karu'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0540","first":"RN-886"}
+library check: tn_liquor_02.jpg 20, tn_petition_grievance_01.jpg 15, tn_protest_01.jpg 75
+library check, gemini-3.5-flash-lite: RuntimeError 503
+opening check: th_protest_3.jpg 82, th_protest_4.jpg 78
+image match: True The scene depicts an industrial gate area where a protest might take place, fitting the context of the news story about 
+image match: True The scene depicts a group of men gathered outdoors, which fits a protest or union gathering. There are no large banners 
+images made: 3 for 'Tasmac employees union stage protest in '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-893"}
 posting job started at once
-writing [N]: கரூர் கலெக்டர் அலுவலகம் அருகே 2வது நாளாக வருவாய் அலுவலர்கள் 
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0540","first":"RN-887"}
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - கரூர் கலெக்டர் அலுவலகம் அருகே வருவாய் அலுவலர்கள் 2வது நாளாக காத்திருப்பு போராட்ட
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0541","first":"RN-888"}
-writing [N]: நெருங்கும் பொங்கல் பண்டிகை மண்பானை தயாரிப்பு மும்முரம்
-ok gemini/gemini-3.1-flash-lite (2s)
-writing [N]: மார்க்கெட் பகுதியில் நாய் தொல்லை
-library check: lib_protest_crowd_1.jpg 75, tn_protest_01.jpg 30
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('பொங்கல் திருவிழாவுக்கு, 15 நாட்கள் உள்ள நிலையில், மண் பானை த')
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
-fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, pleas
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-opening check: th_protest_2.jpg 78, th_protest_3.jpg 45, th_protest_4.jpg 30
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - அரவக்குறிச்சி மார்க்கெட் பகுதியில் தெருநாய்கள் அட்டகாசம்: வாகன ஓட்டிகள், பள்ளி ம
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - கரூர்: பொங்கல் பண்டிகைக்காக மண்பானை தயாரிப்பு மும்முரம்; ரூ.150 முதல் விற்பனை
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-image match: True The illustration depicts men in formal suits staging a protest on the ground, which fits the context of government offic
-image match: True The illustration matches the story by depicting a sit-in protest in front of the Karur Collectorate, but the text on the
-image match: refused - garbled letters on a board
-image match: True The illustration depicts a large crowd sitting in protest in front of a building labeled 'Karur Collectorate', which acc
-images made: 3 for 'Revenue department officials stage 2nd d'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0542","first":"RN-889"}
-writing [N]: அமெரிக்காவை கண்டித்து கரூரில் இடதுசாரிகள் மனிதச் சங்கிலி
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck: 1 flag(s) dropped - the date is the article's own day word, or the checker itself says it is right
-  The caption mentions '2026' as the year for the protest, but the article does not specify the year, only the day of the week.
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - கியூபா மீதான அமெரிக்கப் போர் நடவடிக்கையைக் கண்டித்து கரூரில் இடதுசாரிகள் மனிதச் 
-ok gemini/gemini-3.1-flash-lite (2s)
-library check: mhs_potter_work_1.jpg 85, tn_pongal_01.jpg 70
-image match: True The illustration depicts a potter crafting earthen pots, which directly matches the news story about earthen pot product
-image match: True The image shows earthen pots suitable for the Pongal festival story, but the background signage contains garbled and mea
-image match: refused - garbled letters on a board
-image match: True The image shows earthen pots and clay items stacked at a pottery workshop, which directly suits a story about Earthen po
-image match: True The illustration depicts massive rows of earthenware pots being prepared, perfectly matching the news story about Pongal
-images made: 3 for 'Pongal festival: Earthen pot production '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-890"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-891"}
-writing [N]: சுகாதார மையத்தை தினமும் திறக்க மக்கள் எதிர்பார்ப்பு
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-ok gemini/gemini-3.1-flash-lite (0s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - மேலப்பாளையத்தில் ரூ.36 லட்சம் செலவில் கட்டப்பட்ட துணை சுகாதார மையம்: தினமும் திற
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-892"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0837","first":"RN-894"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/theipirai-ashtami-puja-at-megapaleeswarar-temple/4418011
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/demonstration-in-front-of-tasmac-store/4418006
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/people-expect-the-health-centre-to-open-daily/4418010
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/30/அமெரிக்காவை-கண்டித்து-கரூரில்-இடதுசாரிகள்-மனிதச்-சங்கிலி
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/dog-trouble-in-market-area/4418000
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/preparation-for-pongal-nears/4418009
-manual link added: https://www.dinakaran.com/district/karur-311226-2
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/human-chain-protest-by-cpi-m-party/4418002
-manual link added: https://www.dinakaran.com/district/karur-311226-3
-manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/30/demand-for-granting-permission-to-tap-toddy
-candidate filter: collected=10
-to write: 10 Karur district candidates (max 7 stories)
-round: top 7 of 10 candidates
-candidates waiting: 10 Karur; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-try (N) manual=True: https://www.dinakaran.com/district/karur-311226-3
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/demonstration-in-front-of-tasmac-store/4418006
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/theipirai-ashtami-puja-at-megapaleeswarar-temple/4418011
+candidate filter: collected=2
+to write: 2 Karur district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Karur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinakaran.com/district/karur-311226-2
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-NOT filed (N) அமெரிக்காவை கண்டித்து கரூரில் இடதுசாரிகள் மனிதச் ச: duplicate after write
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-candidate loop ended: left 2, tried={'N': 8}, done={'N': 7}, time left 71 min
-filed: 7 Karur district stories (target 7), reels only
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Karur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":7,"updated":3} 
-stories: 7
+All News sheet: {"ok":true,"added":0,"updated":2} 
+stories: 2
