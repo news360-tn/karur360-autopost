@@ -30,7 +30,8 @@
    "score": 2.4,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-31T12:34:02.521569+05:30"
+   "listed_at": "2026-12-31T12:34:02.521569+05:30",
+   "picked_at": "2026-12-31T12:35:27.310236+05:30"
   }
  },
  "rounds": {
@@ -666,8 +667,19 @@
    ],
    "sent": false,
    "deadline": "2026-12-31T13:34:02.521569+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 6 of 1 by insights",
+    "ids": [
+     "Cec31f8f"
+    ],
+    "topics": {
+     "Cec31f8f": "poultry_agri"
+    },
+    "at": "2026-12-31T12:35:27.310229+05:30"
+   },
+   "written": [
+    "Cec31f8f"
+   ]
   }
  },
  "retry": {},
