@@ -1,11 +1,6 @@
 writing [N]: Live KRR youngesters
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: ஒழுங்குமுறை விற்பனை கூடத்தில் ரூ.18.87 லட்சத்துக்கு பருத்தி 
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
@@ -19,182 +14,86 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 3 min
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.5-flash for 3 min
-ok gemini/gemini-3-flash-preview (26s)
-attempt 1 gemini/gemini-3-flash-preview: 7 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 84 words; need 50-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 7
-  numbers not found in the article: 1887336, 6
-  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 7 -> 2 problems
-  reel_script has 43 words; need 50-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 336 ('மொத்தம், 210.71 குவிண்டால் பருத்தி, 18 லட்சத்து, 87 ஆயிரத்து')
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - மூலனூரில் ரூ.18.87 லட்சத்திற்கு பருத்தி ஏலம்: அதிகபட்சம் ரூ.9,681
-ok gemini/gemini-3-flash-preview (7s)
-writing [N]: சீமை கருவேல மரங்கள் அகற்றும் பணி முழுமையடையாததால் மக்கள் அதி
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  month 'நவம்பர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
-  reel_script has 95 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): சின்னதாராபுரம் ('ராஜபுரம், சின்னதாராபுரம், பெரிய ஆண்டாங்கோவில், கோயம்பள்ளி உள')
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 1 problems
-  month 'நவம்பர்' is not in the article (and is not the article's day +-3) - write only dates the article gives
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - அமராவதி ஆற்றில் கருவேல மரங்கள் அகற்றும் பணி: முழுமையாக முடிக்க மக்கள் கோரிக்கை
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high d
 switching away from gemini/gemini-3.5-flash for 3 min
 ok gemini/gemini-3-flash-preview (8s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-2038","first":"RN-911"}
-posting job started at once
-ok gemini/gemini-3-flash-preview (7s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  not grounded: only 36% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இன்று, ஜனவரி, தேதி); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 37 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 45% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இந்தத், தொடர்பாகப், பாதிக்கப்பட்டவர்கள்); use the article's own words and facts
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 37 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 45% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இந்தத், தொடர்பாகப், பாதிக்கப்பட்டவர்கள்); use the article's own words and facts
-ok gemini/gemini-3-flash-preview (46s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  not grounded: only 35% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இன்று, ஜனவரி, தேதி); use the article's own words and facts
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  not grounded: only 32% of the words come from the article (e.g. நடத்தப்பட்டதாகப், எழுந்துள்ளது, இன்று, ஜனவரி, தேதி); use the article's own words and facts
 ok gemini/gemini-3.1-flash-lite (1s)
 repair 1 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
-  reel_script has 39 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 39% of the words come from the article (e.g. வீட்டின், முன், கொண்டிருந்த, நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது); use the article's own words and facts
+  reel_script has 35 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption full details are too short - at least 3-4 sentences with every fact of the article
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
-  reel_script has 40 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  not grounded: only 40% of the words come from the article (e.g. வீட்டின், முன், கொண்டிருந்த, நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது); use the article's own words and facts
-ok gemini/gemini-3-flash-preview (38s)
-attempt 3 gemini/gemini-3-flash-preview: 1 problems
-  not grounded: only 39% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, ஜனவரி, தேதி, கொண்டாட்டத்தின்); use the article's own words and facts
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
+  reel_script has 36 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: only 40% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இந்தச், சம்பவம், தொடர்பாகப்); use the article's own words and facts
+  caption full details are too short - at least 3-4 sentences with every fact of the article
+ok gemini/gemini-3-flash-preview (9s)
+hl2 stays whole (29 letters): 'கோலம் போட்டபோது நடந்த சம்பவம்'
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  not grounded: only 32% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இன்று, ஜனவரி, தேதி); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (29 letters): 'கோலம் போட்டபோது நடந்த சம்பவம்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 32 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: only 47% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, நடந்ததாகப், கூறப்பட்டுள்ளது, பாதிக்கப்பட்ட); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (29 letters): 'கோலம் போட்டபோது நடந்த சம்பவம்'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 31 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: only 46% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, இந்தச், சம்பவம், குறித்துப்); use the article's own words and facts
+ok gemini/gemini-3-flash-preview (8s)
+attempt 3 gemini/gemini-3-flash-preview: 4 problems
+  reel_script has the day word 'இன்று' with no date - write the day as an explicit date (e.g. 'டிசம்பர் 15'), counted from the article's PUBLISHED day
+  slide 2 line 3 has the day word 'இன்று' with no date - write the day as an explicit date (e.g. 'டிசம்பர் 15'), counted from the article's PUBLISHED day
+  caption needs 5 hashtags (Instagram max), has 6
+  not grounded: only 39% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, கொண்டாட்டத்தின், போது, நடந்ததாகத்); use the article's own words and facts
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  reel_script has 36 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: only 46% of the words come from the article (e.g. நடந்ததாகப், அளிக்கப்பட்டுள்ளது, இந்தச், சம்பவம், குறித்துப்); use the article's own words and facts
 fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing h
+ok gemini/gemini-3.5-flash-lite (0s)
+repair 2 gemini/gemini-3.5-flash-lite: 2 -> 1 problems
+  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.5-flash-lite (1s)
-repair 1 gemini/gemini-3.5-flash-lite: 1 -> 1 problems
-  reel_script has 27 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.5-flash-lite (1s)
-repair 2 gemini/gemini-3.5-flash-lite: 1 -> 1 problems
-  not grounded: only 43% of the words come from the article (e.g. நடத்தப்பட்டதாகப், அளிக்கப்பட்டுள்ளது, பகுதியில், தினத்தில், கொண்டிருந்த); use the article's own words and facts
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 2279, cached 0, cache write 0, out 1051)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  reel_script has 26 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 679, cached 0, cache write 25860, out 1344)
-hl1 stays whole (62 letters): 'கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பம் தாக்கப்பட்டதாக புகார்'
-claude rewrite anthropic/claude-haiku-5-5: 1 problems
-  missing key: scenes
-fail gemini/gemini-3.5-flash-lite: Expecting ',' delimiter: line 1 column 1334 (char 1333)
-fail gemini/gemini-3.5-flash-lite: Expecting ',' delimiter: line 1 column 1334 (char 1333)
-poor answer twice - skipped for 10 min: gemini/gemini-3.5-flash-lite
-ok groq/openai/gpt-oss-120b (1s)
-hl1 stays whole (62 letters): 'கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பம் தாக்கப்பட்டதாக புகார்'
-repair 1 groq/openai/gpt-oss-120b: 1 -> 3 problems
-  slides must have 3 or 4 items
-  scenes must be a list of TWO clear English image prompts (1: the main scene of this news, 2: a detail of it; each at least 40 characters)
-  not grounded: only 42% of the words come from the article (e.g. நடந்ததாக, எழுந்துள்ளது, அளிக்கப்பட்டுள்ளது, நகரில், நடந்த); use the article's own words and facts
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 2170, cached 0, cache write 0, out 561)
-hl1 stays whole (62 letters): 'கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பம் தாக்கப்பட்டதாக புகார்'
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  missing key: scenes
-hl1 stays whole (62 letters): 'கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பம் தாக்கப்பட்டதாக புகார்'
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (2s)
-hl1 stays whole (62 letters): 'கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பம் தாக்கப்பட்டதாக புகார்'
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-viral: caption - கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பத்தினர் மீது தாக்குதல் புகார்
-ok gemini/gemini-3-flash-preview (6s)
-writing [N]: சுகாதார வளாகத்தை பராமரிக்க வேண்டும்
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  reel_script has 82 words; need 48-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-ok groq/openai/gpt-oss-120b (3s)
-repair 1 groq/openai/gpt-oss-120b: 3 -> 1 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு கரூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-ok groq/openai/gpt-oss-120b (2s)
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3-flash-preview (7s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-repair 2 groq/openai/gpt-oss-120b: 3 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - குளித்தலை அருகே தரகம்பட்டியில் பயன்பாடின்றி கிடக்கும் சுகாதார வளாகம்: அகற்ற பொது
-ok gemini/gemini-3-flash-preview (7s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-2041","first":"RN-912"}
+proofread by gemini/gemini-3.5-flash-lite: 1 problems
+viral: caption - கரூரில் புத்தாண்டு கோலம் போட்ட குடும்பத்தினர் மீது தாக்குதல் என புகார்
+ok gemini/gemini-3-flash-preview (8s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: tn_assault_01.jpg 65, tn_new_year_01.jpg 20
+opening check: th_crime_1.jpg 50, th_crime_2.jpg 40, th_crime_3.jpg 55, th_crime_4.jpg 72, th_crime_5.jpg 50, th_crime_7.jpg 50, th_crime_6.jpg 80
+image match: True The image shows decorative kolam patterns on the ground, which matches the theme of a story about putting a New Year Kol
+image match: True The scene shows a street with a police vehicle and officers, which is relevant to a police complaint story, but the text
+image match: refused - garbled letters on a board
+image match: True The illustration depicts a typical street in Tamil Nadu, India, with police presence suited for a local news story about
+images made: 3 for 'Complaint of attack on family for puttin'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-2101","first":"RN-913"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/opening-of-the-service-center-room/4418877
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/bjp-councillor-submits-petition-to-collector-against-borewell-road-work-resolutions/4418882
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-town-punch-meeting/4418872
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sanitary-complex-to-be-maintained/4418886
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/people-are-unhappy-that-the-work-of-removing-the-simai-karuvel-trees-has-not-been-completed/4418874
 manual link added: https://www.thanthitv.com/%E0%AE%9A%E0%AE%AE%E0%AF%80%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF-%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D/complaint-filed-alleging-an-attack-on-a-family-in-karur-for-drawing-a-new-year-kolam-rangoli
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/cotton-auction-at-regulated-market-for-rs-1887-lakh/4418875
-candidate filter: collected=5
-to write: 5 Karur district candidates (max 2 stories)
-round: top 2 of 5 candidates
-candidates waiting: 5 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
+candidate filter: collected=4
+to write: 4 Karur district candidates (max 1 stories)
+round: top 1 of 4 candidates
+candidates waiting: 4 Karur; time left 79 min
 try (N) manual=True: https://www.thanthitv.com/%E0%AE%9A%E0%AE%AE%E0%AF%80%E0%AE%
-NOT filed (N) ஒழுங்குமுறை விற்பனை கூடத்தில் ரூ.18.87 லட்சத்துக்க: duplicate after write
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 0 of 1 stories ({})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-NOT filed (N) Live KRR youngesters: bad draft: 'scenes'
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 0 of 1 stories ({})
-candidate loop ended: left 1, tried={'N': 4}, done={'N': 2}, time left 74 min
-filed: 2 Karur district stories (target 2), reels only
+candidate loop ended: left 3, tried={'N': 1}, done={'N': 1}, time left 77 min
+filed: 1 Karur district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":3} 
-stories: 2
+All News sheet: {"ok":true,"added":2,"updated":2} 
+stories: 1
