@@ -27,7 +27,8 @@
    "score": 7.7,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2027-01-01T02:36:25.212558+05:30"
+   "listed_at": "2027-01-01T02:36:25.212558+05:30",
+   "posted": true
   },
   "Ca4cb1f8": {
    "id": "Ca4cb1f8",
@@ -91,7 +92,8 @@
    "alts": [
     "https://www.dinamalar.com/news/tamil-nadu-district-news-karur/4418886/sanitary-complex-to-be-maintained"
    ],
-   "listed_at": "2027-01-01T02:36:25.212558+05:30"
+   "listed_at": "2027-01-01T02:36:25.212558+05:30",
+   "posted": true
   },
   "C9be9e6a": {
    "id": "C9be9e6a",
@@ -174,7 +176,8 @@
    "suicide": false,
    "late_listed": true,
    "listed_at": "2027-01-01T04:33:46.259600+05:30",
-   "picked_at": "2027-01-01T20:36:29.683645+05:30"
+   "picked_at": "2027-01-01T20:36:29.683645+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "C37b54ff": {
    "id": "C37b54ff",
@@ -204,7 +207,8 @@
    "power_cut": false,
    "suicide": false,
    "listed_at": "2027-01-01T20:33:57.487025+05:30",
-   "picked_at": "2027-01-01T20:36:29.683642+05:30"
+   "picked_at": "2027-01-01T20:36:29.683642+05:30",
+   "refused": "not filed: bad draft: 'scenes'"
   },
   "C656fbcc": {
    "id": "C656fbcc",
@@ -906,7 +910,11 @@
    "written": [
     "C0cc6751",
     "C219b0c4"
-   ]
+   ],
+   "refused": {
+    "C0cc6751": "not filed: duplicate after write",
+    "C219b0c4": "not filed: bad draft: 'scenes'"
+   }
   }
  },
  "retry": {
