@@ -176,7 +176,8 @@
    "power_cut": false,
    "suicide": false,
    "listed_at": "2027-01-01T20:33:57.487025+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2027-01-01T20:59:04.620587+05:30"
   },
   "C656fbcc": {
    "id": "C656fbcc",
@@ -859,8 +860,20 @@
    ],
    "sent": false,
    "deadline": "2027-01-01T21:56:19.335474+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 1 of 11 by insights",
+    "ids": [
+     "C219b0c4"
+    ],
+    "topics": {
+     "C219b0c4": "other"
+    },
+    "at": "2027-01-01T20:59:04.620567+05:30",
+    "crime": 0
+   },
+   "written": [
+    "C219b0c4"
+   ]
   }
  },
  "retry": {
