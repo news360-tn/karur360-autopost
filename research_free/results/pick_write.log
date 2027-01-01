@@ -1,58 +1,73 @@
-writing [N]: போலீசார் சார்பில் குறைதீர் முகாம்
+held power cuts that never posted do not count as filed: ['RN-908']
+writing [N]: ஈசநத்தத்துக்கு பேருந்து வசதி கோரி விடுதலைச் சிறுத்தை கட்சி ம
+writing [N]: சுரங்கப்பாதையில் சிக்கி திணறிய ஆம்னி பஸ் வெளியே எடுக்கவே ஒரு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.5-flash (25s)
-attempt 1 gemini/gemini-3.5-flash: 4 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): அரவக்குறிச்சி ('அரவக்குறிச்சி, சின்னதாராபுரம், க.பரமத்தி, தென்னிலை, வேலாயுதம'); வேலாயுதம்பாளையம் ('அரவக்குறிச்சி, சின்னதாராபுரம், க.பரமத்தி, தென்னிலை, வேலாயுதம'); சின்னதாராபுரம் ('அரவக்குறிச்சி, சின்னதாராபுரம், க.பரமத்தி, தென்னிலை, வேலாயுதம'); தென்னிலை ('அரவக்குறிச்சி, சின்னதாராபுரம், க.பரமத்தி, தென்னிலை, வேலாயுதம')
-  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (20s)
+attempt 1 gemini/gemini-3.6-flash: 3 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 6
+  hl1 (the first headline on screen) must name the place 'கரூர் - திண்டுக்கல் சாலை', e.g. 'கரூர் - திண்டுக்கல் சாலை: ...' or 'கரூர் - திண்டுக்கல் சாலை-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (42 letters): 'திண்டுக்கல் - கரூர் சாலை: பேருந்து சிக்கல்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The caption mentions the bus was involved in an accident (விபத்துக்குள்ளானது), but the article only describes it as getting stuck (சிக்கிக் கொண்டது) without mentioning an accident.
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  fact-check: The caption mentions the bus was involved in an accident (விபத்துக்குள்ளானது), but the article only describes it as getting stuck (சிக்கிக் கொண்டது) without mentioning an accident.
 fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing h
-ok gemini/gemini-3.5-flash-lite (3s)
-ok gemini/gemini-3.5-flash-lite (3s)
-factcheck by gemini/gemini-3.5-flash-lite: 1 problems
-  In the slides_spec, Additional Superintendent of Police Prabahar is incorrectly called ADSP Prabhakar while the article states that Additional SP Prabahar led the camp at K.Paramathy and ADSP Madan also attended, but does not list Prabahar with the title ADSP or rather the article says 'கூடுதல் காவல் கண்காணிப்பாளர் பிரபாகர் தலைமையில் குறைதீர் முகாம்' and the draft calls him 'ஏடிஎஸ்பி பிரபாகர்' which is factually supported, wait, ADSP is the English abbreviation for கூடுதல் காவல் கண்காணிப்பாளர். Let's check other problems: In the draft slides_spec and reel_script, the officer's title is given as ஏடிஎஸ்பி பிரபagger, but the article says கூடுதல் காவல் கண்காணிப்பாளர் பிரபாகர் (which means Additional SP, but separately mentions ஏடிஎஸ்பி., மதன்). Wait, Additional SP and ஏடிஎஸ்பி are the same. Let's check if there are any real errors. Ah, look at the caption and slides: the article states about K.Paramathy camp: 'கூடுதல் காவல் கண்காணிப்பாளர் பிரபாகர் தலைமையில் குறைதீர் முகாம் நடந்தது', and later mentions 'ஏ.டி.எஸ்.பி., மதன், அரவக்குறிச்சி டி.எஸ்.பி., பானு... கலந்து கொண்டனர்.' This means Prabahar is 'கூடுதல் காவல் கண்காணிப்பாளர்' (Additional SP) and Madan is 'ஏ.டி.எஸ்.பி' (ADSP). The draft calls Prabahar 'ஏடிஎஸ்பி பிரபாகர்', confusing him with Madan or misstating his exact designation as given in the article where Prabahar is 'கூடுதல் காவல் கண்காணிப்பாளர்' and Madan is 'ஏ.டி.எஸ்.பி'.
-repair 2 gemini/gemini-3.5-flash-lite: 2 -> 1 problems
-  fact-check: In the slides_spec, Additional Superintendent of Police Prabahar is incorrectly called ADSP Prabhakar while the article states that Additional SP Prabahar led the camp at K.Paramathy and ADSP Madan also attended, but does not list Prabahar with the title ADSP or rather the article says 'கூடுதல் காவல் கண்காணிப்பாளர் பிரபாகர் தலைமையில் குறைதீர் முகாம்' and the draft calls him 'ஏடிஎஸ்பி பிரபாகர்' which is factually supported, wait, ADSP is the English abbreviation for கூடுதல் காவல் கண்காணிப்பாளர். Let's check other problems: In the draft slides_spec and reel_script, the officer's title is given as ஏடிஎஸ்பி பிரபagger, but the article says கூடுதல் காவல் கண்காணிப்பாளர் பிரபாகர் (which means Additional SP, but separately mentions ஏடிஎஸ்பி., மதன்). Wait, Additional SP and ஏடிஎஸ்பி are the same. Let's check if there are any real errors. Ah, look at the caption and slides: the article states about K.Paramathy camp: 'கூடுதல் காவல் கண்காணிப்பாளர் பிரபாகர் தலைமையில் குறைதீர் முகாம் நடந்தது', and later mentions 'ஏ.டி.எஸ்.பி., மதன், அரவக்குறிச்சி டி.எஸ்.பி., பானு... கலந்து கொண்டனர்.' This means Prabahar is 'கூடுதல் காவல் கண்காணிப்பாளர்' (Additional SP) and Madan is 'ஏ.டி.எஸ்.பி' (ADSP). The draft calls Prabahar 'ஏடிஎஸ்பி பிரபாகர்', confusing him with Madan or misstating his exact designation as given in the article where Prabahar is 'கூடுதல் காவல் கண்காணிப்பாளர்' and Madan is 'ஏ.டி.எஸ்.பி'.
-ok gemini/gemini-3.5-flash-lite (5s)
-proofread by gemini/gemini-3.5-flash-lite: 2 problems
-viral: voice send line, caption - கரூர் மாவட்டத்தில் காவல் துறை குறைதீர் முகாம்: 214 மனுக்களில் 153 மனுக்களுக்கு உ
-ok gemini/gemini-3.5-flash (28s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_grievance_day_petitions_1.jpg 95, tn_petition_grievance_01.jpg 95, tn_welfare_02.jpg 0
-opening check: th_government_3.jpg 95, th_government_1.jpg 40, th_government_4.jpg 70, th_government_2.jpg 88
-images made: 3 for 'Karur district police grievance camps re'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20270101-1236","first":"RN-907"}
+ok gemini/gemini-3.5-flash-lite (1s)
+hl1 stays whole (42 letters): 'திண்டுக்கல் - கரூர் சாலை: பேருந்து சிக்கல்'
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 2 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
+hl1 stays whole (42 letters): 'திண்டுக்கல் - கரூர் சாலை: பேருந்து சிக்கல்'
+ok gemini/gemini-3.5-flash-lite (1s)
+hl1 stays whole (42 letters): 'திண்டுக்கல் - கரூர் சாலை: பேருந்து சிக்கல்'
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+proofread by gemini/gemini-3.5-flash-lite: 0 problems
+viral: caption - திண்டுக்கல் - கரூர் சாலையில் ரயில்வே சுரங்கப்பாதையில் சிக்கிய ஆம்னி பேருந்து
+ok gemini/gemini-3.6-flash (31s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பள்ளபட்டி ('இந்த பகுதியில் வசிப்பவா்கள் பள்ளபட்டியில் செயல்படும் அரசு மர')
+ok gemini/gemini-3.5-flash-lite (0s)
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+repair 1 gemini/gemini-3.5-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.5-flash-lite (2s)
+proofread rejected (1 problems)
+  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+viral: caption - அரவக்குறிச்சி அருகே ஈசநத்தத்தில் பேருந்து வசதி கோரி பொதுமக்கள் சாலை மறியல்
+ok gemini/gemini-3.6-flash (9s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1638","first":"RN-909"}
 posting job started at once
+ok gemini/gemini-3.6-flash (21s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20270101-1638","first":"RN-910"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/-town-punch-meeting/4418872
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/people-are-unhappy-that-the-work-of-removing-the-simai-karuvel-trees-has-not-been-completed/4418874
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-karur/sanitary-complex-to-be-maintained/4418886
-manual link added (reserve): https://www.thanthitv.com/news/tamilnadu/omni-bus-bus-gets-stuck-in-underpass-takes-an-hour-to-rescue
-manual link added (reserve): https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/31/ஈசநத்தத்துக்கு-பேருந்து-வசதி-கோரி-விடுதலைச்-சிறுத்தை-கட்சி-மறியல்
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/complaint-camp-by-police/4418870
-candidate filter: collected=4
-to write: 4 Karur district candidates (max 1 stories)
-round: top 1 of 4 candidates
-candidates waiting: 4 Karur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-auto images: 1 of 1 stories ({})
+manual link added: https://www.dinamani.com/all-editions/edition-trichy/karur/2026/Dec/31/ஈசநத்தத்துக்கு-பேருந்து-வசதி-கோரி-விடுதலைச்-சிறுத்தை-கட்சி-மறியல்
+manual link added: https://www.thanthitv.com/news/tamilnadu/omni-bus-bus-gets-stuck-in-underpass-takes-an-hour-to-rescue
+candidate filter: collected=5
+to write: 5 Karur district candidates (max 2 stories)
+round: top 2 of 5 candidates
+candidates waiting: 5 Karur; time left 79 min
+try (N) manual=True: https://www.thanthitv.com/news/tamilnadu/omni-bus-bus-gets-s
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/karur/2
+auto images: 0 of 1 stories ({})
 posting job started at once
-candidate loop ended: left 3, tried={'N': 1}, done={'N': 1}, time left 78 min
-filed: 1 Karur district stories (target 1), reels only
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Karur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":3} 
-stories: 1
+All News sheet: {"ok":true,"added":2,"updated":3} 
+stories: 2
