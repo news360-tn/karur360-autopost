@@ -1,12 +1,22 @@
-16:37:41 SKIP RN-904 not this district's news (the event is at ஈசநத்தத்தில், in another district)
-16:37:41 story catch-up off (test run or post_stories false)
-16:37:42   youtube upload: karur: waits (5 uploads in the last 24 hours - this channel's YouTube allowance (5); the next one fits after 20:42 IST)
-16:37:42 3 stories in the queue, ready to post: 1
-16:37:42   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'karur_link', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
-16:37:42    RN-904 review= 'Auto' images= 289 spec= 722 pages= ['karur'] links= '' '' age_h= 8.0 ready= False set_started= True
-16:37:43    RN-906 review= 'Auto' images= 289 spec= 579 pages= ['karur'] links= '' '' age_h= 7.8 ready= True set_started= True
-16:37:43    RN-908 review= 'Auto' images= 289 spec= 524 pages= ['karur'] links= '' '' age_h= 2.8 ready= False set_started= True
-16:37:44 publishing quota karur: 11/50
-16:37:46 instagram duplicate check karur: 50 recent posts read
-16:37:46    RN-906 waits: karur already has 3 crime news today (at most 3)
-16:37:46 nothing new to post now - the ready news is already on Instagram or waits for a limit
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+opening check: th_arrest_5.jpg 40, th_arrest_6.jpg 20, th_crime_1.jpg 20, th_crime_2.jpg 20, th_crime_3.jpg 20, th_crime_4.jpg 40, th_crime_5.jpg 20, th_crime_7.jpg 20
+image match: True The scene shows a bus stuck under a bridge/subway which matches the story, but the bus has garbled text ('VNL TUTS').
+image match: refused - garbled letters on a board
+16:39:12 picture does not match the news, generating again: RN-909 1
+image match: True The illustration depicts a bus stuck under a subway structure and stranded passengers with luggage, which matches the ne
+16:39:20 automatic images queued: RN-909 1
+16:39:24 SKIP RN-904 not this district's news (the event is at ஈசநத்தத்தில், in another district)
+16:39:24 story catch-up off (test run or post_stories false)
+16:39:26   youtube upload: karur: waits (5 uploads in the last 24 hours - this channel's YouTube allowance (5); the next one fits after 20:42 IST)
+16:39:26 4 stories in the queue, ready to post: 2
+16:39:26   keys: ['batch', 'caption', 'category', 'doc', 'email_sent', 'gmail_id', 'headline_en', 'headline_ta', 'images', 'importance', 'karur_link', 'location', 'notes', 'notion', 'other_sources', 'post_status', 'post_to', 'posted_at', 'prompts', 'published', 'reel', 'reel_link', 'reel_script', 'researched', 'review', 'review_page', 'row', 'slides_spec', 'source', 'spare_link', 'story_id', 'verification']
+16:39:26    RN-904 review= 'Auto' images= 289 spec= 722 pages= ['karur'] links= '' '' age_h= 8.0 ready= False set_started= True
+16:39:26    RN-906 review= 'Auto' images= 289 spec= 579 pages= ['karur'] links= '' '' age_h= 7.8 ready= True set_started= True
+16:39:26    RN-908 review= 'Auto' images= 289 spec= 524 pages= ['karur'] links= '' '' age_h= 2.8 ready= False set_started= True
+16:39:26    RN-909 review= 'Auto' images= 97 spec= 652 pages= ['karur'] links= '' '' age_h= 0.0 ready= True set_started= True
+16:39:27 publishing quota karur: 11/50
+16:39:29 instagram duplicate check karur: 50 recent posts read
+16:39:29    RN-906 waits: karur already has 3 crime news today (at most 3)
+16:39:29    RN-909 waits for the 15-minute gap after the last post on ['karur']
+16:39:29 prebuilding ahead of the set start: ['RN-909']
