@@ -136,6 +136,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `fa6dc29` | News score: only the views decide, what goes far now counts at once |
+| 2027-01-02 | `3a84891` | powercut: notices written |
+| 2027-01-02 | `4999419` | autofix: corrected held news |
+| 2027-01-02 | `620986b` | link messages |
+| 2027-01-02 | `8e99806` | stories shared / Instagram pause |
+| 2027-01-02 | `2370cd6` | pick: written and posted |
+| 2027-01-02 | `bfe628c` | pick: picked news saved |
+| 2027-01-02 | `da6b569` | pick: list sent |
+| 2027-01-02 | `92408ab` | facebook RN-910 |
+| 2027-01-02 | `add664e` | posted RN-910 |
 | 2027-01-02 | `977e042` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
 | 2027-01-02 | `fdac672` | powercut: notices written |
 | 2027-01-02 | `60ff34c` | autofix: corrected held news |
@@ -156,14 +166,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `36b3a4f` | facebook RN-921 |
 | 2027-01-02 | `06fa4c6` | posted RN-921 |
 | 2027-01-02 | `158ad44` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
-| 2027-01-02 | `8de4b34` | link messages |
-| 2027-01-02 | `6e072b2` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
-| 2027-01-02 | `59edce6` | Rule gate: an old row of the queue is not told in the 4 PM mail; the log says that a news passed |
-| 2027-01-02 | `5af5b19` | First screen: an opening line that ends in a bare accident, or has 4 very short words, is asked for the whole matter |
-| 2027-01-02 | `4c099e0` | News score: the gas price is no fire, a cake that is cut is no stabbing |
-| 2027-01-02 | `80585f0` | pick: written and posted |
-| 2027-01-02 | `7e1709f` | pick: picked news saved |
-| 2027-01-02 | `11e6e4e` | pick: picked news saved |
-| 2027-01-02 | `6a5741d` | pick: list sent |
-| 2027-01-02 | `bcd9d6a` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
 <!-- recent-changes:end -->
