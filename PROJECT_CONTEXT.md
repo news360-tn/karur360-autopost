@@ -135,6 +135,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `2925761` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
+| 2027-01-02 | `5ddd3d5` | powercut: notices written |
+| 2027-01-02 | `13c7d9e` | autofix: corrected held news |
+| 2027-01-02 | `c3f0695` | powercut: notices written |
+| 2027-01-02 | `f4da77b` | link messages |
+| 2027-01-02 | `467d81c` | posted RN-923 |
+| 2027-01-02 | `b6e4e75` | autofix: corrected held news |
+| 2027-01-02 | `5f80aec` | link messages |
+| 2027-01-02 | `b7d075b` | powercut: notices written |
+| 2027-01-02 | `36b3a4f` | facebook RN-921 |
+| 2027-01-02 | `06fa4c6` | posted RN-921 |
 | 2027-01-02 | `158ad44` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 | 2027-01-02 | `8de4b34` | link messages |
 | 2027-01-02 | `6e072b2` | News score: word rules corrected after the first live round (drug tablets, fire-walking festival, a collector's name); hanging is found in both spellings |
@@ -154,15 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `7a4c154` | autofix: corrected held news |
 | 2027-01-02 | `421efca` | powercut: notices written |
 | 2027-01-02 | `219d174` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
-| 2027-01-02 | `6631f98` | autofix: corrected held news |
-| 2027-01-02 | `d62ca2a` | powercut: notices written |
-| 2027-01-02 | `be2b667` | powercut: notices written |
-| 2027-01-02 | `a702b1a` | Crime news: the accused person only by town, never the area, street or age; accident news without the driver's name |
-| 2027-01-02 | `9472a64` | autofix: corrected held news |
-| 2027-01-02 | `9e6d0f8` | powercut: notices written |
-| 2027-01-02 | `fbdac32` | link messages |
-| 2027-01-02 | `157e69a` | Faults of 1 January fixed; LINK and SOURCE: one look in 15 minutes, one person every 5 minutes; closing line fits the news |
-| 2027-01-02 | `6459019` | powercut: notices written |
-| 2027-01-02 | `e5738fd` | autofix: corrected held news |
-| 2027-01-02 | `c2e1867` | powercut: notices written |
 <!-- recent-changes:end -->
