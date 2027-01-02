@@ -130,34 +130,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-31 | `05ff5d3` | Posts 15 minutes apart, a try again after 15 minutes, 15 news a day; Facebook and YouTube at most 10 a day with the power cuts |
-| 2026-12-31 | `9d72e62` | autofix: corrected held news |
-| 2026-12-31 | `fdbfc52` | powercut: notices written |
-| 2026-12-31 | `e6c43e1` | autofix: corrected held news |
-| 2026-12-31 | `e47e660` | powercut: notices written |
-| 2026-12-31 | `301cd53` | autofix: corrected held news |
-| 2026-12-31 | `54eb57b` | powercut: daily report |
-| 2026-12-31 | `f932115` | powercut: notices written |
-| 2026-12-31 | `576d0e7` | link messages |
-| 2026-12-31 | `ab9e0cf` | stories shared / Instagram pause |
-| 2026-12-31 | `45e17ed` | posting started again by the owner |
-| 2026-12-31 | `63ce192` | pick: written and posted |
-| 2026-12-31 | `68c5a94` | pick: list sent |
-| 2026-12-31 | `f45b4bd` | stories shared / Instagram pause |
-| 2026-12-31 | `270336d` | stories shared / Instagram pause |
-| 2026-12-31 | `7828753` | autofix: corrected held news |
-| 2026-12-31 | `4dfe46a` | stories shared / Instagram pause |
-| 2026-12-31 | `841c292` | stories shared / Instagram pause |
-| 2026-12-31 | `2cd86a7` | stories shared / Instagram pause |
-| 2026-12-31 | `ee143bf` | Power cuts: a stopped page gives an empty list, not a failed run |
-| 2026-12-31 | `c85278f` | powercut: notices written |
-| 2026-12-31 | `7cc3366` | autofix: corrected held news |
-| 2026-12-31 | `7fd6768` | stories shared / Instagram pause |
-| 2026-12-31 | `6a1c8b4` | posting stopped: Instagram account error |
-| 2026-12-31 | `3ec54a0` | Posting starts again: 15 news a day, the power cuts on top |
-| 2026-12-31 | `439787a` | 15 news a day with the power cuts on top, 45 minutes between posts (20 for urgent news); who comments LINK gets paper, date, link and our video by message; new end card; 4 PM mail with the news that was not posted and finished videos to download; the News360 Backend is removed |
-| 2026-12-31 | `cb22a0c` | Safe posting: at most 15 a day one hour apart, spread over the day; best news first, 3 crime news at most; sensitive news on Instagram only; suspended pages off; nothing goes out until the owner starts |
-| 2026-12-31 | `a2667cd` | stories shared / Instagram pause |
-| 2026-12-31 | `327bc89` | Crime news is told in general: no private person's name, only role and town; tests follow the new rule |
-| 2026-12-31 | `bcc1fe3` | stories shared / Instagram pause |
+| 2027-01-02 | `157e69a` | Faults of 1 January fixed; LINK and SOURCE: one look in 15 minutes, one person every 5 minutes; closing line fits the news |
+| 2027-01-02 | `6459019` | powercut: notices written |
+| 2027-01-02 | `e5738fd` | autofix: corrected held news |
+| 2027-01-02 | `c2e1867` | powercut: notices written |
+| 2027-01-02 | `b9e3b05` | stories shared / Instagram pause |
+| 2027-01-02 | `af8c678` | autofix: corrected held news |
+| 2027-01-02 | `f2fc320` | powercut: notices written |
+| 2027-01-02 | `c475b6e` | link messages |
+| 2027-01-02 | `c79464c` | powercut: notices written |
+| 2027-01-02 | `8d92b6e` | autofix: corrected held news |
+| 2027-01-02 | `c6e8170` | facebook RN-920 |
+| 2027-01-02 | `f98f879` | posted RN-920 |
+| 2027-01-02 | `41dc124` | powercut: notices written |
+| 2027-01-02 | `deea07a` | link messages |
+| 2027-01-02 | `8f06a11` | stories shared / Instagram pause |
+| 2027-01-02 | `aa3d373` | autofix: corrected held news |
+| 2027-01-02 | `e21311c` | facebook RN-918 |
+| 2027-01-02 | `25cff63` | posted RN-918 |
+| 2027-01-02 | `a98b227` | pick: written and posted |
+| 2027-01-02 | `8dd3875` | pick: picked news saved |
+| 2027-01-02 | `bcf2ad3` | stories shared / Instagram pause |
+| 2027-01-02 | `b417006` | pick: picked news saved |
+| 2027-01-02 | `e848e77` | pick: list sent |
+| 2027-01-02 | `d154a91` | powercut: notices written |
+| 2027-01-02 | `ad95b6e` | stories shared / Instagram pause |
+| 2027-01-02 | `bb1e77b` | autofix: corrected held news |
+| 2027-01-02 | `8c38c93` | powercut: notices written |
+| 2027-01-02 | `949f0a7` | stories shared / Instagram pause |
+| 2027-01-02 | `b93efdc` | powercut: notices written |
+| 2027-01-02 | `354c03a` | autofix: corrected held news |
 <!-- recent-changes:end -->
