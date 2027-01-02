@@ -136,6 +136,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `0eba96e` | Project notes: the fixes of the review of 2 January |
+| 2027-01-02 | `696323b` | Child check: the older, stricter messages come first; tests follow the new rules |
+| 2027-01-02 | `9d268db` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
+| 2027-01-02 | `25b6b5f` | powercut: notices written |
+| 2027-01-02 | `35ac7f3` | link messages |
 | 2027-01-02 | `2925761` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
 | 2027-01-02 | `5ddd3d5` | powercut: notices written |
 | 2027-01-02 | `13c7d9e` | autofix: corrected held news |
@@ -161,9 +166,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `df6c894` | facebook RN-919 |
 | 2027-01-02 | `31dbeb2` | posted RN-919 |
 | 2027-01-02 | `364a65d` | News score: errors of the web are cleaned before they are printed |
-| 2027-01-02 | `1bf7eed` | First screen of a news: small place first, the whole matter in 5-6 words, how many people, the matter of a meeting, no hype; cover request shows the matter and its vehicle |
-| 2027-01-02 | `5fcaa0b` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
-| 2027-01-02 | `7a4c154` | autofix: corrected held news |
-| 2027-01-02 | `421efca` | powercut: notices written |
-| 2027-01-02 | `219d174` | Errors are cleaned before they are printed or saved; LINK answers only a new request, waits 15 minutes after any error, one failing request holds up nobody; news waiting for pictures count in the day's plan |
 <!-- recent-changes:end -->
