@@ -134,6 +134,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `1bf7eed` | First screen of a news: small place first, the whole matter in 5-6 words, how many people, the matter of a meeting, no hype; cover request shows the matter and its vehicle |
 | 2027-01-02 | `5fcaa0b` | News score by type: every page learns its own table from its own views, the best news first; one event once; no political news; suicide news only with the police in the report |
 | 2027-01-02 | `7a4c154` | autofix: corrected held news |
 | 2027-01-02 | `421efca` | powercut: notices written |
@@ -163,5 +164,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `aa3d373` | autofix: corrected held news |
 | 2027-01-02 | `e21311c` | facebook RN-918 |
 | 2027-01-02 | `25cff63` | posted RN-918 |
-| 2027-01-02 | `a98b227` | pick: written and posted |
 <!-- recent-changes:end -->
