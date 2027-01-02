@@ -135,6 +135,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `4c099e0` | News score: the gas price is no fire, a cake that is cut is no stabbing |
+| 2027-01-02 | `80585f0` | pick: written and posted |
+| 2027-01-02 | `7e1709f` | pick: picked news saved |
+| 2027-01-02 | `11e6e4e` | pick: picked news saved |
+| 2027-01-02 | `6a5741d` | pick: list sent |
 | 2027-01-02 | `bcd9d6a` | Rule gate: a news that breaks a rule of Meta, the law or the press is not posted; last check on the final words, held news in the 4 PM mail |
 | 2027-01-02 | `df6c894` | facebook RN-919 |
 | 2027-01-02 | `31dbeb2` | posted RN-919 |
@@ -160,9 +165,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `f2fc320` | powercut: notices written |
 | 2027-01-02 | `c475b6e` | link messages |
 | 2027-01-02 | `c79464c` | powercut: notices written |
-| 2027-01-02 | `8d92b6e` | autofix: corrected held news |
-| 2027-01-02 | `c6e8170` | facebook RN-920 |
-| 2027-01-02 | `f98f879` | posted RN-920 |
-| 2027-01-02 | `41dc124` | powercut: notices written |
-| 2027-01-02 | `deea07a` | link messages |
 <!-- recent-changes:end -->
