@@ -138,6 +138,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2027-01-02 | `16b7407` | Crime told as an allegation until a court decides; the first sentence ends with the event; how-to columns are no news; every news in the 4 PM mail has its reason |
+| 2027-01-02 | `eabe567` | powercut: notices written |
+| 2027-01-02 | `1feff84` | autofix: corrected held news |
+| 2027-01-02 | `32032e1` | link messages |
+| 2027-01-02 | `4a9f22c` | posted RN-924 |
+| 2027-01-02 | `43399f2` | pick: written and posted |
+| 2027-01-02 | `c78b2a8` | pick: picked news saved |
+| 2027-01-02 | `7bccfef` | pick: picked news saved |
+| 2027-01-02 | `9dc6a4d` | pick: list sent |
+| 2027-01-02 | `176a0fb` | powercut: notices written |
+| 2027-01-02 | `5f9e1ae` | powercut: notices written |
+| 2027-01-02 | `b2878e7` | autofix: corrected held news |
+| 2027-01-02 | `cb03d14` | powercut: notices written |
+| 2027-01-02 | `05147cf` | link messages |
+| 2027-01-02 | `9ff879a` | link messages |
+| 2027-01-02 | `742baae` | facebook RN-922 |
+| 2027-01-02 | `8f97a91` | posted RN-922 |
 | 2027-01-02 | `fa6dc29` | News score: only the views decide, what goes far now counts at once |
 | 2027-01-02 | `3a84891` | powercut: notices written |
 | 2027-01-02 | `4999419` | autofix: corrected held news |
@@ -151,21 +168,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2027-01-02 | `977e042` | A village whose name ends in the name of another town is no other district (Karur RN-910) |
 | 2027-01-02 | `fdac672` | powercut: notices written |
 | 2027-01-02 | `60ff34c` | autofix: corrected held news |
-| 2027-01-02 | `0eba96e` | Project notes: the fixes of the review of 2 January |
-| 2027-01-02 | `696323b` | Child check: the older, stricter messages come first; tests follow the new rules |
-| 2027-01-02 | `9d268db` | Fixes after the review of 2 January: no sensitive news without a judged answer, the home of an accused person only by town, pick offers only what will be posted |
-| 2027-01-02 | `25b6b5f` | powercut: notices written |
-| 2027-01-02 | `35ac7f3` | link messages |
-| 2027-01-02 | `2925761` | News score: the type is decided by what happened, few posts do not take the top, useful news has a fair chance; politics rule corrected |
-| 2027-01-02 | `5ddd3d5` | powercut: notices written |
-| 2027-01-02 | `13c7d9e` | autofix: corrected held news |
-| 2027-01-02 | `c3f0695` | powercut: notices written |
-| 2027-01-02 | `f4da77b` | link messages |
-| 2027-01-02 | `467d81c` | posted RN-923 |
-| 2027-01-02 | `b6e4e75` | autofix: corrected held news |
-| 2027-01-02 | `5f80aec` | link messages |
-| 2027-01-02 | `b7d075b` | powercut: notices written |
-| 2027-01-02 | `36b3a4f` | facebook RN-921 |
-| 2027-01-02 | `06fa4c6` | posted RN-921 |
-| 2027-01-02 | `158ad44` | News score: a termite is no elephant, an accident of a liquor shop's worker is an accident |
 <!-- recent-changes:end -->
